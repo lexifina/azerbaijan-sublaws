@@ -107,13 +107,13 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 3.8.0. Əmək münasibətləri, əməyin mühafizəsi və əhalinin məşğulluğu sahələrində:
 3.8.0.1. müvafiq ərazidə əmək münasibətləri, əməyin mühafizəsi və əhalinin məşğulluğu sahələrində dövlət siyasətini həyata keçirir.
 3.9. Şəhər və mənzil-kommunal təsərrüfatı və abadlaşdırma sahələrində:
-3.9.1. müvafiq ərazidə nəqliyyat və yol infrastrukturunun inkişafı sahəsində dövlət siyasətinin həyata keçirilməsini təmin edir;
+3.9.1. müvafiq ərazidə müntəzəm sərnişin daşımalarını yerinə yetirən avtomobil nəqliyyatı üçün dayanacaq məntəqələri istisna olmaqla, nəqliyyat və yol infrastrukturunun inkişafı sahəsində dövlət siyasətinin həyata keçirilməsini təmin edir;[^15]
 3.9.2. müvafiq ərazidə mənzil-kommunal təsərrüfatı sahəsində dövlət siyasətinin həyata keçirilməsini təmin edir, kommunal təsərrüfatın və mənzil-istismar sahələrinin idarə olunmasını təşkil edir, mühəndis qurğularının və kommunikasiyaların saxlanılmasına, istismarına, cari və əsaslı təmirinə nəzarəti həyata keçirir, mənzil-kommunal infrastrukturunun inkişafını təmin edir;
 3.9.3. dövlət büdcəsindən maliyyələşdirilən təşkilatların yanacaq-enerji ehtiyatlarından və sudan istifadə hədlərinin hesablanması və müəyyən edilməsi üçün istinad olunan məlumatları formalaşdırır və bu hədləri müəyyənləşdirir;
 3.9.4. küçələrin işıqlandırılması sisteminin istismara yararlı vəziyyətdə olması işinin təşkilinə nəzarəti həyata keçirir;
 3.9.5. əhaliyə göstərilən kommunal xidmətlərin keyfiyyətinə və həcminə nəzarəti həyata keçirir;
 3.9.6. dövlət mənzil fondunun yaşayış və qeyri-yaşayış sahələrinin saxlanılmasını və idarə olunmasını təşkil edir, Azərbaycan Respublikasının Mənzil Məcəlləsində nəzərdə tutulmuş səlahiyyətləri həyata keçirir;
-3.9.6-1. yaşayış binalarının, yaşayış evlərinin və mənzillərin “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq icbari qaydada sığortalanmasına nəzarət edir;[^15]
+3.9.6-1. yaşayış binalarının, yaşayış evlərinin və mənzillərin “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq icbari qaydada sığortalanmasına nəzarət edir;[^16]
 3.9.7. qəza vəziyyətində olan yaşayış sahələrinin bərpası üçün tədbirlər görür;
 3.9.8. müvafiq ərazidə dövlət mənzil fondunun boş olan yaşayış sahələrinin qorunmasına və saxlanılmasına nəzarəti həyata keçirir;
 3.9.9. mənzil fondunun və sosial-mədəni obyektlərin qış mövsümündə istismara hazırlıq işlərinin həyata keçirilməsi üçün müvafiq tədbirlər görür;
@@ -131,36 +131,36 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 3.11.5.2. özbaşına tikinti işlərinin qarşısının alınmamasını:
 3.11.5.2.1. tikintiyə icazənin tələb olunmasına baxmayaraq, tikinti obyektinin belə icazə alınmadan tikildiyini;
 3.11.5.2.2. barəsində məlumatlandırma icraatı tətbiq edilən, lakin Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 80.4-cü maddəsinə uyğun olaraq tikinti işlərinə başlanılmasına əsas olmadan tikinti obyektinin tikildiyini;
-3.11.5.2.3. tikinti məqsədləri üçün ayrılmamış dövlət və ya bələdiyyə mülkiyyətində olan torpaq sahəsində tikinti fəaliyyətinin həyata keçirildiyini;[^16]
+3.11.5.2.3. tikinti məqsədləri üçün ayrılmamış dövlət və ya bələdiyyə mülkiyyətində olan torpaq sahəsində tikinti fəaliyyətinin həyata keçirildiyini;[^17]
 3.11.5-1. Tikinti zamanı mədəni irs obyektlərinin əlamətləri aşkar edildikdə, “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanunu ilə nəzərdə tutulmuş tədbirlərin həyata keçirilməsini təmin etmək məqsədi ilə aidiyyəti üzrə Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinə, tabeliyindəki dövlət qoruqlarının ərazilərində aparılan tikinti işləri ilə bağlı Azərbaycan Respublikasının Dövlət Turizm Agentliyinə, “İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqları ərazisində aparılan tikinti işləri ilə bağlı isə Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinə müraciət edir;
-3.11.5-2. şəhərlərdə, şəhər rayonlarında yerli səviyyədə dövlət şəhərsalma nəzarətini həyata keçirir, o cümlədən özbaşına tikinti işlərinin qarşısının alınması məqsədilə inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə ərazi nəzarət bölgüsünü aparır, həmin nəzarət bölgüsü üzrə icra hakimiyyətinin işçilərindən məsul şəxsləri təyin edir, onların əlaqə nömrələrinin və elektron poçt ünvanlarının icra hakimiyyətinin rəsmi internet səhifəsində yerləşdirilməsini təmin edir.[^17]
+3.11.5-2. şəhərlərdə, şəhər rayonlarında yerli səviyyədə dövlət şəhərsalma nəzarətini həyata keçirir, o cümlədən özbaşına tikinti işlərinin qarşısının alınması məqsədilə inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə ərazi nəzarət bölgüsünü aparır, həmin nəzarət bölgüsü üzrə icra hakimiyyətinin işçilərindən məsul şəxsləri təyin edir, onların əlaqə nömrələrinin və elektron poçt ünvanlarının icra hakimiyyətinin rəsmi internet səhifəsində yerləşdirilməsini təmin edir.[^18]
 3.11.6. “Torpaqların dövlət ehtiyacları üçün alınması haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş vəzifələri yerinə yetirir;
 3.11.7. müvafiq inzibati ərazi vahidində daşınmaz əmlak obyektlərinin ünvanları barədə məlumat bazasını formalaşdırır və yeniləşdirilməsini təmin edir;
-3.11.8. prospekt, küçə, meydan və müvafiq ərazi vahidinin digər tərkib hissələrinə ad verilməsi və ya onların adının dəyişdirilməsi barədə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətini 3 (üç) gün müddətində məlumatlandırır;[^18]
-3.11.9. Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin 35-ci, 74.2-ci, 75-ci, 80-ci və 102-ci maddələrində nəzərdə tutulmuş müvafiq məlumatları Tikintilərin Dövlət reyestrinə təqdim edir.[^19]
+3.11.8. prospekt, küçə, meydan və müvafiq ərazi vahidinin digər tərkib hissələrinə ad verilməsi və ya onların adının dəyişdirilməsi barədə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətini 3 (üç) gün müddətində məlumatlandırır;[^19]
+3.11.9. Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin 35-ci, 74.2-ci, 75-ci, 80-ci və 102-ci maddələrində nəzərdə tutulmuş müvafiq məlumatları Tikintilərin Dövlət reyestrinə təqdim edir.[^20]
 3.12. Təhsil və mədəniyyət sahələrində:
 3.12.1. müvafiq ərazidə təhsil sisteminin inkişafını təmin edən dövlət proqramlarının layihələrinə dair təkliflər verir və həmin proqramların həyata keçirilməsini təmin edir;
-3.12.2. müvafiq ərazidə şəxslərin təhsil almaq hüquqlarının həyata keçirilməsini təmin edir, məktəbəqədər (həmçinin uşaq evlərində), ümumi, məktəbdənkənar, peşə, orta ixtisas və əlavə təhsilin inkişafı üçün şərait yaradır, icbari ümumi orta təhsilin təşkilini təmin edir;[^20]
-3.12.3. tabeliyində olan məktəbəqədər təhsil müəssisələrinin (körpələr evi, körpələr evi-uşaq bağçaları, uşaq bağçaları, sanator tipli məktəbəqədər təhsil müəssisəsi, sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün xüsusi məktəbəqədər təhsil müəssisələri) və uşaq evlərinin fəaliyyətinə rəhbərlik edir, onların texniki vasitələrlə təminatını həyata keçirir, pedaqoji şuralarının yaradılması və fəaliyyəti ilə bağlı əsasnamələri təsdiq edir;[^21]
-3.12.4. tabeliyində olan məktəbəqədər təhsil müəssisələrinin (körpələr evi, körpələr evi-uşaq bağçaları, uşaq bağçaları, sanator tipli məktəbəqədər təhsil müəssisəsi, sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün xüsusi məktəbəqədər təhsil müəssisələri) və uşaq evlərinin rəhbərlərini vəzifəyə təyin və vəzifədən azad edir;[^22]
-3.12.4-1. tabeliyində olan uşaq evlərinin idarə edilməsi və fəaliyyətinin əlaqələndirilməsi məqsədi ilə məlumat bazasının formalaşdırılmasını və daim yenilənməsini təmin edir;[^23]
-3.12.4-2. tabeliyində olan uşaq evlərində uşaqların qidalanmasını təmin edir; [^24]
+3.12.2. müvafiq ərazidə şəxslərin təhsil almaq hüquqlarının həyata keçirilməsini təmin edir, məktəbəqədər (həmçinin uşaq evlərində), ümumi, məktəbdənkənar, peşə, orta ixtisas və əlavə təhsilin inkişafı üçün şərait yaradır, icbari ümumi orta təhsilin təşkilini təmin edir;[^21]
+3.12.3. tabeliyində olan məktəbəqədər təhsil müəssisələrinin (körpələr evi, körpələr evi-uşaq bağçaları, uşaq bağçaları, sanator tipli məktəbəqədər təhsil müəssisəsi, sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün xüsusi məktəbəqədər təhsil müəssisələri) və uşaq evlərinin fəaliyyətinə rəhbərlik edir, onların texniki vasitələrlə təminatını həyata keçirir, pedaqoji şuralarının yaradılması və fəaliyyəti ilə bağlı əsasnamələri təsdiq edir;[^22]
+3.12.4. tabeliyində olan məktəbəqədər təhsil müəssisələrinin (körpələr evi, körpələr evi-uşaq bağçaları, uşaq bağçaları, sanator tipli məktəbəqədər təhsil müəssisəsi, sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün xüsusi məktəbəqədər təhsil müəssisələri) və uşaq evlərinin rəhbərlərini vəzifəyə təyin və vəzifədən azad edir;[^23]
+3.12.4-1. tabeliyində olan uşaq evlərinin idarə edilməsi və fəaliyyətinin əlaqələndirilməsi məqsədi ilə məlumat bazasının formalaşdırılmasını və daim yenilənməsini təmin edir;[^24]
+3.12.4-2. tabeliyində olan uşaq evlərində uşaqların qidalanmasını təmin edir; [^25]
 3.12.5. müvafiq ərazidə mədəniyyət sahəsində dövlət siyasətini həyata keçirir;
 3.12.6. mədəniyyətin və incəsənətin inkişafına dair dövlət proqramlarının layihələrinə dair təkliflər verir və həmin proqramların müvafiq ərazidə icrasını təmin edir;.
-3.12.7. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi, tabeliyindəki dövlət qoruqlarının ərazilərində Azərbaycan Respublikasının Dövlət Turizm Agentliyi ilə birgə tarix, mədəniyyət, təbiət abidələrinin və mədəni irs obyektlərinin qorunması işini təşkil edir.[^25]
+3.12.7. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi, tabeliyindəki dövlət qoruqlarının ərazilərində Azərbaycan Respublikasının Dövlət Turizm Agentliyi ilə birgə tarix, mədəniyyət, təbiət abidələrinin və mədəni irs obyektlərinin qorunması işini təşkil edir.[^26]
 3.13. Uşaqlar və gənclər siyasəti, bədən tərbiyəsi, idman və turizmin inkişafı sahələrində:
 3.13.1. müvafiq ərazidə uşaqlar və gənclərlə bağlı dövlət siyasətini həyata keçirir;
 3.13.2. Azərbaycan Respublikasının 2002-ci il 31 may tarixli 336-IIQ nömrəli Qanunu ilə təsdiq edilmiş “Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyalar haqqında Əsasnamə”yə uyğun olaraq, yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə müvafiq olaraq şəhər, rayon və şəhər rayonu komissiyalarını yaradır, onların üzvlərinin sayını müəyyən edir, həmin komissiyaların fəaliyyətini təşkil edir;
 3.13.3. müvafiq ərazidə bədən tərbiyəsi və idmanın inkişafı sahəsində dövlət siyasətini həyata keçirir;
 3.13.4. müvafiq ərazidə turizmin inkişafı sahəsində dövlət siyasətini həyata keçirir.
-3.14. Media subyektləri, jurnalistlər, siyasi partiyalar, dini qurumlar və qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyət sahələrində: [^26]
-3.14.1. yerli icra hakimiyyətinin media subyektləri, jurnalistlər, siyasi partiyalar, dini qurumlar və qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyətini təşkil edir; [^27]
+3.14. Media subyektləri, jurnalistlər, siyasi partiyalar, dini qurumlar və qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyət sahələrində: [^27]
+3.14.1. yerli icra hakimiyyətinin media subyektləri, jurnalistlər, siyasi partiyalar, dini qurumlar və qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyətini təşkil edir; [^28]
 3.14.2. müvafiq ərazidə informasiyanın azad dövriyyəsinin təmin olunması, məlumatın azad şəkildə axtarılması, əldə edilməsi, istehsalı və yayılması üçün şərait yaradır;
 3.14.3. şəhərin, rayonun və şəhər rayonunun sosial-iqtisadi inkişafının təşviqinə dair media subyektləri, jurnalistlərinin proqram və layihələrinin həyata keçirilməsinə şərait yaradır;
 3.14.4. müvafiq ərazidə ictimai-siyasi vəziyyət barədə məlumatın toplanmasını və təhlilini təşkil edir, mövcud tendensiyaları müəyyənləşdirir və təkliflərini Azərbaycan Respublikası Prezidentinin Administrasiyasına təqdim edir.
 3.15. Qanunçuluq, asayişin qorunması, təhlükəsizlik və mülki müdafiə sahələrində:
 3.15.1. yerli icra hakimiyyəti başçısının aparatında, inzibati ərazi dairələri üzrə nümayəndəliklərində, sahə inzibati ərazi dairələri üzrə nümayəndəliklərində, yanında olan orqanlarda və tabeliyində olan hüquqi şəxslərdə korrupsiya hallarının qarşısının alınması üçün müvafiq tədbirlər görür;
-3.15.2. müvafiq ərazidə qanunçuluğun təmin edilməsində və dövlət orqanlarında, yerli özünüidarəetmə orqanlarında və publik hüquqi şəxslərdə korrupsiya hallarının qarşısının alınmasında məhkəmə, hüquq mühafizə və digər orqanlarla (qurumlarla) qarşılıqlı əlaqələrin yaradılmasını təmin edir;[^28]
+3.15.2. müvafiq ərazidə qanunçuluğun təmin edilməsində və dövlət orqanlarında, yerli özünüidarəetmə orqanlarında və publik hüquqi şəxslərdə korrupsiya hallarının qarşısının alınmasında məhkəmə, hüquq mühafizə və digər orqanlarla (qurumlarla) qarşılıqlı əlaqələrin yaradılmasını təmin edir;[^29]
 3.15.3. müvafiq ərazidə daxili işlər orqanları ilə birlikdə ictimai asayişin qorunmasını təmin edir;
 3.15.4. “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, müvafiq ərazidə ilkin hərbi qeydiyyata alma komissiyaları yaradır və onların fərdi tərkibini, habelə çağırış komissiyalarının və onların işinə cəlb edilmiş həkim mütəxəssislərin fərdi tərkibini təsdiq edir, ilkin hərbi qeydiyyata alınmalı olan vətəndaşların siyahılarını təqdim edir, qanunla müəyyən edilmiş müddətdə çağırışçının fövqəladə və ya digər qarşısıalınmaz hallarla bağlı gəlməyinin mümkün olmadığını təsdiq edir;
 3.15.5. hərbi vəzifəlilərin və çağırışçıların hərbi vəzifənin yerinə yetirilməsi ilə bağlı çağırılması barədə onlara məlumat verir və onların çağırış üzrə vaxtında gəlməsinə kömək göstərir;
@@ -177,9 +177,9 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 3.15.10. müvafiq ərazidə baş vermiş təbii fəlakətlərin və fövqəladə hadisələrin nəticələrinin aradan qaldırılmasında iştirak edir;
 3.15.11. təbii fəlakət və ya fövqəladə hadisə baş verdikdə, əhalinin təhlükəsizliyinin təmin olunması üçün tədbirlər görür, bu hadisələr nəticəsində zərər çəkmiş insanlara yardım göstərilməsini təşkil edir;
 3.15.12. təbii fəlakətlər və ya fövqəladə hadisələr baş verdikdə, müəssisə, idarə və təşkilatların fasiləsiz fəaliyyətinin təmin edilməsi, dövlət, bələdiyyə və xüsusi mülkiyyətdə olan əmlakın qorunması, ictimai qaydalara riayət olunması, insanların həyatının xilas edilməsi, onların sağlamlığının və hüquqlarının qorunması, maddi sərvətlərin qorunub saxlanılması məqsədi ilə aidiyyəti dövlət orqanlarının fəaliyyətini əlaqələndirir;
-3.15.13. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 53-cü maddəsinə uyğun olaraq, parklanma yerlərinin təşkil edildiyi avtomobil yollarının kənarlarında yerləşən evlərdə və ya binalarda yaşayan minik avtomobillərinin istifadəçiləri üçün, onların müraciətinə əsasən, pulsuz parklanma yerləri ayırır (Bakı şəhərinin inzibati ərazisi istisna olmaqla) və onlara fərdi parklanma talonu verir;[^29]
-3.15.14. Bakı şəhərinin inzibati ərazisi istisna olmaqla, fərdi parklanma talonuna dair məlumatların Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin mərkəzi informasiya sisteminə ötürülməsini təmin edir;[^30]
-3.15.15. Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinə və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq, müvafiq inzibati ərazi vahidi üzrə ictimai işlərin həyata keçiriləcəyi yerlərin siyahısını və həmin işlərin həyata keçirilməsi üçün zəruri olan şəxslərin sayı barədə məlumatı növbəti ay başlayanadək Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərir və bu yerlərlə bağlı icra məmurunun sorğularına həmin məcəllələrdə nəzərdə tutulmuş müddətlərdə cavab verir.[^31]
+3.15.13. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 53-cü maddəsinə uyğun olaraq, parklanma yerlərinin təşkil edildiyi avtomobil yollarının kənarlarında yerləşən evlərdə və ya binalarda yaşayan minik avtomobillərinin istifadəçiləri üçün, onların müraciətinə əsasən, pulsuz parklanma yerləri ayırır (Bakı şəhərinin inzibati ərazisi istisna olmaqla) və onlara fərdi parklanma talonu verir;[^30]
+3.15.14. Bakı şəhərinin inzibati ərazisi istisna olmaqla, fərdi parklanma talonuna dair məlumatların Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin mərkəzi informasiya sisteminə ötürülməsini təmin edir;[^31]
+3.15.15. Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinə və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq, müvafiq inzibati ərazi vahidi üzrə ictimai işlərin həyata keçiriləcəyi yerlərin siyahısını və həmin işlərin həyata keçirilməsi üçün zəruri olan şəxslərin sayı barədə məlumatı növbəti ay başlayanadək Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərir və bu yerlərlə bağlı dövlət icra məmurunun sorğularına həmin məcəllələrdə nəzərdə tutulmuş müddətlərdə cavab verir.[^32]
 3.16. Dövlət əmlakının idarə edilməsi, dövlət torpaq kadastrı və torpaqların monitorinqi sahələrində:
 3.16.1. müvafiq ərazidə dövlət əmlakının qorunmasını təşkil edir, dövlətin mülkiyyət hüququnun pozulması faktlarına qarşı tədbirlər həyata keçirir;
 3.16.2. müvafiq ərazidə yaşayış məntəqələrinin torpaq-təsərrüfat quruluşunun hazırlanmasını və həyata keçirilməsini təşkil edir;
@@ -192,7 +192,7 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.1. Ümumi səlahiyyətlər:
 4.1.1. “Ərazi quruluşu və inzibati ərazi bölgüsü haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, ərazi quruluşu və inzibati ərazi bölgüsü haqqında məsələlərə baxmaq və Azərbaycan Respublikasının Prezidentinə müvafiq təkliflər vermək;
 4.1.2. yerli icra hakimiyyəti orqanlarına həvalə olunmuş səlahiyyətlərlə bağlı müvafiq proqramları və tədbirlər planlarını təsdiq etmək və onların həyata keçirilməsinə nəzarət etmək;
-4.1.3. bu Əsasnamə ilə səlahiyyətlərinə aid edilmiş məsələlər üzrə təhlillər və ümumiləşdirmələr aparmaq, analitik materiallar hazırlamaq, Azərbaycan Respublikasının Prezidentinə, Azərbaycan Respublikası Prezidentinin Administrasiyasına, Azərbaycan Respublikasının Nazirlər Kabinetinə və mərkəzi icra hakimiyyəti orqanlarına, Naxçıvan Muxtar Respublikasında isə həm də Naxçıvan Muxtar Respublikası Ali Məclisinin sədrinə təkliflər vermək; [^32]
+4.1.3. bu Əsasnamə ilə səlahiyyətlərinə aid edilmiş məsələlər üzrə təhlillər və ümumiləşdirmələr aparmaq, analitik materiallar hazırlamaq, Azərbaycan Respublikasının Prezidentinə, Azərbaycan Respublikası Prezidentinin Administrasiyasına, Azərbaycan Respublikasının Nazirlər Kabinetinə və mərkəzi icra hakimiyyəti orqanlarına, Naxçıvan Muxtar Respublikasında isə həm də Naxçıvan Muxtar Respublikası Ali Məclisinin sədrinə təkliflər vermək; [^33]
 4.1.4. müvafiq ərazidə sosial-iqtisadi, mədəni inkişaf məsələlərinin, həmçinin bu Əsasnamə ilə və Azərbaycan Respublikasının Prezidenti tərəfindən səlahiyyətlərinə aid edilən digər məsələlərin həllini təmin etmək məqsədi ilə icra hakimiyyəti başçısının yanında olan orqanların, mərkəzləşdirilmiş mühasibatın və siyahısını Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla Azərbaycan Respublikası Nazirlər Kabinetinin təsdiq etdiyi yerli icra hakimiyyəti başçısının tabeliyində olan hüquqi şəxslərin yaradılması, yenidən təşkili və ləğv edilməsi barədə təkliflər vermək;
 4.1.5. qanunvericiliklə nəzərdə tutulmuş hallar istisna olmaqla, yerli icra hakimiyyəti başçısının aparatının struktur bölmələri, yerli icra hakimiyyəti başçısının yanında olan orqanlar haqqında əsasnamələri təsdiq etmək, tabeliyində olan hüquqi şəxslərin nizamnamələrini təsdiq üçün müəyyən olunmuş qaydada təqdim etmək, mərkəzi icra hakimiyyəti orqanlarının yerli icra hakimiyyəti sisteminə daxil olan yerli qurumlarının razılaşdırılmaq üçün təqdim olunan əsasnamələrinə və nizamnamələrinə münasibət bildirmək;
 4.1.6. yerli icra hakimiyyəti başçısının yanında olan orqanların və tabeliyində olan hüquqi şəxslərin strukturunu işçilərin müəyyən edilmiş say həddi daxilində təsdiq etmək;
@@ -200,7 +200,7 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.1.8. yerli icra hakimiyyəti başçısının aparatının işçilərini, yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə nümayəndəliklərində, sahə inzibati ərazi dairələri üzrə nümayəndəliklərində və yanında olan orqanlarda inzibati vəzifə tutan işçiləri, habelə tabeliyində olan hüquqi şəxslərin rəhbərlərini və onların müavinlərini vəzifəyə təyin və vəzifədən azad etmək, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görmək, yerli icra hakimiyyəti başçısı aparatının struktur bölmələrinin, inzibati ərazi dairələri üzrə nümayəndəliklərinin, sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin, yanında olan orqanların və tabeliyində olan hüquqi şəxslərin rəhbərlərinin hesabatlarını dinləmək;
 4.1.9. bu Əsasnamənin Əlavəsinə uyğun olaraq mərkəzi icra hakimiyyəti orqanları ilə razılaşdıraraq onların yerli bölmələrinin rəhbərlərini vəzifəyə təyin və vəzifədən azad etmək və ya onların vəzifəyə təyin və vəzifədən azad edilməsi barədə müvafiq mərkəzi icra hakimiyyəti orqanlarına təqdimat vermək;
 4.1.10. yerli icra hakimiyyəti başçısının müavinlərinə (Bakı Şəhər İcra Hakimiyyəti başçısının müavinlərinə ixtisas dərəcəsinin Azərbaycan Respublikasının Prezidenti tərəfindən verildiyi hallar istisna olmaqla), onun aparatında işləyən dövlət qulluqçularına, habelə inzibati ərazi dairələri üzrə nümayəndəliklərinin, sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin və yanında olan orqanların işçilərinə müvafiq ixtisas dərəcələri vermək;
-4.1.11. yerli icra hakimiyyəti başçısının aparatının, yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə nümayəndəliklərinin, sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin, yanında olan orqanların dövlət qulluqçusu olmayan işçilərinin, habelə tabeliyində olan hüquqi şəxslərin işçilərinin attestasiyasının keçirilməsini təşkil etmək;[^33]
+4.1.11. yerli icra hakimiyyəti başçısının aparatının, yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə nümayəndəliklərinin, sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin, yanında olan orqanların dövlət qulluqçusu olmayan işçilərinin, habelə tabeliyində olan hüquqi şəxslərin işçilərinin attestasiyasının keçirilməsini təşkil etmək;[^34]
 4.1.12. müvafiq ərazidə fəaliyyət göstərən mərkəzi icra hakimiyyəti orqanlarının yerli qurumlarının fəaliyyəti barədə onlardan məlumat almaq və həmin qurumların fəaliyyətinin təkmilləşdirilməsi üçün aidiyyəti mərkəzi icra hakimiyyəti orqanlarına təkliflər vermək;
 4.1.13. inzibati ərazi dairələri üzrə nümayəndəliklərinin, sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin, yanında olan orqanların, habelə tabeliyində olan hüquqi şəxslərin qanunvericiliyə zidd qərarlarını ləğv etmək, mərkəzi icra hakimiyyəti orqanlarının yerli qurumlarının, dövlətə məxsus müəssisələrin və səhmdar cəmiyyətlərinin yerli qurumlarının rəhbərlərinin isə belə qərarlarının ləğv edilməsi barədə müvafiq mərkəzi icra hakimiyyəti orqanları, dövlətə məxsus müəssisələr və səhmdar cəmiyyətləri qarşısında məsələ qaldırmaq;
 4.1.14. “Azərbaycan Respublikasında səfərbərlik hazırlığı və səfərbərlik haqqında” Azərbaycan Respublikası Qanununun 6.1-ci maddəsinə əsasən:
@@ -208,13 +208,13 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.1.14.2. səfərbərlik planlarını işləyib hazırlamaq, aidiyyəti dövlət orqanları ilə qarşılıqlı əlaqədə səfərbərlik planlarının yerinə yetirilməsini təmin edən tədbirlər həyata keçirmək;
 4.1.14.3. səfərbərlik hazırlığının və səfərbərliyin təmin edilməsi məqsədi ilə malların göndərilməsi, işlərin görülməsi, qüvvə və vasitələrin ayrılması, xidmətlər göstərilməsi barədə təşkilatlarla müqavilələr bağlamaq;
 4.1.14.4. səfərbərlik elan edildikdə, iqtisadiyyatın müharibə dövrü şəraitinə keçirilməsinə dair tədbirlər görmək;
-4.1.14.5. dinc dövrdə və səfərbərlik zamanı Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinə və onun yerli baş idarə, idarə, şöbə və bölmələrinə səfərbərlik işində kömək göstərmək; [^34]
+4.1.14.5. dinc dövrdə və səfərbərlik zamanı Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinə və onun yerli baş idarə, idarə, şöbə və bölmələrinə səfərbərlik işində kömək göstərmək; [^35]
 4.1.14.6. səfərbərlik planlarına uyğun olaraq, səfərbərlik üzrə hərbi xidmətə çağırılmalı olan vətəndaşların vaxtında xəbərdar edilməsini və gəlməsini, texnikanın toplanış məntəqələrinə, yaxud hərbi hissələrə göndərilməsini, binaların, tikililərin, kommunikasiyaların, yer sahələrinin, nəqliyyatın və digər maddi vəsaitlərin təyinatı üzrə istifadəyə verilməsini müəyyən olunmuş qaydada təşkil etmək;
 4.1.14.7. inzibati ərazi vahidində olan təşkilatlar barədə Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinə və onun yerli baş idarə, idarə, şöbə və bölmələrinə məlumat verilməsini təşkil etmək;
 4.1.14.8. səfərbərlik orqanları işçilərinin ixtisasının artırılmasını təşkil etmək;
 4.1.15. yerli icra hakimiyyəti orqanının maraqlarının digər dövlət orqanlarında, məhkəmə və yerli özünüidarəetmə orqanlarında təmsil olunmasını təşkil etmək, bu Əsasnamə ilə səlahiyyətlərinə aid edilmiş məsələlərlə bağlı məhkəməyə və digər orqanlara müraciət etmək;
 4.1.16. dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə yerli icra hakimiyyətinin fəaliyyəti ilə bağlı zəruri sorğular göndərmək, məlumatlar və sənədlər almaq, həmçinin onlara müəyyən olunmuş qaydada məlumatlar vermək;
-4.1.17. yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə nümayəndəliklərinin, sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin, yanında olan orqanların və tabeliyində olan hüquqi şəxslərin fəaliyyəti barədə hesabatların dərc olunması nəzərdə tutulan media subyektlərini müəyyən etmək; [^35]
+4.1.17. yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə nümayəndəliklərinin, sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin, yanında olan orqanların və tabeliyində olan hüquqi şəxslərin fəaliyyəti barədə hesabatların dərc olunması nəzərdə tutulan media subyektlərini müəyyən etmək; [^36]
 4.1.18. Azərbaycan Respublikası Milli Məclisinin deputatlarına seçiciləri qəbul etmək üçün zəruri avadanlıqla təchiz olunmuş otaqlar ayrılmasını təşkil etmək, qəbulun aparılacağı yer və vaxt barədə sakinləri məlumatlandırmaq;
 4.1.19. müvafiq ərazidə əhaliyə yerli özünüidarəetmənin bilavasitə həyata keçirilməsində və yerli özünüidarəetmədə əhalinin iştirakına dəstək vermək;
 4.1.20. yerli icra hakimiyyəti adından müqavilələri, razılaşmaları, ödəmə sənədlərini, məktubları və digər sənədləri imzalamaq, etibarnamə vermək;
@@ -227,9 +227,9 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.1.27. bayramlar və digər dövlət əhəmiyyətli günlərlə bağlı ərazinin bayramsayağı tərtibatını təşkil etmək;
 4.1.28. xüsusi bülletenlər və digər nəşrlər buraxmaq.
 4.2. Ərazinin sosial-iqtisadi inkişafı sahəsində:
-4.2.1. müvafiq ərazinin sosial-iqtisadi inkişafının monitorinqini və qiymətləndirilməsini həyata keçirmək, monitorinqin və qiymətləndirmənin nəticələri barədə Azərbaycan Respublikası Prezidentinin Administrasiyasına, Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyinə və digər aidiyyəti mərkəzi icra hakimiyyəti orqanlarına məlumat vermək;[^36]
+4.2.1. müvafiq ərazinin sosial-iqtisadi inkişafının monitorinqini və qiymətləndirilməsini həyata keçirmək, monitorinqin və qiymətləndirmənin nəticələri barədə Azərbaycan Respublikası Prezidentinin Administrasiyasına, Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyinə və digər aidiyyəti mərkəzi icra hakimiyyəti orqanlarına məlumat vermək;[^37]
 4.2.2. müvafiq ərazidə sənaye potensialının inkişafı sahəsində dövlət siyasətinin həyata keçirilməsində iştirak etmək;
-4.2.3. şəhərin, rayonun və şəhər rayonunun yerli sosial-iqtisadi inkişaf proqramlarının, o cümlədən müvafiq ərazidə təşkil olunmuş bələdiyyələr cəlb edilməklə kənd yerləri üzrə qısamüddətli, ortamüddətli və uzunmüddətli inkişaf planlarının hazırlanmasını təşkil etmək və onları təsdiq etmək;[^37]
+4.2.3. şəhərin, rayonun və şəhər rayonunun yerli sosial-iqtisadi inkişaf proqramlarının, o cümlədən müvafiq ərazidə təşkil olunmuş bələdiyyələr cəlb edilməklə kənd yerləri üzrə qısamüddətli, ortamüddətli və uzunmüddətli inkişaf planlarının hazırlanmasını təşkil etmək və onları təsdiq etmək;[^38]
 4.2.4. müvafiq icra hakimiyyəti orqanları, habelə aidiyyəti təşkilatlar və bələdiyyələr qarşısında ərazinin inkişafına dair məsələlər qaldırmaq, təkliflər vermək;
 4.2.5. iqtisadi və sosial inkişaf üçün zəruri olan maliyyə, əmək ehtiyatları, əhalinin gəlirləri və torpaq balanslarının, habelə digər balansların hazırlanmasını təşkil etmək;
 4.2.6. şəhərin, rayonun və şəhər rayonunun sosial-iqtisadi və mədəni inkişafını təmin etmək məqsədi ilə ayrılan büdcə və digər maliyyə vəsaitinin sərəncamçısı olmaq, bank hesabları açmaq, büdcə vəsaitindən və digər vəsaitdən təyinatı üzrə səmərəli istifadə olunmasına nəzarəti həyata keçirmək;
@@ -241,7 +241,7 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.3.2. Azərbaycan Respublikasının ərzaq təhlükəsizliyi üçün aidiyyəti dövlət orqanları ilə birgə tədbirlər hazırlanmasında və onların həyata keçirilməsində iştirak etmək;
 4.3.3. aqrar bölmədə sahibkarlığın inkişafı və yerli istehsalçıların dəstəklənməsi üçün tədbirlər görmək, kənd təsərrüfatı məhsullarının istehsalçıları və emalçıları üçün aqroservis, aqrokimyəvi, zoobaytar və digər xidmətlər göstərilməsinə nəzarəti həyata keçirmək;
 4.3.4. kənd ərazilərində infrastrukturun inkişafı ilə bağlı məsələlərin həllində, o cümlədən müvafiq dövlət proqramlarının həyata keçirilməsində iştirak etmək;
-4.3.5. müvafiq ərazidə mal-qaranın və başqa heyvanların, balıq və quşların xəstəliklərdən qorunması üçün epizootiya əleyhinə, sanitariya, profilaktik və digər baytarlıq xidməti və nəzarəti tədbirlərinin həyata keçirilməsində Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə və Qida Təhlükəsizliyi Agentliyinə kömək göstərmək;[^38]
+4.3.5. müvafiq ərazidə mal-qaranın və başqa heyvanların, balıq və quşların xəstəliklərdən qorunması üçün epizootiya əleyhinə, sanitariya, profilaktik və digər baytarlıq xidməti və nəzarəti tədbirlərinin həyata keçirilməsində Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə və Qida Təhlükəsizliyi Agentliyinə kömək göstərmək;[^39]
 4.3.6. mülkiyyət formasından və tabeliyindən asılı olmayaraq müəssisələrdən, təşkilatlardan, torpaq mülkiyyətçilərindən və istifadəçilərindən əkin sahələri və çoxillik əkmələrin, meşələrin, otlaqların və biçənəklərin, toxum və əkin materiallarının fitosanitar vəziyyəti, habelə ziyanvericilərə, xəstəliklərə və alaq otlarına qarşı mübarizə tədbirləri haqqında məlumatlar almaq, onların aradan qaldırılmasında kömək göstərmək;
 4.3.7. müvafiq ərazidə karantin obyekti mənbələri olan bitki zərərvericilərinin, xəstəlik törədicilərinin və alaq bitkilərinin vaxtında aşkar olunması, onların təcrid edilməsi və ləğvi üçün tədbirlərin həyata keçirilməsində aidiyyəti qurumlara kömək göstərmək;
 4.3.8. bitki mühafizəsi sahəsində tədbirlərin həyata keçirilməsində, habelə pestisidlərin, bioloji preparatların və digər bitki mühafizə vasitələrinin ətraf mühitə təsiri və keyfiyyətini itirmiş, istifadəsi qadağan olunmuş kimyəvi maddələrin zərərsizləşdirilməsi məsələlərində aidiyyəti dövlət qurumlarına kömək göstərmək.
@@ -256,11 +256,11 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.5.2.4. istehlakçıların mallarda (işlərdə, xidmətlərdə) nöqsanlar, yaxud təhlükəli mallar (işlər, xidmətlər) aşkar etdikləri hallarda bunlar barədə malların (işlərin, xidmətlərin) təhlükəsizliyinə nəzarəti həyata keçirən aidiyyəti dövlət orqanlarına xəbər vermək;
 4.5.2.5. istehlakçıların hüquqlarının müdafiəsi məqsədi ilə məhkəmədə iddia qaldırmaq;
 4.5.3. müvafiq ərazidə əhali tərəfindən istehlak edilən mal və məhsulların keyfiyyətinə nəzarət işini və saxta məhsulların istehsalı və satışının qarşısının alınması üçün profilaktik tədbirlərin həyata keçirilməsini təşkil etmək;
-4.5.4. Azərbaycan Respublikası Prezidentinin 2002-ci il 2 sentyabr tarixli 782 nömrəli Fərmanına Əlavə 2 – “Xüsusi razılıq (lisenziya) tələb olunan fəaliyyət növlərinin siyahısı və həmin fəaliyyət növlərinə xüsusi razılıq (lisenziya) verilməsinə görə ödənilən dövlət rüsumunun məbləğləri”nə əsasən, etil (yeyinti) spirtinin və alkoqollu içkilərin (şərabın, konyakın, arağın və siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən digər alkoqollu içkilərin), habelə tütün məmulatlarının satışına xüsusi razılıq (lisenziya) vermək, etil (yeyinti) spirtinin və alkoqollu içkilərin (şərabın, konyakın, arağın və siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən digər alkoqollu içkilərin), habelə tütün məmulatlarının belə razılıq olmadan satışını aşkar etdikdə, tədbirlər görmək; [^39]
+4.5.4. Azərbaycan Respublikası Prezidentinin 2002-ci il 2 sentyabr tarixli 782 nömrəli Fərmanına Əlavə 2 – “Xüsusi razılıq (lisenziya) tələb olunan fəaliyyət növlərinin siyahısı və həmin fəaliyyət növlərinə xüsusi razılıq (lisenziya) verilməsinə görə ödənilən dövlət rüsumunun məbləğləri”nə əsasən, etil (yeyinti) spirtinin və alkoqollu içkilərin (şərabın, konyakın, arağın və siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən digər alkoqollu içkilərin), habelə tütün məmulatlarının satışına xüsusi razılıq (lisenziya) vermək, etil (yeyinti) spirtinin və alkoqollu içkilərin (şərabın, konyakın, arağın və siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən digər alkoqollu içkilərin), habelə tütün məmulatlarının belə razılıq olmadan satışını aşkar etdikdə, tədbirlər görmək; [^40]
 4.5.5. malların satışı (işlərin görülməsi, xidmətlərin göstərilməsi) üzrə yarmarkaların keçirilməsini təşkil etmək;
 4.5.6. kənd təsərrüfatı məhsullarının istehsalçılarına, bağçılıqla, bostançılıqla məşğul olan vətəndaşlara kənd təsərrüfatı məhsullarının satışında kömək göstərilməsi məqsədi ilə tədbirlər həyata keçirmək;
 4.5.7. müvafiq ərazidə rəqabətin və bazar iqtisadiyyatının inkişafı üçün şərait yaratmaq, sahibkarlıq subyektlərinin yaradılmasına və fəaliyyət göstərməsinə, əlavə iş yerlərinin yaradılmasına kömək göstərmək;
-4.5.8. müvafiq ərazidə mikro,kiçik və orta sahibkarlığın inkişafına dəstək vermək;[^40]
+4.5.8. müvafiq ərazidə mikro,kiçik və orta sahibkarlığın inkişafına dəstək vermək;[^41]
 4.5.9. əhaliyə sosial-mədəni xidmətlərin göstərilməsi sahəsində müvafiq tədbirlər görmək, digər növlərdən olan xidmətlərin inkişafına kömək etmək;
 4.5.10. elektrik, içməli su, kanalizasiya, istilik və qaz şəbəkələri və qurğularının fasiləsiz işinin təmin olunmasına nəzarət etmək, bu sahədə təsərrüfat xidmətlərinin fəaliyyətini əlaqələndirmək;
 4.5.11. vətəndaşların öz hesabına və müqavilələr əsasında yaşayış məntəqələrinin elektrikləşdirilməsi, qaz və su ilə təchizatı məsələlərini həll etmək, suyun keyfiyyətinə nəzarəti həyata keçirmək, müvafiq ərazidə müəssisə və təşkilatların inşa etdikləri elektrik, su kəməri, kanalizasiya, istilik və qaz şəbəkələri və qurğularının tikintisinə dair rəy vermək, əhalinin yanacaqla təmin olunması üçün tədbirlər görmək;
@@ -268,26 +268,26 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.6. Əhalinin sosial müdafiəsi və gender bərabərliyi sahələrində:
 4.6.1. vətəndaşlara dövlət tərəfindən sosial yardım göstərilməsi işini təşkil etmək;
 4.6.2. müvafiq ərazidə ehtiyacı olan ailə, qadın və uşaqlara sosial yardım göstərilməsi işini təşkil etmək, ailə institutunun möhkəmləndirilməsinə və ailə dəyərlərinin təbliğinə yönəlmiş tədbirlər görmək;
-4.6.2-1. müvafiq ərazidə məişət zorakılığının qarşısının alınması sahəsində qanunla müəyyən edilmiş tədbirlər görmək;[^41]
+4.6.2-1. müvafiq ərazidə məişət zorakılığının qarşısının alınması sahəsində qanunla müəyyən edilmiş tədbirlər görmək;[^42]
 4.6.3. ehtiyacı olan uşaqlara yardım göstərilməsini təşkil etmək;
-4.6.4. Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq, övladlığa götürmənin əsaslandırılması və övladlığa götürülən uşağın mənafeyinə uyğunluğu haqqında rəy təqdim etmək, övladlığa götürmə ilə bağlı məsələlərdə aidiyyəti dövlət orqanlarının işinə kömək göstərmək;[^42]
+4.6.4. Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq, övladlığa götürmənin əsaslandırılması və övladlığa götürülən uşağın mənafeyinə uyğunluğu haqqında rəy təqdim etmək, övladlığa götürmə ilə bağlı məsələlərdə aidiyyəti dövlət orqanlarının işinə kömək göstərmək;[^43]
 4.6.5. yeniyetmələrin nəzarətsizliyinə və baxımsızlığına qarşı profilaktik işlərin görülməsi, çətin həyat vəziyyətinə düşənlərin sosial adaptasiyası və reabilitasiyası, onların qanuni mənafelərinin və hüquqlarının müdafiəsi sahəsində tədbirlər həyata keçirmək;
 4.6.6. müharibə və əmək veteranlarının, ahıl vətəndaşların yaşayış səviyyəsinin yaxşılaşdırılması sahəsində tədbirlər görmək;
-4.6.7. ehtiyacı olan şəxslərin sosial xidmət müəssisələrində yerləşdirilməsi üçün zəruri tədbirlər görmək;[^43]
-4.6.8. ailə başçısını itirmiş ailələrin, çoxuşaqlı ailələrin, evdə qulluğa ehtiyacı olan əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların, müharibə və əmək veteranlarının, qocaların mənzil və maddi-məişət şəraitinin yaxşılaşdırılmasına kömək göstərmək;[^44]
-4.6.9. əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların yaşayış səviyyəsinin yaxşılaşdırılması sahəsində tədbirlər görmək, onların bərpa müəssisələrinin fəaliyyətinə və inkişafına, əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların reabilitasiya proqramlarının icrasına və əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların həyat fəaliyyəti üçün əlverişli mühitin yaradılmasına dəstək vermək;[^45]
+4.6.7. ehtiyacı olan şəxslərin sosial xidmət müəssisələrində yerləşdirilməsi üçün zəruri tədbirlər görmək;[^44]
+4.6.8. ailə başçısını itirmiş ailələrin, çoxuşaqlı ailələrin, evdə qulluğa ehtiyacı olan əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların, müharibə və əmək veteranlarının, qocaların mənzil və maddi-məişət şəraitinin yaxşılaşdırılmasına kömək göstərmək;[^45]
+4.6.9. əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların yaşayış səviyyəsinin yaxşılaşdırılması sahəsində tədbirlər görmək, onların bərpa müəssisələrinin fəaliyyətinə və inkişafına, əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların reabilitasiya proqramlarının icrasına və əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların həyat fəaliyyəti üçün əlverişli mühitin yaradılmasına dəstək vermək;[^46]
 4.6.10. müəyyən yaşayış yeri olmayan vətəndaşlara, cəzaçəkmə müəssisələrindən çıxmış şəxslərə, məcburi köçkünlərə sosial xidmət və sosial dəstək göstərilməsi ilə bağlı tədbirlər həyata keçirmək;
 4.6.11. müvafiq ərazidə əhaliyə humanitar yardım göstərilməsi və əhaliyə sosial xidmət göstərən təşkilatlarla birlikdə humanitar yardıma tələbatın müəyyənləşdirilməsi işini təşkil etmək;
 4.6.12. sosial yardımlara hüququ olan şəxslərin ilkin uçotunun aparılmasını təşkil etmək;
-4.6.13. müvafiq ərazidə sosial qidalanmanın təşkili barədə məlumatların mediada verilməsini təşkil etmək; [^46]
-4.6.14. müvafiq ərazidə ümumtəhsil və peşə təhsili alan şagirdlərin və tələbələrin qidalanmasının təmin edilməsi işini təhsil müəssisələri ilə birlikdə təşkil etmək;[^47]
-4.6.15. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş yetkinlik yaşına çatmayan uşaqların ümumi təyinatlı internat tipli ümumtəhsil məktəblərinə, inteqrasiya təlimli internat tipli ümumtəhsil məktəblərinə, sağlamlıq imkanları məhdud 18 yaşınadək uşaqların xüsusi ümumtəhsil məktəblərinə və internat tipli xüsusi ümumtəhsil məktəblərinə göndərilməsini təşkil etmək.[^48]
+4.6.13. müvafiq ərazidə sosial qidalanmanın təşkili barədə məlumatların mediada verilməsini təşkil etmək; [^47]
+4.6.14. müvafiq ərazidə ümumtəhsil və peşə təhsili alan şagirdlərin və tələbələrin qidalanmasının təmin edilməsi işini təhsil müəssisələri ilə birlikdə təşkil etmək;[^48]
+4.6.15. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş yetkinlik yaşına çatmayan uşaqların ümumi təyinatlı internat tipli ümumtəhsil məktəblərinə, inteqrasiya təlimli internat tipli ümumtəhsil məktəblərinə, sağlamlıq imkanları məhdud 18 yaşınadək uşaqların xüsusi ümumtəhsil məktəblərinə və internat tipli xüsusi ümumtəhsil məktəblərinə göndərilməsini təşkil etmək.[^49]
 4.7. İnsanların sağlamlığının, ərazinin sanitar-epidemioloji şəraitinin yaxşılaşdırılması və ətraf mühitin qorunması, ekoloji təhlükəsizliyin təmin edilməsi sahələrində:
 4.7.1. əhalinin sağlamlığının qorunması üzrə dövlət proqramlarının müvafiq ərazidə icrasını təşkil etmək;
 4.7.2. vətəndaşların sağlamlığının qorunması hüququnun həyata keçirilməsinə kömək göstərmək, qanvermə hərəkatının və sağlam həyat tərzinin təbliği üçün tədbirlər görmək;
 4.7.3. müvafiq ərazidə tibb müəssisələri tərəfindən əhaliyə xidmətlərin, o cümlədən təcili tibbi xidmətin göstərilməsini, əhalinin sağlamlıq durumunu və digər göstəriciləri əks etdirən statistik məlumatları təhlil etmək, tibbi xidmətin yaxşılaşdırılması ilə bağlı aidiyyəti dövlət orqanlarına təkliflər vermək;
 4.7.4. hər bir qrupun spesifik tələbatları nəzərə alınmaqla, yüksək riskli əhali qrupları arasında immunçatışmazlığı virusu infeksiyası, o cümlədən qazanılmış immunçatışmazlığı sindromu haqqında biliklər əldə etməyə yönəldilmiş profilaktik tədbirlər, təhlükəsiz və məsuliyyətli davranışın aşılanmasına yönəldilmiş maarifləndirici və məlumatlandırıcı proqramlar hazırlamaq və həyata keçirmək, həmin qruplara məlumatlandırma xarakterli materialların təqdim edilməsini təşkil etmək;
-4.7.5. müvafiq ərazidə dövlət tibb müəssisələri şəbəkəsinin inkişafına dair təklifləri aidiyyəti dövlət orqanlarına təqdim etmək; [^49]
+4.7.5. müvafiq ərazidə dövlət tibb müəssisələri şəbəkəsinin inkişafına dair təklifləri aidiyyəti dövlət orqanlarına təqdim etmək; [^50]
 4.7.6. müvafiq ərazidə narkomanlığa qarşı profilaktik tədbirlərin həyata keçirilməsinə kömək göstərmək;
 4.7.7. “Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 4-cü maddəsinin 2-ci hissəsinə əsasən, müvafiq ərazidə müəssisələrin, təşkilatların, idarələrin və vətəndaşların kompleks gigiyena tədbirlərini və epidemiya əleyhinə tədbirləri həyata keçirməsi sahəsində fəaliyyətini əlaqələndirmək, əhalinin sanitariya-epidemioloji salamatlığının təmin olunmasına dair yerli proqramlar hazırlamaq və təsdiq etmək, onların yerinə yetirilməsinə nəzarət etmək, habelə bu məsələlərə dair dövlət proqramlarının həyata keçirilməsini təşkil etmək, əhali arasında yoluxucu xəstəlik epidemiyalarının, qeyri-yoluxucu kütləvi xəstəliklərin və zəhərlənmələrin qarşısının alınması və ləğvi istiqamətində operativ tədbirlər təşkil etmək, habelə müvafiq ərazidə karantinin və ya məhdudlaşdırıcı tədbirlərin tətbiqinə və ləğvinə dair qərarlar qəbul etmək;
 4.7.8. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun 24.7-ci maddəsinə əsasən, heyvanların və əhalinin sağlamlığı üçün təhlükə törədən dövlət baytarlıq nəzarətində olan yüklərin zərərsizləşdirilməsi və ya məhv edilməsi üçün xüsusi yerlər ayırmaq;
@@ -296,10 +296,10 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.7.11. su obyektlərinin istifadəsi və mühafizəsi ilə bağlı tədbirlər görmək.
 4.8. Əmək münasibətləri, əməyin mühafizəsi və əhalinin məşğulluğu sahələrində:
 4.8.1. əməyin mühafizəsi və müəssisələrdə baş vermiş bədbəxt hadisələrin tədqiqi məsələlərində müvafiq nəzarət orqanları, həmkarlar ittifaqları təşkilatları ilə və bu sahədə digər səlahiyyətli qurumlarla qarşılıqlı əlaqədə iş qurmaq, bədbəxt hadisələrin baş verməsi səbəblərini araşdırmaq, onların təkrar baş verməsinin qarşısının alınmasına yönəldilən tədbirlər görmək;
-4.8.2. əhalinin işlə təmin edilməsi və məşğulluq səviyyəsinin artırılması üçün “Məşğulluq haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq tədbirlər görmək.[^50]
+4.8.2. əhalinin işlə təmin edilməsi və məşğulluq səviyyəsinin artırılması üçün “Məşğulluq haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq tədbirlər görmək.[^51]
 4.9. Şəhər və mənzil-kommunal təsərrüfatı və abadlaşdırma sahələrində:
 4.9.1. müvafiq ərazidə yerləşən, ümumi istifadədə və balansında olan avtomobil yollarının təmiri və saxlanılması işlərini təşkil etmək, istismara qəbulu barədə aktları təsdiq etmək, ərazidə olan digər avtomobil yollarının təmiri və saxlanılması barədə aidiyyəti qurumlar qarşısında məsələ qaldırmaq və işlərin görülməsinə nəzarəti həyata keçirmək;
-4.9.2. müvafiq ərazidə sərnişin axınını öyrənmək və təhlil etmək, yerüstü sərnişin nəqliyyatı vasitələrinin hərəkətinin vətəndaşlar üçün daha əlverişli və təhlükəsiz marşrutları, həmin marşrutlar üzrə nəqliyyat vasitələrinin hərəkət cədvəlləri barədə aidiyyəti dövlət orqanına (qurumuna) təkliflər vermək, Bakı şəhərinin inzibati ərazisi istisna olmaqla, zəruri olan infrastrukturun yaradılması işini təşkil etmək, həmçinin sərnişin nəqliyyatı vasitələri üçün dayanacaqların yerləşdirilməsi sxemlərini təsdiq etmək və nəzarəti həyata keçirmək;[^51]
+4.9.2. müvafiq ərazidə sərnişin axınını öyrənmək və təhlil etmək, yerüstü sərnişin nəqliyyatı vasitələrinin hərəkətinin vətəndaşlar üçün daha əlverişli və təhlükəsiz marşrutları, həmin marşrutlar üzrə nəqliyyat vasitələrinin hərəkət cədvəlləri barədə aidiyyəti dövlət orqanına (qurumuna) təkliflər vermək, Bakı şəhərinin inzibati ərazisi istisna olmaqla, zəruri olan infrastrukturun yaradılması işini təşkil etmək, həmçinin sərnişin nəqliyyatı vasitələri üçün dayanacaqların yerləşdirilməsi sxemlərini təsdiq etmək və nəzarəti həyata keçirmək;[^52]
 4.9.3. müvafiq ərazidə mənzil-kommunal təsərrüfatı və mənzil istismarı sahəsində fəaliyyət göstərən, məişət tullantılarının yığılması və daşınması, abadlaşdırma, yaşıllaşdırma, təmizlik və işıqlandırma işlərini yerinə yetirən qurumlara (mənzil-kommunal istismarı və mənzil istismarı sahələri də daxil olmaqla) icrası məcburi olan göstərişlər verir;
 4.9.4. mülkiyyət formasından və tabeliyindən asılı olmayaraq, istifadəsində, idarəçiliyində və ya təsərrüfatında istilik təchizatı mənbələri olan istismar təşkilatları və müəssisələri tərəfindən əhaliyə xidmət edən mühəndis şəbəkəsinin və kommunikasiyaların fasiləsiz işinə, saxlanılmasına və təmirinə nəzarəti həyata keçirmək;
 4.9.5. müvafiq ərazidə dövlətə məxsus müəssisələrin və digər təşkilatların mühəndis-enerji komplekslərinin, mənzil fondunun və sosial-mədəni təyinatlı obyektlərin qış mövsümünə hazırlanması işlərini əlaqələndirmək və bu sahədə nəzarəti həyata keçirmək;
@@ -310,10 +310,10 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.9.10. çoxmənzilli binaların dövlət büdcəsi və digər maliyyə mənbələri hesabına cari və əsaslı təmir olunması məqsədi ilə xüsusi proqramlar hazırlamaq və onların icrasına nəzarəti həyata keçirmək;
 4.9.11. Azərbaycan Respublikasının Mənzil Məcəlləsi ilə müəyyən edilmiş qaydada yaşayış sahəsinin qeyri-yaşayış sahəsinə və qeyri-yaşayış sahəsinin yaşayış sahəsinə keçirilməsi barədə qərar qəbul etmək;
 4.9.12. Azərbaycan Respublikasının Mənzil Məcəlləsi ilə müəyyən edilmiş qaydada tikinti norma və qaydalarına riayət etməklə yaşayış sahəsinin yenidən qurulması və (və ya) yenidən planlaşdırılması barədə qərar qəbul etmək;
-4.9.13. müvafiq ərazidə (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqlarının əraziləri, habelə mərkəzi icra hakimiyyəti orqanlarının idarə etdikləri müvafiq mənzil fondu istisna olmaqla) bütün sahələri dövlət mülkiyyətində olan çoxmənzilli binanın idarə edilməsi məqsədi ilə Azərbaycan Respublikasının Mənzil Məcəlləsində nəzərdə tutulmuş qaydada idarəedici təşkilatın müəyyən edilməsi üçün tədbirlər görmək;[^52]
+4.9.13. müvafiq ərazidə (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqlarının əraziləri, habelə mərkəzi icra hakimiyyəti orqanlarının idarə etdikləri müvafiq mənzil fondu istisna olmaqla) bütün sahələri dövlət mülkiyyətində olan çoxmənzilli binanın idarə edilməsi məqsədi ilə Azərbaycan Respublikasının Mənzil Məcəlləsində nəzərdə tutulmuş qaydada idarəedici təşkilatın müəyyən edilməsi üçün tədbirlər görmək;[^53]
 4.9.14. yaşayış məntəqələrində məhəllə ərazilərinin abadlaşdırılması üçün ünvanlı abadlaşdırma proqramlarını və müvafiq ərazilərin kompleks abadlaşdırılması proqramlarını hazırlamaq və həyata keçirmək;
 4.9.15. mülkiyyətçilərin üzərinə əlavə vəzifələrin qoyulmaması şərtilə müvafiq ərazidə bina, tikili və qurğuların mülkiyyətçiləri tərəfindən həmin bina, tikili və qurğuların xarici görkəminin abad vəziyyətdə saxlanması ilə bağlı görülən işləri əlaqələndirmək;
-4.9.16. tikintisi layihələndirilən obyektlərə bitişik olan ərazilərdə istirahət guşəsinin, uşaq və idman meydançalarının qurulması, minik avtomobillərinin dayanacaq meydançalarının təşkili, yaşıllaşdırma işləri, məişət tullantıları üçün konteynerlərin yerləşdirilməsi ilə bağlı görüləcək kompleks abadlaşdırma işlərinin həcmini sifarişçi ilə razılaşdırmaq, həmin işlərin yerinə yetirilməsinə nəzarəti həyata keçirmək; [^53]
+4.9.16. tikintisi layihələndirilən obyektlərə bitişik olan ərazilərdə istirahət guşəsinin, uşaq və idman meydançalarının qurulması, minik avtomobillərinin dayanacaq meydançalarının təşkili, yaşıllaşdırma işləri, məişət tullantıları üçün konteynerlərin yerləşdirilməsi ilə bağlı görüləcək kompleks abadlaşdırma işlərinin həcmini sifarişçi ilə razılaşdırmaq, həmin işlərin yerinə yetirilməsinə nəzarəti həyata keçirmək; [^54]
 4.9.17. müvafiq ərazidə məişət tullantılarının yığılması üçün konteyner meydançalarının yerləşdirilməsi və yenidən qurulması üzrə ünvanlı proqramları təsdiq etmək və həmin proqramların icrasına nəzarəti həyata keçirmək;
 4.9.18. müvafiq ərazidə təmizlik işlərinin aparılmasına mane olan, Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sahibsiz sayılan nəqliyyat vasitələrinin və tikinti-quraşdırma işlərində istifadə edilən qurğu və avadanlıqların ayrılmış yerlərə aparılması haqqında aidiyyəti orqanlar qarşısında məsələ qaldırmaq və icrasına nəzarəti həyata keçirmək;
 4.9.19. müvafiq ərazidə mövcud yaşıllıqların uçotunun aparılmasını təşkil etmək, yeni yaşıllıqlara olan tələbatı müəyyənləşdirmək və yaşıllıqların salınmasını təşkil etmək;
@@ -339,20 +339,20 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.11.11.4. tikinti üçün sənədlərin tərtibatı və ya memarlıq obyektinin inşası zamanı müəllifin razılığı ilə memarlıq layihəsinə edilən dəyişikliklər memarlıq-planlaşdırma tapşırığının tələblərindən və ilkin razılaşdırma layihəsindən kənara çıxdıqda, bu dəyişiklikləri təsdiq etmək;
 4.11.11.5. I və II məsuliyyət səviyyəli binaların memarlıq layihəsi təsdiq edildikdən və qeydiyyatdan keçdikdən sonra tikintiyə icazə sənədi vermək;
 4.11.12. müvafiq ərazidə III məsuliyyət səviyyəli binaların tikintisinə icazə vermək;
-4.11.13. Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinə və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq ərazidə tikintiyə və tikinti obyektlərinin istismarına icazələr vermək və Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində nəzərdə tutulmuş digər səlahiyyətləri həyata keçirmək; [^54]
+4.11.13. Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinə və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq ərazidə tikintiyə və tikinti obyektlərinin istismarına icazələr vermək və Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində nəzərdə tutulmuş digər səlahiyyətləri həyata keçirmək; [^55]
 4.11.14. müvafiq ərazidə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq səyyar (mövsümi) ticarət və xidmət yerlərinin müəyyən edilməsinə görə icazə, onların dublikatlarını və əlavələrini vermək, həmin icazələri yenidən rəsmiləşdirmək, dayandırmaq, bərpa və ya ləğv etmək, icazə şərtlərinə riayət olunmasına nəzarəti həyata keçirmək;
-4.11.15. "Reklam haqqında" Azərbaycan Respublikasının Qanununa uyğun olaraq, küçə reklamının yerləşdirilməsinə icazə vermək;[^55]
-4.11.16. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, müvafiq ərazidə (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqlarının, Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyindəki dövlət qoruqlarının əraziləri istisna olmaqla) tarix və mədəniyyət abidələrinin təsdiqlənmiş siyahıdan çıxarılması barədə Azərbaycan Respublikasının Mədəniyyət Nazirliyi ilə birgə təklif vermək, subyektlərə tarix və mədəniyyət abidələri yerləşən ərazidə torpaq və ya inşaat işləri görülməsinə icazə vermək və belə icazə verildikdən sonra həmin subyektlərə abidələrin qorunması barədə göstərişlər vermək, yerli əhəmiyyətli abidələrin köçürülməsinə icazə vermək;[^56]
-4.11.17. yaşayış məntəqələrində küçə və meydanlara ad vermək, onların adlarını dəyişdirmək, ünvan reyestrinə daxil edilmiş ünvan rekvizitləri hesab olunan nəqliyyat infrastrukturu obyektlərinin adlarını və daşınmaz əmlak obyektlərinin nömrələrini əks etdirən ünvan lövhələrini Azərbaycan Respublikası Prezidentinin 2008-ci il 27 noyabr tarixli 27 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasında ünvan reyestrinin aparılması və daşınmaz əmlak obyektlərinə ünvan verilməsi Qaydaları”na uyğun olaraq hazırlamaq və yerləşdirmək, mövcud ünvan lövhələrinin qorunub saxlanılmasına nəzarət etmək və daşınmaz əmlak obyektlərində yerləşdirilmiş ünvan lövhələrinin mövcudluğunu müəyyənləşdirmək məqsədilə mütəmadi monitorinq keçirmək, ünvan lövhələrinin məhv edilməsi və ya zədələnməsi hallarını aşkar etdikdə, bu barədə aidiyyəti üzrə məlumat vermək.[^57]
+4.11.15. "Reklam haqqında" Azərbaycan Respublikasının Qanununa uyğun olaraq, küçə reklamının yerləşdirilməsinə icazə vermək;[^56]
+4.11.16. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, müvafiq ərazidə (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqlarının, Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyindəki dövlət qoruqlarının əraziləri istisna olmaqla) tarix və mədəniyyət abidələrinin təsdiqlənmiş siyahıdan çıxarılması barədə Azərbaycan Respublikasının Mədəniyyət Nazirliyi ilə birgə təklif vermək, subyektlərə tarix və mədəniyyət abidələri yerləşən ərazidə torpaq və ya inşaat işləri görülməsinə icazə vermək və belə icazə verildikdən sonra həmin subyektlərə abidələrin qorunması barədə göstərişlər vermək, yerli əhəmiyyətli abidələrin köçürülməsinə icazə vermək;[^57]
+4.11.17. yaşayış məntəqələrində küçə və meydanlara ad vermək, onların adlarını dəyişdirmək, ünvan reyestrinə daxil edilmiş ünvan rekvizitləri hesab olunan nəqliyyat infrastrukturu obyektlərinin adlarını və daşınmaz əmlak obyektlərinin nömrələrini əks etdirən ünvan lövhələrini Azərbaycan Respublikası Prezidentinin 2008-ci il 27 noyabr tarixli 27 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasında ünvan reyestrinin aparılması və daşınmaz əmlak obyektlərinə ünvan verilməsi Qaydaları”na uyğun olaraq hazırlamaq və yerləşdirmək, mövcud ünvan lövhələrinin qorunub saxlanılmasına nəzarət etmək və daşınmaz əmlak obyektlərində yerləşdirilmiş ünvan lövhələrinin mövcudluğunu müəyyənləşdirmək məqsədilə mütəmadi monitorinq keçirmək, ünvan lövhələrinin məhv edilməsi və ya zədələnməsi hallarını aşkar etdikdə, bu barədə aidiyyəti üzrə məlumat vermək.[^58]
 4.12. Təhsil və mədəniyyət sahələrində:
 4.12.1. müvafiq ərazidə uşaqların təhsilə cəlb edilməsi haqqında məlumatların toplanması və təhlili işini təşkil etmək, təhsildən kənarda qalanların təhsilə cəlb edilməsi üçün tədbirlər həyata keçirmək;
 4.12.2. müvafiq ərazidə məktəbəqədər təhsil və məktəbdənkənar tərbiyə-təhsil müəssisələrinin, uşaq evlərinin, uşaq, gənclər və elmi-maarifçilik təşkilatlarının işinə kömək göstərmək;
 4.12.3. əhalinin təhsil müəssisələrinə tələbatını müəyyənləşdirmək, təhsilin inkişaf səviyyəsi barədə əhalinin məlumatlandırılması işini təşkil etmək, dövlət təhsil müəssisələri şəbəkəsinin inkişafına dair təklifləri aidiyyəti mərkəzi icra hakimiyyəti orqanlarına təqdim etmək;
-4.12.3-1. məktəbəqədər təhsil müəssisələrinin yaradılmasını və inkişafını təşviq edən mexanizmləri həyata keçirmək;[^58]
+4.12.3-1. məktəbəqədər təhsil müəssisələrinin yaradılmasını və inkişafını təşviq edən mexanizmləri həyata keçirmək;[^59]
 4.12.4. müvafiq ərazidə mədəniyyət sahəsinin inkişafının təhlili və proqnozlaşdırılması işini təşkil etmək, müvafiq təklifləri aidiyyəti mərkəzi icra hakimiyyəti orqanlarına təqdim etmək;
 4.12.5. müvafiq ərazidə sakinlərin asudə vaxtının təşkili və mədəniyyət təşkilatları tərəfindən xidmətlərin göstərilməsi üçün şərait yaratmaq;
 4.12.6. müvafiq ərazidə dövlət mədəniyyət müəssisələrinin inkişafına kömək göstərmək, digər mədəniyyət müəssisələrinin fəaliyyətini dəstəkləmək;
-4.12.7. mədəni-maarif idarələrinin işini təşkil etmək;[^59]
+4.12.7. mədəni-maarif idarələrinin işini təşkil etmək;[^60]
 4.12.8. müvafiq ərazidə kitabxana xidmətinin təşkilinə nəzarəti həyata keçirmək;
 4.12.9. xalq bədii sənətinə dəstək vermək, yerli ənənəvi xalq bədii yaradıcılığının inkişafı üçün şərait yaratmaq;
 4.12.10. müvafiq ərazidə əhalinin mədəniyyət müəssisələrinin xidmətləri ilə təmin olunmasına dair təhlillər aparmaq, mədəniyyət xidmətinin səviyyəsinin yüksəldilməsi üçün tədbirlər görmək və müvafiq təklifləri aidiyyəti mərkəzi icra hakimiyyəti orqanlarına təqdim etmək.
@@ -361,7 +361,7 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.13.2. müvafiq ərazidə uşaq və gənclərin asudə vaxtını təşkil etmək;
 4.13.3. müvafiq ərazidə uşaq və gənclərin ictimai birliklərinin fəaliyyətini dəstəkləmək, gənclər təşkilatları tərəfindən yaradıcılıq tədbirlərinin keçirilməsinə kömək göstərmək;
 4.13.4. müvafiq ərazidə gənclər və yeniyetmələrin klub və mərkəzləri şəbəkəsinin inkişafı, genişləndirilməsi, onların təmiri və maddi-texniki bazasının möhkəmləndirilməsi üçün tədbirlər həyata keçirmək, işçilərin ixtisaslarının artırılmasına, gənclər və yeniyetmələrin mövcud klub və mərkəzlərində yeni dərnək və kursların təşkilinə şərait yaratmaq;
-4.13.5. gənclərin məşğulluğunun təşkili üçün tədbirlər görmək, əlilliyi olan şəxslərə, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara, internat məktəblərin və uşaq evlərinin məzunlarına işə düzəlməkdə kömək göstərmək;[^60]
+4.13.5. gənclərin məşğulluğunun təşkili üçün tədbirlər görmək, əlilliyi olan şəxslərə, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara, internat məktəblərin və uşaq evlərinin məzunlarına işə düzəlməkdə kömək göstərmək;[^61]
 4.13.6. mədəni-kütləvi və idman tədbirləri üçün ayrılmış yerlərdən kənarda həmin tədbirlərin keçirilməsinə dair müraciətlərə baxmaq;
 4.13.7. yaşayış yerləri üzrə və kütləvi istirahət yerlərində bədən tərbiyəsi və idmanla məşğul olmaq üçün şərait yaratmaq;
 4.13.8. idarəçiliyində olan idman qurğularının və obyektlərinin istifadəsinə nəzarəti həyata keçirmək;
@@ -373,22 +373,22 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.13.14. sosial-mədəni, idman və bədən tərbiyəsi təyinatlı obyektlər yaratmaq və onların işini təşkil etmək;
 4.13.15. gənclərin vətənpərvərlik tərbiyəsinə dair proqramların hazırlanmasını təşkil etmək və həmin proqramları təsdiq etmək, vətəndaşların vətənpərvərlik tərbiyəsinə yönəlmiş tədbirləri həyata keçirmək;
 4.13.16. müvafiq ərazidə turizm və istirahət obyektlərinin fəaliyyətinin dəstəklənməsi və inkişafı üçün şərait yaratmaq.
-4.14. Media subyektləri, siyasi partiyalar, dini qurumlar və qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyət sahələrində: [^61]
+4.14. Media subyektləri, siyasi partiyalar, dini qurumlar və qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyət sahələrində: [^62]
 4.14.1. şəhərin, rayonun və şəhər rayonunun inkişaf meyillərinin müəyyənləşdirilməsi işinə qeyri-hökumət təşkilatlarını qarşılıqlı razılaşma əsasında cəlb etmək;
-4.14.2. sosial, iqtisadi, ətraf mühitin qorunması məsələlərinə həsr olunmuş toplantılarda və mədəniyyət sahələri üzrə ictimai maraq doğuran məsələlərin müzakirəsində media subyektlərinin, jurnalistlərin, siyasi partiyaların, dini qurumların və qeyri-hökumət təşkilatlarının iştirakına şərait yaratmaq; [^62]
+4.14.2. sosial, iqtisadi, ətraf mühitin qorunması məsələlərinə həsr olunmuş toplantılarda və mədəniyyət sahələri üzrə ictimai maraq doğuran məsələlərin müzakirəsində media subyektlərinin, jurnalistlərin, siyasi partiyaların, dini qurumların və qeyri-hökumət təşkilatlarının iştirakına şərait yaratmaq; [^63]
 4.14.3. “Dini etiqad azadlığı haqqında” Azərbaycan Respublikası Qanununun 22-ci maddəsinin 2-ci və 3-cü hissələrinə əsasən, dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və video materialların, mal və məmulatların və dini məzmunlu başqa məlumat materiallarının müvafiq ərazidə sərbəst yayılması və satışı üçün ixtisaslaşdırılmış satış məntəqələrinin yaradılması məsələlərinə baxmaq;
-4.14.4. dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və video materialların, mal və məmulatların və dini məzmunlu başqa məlumat materiallarının ixtisaslaşdırılmış satış məntəqələrindən kənarda satışının, dini mərkəz tərəfindən dəvət edilmiş din xadimləri istisna olmaqla, əcnəbilər və vətəndaşlığı olmayan şəxslər tərəfindən dini təbliğat aparılmasının qarşısının alınması və cavabdeh şəxslərin məsuliyyətə cəlb edilməsi üçün aidiyyəti orqanlar qarşısında məsələ qaldırmaq.[^63]
+4.14.4. dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və video materialların, mal və məmulatların və dini məzmunlu başqa məlumat materiallarının ixtisaslaşdırılmış satış məntəqələrindən kənarda satışının, dini mərkəz tərəfindən dəvət edilmiş din xadimləri istisna olmaqla, əcnəbilər və vətəndaşlığı olmayan şəxslər tərəfindən dini təbliğat aparılmasının qarşısının alınması və cavabdeh şəxslərin məsuliyyətə cəlb edilməsi üçün aidiyyəti orqanlar qarşısında məsələ qaldırmaq.[^64]
 4.15. Qanunçuluq, asayişin qorunması, təhlükəsizlik və mülki müdafiə sahələrində:
 4.15.1. müvafiq ərazidə Azərbaycan Respublikasının qanunvericilik aktlarının icrası, vətəndaşların hüquq və azadlıqlarının müdafiəsi və həyata keçirilməsi üçün tədbirlər görmək;
 4.15.2. “Sərbəst toplaşmaq azadlığı haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada toplantıların keçirilməsi ilə əlaqədar məsələlərə baxmaq;
 4.15.3. müvafiq ərazidə ictimai və kütləvi tədbirlərin keçirilməsi zamanı daxili işlər orqanları ilə birlikdə ictimai asayişin qorunmasını təşkil etmək;
 4.15.4. Azərbaycan Respublikasının ərazisində olma, yaşama, yaxud tranzitlə keçmə qaydalarını müvafiq ərazidə pozan əcnəbilərin və vətəndaşlığı olmayan şəxslərin müəyyən edilməsində aidiyyəti dövlət orqanlarına kömək göstərmək;
-4.15.5. Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin 34-cü maddəsinə uyğun olaraq, ictimai işlər növündə cəzanın icra edildiyi ictimai yerləri müəyyənləşdirmək;[^64]
+4.15.5. Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin 34-cü maddəsinə uyğun olaraq, ictimai işlər növündə cəzanın icra edildiyi ictimai yerləri müəyyənləşdirmək;[^65]
 4.15.6. Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən inzibati xətalar haqqında işlərə baxmaq;
 4.15.7. əhalinin və ərazilərin fövqəladə hallardan qorunmasının və mülki müdafiənin təşkili üçün tədbirlər görmək;
 4.15.8. müvafiq ərazidə mülkiyyət formasından və tabeliyindən asılı olmayaraq idarə, müəssisə və təşkilatlarda mülki müdafiə, təbii və texnogen xarakterli fövqəladə hallardan müdafiə üzrə tədris-material bazasının yaradılması və inkişafı üçün tədbirlər görmək;
-4.15.9. müvafiq ərazidə yol hərəkətinin təhlükəsizliyini təmin edən tədbirlərin hazırlanmasını və həyata keçirilməsini təşkil etmək, işıqfor şəbəkəsinin modernləşdirilməsi və yerləşdirilməsi ilə bağlı aidiyyəti dövlət orqanlarına (qurumlarına) təkliflər vermək;[^65]
-4.15.9-1. dövlət avtomobil yollarında parklanma yerlərinin təşkili ilə bağlı Azərbaycan Respublikasının Daxili İşlər Nazirliyi ilə razılaşdırılmış təkliflər vermək;[^66]
+4.15.9. müvafiq ərazidə yol hərəkətinin təhlükəsizliyini təmin edən tədbirlərin hazırlanmasını və həyata keçirilməsini təşkil etmək, işıqfor şəbəkəsinin modernləşdirilməsi və yerləşdirilməsi ilə bağlı aidiyyəti dövlət orqanlarına (qurumlarına) təkliflər vermək;[^66]
+4.15.9-1. dövlət avtomobil yollarında parklanma yerlərinin təşkili ilə bağlı Azərbaycan Respublikasının Daxili İşlər Nazirliyi ilə razılaşdırılmış təkliflər vermək;[^67]
 4.15.10. müvafiq ərazidə narkotik vasitələrdən və psixotrop maddələrdən sui-istifadənin və onların qeyri-qanuni dövriyyəsinin qarşısının alınması üçün tədbirlər həyata keçirmək;
 4.15.11. müvafiq ərazidə ictimai asayişin qorunması, kriminogen vəziyyət, habelə vətəndaşların hüquq və azadlıqlarının, qanuni mənafelərinin qorunmasının təmin olunması haqqında məhkəmə, ədliyyə, prokurorluq və polis orqanlarından məlumatlar almaq;
 4.15.12. müvafiq ərazidə hüquqpozmaların profilaktikası üzrə tədbirlər həyata keçirmək;
@@ -408,11 +408,11 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 4.17.1. şəhərin iqtisadi, sosial inkişaf və ekoloji proqramlarının, bu Əsasnamənin 7.5-ci bəndinin tələbləri nəzərə alınmaqla Azərbaycan Respublikasının dövlət büdcəsindən ayırmaların layihəsinin və dövlət proqramlarının layihələrinin hazırlanması zamanı şəhər rayonlarının icra hakimiyyəti başçılarından müvafiq təkliflər almaq;
 4.17.2. şəhərin vahid inzibati ərazi kimi idarə olunması, ümumşəhər məsələlərinin səmərəli həlli, şəhərin sosial-iqtisadi inkişafı məsələlərinin və səlahiyyətlərinə aid olan digər məsələlərin həllini təmin etmək məqsədi ilə şəhər rayonlarının icra hakimiyyəti başçılarının fəaliyyətini əlaqələndirmək;
 4.17.3. şəhər rayonlarının icra hakimiyyəti başçılarının sərəncam və əmrləri Azərbaycan Respublikasının qanunvericiliyinə zidd olduqda onları ləğv etmək.
-4.17-1 Rayon bölgüsü olan şəhərlərin icra hakimiyyəti başçılarına aid edilməyən vəzifə və səlahiyyətlər: [^67]
+4.17-1 Rayon bölgüsü olan şəhərlərin icra hakimiyyəti başçılarına aid edilməyən vəzifə və səlahiyyətlər: [^68]
 4.17-1.1. Bu Əsasnamənin 3.11.5-2-ci yarımbəndində nəzərdə tutulmuş vəzifə rayon bölgüsü olan şəhərlərin icra hakimiyyəti başçılarına aid edilmir.
 4.18. Rayon və şəhər rayonlarının icra hakimiyyəti başçılarına aid edilməyən vəzifə və səlahiyyətlər:
-4.18.1. Bu Əsasnamənin 3.16.3-cü yarımbəndində nəzərdə tutulmuş vəzifə rayon və şəhər rayonlarının icra hakimiyyəti başçılarına aid edilmir. [^68]
-4.18.2. Bu Əsasnamənin 4.5.4-cü, 4.7.8-ci, 4.11.11.5-ci, 4.11.15-ci, 4.11.17-ci, 4.12.3-1-ci, 4.13.6-cı, 4.15.2-ci, 4.16.4-cü yarımbəndlərində nəzərdə tutulmuş səlahiyyətlər şəhər rayonlarının icra hakimiyyəti başçılarına aid edilmir.[^69]
+4.18.1. Bu Əsasnamənin 3.16.3-cü yarımbəndində nəzərdə tutulmuş vəzifə rayon və şəhər rayonlarının icra hakimiyyəti başçılarına aid edilmir. [^69]
+4.18.2. Bu Əsasnamənin 4.5.4-cü, 4.7.8-ci, 4.11.11.5-ci, 4.11.15-ci, 4.11.17-ci, 4.12.3-1-ci, 4.13.6-cı, 4.15.2-ci, 4.16.4-cü yarımbəndlərində nəzərdə tutulmuş səlahiyyətlər şəhər rayonlarının icra hakimiyyəti başçılarına aid edilmir.[^70]
 4.19. Yerli icra hakimiyyəti başçıları Azərbaycan Respublikası Prezidentinin müəyyən etdiyi digər səlahiyyətləri də həyata keçirirlər.
 5. İnzibati ərazi dairələri üzrə və sahə inzibati ərazi dairələri üzrə yerli icra hakimiyyəti başçısı nümayəndələrinin vəzifə və səlahiyyətləri
 5.1. İnzibati ərazi dairələri üzrə və sahə inzibati ərazi dairələri üzrə yerli icra hakimiyyəti başçısı nümayəndələrinin aşağıdakı vəzifə və səlahiyyətləri vardır:
@@ -423,12 +423,12 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 5.1.5. ərazidə mənzil-kommunal təsərrüfatı və mənzil istismarı sahəsində fəaliyyət göstərən, məişət tullantılarının yığılması və daşınması, abadlaşdırma, yaşıllaşdırma, təmizlik və işıqlandırma işlərini yerinə yetirən qurumların (mənzil-kommunal istismarı və mənzil istismarı sahələri də daxil olmaqla) fəaliyyətini yerli icra hakimiyyəti başçısının müəyyən etdiyi məsələlər üzrə əlaqələndirmək;
 5.1.6. ərazidə olan yaşayış evləri və çoxmənzilli yaşayış binalarındakı mənzillər üzrə təsərrüfatbaşına uçot kitablarını, habelə təsərrüfat üzvlərinin və müvəqqəti yaşayan şəxslərin siyahısını aparmaq;
 5.1.7. Azərbaycan Respublikasının Seçki Məcəlləsinin 46.4-cü, 46.5-ci, 46.15-ci və 87.6-cı maddələrinə uyğun olaraq, daimi seçici siyahılarına daxil edilmək üçün ərazidə aktiv seçki hüququna malik olan seçicilər haqqında məlumatları yerli icra hakimiyyəti başçısına təqdim etmək, seçki məntəqələrinin ərazilərində seçkiqabağı təşviqat materiallarının lövhələrdə yerləşdirilməsi üçün yerlərin müəyyənləşdirilməsinə dair yerli icra hakimiyyəti başçısına təkliflər vermək;
-5.1.8. “Vətəndaşların müraciətləri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada vətəndaşların qəbulunu həyata keçirmək, onların ərizə, şikayət və təkliflərinə baxmaq, lazımi tədbirlər görmək və nəticəsi barədə vətəndaşlara məlumat vermək;[^70]
+5.1.8. “Vətəndaşların müraciətləri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada vətəndaşların qəbulunu həyata keçirmək, onların ərizə, şikayət və təkliflərinə baxmaq, lazımi tədbirlər görmək və nəticəsi barədə vətəndaşlara məlumat vermək;[^71]
 5.1.9. ərazidə yaşayan vətəndaşlara onların şəxsiyyətini, ailə vəziyyətini təsdiq edən arayışlar və digər arayışlar vermək;
 5.1.10. ilin yekunları ilə bağlı hesabat yığıncağında əhaliyə (ictimaiyyətə) nümayəndəliyin fəaliyyəti haqqında məlumat vermək;
 5.1.11. nümayəndəliyin işçiləri (inzibati vəzifə tutan işçilər istisna olmaqla) barədə həvəsləndirmə və intizam tənbehi tədbirləri görmək;
 5.1.12. səlahiyyətləri çərçivəsində əmrlər vermək.
-5.2. Bu Əsasnamənin 5.1-ci bəndində göstərilənlərə əlavə olaraq, inzibati ərazi dairəsi üzrə yerli icra hakimiyyəti başçısının nümayəndəsi vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatını (o cümlədən Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq elektron qaydada) və “Notariat haqqında” Azərbaycan Respublikası Qanununun 18-ci maddəsində nəzərdə tutulmuş notariat hərəkətlərini aparır.[^71]
+5.2. Bu Əsasnamənin 5.1-ci bəndində göstərilənlərə əlavə olaraq, inzibati ərazi dairəsi üzrə yerli icra hakimiyyəti başçısının nümayəndəsi vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatını (o cümlədən Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq elektron qaydada) və “Notariat haqqında” Azərbaycan Respublikası Qanununun 18-ci maddəsində nəzərdə tutulmuş notariat hərəkətlərini aparır.[^72]
 5.3. İnzibati ərazi dairələri üzrə və sahə inzibati ərazi dairələri üzrə yerli icra hakimiyyəti başçısının nümayəndələri Azərbaycan Respublikası Prezidentinin müəyyən etdiyi digər vəzifə və səlahiyyətləri də həyata keçirirlər.
 6. Yerli icra hakimiyyətlərinin aktları
 6.1. Azərbaycan Respublikası Konstitusiyasının 148-ci maddəsinin V hissəsinə uyğun olaraq, yerli icra hakimiyyəti orqanları qanunvericilik sisteminə daxil olan aktlara zidd olmayan normativ xarakterli aktlar qəbul edə bilərlər.
@@ -451,12 +451,12 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 7.5. Yerli iqtisadi və sosial-mədəni inkişafı təmin etmək məqsədi ilə Azərbaycan Respublikasının dövlət büdcəsinin (Naxçıvan Muxtar Respublikasında - Naxçıvan Muxtar Respublikasının büdcəsinin) tərkibində müvafiq ərazi vahidləri üçün ayırmalar nəzərdə tutulur. Hər bir şəhər, rayon və şəhər rayonuna ayrılan vəsait dövlət büdcəsinin yerli xərclərində ayrıca sətirlə göstərilir. Növbəti ilin dövlət büdcəsinin layihəsi tərtib edilərkən şəhər rayonlarında aparılması nəzərdə tutulan abadlaşdırma və yenidənqurma işləri üçün ayrılan vəsait müvafiq şəhər rayonunun yerli xərclərinə aid edilir.
 7.6. Yerli icra hakimiyyətlərinin maliyyə mənbələri dövlət büdcəsindən ayırmalardan, büdcədənkənar vəsaitlərdən və qanunla qadağan edilməmiş digər mənbələrdən əldə olunan vəsaitlərdən ibarətdir.
 “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə
-1. Azərbaycan Respublikası Gənclər və İdman Nazirliyinin, Mədəniyyət və Turizm Nazirliyinin, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Təhsil Nazirliyinin və Səhiyyə Nazirliyinin yerli bölmələrinin rəhbərlərini həmin mərkəzi icra hakimiyyəti orqanı ilə razılaşdıraraq yerli icra hakimiyyətinin başçısı vəzifəyə təyin və vəzifədən azad edir.[^72]
-2. Azərbaycan Respublikası Maliyyə Nazirliyinin, Kənd Təsərrüfatı Nazirliyinin, Ekologiya və Təbii Sərvətlər Nazirliyinin, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin, Dövlət Torpaq və Xəritəçəkmə Komitəsinin, Dövlət Statistika Komitəsinin və Dövlət Sosial Müdafiə Fondunun yerli bölmələrinin rəhbərlərini yerli icra hakimiyyəti başçısının təqdimatına əsasən müvafiq mərkəzi icra hakimiyyəti orqanlarının rəhbərləri vəzifəyə təyin və vəzifədən azad edirlər.[^73]
+1. Azərbaycan Respublikası Gənclər və İdman Nazirliyinin, Mədəniyyət və Turizm Nazirliyinin, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Təhsil Nazirliyinin və Səhiyyə Nazirliyinin yerli bölmələrinin rəhbərlərini həmin mərkəzi icra hakimiyyəti orqanı ilə razılaşdıraraq yerli icra hakimiyyətinin başçısı vəzifəyə təyin və vəzifədən azad edir.[^73]
+2. Azərbaycan Respublikası Maliyyə Nazirliyinin, Kənd Təsərrüfatı Nazirliyinin, Ekologiya və Təbii Sərvətlər Nazirliyinin, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin, Dövlət Torpaq və Xəritəçəkmə Komitəsinin, Dövlət Statistika Komitəsinin və Dövlət Sosial Müdafiə Fondunun yerli bölmələrinin rəhbərlərini yerli icra hakimiyyəti başçısının təqdimatına əsasən müvafiq mərkəzi icra hakimiyyəti orqanlarının rəhbərləri vəzifəyə təyin və vəzifədən azad edirlər.[^74]
 3. Digər mərkəzi icra hakimiyyəti orqanları üçün qanunvericilikdə başqa hallar və başqa qayda nəzərdə tutula bilər.
-4. Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələri istisna olmaqla, dövlətə məxsus müəssisələrin və səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərinin müvafiq inzibati ərazi vahidində fəaliyyət göstərən yerli qurumlarının rəhbərləri yerli icra hakimiyyətinin başçısı ilə razılaşdırılmaqla vəzifəyə təyin və vəzifədən azad edilirlər. [^74]
-Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı[^75]
-Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı[^76]
+4. Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələri istisna olmaqla, dövlətə məxsus müəssisələrin və səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərinin müvafiq inzibati ərazi vahidində fəaliyyət göstərən yerli qurumlarının rəhbərləri yerli icra hakimiyyətinin başçısı ilə razılaşdırılmaqla vəzifəyə təyin və vəzifədən azad edilirlər. [^75]
+Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı[^76]
+Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı[^77]
 Struktur bölmələr və vəzifələr | Ştat vahidləri
 1 | 2
 Rəhbərlik
@@ -481,7 +481,7 @@ Hüquq və kadr məsələləri şöbəsi
 Baş məsləhətçi | 1
 Böyük məsləhətçi | 1
 Aparıcı məsləhətçi | 1
-Məsləhətçi[^77] | 1
+Məsləhətçi[^78] | 1
 Kadrların uçotu sektoru
 Sektor müdiri | 1
 Məsləhətçi | 1
@@ -490,7 +490,7 @@ Məsləhətçi | 1
 Şöbə müdiri | 1
 Şöbə müdirinin müavini-dini qurumlarla işin təşkilatçısı | 1
 Baş məsləhətçi | 2
-Böyük məsləhətçi | 2[^78]
+Böyük məsləhətçi | 2[^79]
  | 6
 Şəhərin mədəni irsinin qorunması şöbəsi
 Şöbə müdiri | 1
@@ -502,7 +502,7 @@ Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
 Baş məsləhətçi | 2
 Böyük məsləhətçi | 1
  | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^79]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^80]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
 Şöbə müdiri | 2
@@ -610,18 +610,18 @@ Böyük məsləhətçi | 1
 Hüquq şöbəsi
 Şöbə müdiri | 1
 Məsləhətçi | 1
- | 2[^80]
-İctimai-siyasi və humanitar məsələlər şöbəsi[^81]
+ | 2[^81]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^82]
 Şöbə müdiri | 1
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^82]
+Baş məsləhətçi | 3[^83]
  | 5
 Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
 Şöbə müdiri | 1
 Baş məsləhətçi | 2
 Aparıcı məsləhətçi | 1
  | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^83]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^84]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
@@ -646,7 +646,7 @@ Baş mütəxəssis — komendant | 1
 Xadimə | 2
  | 6
  | Cəmi: | 44
-Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı[^84]
+Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı[^85]
 Struktur bölmələr və vəzifələr | Ştat vahidləri
 Rəhbərlik
 icra hakimiyyətinin başçısı | 1
@@ -669,19 +669,19 @@ Böyük məsləhətçi | 1
  | 3
 Hüquq şöbəsi
 Şöbə müdiri | 1
-Məsləhətçi | 1[^85]
+Məsləhətçi | 1[^86]
  | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^86]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^87]
 Şöbə müdiri | 1
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^87]
+Baş məsləhətçi | 3[^88]
  | 5
 Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
 Şöbə müdiri | 1
 Baş məsləhətçi | 1
 Aparıcı məsləhətçi | 1
  | 3
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^88]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^89]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
@@ -706,7 +706,7 @@ Baş mütəxəssis — komendant | 1
 Xadimə | 2
  | 6
  | Cəmi: | 41
-Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı[^89]
+Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı[^90]
 Struktur bölmələr və vəzifələr | Ştat vahidləri
 Rəhbərlik
 İcra hakimiyyətinin başçısı | 1
@@ -787,7 +787,7 @@ Baş mütəxəssis - komendant | 1
 Xadimə | 3
  | 9
 Cəmi: | 75
-Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı[^90]
+Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı[^91]
 Vəzifələr | Ştat vahidləri
 İcra hakimiyyətinin başçısı | 1
 Başçının müavini | 1
@@ -831,11 +831,11 @@ Böyük məsləhətçi | 1
  | 4
 Hüquq şöbəsi
 Şöbə müdiri | 1
-Məsləhətçi | 1[^91]
+Məsləhətçi | 1[^92]
  | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^92]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^93]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^93]
+Baş məsləhətçi | 3[^94]
  | 4
 Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
 Baş məsləhətçi | 3
@@ -844,7 +844,7 @@ Aparıcı məsləhətçi | 1
 Sektor müdiri | 1
 Baş məsləhətçi | 2
  | 7
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^94]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^95]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
@@ -905,11 +905,11 @@ Böyük məsləhətçi | 1
  | 3
 Hüquq şöbəsi
 Şöbə müdiri | 1
-Məsləhətçi | 1[^95]
+Məsləhətçi | 1[^96]
  | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^96]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^97]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^97]
+Baş məsləhətçi | 3[^98]
  | 4
 Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
 Baş məsləhətçi | 1
@@ -918,7 +918,7 @@ Aparıcı məsləhətçi | 1
 Sektor müdiri | 1
 Baş məsləhətçi | 1
  | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^98]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^99]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
@@ -950,7 +950,7 @@ Rəhbərlik
 Başçının birinci müavini | 1
 Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
 Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^99] | 1
+Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^100] | 1
 Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
  | 5
 Sektor müdiri — baş mühasib | 1
@@ -969,13 +969,13 @@ Böyük məsləhətçi | 1
  | 4
 Hüquq şöbəsi
 Şöbə müdiri | 1
-Məsləhətçi | 1[^100]
+Məsləhətçi | 1[^101]
  | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^101]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^102]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^102]
+Baş məsləhətçi | 3[^103]
  | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^103]
+Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^104]
 Şöbə müdirinin müavini | 1
 Baş məsləhətçi | 3
 Aparıcı məsləhətçi | 3
@@ -983,11 +983,11 @@ Aparıcı məsləhətçi | 3
 Sektor müdiri | 1
 Baş məsləhətçi | 1
  | 9
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^104]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^105]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
-Aqrar məsələlər şöbəsi[^105]
+Aqrar məsələlər şöbəsi[^106]
 Baş məsləhətçi (aqronom) | 1
 Baş məsləhətçi (zootexnik) | 1
 Aparıcı məsləhətçi (iqtisadçı) | 1
@@ -1020,7 +1020,7 @@ Rəhbərlik
 Başçının birinci müavini | 1
 Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
 Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^106] | 1
+Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^100] | 1
 Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
  | 5
 Sektor müdiri — baş mühasib | 1
@@ -1057,7 +1057,7 @@ Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşki
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
-Aqrar məsələlər şöbəsi[^112]
+Aqrar məsələlər şöbəsi[^106]
 Baş məsləhətçi (aqronom) | 1
 Baş məsləhətçi (zootexnik) | 1
 Aparıcı məsləhətçi (iqtisadçı) | 1
@@ -1107,11 +1107,11 @@ Böyük məsləhətçi | 1
  | 3
 Hüquq şöbəsi
 Şöbə müdiri | 1
-Məsləhətçi | 1[^113]
+Məsləhətçi | 1[^112]
  | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^114]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^113]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 2[^115]
+Baş məsləhətçi | 2[^114]
  | 3
 Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
 Baş məsləhətçi | 1
@@ -1120,7 +1120,7 @@ Aparıcı məsləhətçi | 1
 Sektor müdiri | 1
 Böyük məsləhətçi | 1
  | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^116]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^115]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
@@ -1150,7 +1150,7 @@ Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
  | 3
 Sektor müdiri — baş mühasib | 1
 Sektor müdiri — dini qurumlarla işin təşkilatçısı | 1
-Sektor müdiri — Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkilatçısı[^117] | 1
+Sektor müdiri — Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkilatçısı[^116] | 1
 Başçının köməkçisi | 1
 Baş məsləhətçi (ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə işin aparıcısı) | 1
 Baş məsləhətçi (hüquqşünas) | 1
@@ -1163,19 +1163,19 @@ Böyük mütəxəssis | 1
 İnformasiya təminatı və təhlil sektoru
 Sektor müdiri | 1
 Aparıcı məsləhətçi | 1
- | 14[^118]
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^119]
+ | 14[^117]
+Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^118]
 Baş məsləhətçi | 1
 Aparıcı məsləhətçi | 1
  | 2
 Şəhər təsərrüfatı şöbəsi
 Baş məsləhətçi | 1
-Böyük məsləhətçi (aqronom)[^120] | 1
+Böyük məsləhətçi (aqronom)[^119] | 1
  | 2
 Memarlıq və tikinti şöbəsi
 Şöbə müdiri — baş memar | 1
 Baş məsləhətçi (mühəndis) | 1
-Aparıcı məsləhətçi (mühəndis) | 1[^121]
+Aparıcı məsləhətçi (mühəndis) | 1[^120]
  | 2
 Baş mütəxəssis — sürücü | 2
 Baş mütəxəssis — komendant | 1
@@ -1189,7 +1189,7 @@ Rəhbərlik
 İcra hakimiyyətinin başçısı | 1 | 1 | 1
 Başçının birinci müavini | - | 1 | 1
 Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1 | 1 | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^122] | 1 | 1 | 1
+Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^121] | 1 | 1 | 1
 Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1 | 1 | 1
  | 3 | 4 | 4
 Sektor müdiri — baş mühasib | 1 | 1 | 1
@@ -1209,23 +1209,23 @@ Böyük məsləhətçi | 1 | 1 | 1
  | 3 | 3 | 4
 Hüquq şöbəsi
 Şöbə müdiri | 1 | 1 | 1
-Məsləhətçi | 1[^123] | 1 | 1
+Məsləhətçi | 1[^122] | 1 | 1
  | 2 | 2 | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^124]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^123]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1 | 1 | 1
-Baş məsləhətçi | 3[^125] | 3 | 3
+Baş məsləhətçi | 3[^124] | 3 | 3
  | 4 | 4 | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^126]
+Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^125]
 Şöbə müdirinin müavini | 1 | 1 | 1
 Baş məsləhətçi | 1 | 3 | 3
 Böyük məsləhətçi | 2 | - | -
 Aparıcı məsləhətçi | 1 | 1 | 1
  | 5 | 5 | 5
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^127]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^126]
 Şöbə müdiri | 1 | 1 | 1
 Böyük məsləhətçi | 1 | 1 | 1
  | 2 | 2 | 2
-Aqrar məsələlər şöbəsi[^128]
+Aqrar məsələlər şöbəsi[^106]
 Baş məsləhətçi (aqronom) | - | 1 | 1
 Böyük məsləhətçi (aqronom) | 1 | - | -
 Baş məsləhətçi (zootexnik) | - | 1 | 1
@@ -1352,6 +1352,7 @@ Xadimə | 1 | 1
 69. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
 70. 22 may 2025-ci il tarixli 397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 23 may 2025-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 459)
 71. 13 avqust 2025-ci il tarixli 478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 avqust 2025-ci il, “Azərbaycan” qəzeti, 15 avqust 2025-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 763) (Bu Fərman 2026-cı il yanvarın 1-dən qüvvəyə minir.)
+72. 28 noyabr 2025-ci il tarixli 539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2384 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4 - 3.6-cı bəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
@@ -1371,8 +1372,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^12]: 22 dekabr 2022-ci il tarixli 1918 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.2.2-ci yarımbəndindən “, Naxçıvan Muxtar Respublikasında həm də Naxçıvan Muxtar Respublikasının ali vəzifəli şəxsinə” sözləri çıxarılmışdır.
 [^13]: 29 oktyabr 2020-ci il tarixli 1169 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.2.3-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.2.4-cü yarımbənd əlavə edilmişdir.
 [^14]: 29 noyabr 2016-cı il tarixli 1128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.5.2-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.5.2-1-ci yarımbənd əlavə edilmişdir.
-[^15]: 22 dekabr 2014-cü il tarixli 423 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 3.9.6-1-ci yarımbəndi əlavə edilmişdir.
-[^16]: 14 iyun 2023-cü il tarixli 2186 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.11.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^15]: 28 noyabr 2025-ci il tarixli 539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.9.1-ci yarımbəndinə “ərazidə” sözündən sonra “müntəzəm sərnişin daşımalarını yerinə yetirən avtomobil nəqliyyatı üçün dayanacaq məntəqələri istisna olmaqla,” sözləri əlavə edilmişdir.
+[^16]: 22 dekabr 2014-cü il tarixli 423 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 3.9.6-1-ci yarımbəndi əlavə edilmişdir.
+[^17]: 14 iyun 2023-cü il tarixli 2186 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.11.5-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.11.5. tikinti norma və qaydalarına riayət olunmadığı aşkar edildikdə, tikintinin dayandırılması üçün məhkəməyə, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinə müraciət edir;
     22 may 2025-ci il tarixli 397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.11.5-ci yarımbəndinin 1-5-ci abzasları yeni redaksiyada verilmişdir.
@@ -1382,102 +1384,104 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3. tikintiyə icazənin tələb olunmasına baxmayaraq, tikinti obyektinin belə icazə alınmadan tikildiyini;
     4. habelə barəsində məlumatlandırma icraatı tətbiq edilən, lakin Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 80.4-cü maddəsinə uyğun olaraq tikinti işlərinin başlanmasına əsas olmadan tikinti obyektinin tikildiyini;
     5. tikinti məqsədləri üçün ayrılmamış dövlət və ya bələdiyyə mülkiyyətində olan torpaq sahəsində tikinti fəaliyyətinin həyata keçirildiyini;
-[^17]: 14 iyun 2023-cü il tarixli 2186 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 3.11.5-2-ci yarımbənd edilmişdir.
-[^18]: 23 oktyabr 2013-cü il tarixli 10 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Yerli icra hakimiyyətləri haqqında Əsasnamə"nin 3.11.7-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və Əsasnaməyə yeni məzmunda 3.11.8-ci yarımbənd əlavə edilmişdir.
+[^18]: 14 iyun 2023-cü il tarixli 2186 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 3.11.5-2-ci yarımbənd edilmişdir.
+[^19]: 23 oktyabr 2013-cü il tarixli 10 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Yerli icra hakimiyyətləri haqqında Əsasnamə"nin 3.11.7-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və Əsasnaməyə yeni məzmunda 3.11.8-ci yarımbənd əlavə edilmişdir.
     28 dekabr 2022-ci il tarixli 1931 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.11.8-ci yarımbəndində “Əmlak Məsələləri Dövlət Komitəsini” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətini” sözləri ilə əvəz edilmişdir.
-[^19]: 7 aprel 2017-ci il tarixli 1331 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.11.8-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.11.9-cu yarımbənd əlavə edilmişdir.
-[^20]: 16 may 2019-cu il tarixli 696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.2-ci yarımbəndində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
-[^21]: 1 mart 2019-cu il tarixli 565 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.3-cü və 3.12.4-cü yarımbəndlərində “xüsusi uşaq bağçaları” sözləri “sanator tipli məktəbəqədər təhsil müəssisəsi, sağlamlıq imkanları məhdud olan uşaqlar üçün xüsusi məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^20]: 7 aprel 2017-ci il tarixli 1331 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.11.8-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.11.9-cu yarımbənd əlavə edilmişdir.
+[^21]: 16 may 2019-cu il tarixli 696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.2-ci yarımbəndində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+[^22]: 1 mart 2019-cu il tarixli 565 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.3-cü və 3.12.4-cü yarımbəndlərində “xüsusi uşaq bağçaları” sözləri “sanator tipli məktəbəqədər təhsil müəssisəsi, sağlamlıq imkanları məhdud olan uşaqlar üçün xüsusi məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
     16 avqust 2021-ci il tarixli 1427 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.3-cü, 3.12.4-cü və 4.6.15-ci yarımbəndlərdən “18 yaşınadək” sözləri çıxarılmışdır.
     20 dekabr 2021-ci il tarixli 1502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.3-cü və 3.12.4-cü yarımbəndlərindən “məktəbəqədər təhsil müəssisələrinin (körpələr evi, körpələr evi-uşaq bağçaları, uşaq bağçaları, sanator tipli məktəbəqədər təhsil müəssisəsi, sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün xüsusi məktəbəqədər təhsil müəssisələri) və” sözləri çıxarılmışdır.
-[^22]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.3-cü və 3.12.4-cü yarımbəndlərində “məhdud olan” sözləri “məhdud 18 yaşınadək” sözləri ilə əvəz edilmişdir.
-[^23]: 30 oktyabr 2018-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.12.4-1-ci və 3.12.4-2-ci yarımbəndlər əlavə edilmişdir.
+[^23]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.3-cü və 3.12.4-cü yarımbəndlərində “məhdud olan” sözləri “məhdud 18 yaşınadək” sözləri ilə əvəz edilmişdir.
+[^24]: 30 oktyabr 2018-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.12.4-1-ci və 3.12.4-2-ci yarımbəndlər əlavə edilmişdir.
     20 dekabr 2021-ci il tarixli 1502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.4-1-ci yarımbəndində “məktəbəqədər təhsil müəssisələrinin” sözləri “uşaq evlərinin” sözləri ilə əvəz edilmişdir.
-[^24]: 20 dekabr 2021-ci il tarixli 1502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.4-2-ci yarımbəndində “məktəbəqədər təhsil müəssisələrində” sözləri “uşaq evlərində” sözləri ilə əvəz edilmişdir.
-[^25]: 16 sentyabr 2015-ci il tarixli 618 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.7-ci yarımbəndində “tarix” sözündən əvvəl “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi ilə birgə” sözləri əlavə edilmişdir.
+[^25]: 20 dekabr 2021-ci il tarixli 1502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.4-2-ci yarımbəndində “məktəbəqədər təhsil müəssisələrində” sözləri “uşaq evlərində” sözləri ilə əvəz edilmişdir.
+[^26]: 16 sentyabr 2015-ci il tarixli 618 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.7-ci yarımbəndində “tarix” sözündən əvvəl “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi ilə birgə” sözləri əlavə edilmişdir.
     3 may 2019-cu il tarixli 674 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.12.7-ci yarımbəndinə “Nazirliyi” sözündən sonra “, tabeliyindəki dövlət qoruqlarının ərazilərində Azərbaycan Respublikasının Dövlət Turizm Agentliyi” sözləri əlavə edilmişdir.
-[^26]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.14-cü bəndində “Kütləvi informasiya vasitələri” sözləri “Media subyektləri, jurnalistlər” sözləri ilə əvəz edilmişddir.
-[^27]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.14.1-ci və 3.14.3-cü yarımbəndlərində ismin müvafiq hallarında “kütləvi informasiya vasitələri” sözləri ismin müvafiq hallarında “media subyektləri, jurnalistlər” sözləri ilə əvəz edilmişddir.
-[^28]: 28 fevral 2018-ci il tarixli 1851 nömrəli ilə “, yerli özünüidarəetmə orqanlarında və publik hüquqi şəxslərdə” sözləri və “orqanlarla” sözündən sonra “(qurumlarla)” sözü əlavə edilmişdir.
-[^29]: 25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.13-cü yarımbəndə “ayırır” sözündən sonra “(Bakı şəhərinin inzibati ərazisi istisna olmaqla)” sözləri əlavə edilmişdir.
-[^30]: 10 oktyabr 2017-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.12-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.15.13-cü və 3.15.14-cü yarımbəndlər əlavə edilmişdir.
+[^27]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.14-cü bəndində “Kütləvi informasiya vasitələri” sözləri “Media subyektləri, jurnalistlər” sözləri ilə əvəz edilmişddir.
+[^28]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.14.1-ci və 3.14.3-cü yarımbəndlərində ismin müvafiq hallarında “kütləvi informasiya vasitələri” sözləri ismin müvafiq hallarında “media subyektləri, jurnalistlər” sözləri ilə əvəz edilmişddir.
+[^29]: 28 fevral 2018-ci il tarixli 1851 nömrəli ilə “, yerli özünüidarəetmə orqanlarında və publik hüquqi şəxslərdə” sözləri və “orqanlarla” sözündən sonra “(qurumlarla)” sözü əlavə edilmişdir.
+[^30]: 25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.13-cü yarımbəndə “ayırır” sözündən sonra “(Bakı şəhərinin inzibati ərazisi istisna olmaqla)” sözləri əlavə edilmişdir.
+[^31]: 10 oktyabr 2017-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.12-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.15.13-cü və 3.15.14-cü yarımbəndlər əlavə edilmişdir.
     25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.14-cü yarımbəndə “fərdi parklanma” sözlərindən əvvəl “Bakı şəhərinin inzibati ərazisi istisna olmaqla,” sözləri əlavə edilmişdir.
-[^31]: 7 mart 2018-ci il tarixli 1877 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.14-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.15.15-ci yarımbənd əlavə edilmişdir.
-[^32]: 22 dekabr 2022-ci il tarixli 1918 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.3-cü yarımbəndindən “, Naxçıvan Muxtar Respublikasında isə həm də Naxçıvan Muxtar Respublikası Ali Məclisinin sədrinə” sözləri çıxarılmışdır.
-[^33]: 16 may 2017-ci il tarixli 1403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.11-ci yarımbəndinə “yanında olan qurumların” sözlərindən sonra “dövlət qulluqçusu olmayan işçilərinin” sözləri əlavə edilmişdir.
-[^34]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.14.5-ci və 4.1.14.7-ci yarımbəndlərinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
-[^35]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.17-ci yarımbəndində “kütləvi informasiya vasitələrini” sözləri “media subyektlərini” sözləri ilə əvəz edilmişddir.
-[^36]: 14 may 2014-cü il tarixli 164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.2.1-ci yarımbəndində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
+[^32]: 7 mart 2018-ci il tarixli 1877 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.14-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.15.15-ci yarımbənd əlavə edilmişdir.
+    13 avqust 2025-ci il tarixli 478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 3.15.15-ci yarımbəndinə “icra” sözündən əvvəl “dövlət” sözü əlavə edilmişdir.
+[^33]: 22 dekabr 2022-ci il tarixli 1918 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.3-cü yarımbəndindən “, Naxçıvan Muxtar Respublikasında isə həm də Naxçıvan Muxtar Respublikası Ali Məclisinin sədrinə” sözləri çıxarılmışdır.
+[^34]: 16 may 2017-ci il tarixli 1403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.11-ci yarımbəndinə “yanında olan qurumların” sözlərindən sonra “dövlət qulluqçusu olmayan işçilərinin” sözləri əlavə edilmişdir.
+[^35]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.14.5-ci və 4.1.14.7-ci yarımbəndlərinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
+[^36]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.1.17-ci yarımbəndində “kütləvi informasiya vasitələrini” sözləri “media subyektlərini” sözləri ilə əvəz edilmişddir.
+[^37]: 14 may 2014-cü il tarixli 164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.2.1-ci yarımbəndində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
     16 avqust 2016-cı il tarixli 1023 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.2.1-ci yarımbənddən “və Sənaye” sözləri çıxarılmışdır.
-[^37]: 29 oktyabr 2020-ci il tarixli 1169 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.2.3-cü yarımbəndinə “proqramlarının” sözündən sonra “, o cümlədən müvafiq ərazidə təşkil olunmuş bələdiyyələr cəlb edilməklə kənd yerləri üzrə qısamüddətli, ortamüddətli və uzunmüddətli inkişaf planlarının” sözləri əlavə edilmişdir.
-[^38]: 17 may 2019-cu il tarixli 700 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.3.5-ci yarımbəndində “baytarlıq tədbirlərinin” sözləri “baytarlıq xidməti və nəzarəti tədbirlərinin” sözləri ilə, “Kənd Təsərrüfatı Nazirliyinin müvafiq xidmətinə” sözləri “Kənd Təsərrüfatı Nazirliyinə və Qida Təhlükəsizliyi Agentliyinə” sözləri ilə əvəz edilmişdir.
-[^39]: 19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.5.4-cü, 4.11.7-ci, 4.11.11.5-ci və 4.11.12-ci yarımbəndləri ləğv edilmişdir.
-[^40]: 21 may 2019-cu il tarixli 705 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.5.8-ci yarımbəndinə “kiçik” sözündən əvvəl “mikro,” sözü əlavə edilmişdir.
-[^41]: 15 aprel 2024-cü il tarixli 32 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 4.6.2-1-ci yarımbənd əlavə edilmişdir.
-[^42]: 23 dekabr 2019-cu il tarixli 893 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.4-cü yarımbəndindən “övladlığa götürmənin əsaslandırılması və övladlığa götürülən uşağın mənafeyinə uyğunluğu haqqında rəy təqdim etmək,” sözləri çıxarılmışdır.
-[^43]: 6 fevral 2013-cü il tarixli 823 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.6.7-ci yarımbəndində “qocalar evlərində və digər sosial yardım” sözləri “sosial xidmət” sözləri ilə əvəz edilmişdir.
-[^44]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.8-ci yarımbəndində “əlillərin, sağlamlıq imkanları məhdud” sözləri “əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək” sözləri ilə əvəz edilmişdir.
+[^38]: 29 oktyabr 2020-ci il tarixli 1169 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.2.3-cü yarımbəndinə “proqramlarının” sözündən sonra “, o cümlədən müvafiq ərazidə təşkil olunmuş bələdiyyələr cəlb edilməklə kənd yerləri üzrə qısamüddətli, ortamüddətli və uzunmüddətli inkişaf planlarının” sözləri əlavə edilmişdir.
+[^39]: 17 may 2019-cu il tarixli 700 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.3.5-ci yarımbəndində “baytarlıq tədbirlərinin” sözləri “baytarlıq xidməti və nəzarəti tədbirlərinin” sözləri ilə, “Kənd Təsərrüfatı Nazirliyinin müvafiq xidmətinə” sözləri “Kənd Təsərrüfatı Nazirliyinə və Qida Təhlükəsizliyi Agentliyinə” sözləri ilə əvəz edilmişdir.
+[^40]: 19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.5.4-cü, 4.11.7-ci, 4.11.11.5-ci və 4.11.12-ci yarımbəndləri ləğv edilmişdir.
+[^41]: 21 may 2019-cu il tarixli 705 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.5.8-ci yarımbəndinə “kiçik” sözündən əvvəl “mikro,” sözü əlavə edilmişdir.
+[^42]: 15 aprel 2024-cü il tarixli 32 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 4.6.2-1-ci yarımbənd əlavə edilmişdir.
+[^43]: 23 dekabr 2019-cu il tarixli 893 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.4-cü yarımbəndindən “övladlığa götürmənin əsaslandırılması və övladlığa götürülən uşağın mənafeyinə uyğunluğu haqqında rəy təqdim etmək,” sözləri çıxarılmışdır.
+[^44]: 6 fevral 2013-cü il tarixli 823 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.6.7-ci yarımbəndində “qocalar evlərində və digər sosial yardım” sözləri “sosial xidmət” sözləri ilə əvəz edilmişdir.
+[^45]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.8-ci yarımbəndində “əlillərin, sağlamlıq imkanları məhdud” sözləri “əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək” sözləri ilə əvəz edilmişdir.
     16 avqust 2021-ci il tarixli 1427 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.6.8-ci, 4.6.9-cu (hər üç halda) və 4.13.5-ci yarımbəndlərdən ismin müvafiq hallarında “, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar” sözləri çıxarılmışdır.
-[^45]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.9-cu yarımbəndində hər üç halda “əlillərin” sözü “əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların” sözləri ilə əvəz edilmişdir.
-[^46]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.13-cü yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişddir.
-[^47]: 16 may 2019-cu il tarixli 696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.14-cü yarımbəndinə “şagirdlərin” sözündən sonra “və tələbələrin” sözləri əlavə edilmişdir.
-[^48]: 1 mart 2019-cu il tarixli 565 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.15-ci yarımbəndinə “ümumtəhsil internat məktəblərinə,” sözlərindən sonra “inteqrasiya təlimli internat tipli təhsil müəssisələrinə,” sözləri əlavə edilmişdir.
+[^46]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.9-cu yarımbəndində hər üç halda “əlillərin” sözü “əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların” sözləri ilə əvəz edilmişdir.
+[^47]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.13-cü yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişddir.
+[^48]: 16 may 2019-cu il tarixli 696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.14-cü yarımbəndinə “şagirdlərin” sözündən sonra “və tələbələrin” sözləri əlavə edilmişdir.
+[^49]: 1 mart 2019-cu il tarixli 565 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.15-ci yarımbəndinə “ümumtəhsil internat məktəblərinə,” sözlərindən sonra “inteqrasiya təlimli internat tipli təhsil müəssisələrinə,” sözləri əlavə edilmişdir.
     14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.15-ci yarımbəndinə “məhdud” sözündən sonra “18 yaşınadək” sözləri əlavə edilmişdir.
     8 iyun 2022-ci il tarixli 1710 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.15-ci yarımbəndində “ümumtəhsil internat” sözləri “ümumi təyinatlı internat tipli ümumtəhsil” sözləri ilə, “təhsil müəssisələrinə” sözləri “ümumtəhsil məktəblərinə” sözləri ilə və “xüsusi məktəblər və internat məktəblərinə” sözləri “xüsusi ümumtəhsil məktəblərinə və internat tipli xüsusi ümumtəhsil məktəblərinə” sözləri ilə əvəz edilmişdir.
     12 iyul 2023-cü il tarixli 2210 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.6.15-ci yarımbəndi ləğv edilmişdir.
-[^49]: 12 iyun 2021-ci il tarixli 1352 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.7.5-ci yarımbəndində və 7.3-cü bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
-[^50]: 23 aprel 2019-cu il tarixli 657 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.8.2-ci yarımbənddə “qurumlarda” sözü “hüquqi şəxslərdə” sözləri ilə əvəz edilmişdir.
+[^50]: 12 iyun 2021-ci il tarixli 1352 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.7.5-ci yarımbəndində və 7.3-cü bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^51]: 23 aprel 2019-cu il tarixli 657 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.8.2-ci yarımbənddə “qurumlarda” sözü “hüquqi şəxslərdə” sözləri ilə əvəz edilmişdir.
     14 iyun 2019-cu il tarixli 745 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.8.2-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.8.2. əhalinin işlə təmin edilməsi və məşğulluq səviyyəsinin artırılması üçün tədbirlər görmək, tabeliyində olan hüquqi şəxslərdə büdcə vəsaitləri və könüllü qaydada cəlb edilmiş vəsaitlər hesabına, digər mülkiyyət formalarında olan müəssisə, idarə və təşkilatlarda isə müqavilələr əsasında, işsiz kimi qeydə alınmış şəxslər üçün, habelə tələbə və gənclər üçün ödənişli ictimai işlər təşkil etmək.
-[^51]: 25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.2-ci yarımbəndə “orqanına” sözündən sonra “(qurumuna)” sözü, “təkliflər vermək,” sözlərindən sonra “Bakı şəhərinin inzibati ərazisi istisna olmaqla,” sözləri əlavə edilmişdir.
-[^52]: 2 may 2019-cu il tarixli 668 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.13-cü yarımbəndi yeni redaksiyada verilmişdir.
+[^52]: 25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.2-ci yarımbəndə “orqanına” sözündən sonra “(qurumuna)” sözü, “təkliflər vermək,” sözlərindən sonra “Bakı şəhərinin inzibati ərazisi istisna olmaqla,” sözləri əlavə edilmişdir.
+    28 noyabr 2025-ci il tarixli 539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.2-ci yarımbəndindən “, həmçinin sərnişin nəqliyyatı vasitələri üçün dayanacaqların yerləşdirilməsi sxemlərini təsdiq etmək və nəzarəti həyata keçirmək” sözləri çıxarılmışdır.
+[^53]: 2 may 2019-cu il tarixli 668 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.13-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.9.13. müvafiq ərazidə yerləşən çoxmənzilli binaların mülkiyyətçiləri tərəfindən idarəetmə forması müəyyən edilmədikdə və ya seçilmiş forma barədə qərarlar yerinə yetirilmədikdə, idarəedici təşkilatların müəyyənləşdirilməsi üçün Azərbaycan Respublikasının Mənzil Məcəlləsində nəzərdə tutulmuş tədbirlərin görülməsini təşkil etmək;
-[^53]: 10 oktyabr 2017-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.16-cı yarımbəndə “dayanacaq” sözündən sonra “meydançaları və parklanma” sözləri əlavə edilmişdir.
+[^54]: 10 oktyabr 2017-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.16-cı yarımbəndə “dayanacaq” sözündən sonra “meydançaları və parklanma” sözləri əlavə edilmişdir.
     25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.9.16-cı yarımbənddə “meydançaları və parklanma yerlərinin” sözləri “meydançalarının” sözü ilə əvəz edilmişdir.
-[^54]: 19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.11.13-cü və 4.11.14-cü yarımbəndləri yeni redaksiyada verilmişdir.
+[^55]: 19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.11.13-cü və 4.11.14-cü yarımbəndləri yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.11.13. "Şəhərsalmanın əsasları haqqında" Azərbaycan Respublikası Qanununun 10-cu, 17-ci və 26-cı maddələrinə əsasən təsdiq olunmuş şəhərsalma sənədlərində yeni obyektlərin yerləşdirilməsinə, habelə mövcud tikililərin yenidən planlaşdırılmasına, yenidən qurulmasına, konstruktiv dəyişikliklər aparılmasına razılıq vermək, şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə nəzarət etmək, şəhərsalma fəaliyyəti ilə əlaqədar yaranan mübahisələrə baxmaq;
     4.11.14. müvafiq ərazidə sosial-məişət, mənzil, suvarma, meliorasiya və s. obyektlərin, həmçinin quraşdırılmış səyyar və əsaslı tikinti olmayan obyektlərin, o cümlədən əsaslı tikinti olmayan xırda pərakəndə ticarət obyektləri və komplekslərinin istismara qəbul edilməsi üzrə komissiyalar yaratmaq və həmin obyektlərin istifadəyə verilməsi haqqında aktları qəbul etmək;
-[^55]: 4 aprel 2018-ci il tarixli 1908 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.11.15-ci yarımbəndi ləğv edilmişdir.
-[^56]: 3 may 2019-cu il tarixli 674 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin .11.16-cı yarımbəndinə “uyğun olaraq,” sözlərindən sonra “müvafiq ərazidə (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqlarının, Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyindəki dövlət qoruqlarının əraziləri istisna olmaqla) tarix və mədəniyyət abidələrinin təsdiqlənmiş siyahıdan çıxarılması barədə Azərbaycan Respublikasının Mədəniyyət Nazirliyi ilə birgə təklif vermək,” sözləri əlavə edilmişdir.
-[^57]: 27 oktyabr 2022-ci il tarixli 1865 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.11.17-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^56]: 4 aprel 2018-ci il tarixli 1908 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.11.15-ci yarımbəndi ləğv edilmişdir.
+[^57]: 3 may 2019-cu il tarixli 674 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin .11.16-cı yarımbəndinə “uyğun olaraq,” sözlərindən sonra “müvafiq ərazidə (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqlarının, Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyindəki dövlət qoruqlarının əraziləri istisna olmaqla) tarix və mədəniyyət abidələrinin təsdiqlənmiş siyahıdan çıxarılması barədə Azərbaycan Respublikasının Mədəniyyət Nazirliyi ilə birgə təklif vermək,” sözləri əlavə edilmişdir.
+[^58]: 27 oktyabr 2022-ci il tarixli 1865 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.11.17-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.11.17. yaşayış məntəqələrində küçə və meydanlara ad vermək, onların adlarını dəyişdirmək.
-[^58]: 30 oktyabr 2018-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 4.12.3-1-ci yarımbənd əlavə edilmişdir.
+[^59]: 30 oktyabr 2018-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 4.12.3-1-ci yarımbənd əlavə edilmişdir.
     20 dekabr 2021-ci il tarixli 1502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.12.3-1-ci yarımbənd ləğv edilmişdir.
-[^59]: 28 oktyabr 2016-cı il tarixli 1088 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.12.7-ci yarımbənd ləğv edilmişdir.
-[^60]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.13.5-ci yarımbəndində “o cümlədən fiziki cəhətdən qüsurlu şəxslərə” sözləri “əlilliyi olan şəxslərə, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri ilə əvəz edilmişdir.
-[^61]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.14-cü bəndində “Kütləvi informasiya vasitələri” sözləri “Media subyektləri” sözləri ilə əvəz edilmişddir.
-[^62]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.14.2-ci yarımbəndində “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin, jurnalistlərin” sözləri ilə əvəz edilmişddir.
-[^63]: 28 avqust 2013-cü il tarixli 966 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.14.3-cü və 4.14.4-cü yarımbəndlərində “ədəbiyyatın, əşyaların” sözləri “ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və video materialların, mal və məmulatların” sözləri ilə əvəz edilmişdir.
+[^60]: 28 oktyabr 2016-cı il tarixli 1088 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.12.7-ci yarımbənd ləğv edilmişdir.
+[^61]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.13.5-ci yarımbəndində “o cümlədən fiziki cəhətdən qüsurlu şəxslərə” sözləri “əlilliyi olan şəxslərə, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri ilə əvəz edilmişdir.
+[^62]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.14-cü bəndində “Kütləvi informasiya vasitələri” sözləri “Media subyektləri” sözləri ilə əvəz edilmişddir.
+[^63]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.14.2-ci yarımbəndində “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin, jurnalistlərin” sözləri ilə əvəz edilmişddir.
+[^64]: 28 avqust 2013-cü il tarixli 966 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.14.3-cü və 4.14.4-cü yarımbəndlərində “ədəbiyyatın, əşyaların” sözləri “ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və video materialların, mal və məmulatların” sözləri ilə əvəz edilmişdir.
     15 fevral 2018-ci il tarixli 1827 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.14.4-cü yarımbəndinə “əcnəbilər” sözündən əvvəl “dini mərkəz tərəfindən dəvət edilmiş din xadimləri istisna olmaqla,” sözləri əlavə edilmişdir.
-[^64]: 7 mart 2018-ci il tarixli 1877 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.15.5-ci yarımbəndi ləğv edilmişdir.
-[^65]: 25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.15.9-cu yarımbənddə “mərkəzi icra hakimiyyəti orqanlarına” sözləri “dövlət orqanlarına (qurumlarına)” sözləri ilə əvəz edilmişdir.
-[^66]: 10 oktyabr 2017-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 4.15.9-1-ci yarımbənd əlavə edilmişdir.
+[^65]: 7 mart 2018-ci il tarixli 1877 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.15.5-ci yarımbəndi ləğv edilmişdir.
+[^66]: 25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.15.9-cu yarımbənddə “mərkəzi icra hakimiyyəti orqanlarına” sözləri “dövlət orqanlarına (qurumlarına)” sözləri ilə əvəz edilmişdir.
+[^67]: 10 oktyabr 2017-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 4.15.9-1-ci yarımbənd əlavə edilmişdir.
     25 dekabr 2018-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.15.9-1-ci yarımbənd ləğv edilmişdir.
-[^67]: 14 iyun 2023-cü il tarixli 2186 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 4.17-1-ci yarımbənd edilmişdir.
-[^68]: 30 oktyabr 2018-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.18.1-ci yarımbənddə “bəndində” sözü “yarımbəndində” sözü ilə əvəz edilmişdir.
-[^69]: 4 aprel 2018-ci il tarixli 1908 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.18.2-ci yarımbəndindən “4.11.15-ci,” sözləri çıxarılmışdır.
+[^68]: 14 iyun 2023-cü il tarixli 2186 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə yeni məzmunda 4.17-1-ci yarımbənd edilmişdir.
+[^69]: 30 oktyabr 2018-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.18.1-ci yarımbənddə “bəndində” sözü “yarımbəndində” sözü ilə əvəz edilmişdir.
+[^70]: 4 aprel 2018-ci il tarixli 1908 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.18.2-ci yarımbəndindən “4.11.15-ci,” sözləri çıxarılmışdır.
     30 oktyabr 2018-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.18.2-ci yarımbəndə “4.11.17-ci,” sözlərindən sonra “4.12.3-1-ci,” sözləri əlavə edilmişdir və həmin yarımbənddə “bəndlərində” sözü “yarımbəndlərində” sözü ilə əvəz edilmişdir.
     20 dekabr 2021-ci il tarixli 1502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.18.2-ci yarımbəndindən “4.12.3-1-ci,” sözləri çıxarılmışdır.
     19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 4.18.2-ci yarımbəndindən “4.5.4-cü,” sözləri çıxarılmışdır.
-[^70]: 20 may 2016-cı il tarixli 898 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 5.1.8-ci yarımbəndində “Vətəndaşların müraciətlərinə baxılması qaydası” sözləri “Vətəndaşların müraciətləri” sözləri ilə əvəz edilmişdir.
-[^71]: 31 yanvar 2022-ci il tarixli 1582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 5.2-ci bəndinə “qeydiyyatını” sözündən sonra “(o cümlədən Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq elektron qaydada)” sözləri əlavə edilmişdir.
-[^72]: 10 dekabr 2013-cü il tarixli 47 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Yerli icra hakimiyyətləri haqqında Əsasnamə" Əlavə"nin 1-ci hissədən "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin," sözləri çıxarılmışdır.
+[^71]: 20 may 2016-cı il tarixli 898 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 5.1.8-ci yarımbəndində “Vətəndaşların müraciətlərinə baxılması qaydası” sözləri “Vətəndaşların müraciətləri” sözləri ilə əvəz edilmişdir.
+[^72]: 31 yanvar 2022-ci il tarixli 1582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 5.2-ci bəndinə “qeydiyyatını” sözündən sonra “(o cümlədən Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq elektron qaydada)” sözləri əlavə edilmişdir.
+[^73]: 10 dekabr 2013-cü il tarixli 47 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Yerli icra hakimiyyətləri haqqında Əsasnamə" Əlavə"nin 1-ci hissədən "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin," sözləri çıxarılmışdır.
     28 oktyabr 2016-cı il tarixli 1088 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 1-ci bəndindən “Mədəniyyət və Turizm Nazirliyinin,” sözləri çıxarılmışdır.
     20 dekabr 2021-ci il tarixli 1502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 1-ci hissəsindən “, Təhsil Nazirliyinin” sözləri çıxarılmışdır.
     10 dekabr 2022-ci il tarixli 1901 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 1-ci hissəsindən “Gənclər və İdman Nazirliyinin, və” sözləri çıxarılmışdır və həmin hissədə “orqanları” sözü “orqanı” sözü ilə əvəz edilmişdir.
-[^73]: 10 dekabr 2013-cü il tarixli 47 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Yerli icra hakimiyyətləri haqqında Əsasnamə" Əlavə"nin 2-ci hissədə "Rabitə" sözündən əvvəl "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin," sözləri əlavə edilmişdir.
+[^74]: 10 dekabr 2013-cü il tarixli 47 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Yerli icra hakimiyyətləri haqqında Əsasnamə" Əlavə"nin 2-ci hissədə "Rabitə" sözündən əvvəl "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin," sözləri əlavə edilmişdir.
     18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 2-ci hissəsindən “Dövlət Torpaq və Xəritəçəkmə Komitəsinin,” sözləri çıxarılmışdır.
     2 sentyabr 2014-cü il tarixli 247 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavənin 2-ci hissəsində “İnformasiya Texnologiyaları” sözləri “Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     6 sentyabr 2016-cı il tarixli 1027 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 2-ci hissəsindən “və Dövlət Sosial Müdafiə Fondunun” sözləri çıxarılmışdır.
     7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavənin 2-ci hissəsinə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
     31 may 2022-ci il tarixli 1707 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavənin 2-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^74]: 2 noyabr 2021-ci il tarixli 1473 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 4-cü hissəsində “Dövlətə” sözü “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələri istisna olmaqla, dövlətə” sözləri ilə əvəz edilmişdir.
-[^75]: 29 may 2014-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəllərində “Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi” bölmələri ləğv edilmişdir və həmin cədvəllərin sonuncu sıralarında “131”, “47”, “44” rəqəmləri, müvafiq olaraq, “128”, “44”, “41” rəqəmləri ilə əvəz edilmişdir.
-[^76]: 13 mart 2013-cü il tarixli 844 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə cədvəlin “Hüquq şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^75]: 2 noyabr 2021-ci il tarixli 1473 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 4-cü hissəsində “Dövlətə” sözü “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələri istisna olmaqla, dövlətə” sözləri ilə əvəz edilmişdir.
+[^76]: 29 may 2014-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəllərində “Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi” bölmələri ləğv edilmişdir və həmin cədvəllərin sonuncu sıralarında “131”, “47”, “44” rəqəmləri, müvafiq olaraq, “128”, “44”, “41” rəqəmləri ilə əvəz edilmişdir.
+[^77]: 13 mart 2013-cü il tarixli 844 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə cədvəlin “Hüquq şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Hüquq şöbəsi
     Şöbə müdiri | 1
@@ -1591,29 +1595,29 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Aparıcı məsləhətçi (mühasib) | 1
      | 3
      | Cəmi: | 128
-[^77]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq və kadr məsələləri şöbəsi” bölməsinin altıncı sətri ləğv edilmişdir və həmin bölmənin onuncu sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
-[^78]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi” bölməsinin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin altıncı sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
-[^79]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra aşağıdakı məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^80]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^81]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^78]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq və kadr məsələləri şöbəsi” bölməsinin altıncı sətri ləğv edilmişdir və həmin bölmənin onuncu sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
+[^79]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi” bölməsinin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin altıncı sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
+[^80]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra aşağıdakı məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^81]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^82]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Şöbə müdiri | 1
     Baş məsləhətçi | 5
      | 6
-[^82]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
-[^83]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^84]: 17 yanvar 2013-cü il tarixli 808 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” hissəsinin adında “Suraxanı” sözündən sonra “, Pirallahı” sözü əlavə edilmişdir.
-[^85]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^86]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^83]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+[^84]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^85]: 17 yanvar 2013-cü il tarixli 808 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” hissəsinin adında “Suraxanı” sözündən sonra “, Pirallahı” sözü əlavə edilmişdir.
+[^86]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^87]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Şöbə müdiri | 1
     Baş məsləhətçi | 5
      | 6
-[^87]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
-[^88]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^89]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^88]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+[^89]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^90]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
     4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
@@ -1690,32 +1694,32 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Xadimə | 3
      | 8
      | Cəmi: | 55
-[^90]: 1 aprel 2022-ci il tarixli 1641 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı” üzrə “Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəli ləğv edilmişdir.
-[^91]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^92]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^91]: 1 aprel 2022-ci il tarixli 1641 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı” üzrə “Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəli ləğv edilmişdir.
+[^92]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^93]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5
      | 5
-[^93]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^94]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^95]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^96]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^94]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+[^95]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^96]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^97]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5
      | 5
-[^97]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^98]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^99]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
-[^100]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^101]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^98]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+[^99]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^100]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+[^101]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^102]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5
      | 5
-[^102]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^103]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^103]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+[^104]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 1
@@ -1724,9 +1728,8 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Sektor müdiri | 1
     Baş məsləhətçi | 1
      | 5
-[^104]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^105]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
-[^106]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+[^105]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^106]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
 [^107]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
 [^108]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
@@ -1744,39 +1747,37 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Aparıcı məsləhətçi | 1
      | 4
 [^111]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^112]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
-[^113]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^114]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^112]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^113]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 4
      | 4
-[^115]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
-[^116]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^117]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin yeddinci sətirdən sonra yeni məzmunda yeni səkkizinci sətir əlavə edilmişdir.
-[^118]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Rəhbərlik” bölməsinin on doqquzuncu sətrində “12” rəqəmi “13” rəqəmi ilə əvəz edilmişdir və altıncı (“Sektor müdiri — baş mühasib”) sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
+[^114]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
+[^115]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^116]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin yeddinci sətirdən sonra yeni məzmunda yeni səkkizinci sətir əlavə edilmişdir.
+[^117]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Rəhbərlik” bölməsinin on doqquzuncu sətrində “12” rəqəmi “13” rəqəmi ilə əvəz edilmişdir və altıncı (“Sektor müdiri — baş mühasib”) sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
     7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin iyirminci sətirdə “13” rəqəmləri “14” rəqəmləri ilə əvəz edilmişdir.
-[^119]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^118]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 2
     Aparıcı məsləhətçi | 1
      | 3
-[^120]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Şəhər təsərrüfatı şöbəsi” bölməsinin üçüncü sətrindən “(aqronom)” sözü çıxarılmışdır.
-[^121]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Memarlıq və tikinti şöbəsi” bölməsinin dördüncü sətri ləğv edilmişdir və həmin bölmənin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^122]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin beşinci sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi (hər üç halda) çıxarılmışdır, yeddinci sətrində “4” və “5” rəqəmləri müvafiq olaraq “3” və “4” rəqəmləri ilə əvəz edilmişdir.
-[^123]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində hər üç halda “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^124]: 26 fevral 2016-cı il tarixli 809 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^119]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Şəhər təsərrüfatı şöbəsi” bölməsinin üçüncü sətrindən “(aqronom)” sözü çıxarılmışdır.
+[^120]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Memarlıq və tikinti şöbəsi” bölməsinin dördüncü sətri ləğv edilmişdir və həmin bölmənin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^121]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin beşinci sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi (hər üç halda) çıxarılmışdır, yeddinci sətrində “4” və “5” rəqəmləri müvafiq olaraq “3” və “4” rəqəmləri ilə əvəz edilmişdir.
+[^122]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində hər üç halda “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^123]: 26 fevral 2016-cı il tarixli 809 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5 | 5 | 5
      | 5 | 5 | 5
-[^125]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində hər üç halda “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^126]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^124]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində hər üç halda “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+[^125]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 1 | 1 | 1
     Aparıcı məsləhətçi | 1 | 1 | 1
      | 2 | 2 | 2
-[^127]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^128]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
+[^126]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
