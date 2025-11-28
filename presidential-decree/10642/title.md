@@ -20,7 +20,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 2.7. həmin Qanunun 9.5-ci maddəsində birinci halda nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir;
 2.8. həmin Qanunun 9.6-cı maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
 2.9. həmin Qanunun 9.7-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Elm və Təhsil Nazirliyi həyata keçirir;[^3]
-2.10. həmin Qanunun 20.1-ci, 20.2-ci maddələrində və 20.3-cü maddəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti həyata keçirir.[^4]
+2.10. həmin Qanunun 20.1-ci, 20.2-ci maddələrində və 20.3-cü maddəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti həyata keçirir;[^4]
+2.11. həmin Qanunun 14.2-ci maddəsinin ikinci cümləsində, 16.2-ci maddəsinin birinci və ikinci cümlələrində, 16.3-cü maddəsinin üçüncü cümləsində “qəyyumluq və himayə orqanı” dedikdə himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, digər hallarda isə uşaq hüquqlarının müdafiəsi üzrə komissiyalar nəzərdə tutulur.[^5]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 avqust 2005-ci il
@@ -31,6 +32,7 @@ Bakı şəhəri, 4 avqust 2005-ci il
 3. 3 mart 2017-ci il tarixli 1275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 mart 2017-ci il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 3, maddə 353)
 4. 6 dekabr 2022-ci il tarixli 1895 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 dekabr 2022-ci il, “Azərbaycan” qəzeti, 7 dekabr 2022-ci il, № 267, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1405)
 5. 03 mart 2023-cü il tarixli 2050 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 345)
+6. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 avqust 2013-cü il tarixli 972 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndinə “17.2-ci maddəsində” sözlərindən sonra “, 20.4-1-ci maddəsində” sözləri əlavə edilmişdir.
@@ -38,3 +40,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 3 mart 2017-ci il tarixli 1275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bəndində “Milli Təhlükəsizlik Nazirliyi” sözləri “Dövlət Təhlükəsizliyi Xidməti” sözləri ilə əvəz edilmişdir.
 [^3]: 03 mart 2023-cü il tarixli 2050 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.9-cu bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^4]: 21 noyabr 2014-cü il tarixli 372 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.9-cu bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
+[^5]: 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.10-cu bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.11-ci bənd əlavə edilmişdir.

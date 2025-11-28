@@ -32,7 +32,8 @@ həmin Məcəllənin 166.3-cü maddəsində nəzərdə tutulmuş "müvafiq icra 
 3.16. həmin Məcəllənin 166.9-cu maddəsinin birinci və ikinci cümlələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dövlət Sərhəd Xidməti həyata keçirir;[^14]
 3.17. həmin Məcəllənin 17-1.5-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;[^15]
 3.18. həmin Məcəllənin 183.1-ci və 185.1-ci maddələrində, 186-cı maddəsinin adında və 186.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirir;[^16]
-3.19. həmin Məcəllənin 29.1-ci maddəsinin birinci cümləsində və 90.4-cü maddəsində (ikinci halda) “müvafiq icra hakimiyyəti orqanı” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur.[^17]
+3.19. həmin Məcəllənin 29.1-ci maddəsinin birinci cümləsində və 90.4-cü maddəsində (ikinci halda) “müvafiq icra hakimiyyəti orqanı” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur;[^17]
+3.20. həmin Məcəllənin 92.2-ci maddəsində “qəyyumluq və himayəçilik orqanları” dedikdə himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, digər hallarda isə uşaq hüquqlarının müdafiəsi üzrə komissiyalar nəzərdə tutulur.[^18]
 4. Azərbaycan Respublikası Prezidentinin 1992-ci il 23 iyul tarixli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Silahlı Qüvvələrində intizam batalyonu haqqında Əsasnamə" və "Azərbaycan Respublikasının İslah-Əmək Məcəlləsinə dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" 1997-ci il 26 fevral tarixli Fərmanı 2000-ci il sentyabrın 1-dən qüvvədən düşmüş hesab edilsin.
 Azərbaycan Respublikasının Prezidenti Heydər Əlİyev
 Bakı şəhəri, 25 avqust 2000-ci il
@@ -55,6 +56,7 @@ Bakı şəhəri, 25 avqust 2000-ci il
 15. 3 mart 2023-cü il tarixli 2053 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2023-cü il, “Xalq” qəzeti, 5 mart 2023-cü il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 348)
 16. 22 avqust 2023-cü il tarixli 2312 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 avqust 2023-cü il, “Xalq” qəzeti, 23 avqust 2023-cü il, № 179, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1179)
 17. 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2024-cü il, “Azərbaycan” qəzeti, 13 avqust 2024-cü il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 943)
+18. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 may 2018-ci il tarixli 94 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəyə yeni məzmunda 3.1-ci bənd əlavə edilmişdir.
@@ -89,3 +91,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^16]: 17 oktyabr 2018-ci il tarixli 303 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.17-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.18-ci bənd əlavə edilmişdir.
 [^17]: 15 aprel 2019-cu il tarixli 626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.18-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.19-cu bənd əlavə edilmişdir.
     12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.19-cu bəndə “Məcəllənin” sözündən sonra “29.1-ci maddəsinin birinci cümləsində və” sözləri əlavə edilmişdir.
+[^18]: 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.19-cu bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.20-ci bənd əlavə edilmişdir.
