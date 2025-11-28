@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Mediasiya haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1555-VQ nömrəli Qanununun tətbiqi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Mediasiya haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1555-VQ nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
@@ -17,9 +18,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.13. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.14. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
-2.1. “Mediasiya haqqında” Azərbaycan Respublikası Qanununun 15.3-cü, 20.1.5-ci, 25.2-ci, 26.3‒26.6-cı, 27.2-ci, 36.2-ci maddələrində, 36.7-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+2.1. “Mediasiya haqqında” Azərbaycan Respublikası Qanununun 15.3-cü, 20.1.5-ci, 25.2-ci, 26.6-cı, 27.2-ci, 36.2-ci maddələrində, 36.7-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir; [^1]
 2.2. həmin Qanunun 15.3-cü, 20.1.5-ci, 25.2-ci, 26.6-cı, 27.2-ci, 36.2-ci maddələrində, 36.7-ci maddəsinin ikinci cümləsində “orqan” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
-2.3. həmin Qanunun 26.3-cü, 26.4-cü və 26.5-ci maddələrində “orqan (qurum)” dedikdə yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanları nəzərdə tutulur.[^1]
+2.3. həmin Qanunun 26.3–26.5-ci maddələrində “qəyyumluq və himayəçilik orqanı” dedikdə himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, digər hallarda isə uşaq hüquqlarının müdafiəsi üzrə komissiyalar nəzərdə tutulur. [^2]
 3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Mediasiya haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -27,6 +28,11 @@ Bakı şəhəri, 3 aprel 2019-cu il
 № 607
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 avqust 2020-ci il tarixli 1145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 25 avqust 2020-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-cü il, № 8, maddə 1048)
+2. 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 22 avqust 2020-ci il tarixli 1145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.3-cü bənd əlavə edilmişdir.
+[^1]: 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “26.3‒26.6-cı” sözləri “26.6-cı” sözləri ilə əvəz edilmişdir.
+[^2]: 22 avqust 2020-ci il tarixli 1145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.3-cü bənd əlavə edilmişdir.
+    28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.3. həmin Qanunun 26.3-cü, 26.4-cü və 26.5-ci maddələrində “orqan (qurum)” dedikdə yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanları nəzərdə tutulur.
