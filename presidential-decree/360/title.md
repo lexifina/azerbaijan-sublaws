@@ -123,6 +123,8 @@ Bakı şəhəri, 25 avqust 2000-ci il
 63. 19 aprel 2025-ci il tarixli 373 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2025-ci il, “Azərbaycan” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 340)
 64. 25 iyun 2025-ci il tarixli 423 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2025-ci il, “Azərbaycan” qəzeti, 26 iyun 2025-ci il, № 130, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 561)
 65. 01 iyul 2025-ci il tarixli 430 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 01 iyul 2025-ci il, “Azərbaycan” qəzeti, 03 iyul 2025-ci il, № 133, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 633)
+66. 28 noyabr 2025-ci il tarixli 540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+67. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 iyul 2002-ci il tarixli 745 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bəndin dördüncü abzasında "195.1.2, 491.1 və 491.5-ci" sözləri "195.1.2-ci" sözləri ilə əvəz edilmişdir.
