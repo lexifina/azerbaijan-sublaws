@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 20 avqust tarixli 234 nömrəli Qərarı ilə təsdiq edilmiş “Donor orqanların transplantasiyasını həyata keçirən ixtisaslaşdırılmış tibb müəssisələrinin Siyahısı”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 20 avqust tarixli 234 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021, № 8, maddə 960 (Cild I); 2024, №7, maddə 898) ilə təsdiq edilmiş “Donor orqanların transplantasiyasını həyata keçirən ixtisaslaşdırılmış tibb müəssisələrinin Siyahısı”nın on dördüncü sətrinə “gözün buynuz qişası” sözlərindən sonra “, sümük iliyi” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 1 dekabr 2025-ci il
+№ 353
