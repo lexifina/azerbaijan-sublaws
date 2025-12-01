@@ -1,4 +1,3 @@
-lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Baytarlıq xidməti və nəzarəti tədbirlərinə görə alınan xidmət haqqının məbləği”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Prezidentinin “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2005-ci il 22 noyabr tarixli 316 nömrəli və “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin fəaliyyətinin təmin edilməsi haqqında” 2017-ci il 13 noyabr tarixli 1681 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2020-ci il 15 aprel tarixli 988 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -62,13 +61,13 @@ Sıra №-si | Baytarlıq xidməti və nəzarəti tədbirlərinin adı | Ölçü
 1.3.39. | nitrat (NO3-) və nitrit (NO2-) ionlarının miqdarı (hər bir parametr üzrə) | 1 nümunə | 24,00
 1.3.40. | yem əlavələrində daşıyıcı maddələrin təyini | 1 nümunə | 30,00
 1.3.41. | enerji dəyərinin hesablanması | 1 nümunə | 30,00
-2. | Heyvanların identikləşdirilməsi (kodlaşdırılması) və heyvanlar üçün yem və bioloji preparatlar istehsalı obyektlərinin qeydiyyatı xərcləri
+2. | Heyvanların identikləşdirilməsi (kodlaşdırılması) və heyvanlar üçün yem və bioloji preparatlar istehsalı obyektlərinin qeydiyyatı xərcləri[^2]
 2.1. | Heyvanların identikləşdirilməsi (kodlaşdırılması)
 2.1.1. | iribuynuzlu heyvanlar | 1 baş | 2,00
 2.1.2. | xırdabuynuzlu heyvanlar və donuzlar | 1 baş | 1,00
 2.1.3. | atlar və dəvələr | 1 baş | 6,00
 2.1.4. | damazlıq quşlar | 1 partiya | 5,00
-2.2. | Heyvanlar üçün yem və bioloji preparatların istehsalı obyektlərinin qeydiyyatı
+2.2. | Heyvanlar üçün yem və bioloji preparatların istehsalı obyektlərinin qeydiyyatı[^3]
 2.2.1. | sahibkarlıq subyekti | 1 obyekt | 1150,00
 3. | Heyvanların dehelmintizasiyası, obyektlərin dezinfeksiyası, dezinseksiyası, deratizasiyası (məcburi dezinfeksiya, dezinseksiya və deratizasiya və dövlət sərhədinin buraxılış məntəqələrində nəqliyyat vasitələrinin dezinfeksiyası istisna olunmaqla) və heyvan mənşəli məhsulların və xammalın baytarlıq (baytarlıq-sanitariya) ekspertizası
 3.1. | Heyvanların parazitlərə qarşı işlənməsi (qırxılması, duş qurğusunda çimizdirilməsi) və dehelmintizasiyası
@@ -345,6 +344,9 @@ Sıra №-si | Baytarlıq xidməti və nəzarəti tədbirlərinin adı | Ölçü
 **** Həssas heyvan - patogen xəstəlik törədicisi tərəfindən təbii və ya eksperimental yoluxmaya məruz qalması ilə infeksiyanın (invaziyanın) müşahidə olunduğu heyvan növü.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 329)
+2. 1 dekabr 2025-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Xalq” qəzeti, 4 dekabr 2025-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1208)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 1 dekabr 2025-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baytarlıq xidməti və nəzarəti tədbirlərinə görə alınan xidmət haqqının məbləği”nin 2-ci hissəsinin adından “və heyvanlar üçün yem və bioloji preparatlar istehsalı obyektlərinin qeydiyyatı” sözləri çıxarılmışdır.
+[^3]: 1 dekabr 2025-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baytarlıq xidməti və nəzarəti tədbirlərinə görə alınan xidmət haqqının məbləği”nin 2.2-ci bəndi ləğv edilmişdir.
