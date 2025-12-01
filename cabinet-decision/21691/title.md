@@ -322,6 +322,7 @@ M.Y. | M.Y.
 14. 25 iyun 2023-cü il tarixli 218 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 iyul 2023-cü il, “Xalq” qəzeti, 6 iyul 2023-cü il, № 138, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 878)
 15. 14 mart 2024-cü il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 336)
 16. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
+17. 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Azərbaycan” qəzeti, 3 dekabr 2025-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1209)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
@@ -331,6 +332,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     qaz paylayıcısı - alqı-satqı müqaviləsi əsasında istehlakçıların qoşulduğu qazpaylayıcı boru və qurğu şəbəkəsi vasitəsilə qazın çatdırılmasını, satışını və bu fəaliyyətlərlə əlaqədar xidmətləri həyata keçirən hüquqi şəxs;
     istehlakçı - alqı-satqı müqaviləsi əsasında qazı satın alan və qazdan yanacaq və xammal kimi istifadə edən hüquqi və ya fiziki şəxs;
     25 iyun 2023-cü il tarixli 218 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qazdan istifadə Qaydaları”nın 1.2-ci bəndin ikinci abzasda “hüquqi şəxs” sözləri “Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti” sözləri ilə əvəz edilmişdir.
+    1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qazdan istifadə Qaydaları”nın 1.2-ci bəndinin ikinci abzasından “və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti” sözləri çıxarılmışdır.
 [^3]: 29 aprel 2016-cı il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qazdan istifadə Qaydaları”nın 1.2-ci bəndin dördüncü-yeddinci abzaslar yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     qaz qurğusu - istilik enerjisinin alınması və məişət ehtiyacları üçün qazın yanacaq və müxtəlif növ məhsulların istehsalı üçün xammal kimi istehlakı prosesində istifadə olunan, özündə qazdan istifadə göstəricilərini əks etdirən və uyğunluq sertifikatı olan məişət və sənaye qaz qurğuları.

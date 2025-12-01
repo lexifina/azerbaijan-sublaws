@@ -15,25 +15,25 @@ QAYDASI
 1.2. Reyestr müayinə və texniki xidmət üzrə məlumatların toplusundan ibarət dövlət informasiya ehtiyatıdır.
 1.3. Reyestrin məqsədi müayinə və texniki xidmət üzrə məlumatların vahid mənbədə toplanılması, saxlanılması, istifadəsi və istifadəçilər tərəfindən özlərinə aid və ya “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununa əsasən açıq hesab edilən məlumatların əldə edilməsi, habelə Reyestrə daxil edilmiş məlumatlar əsasında Qanunun 6-2-ci və 6-3-cü maddələrinin tələblərinə riayət olunması üzrə monitorinq keçirilməsi yolu ilə nəzarətin həyata keçirilməsidir.
 1.4. Reyestrdə yaradılan, əldə edilən, toplanılan informasiya və elektron sənədlər Azərbaycan Respublikasının mülkiyyətidir.
-1.5. Reyestrin formalaşdırılması, aparılması, idarə olunması və təkmilləşdirilməsi ilə bağlı xərclər Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyinin və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidmətinin vəsaiti və qanunla müəyyən olunan digər mənbələr hesabına maliyyələşdirilir.
+1.5. Reyestrin formalaşdırılması, aparılması, idarə olunması və təkmilləşdirilməsi ilə bağlı xərclər Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyinin və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidmətinin vəsaiti və qanunla müəyyən olunan digər mənbələr hesabına maliyyələşdirilir.[^2]
 1.6. Reyestrin formalaşdırılmasına və aparılmasına dair bu Qayda ilə tənzimlənməyən digər məsələlər, o cümlədən Reyestrin Elektron Hökumət İnformasiya Sistemi (bundan sonra – EHİS) vasitəsilə digər dövlət informasiya ehtiyatlarına və sistemlərinə inteqrasiyası Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na (bundan sonra – Qaydalar) uyğun tənzimlənir.
 1.7. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Reyestrə daxil edilmiş texniki xidmət aktlarının təhlili əsasında görülmüş işlərin dəyərinin “Qiymətləndirmə fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununa əsasən müəyyən edilmiş bazar qiymətinə uyğunluğuna mütəmadi nəzarət edir, habelə əvvəlki ildə tərtib edilmiş texniki xidmət aktlarına əsasən onların orta qiymətini müəyyən edir və rəsmi internet səhifəsində yerləşdirir.
 1.8. Fərdi məlumatların Reyestrdə toplanılması və işlənilməsi “Fərdi məlumatlar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.
 2. Əsas anlayışlar
 2.1. Bu Qaydada istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
-2.1.1. istifadəçi - Qanunun 6-1-ci maddəsinin 1-ci hissəsinin ikinci cümləsinə uyğun olaraq Reyestrdən informasiya əldə etmək və ya informasiyadan istifadə hüququ verilmiş Azərbaycan Respublikasının Energetika Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və balansında dövlət mənzil fonduna aid yaşayış sahələri olan dövlət orqanları (qurumları), habelə istehlakçılar;
-2.1.2. iştirakçı - Qanunun 6-5-ci maddəsinin 4-ci hissəsinə uyğun olaraq Reyestrin informasiya proseslərində iştirak edən Azərbaycan Respublikasının Energetika Nazirliyi;
-2.1.3. sahib - Qanunun 6-1-ci maddəsinin 1-ci hissəsinin birinci cümləsinə uyğun olaraq Reyestr üzərində sahiblik və istifadə hüququnu həyata keçirən, qanunvericiliyə uyğun qaydada Reyestrin yaradılmasını və aparılmasını təmin edən Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti.
+2.1.1. istifadəçi – Qanunun 6-1-ci maddəsinin 1-ci hissəsinin ikinci cümləsinə uyğun olaraq Reyestrdən informasiya əldə etmək və ya informasiyadan istifadə hüququ verilmiş Azərbaycan Respublikasının Energetika Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və balansında dövlət mənzil fonduna aid yaşayış sahələri olan dövlət orqanları (qurumları), habelə istehlakçılar;
+2.1.2. iştirakçı – Qanunun 6-5-ci maddəsinin 4-ci hissəsinə uyğun olaraq Reyestrin informasiya proseslərində iştirak edən Azərbaycan Respublikasının Energetika Nazirliyi;
+2.1.3. sahib – Qanunun 6-1-ci maddəsinin 1-ci hissəsinin birinci cümləsinə uyğun olaraq Reyestr üzərində sahiblik və istifadə hüququnu həyata keçirən, qanunvericiliyə uyğun qaydada Reyestrin yaradılmasını və aparılmasını təmin edən Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti.[^3]
 2.2. Bu Qaydanın məqsədləri üçün istifadə olunan digər anlayışlar Qanunda, Qaydalarda və Azərbaycan Respublikasının digər normativ hüquqi aktlarında nəzərdə tutulan mənaları ifadə edir.
 2.3. Sahib eyni zamanda Reyestrin operatorudur.
 3. Reyestrin formalaşdırılması və fəaliyyət prinsipləri
 3.1. Reyestr Qaydaların 2.1-ci bəndində qeyd edilən prinsiplər nəzərə alınmaqla, aşağıdakı prinsiplər əsasında formalaşdırılır:
-3.1.1. istifadə rahatlığı - Reyestrdən istifadənin və məlumat mübadiləsinin rahat, əlavə əməliyyatlar aparılmadan təmin edilməsi;
-3.1.2. fasiləsizlik - Reyestrdə aparılan təşkilati, inzibati, texniki və digər dəyişikliklərdən asılı olmayaraq fəaliyyətin fasiləsiz həyata keçirilməsi;
-3.1.3. funksionallıq və davamlı inkişaf - Reyestrin inkişaf etdirilməsi imkanını təmin edən proqram-texniki komponentlərin olması və ən son texnologiyalardan istifadə edilməklə Reyestrin daim təkmilləşdirilməsi;
-3.1.4. operativlik - Reyestrdə məlumatların yaradılması, toplanılması, işlənilməsi, saxlanılması və axtarışı işlərinin sürətli şəkildə həyata keçirilməsi;
-3.1.5. sərbəstlik - Reyestrin fəaliyyətinin onda aparılan təşkilati, inzibati, texniki və digər dəyişikliklərdən asılı olmaması;
-3.1.6. şəffaflıq - Reyestrin fəaliyyətində aşkarlığın və hesabatlılığın təmin edilməsi, həyata keçirilən prosedurların və onların nəticələrinin izlənilməsi imkanının mövcudluğu.
+3.1.1. istifadə rahatlığı – Reyestrdən istifadənin və məlumat mübadiləsinin rahat, əlavə əməliyyatlar aparılmadan təmin edilməsi;
+3.1.2. fasiləsizlik – Reyestrdə aparılan təşkilati, inzibati, texniki və digər dəyişikliklərdən asılı olmayaraq fəaliyyətin fasiləsiz həyata keçirilməsi;
+3.1.3. funksionallıq və davamlı inkişaf – Reyestrin inkişaf etdirilməsi imkanını təmin edən proqram-texniki komponentlərin olması və ən son texnologiyalardan istifadə edilməklə Reyestrin daim təkmilləşdirilməsi;
+3.1.4. operativlik – Reyestrdə məlumatların yaradılması, toplanılması, işlənilməsi, saxlanılması və axtarışı işlərinin sürətli şəkildə həyata keçirilməsi;
+3.1.5. sərbəstlik – Reyestrin fəaliyyətinin onda aparılan təşkilati, inzibati, texniki və digər dəyişikliklərdən asılı olmaması;
+3.1.6. şəffaflıq – Reyestrin fəaliyyətində aşkarlığın və hesabatlılığın təmin edilməsi, həyata keçirilən prosedurların və onların nəticələrinin izlənilməsi imkanının mövcudluğu.
 4. Reyestrin funksionallığına dair tələblər
 4.1. Reyestr vasitəsilə aşağıdakılar təmin edilir:
 4.1.1. informasiyanın Reyestrdə toplanılması, emalı, axtarışı, təhlili və ötürülməsi;
@@ -128,6 +128,9 @@ QAYDASI
 9.6. Reyestrdən istifadə və Reyestrdən məlumatların sorğu əsasında alınması ödənişsizdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
+2. 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Azərbaycan” qəzeti, 3 dekabr 2025-ci il, № 255)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müayinə və texniki xidmət məlumatları üzrə reyestrin aparılması və ondan istifadə Qaydası”nın 1.5-ci bəndindən “və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidmətinin” sözləri çıxarılmışdır.
+[^3]: 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müayinə və texniki xidmət məlumatları üzrə reyestrin aparılması və ondan istifadə Qaydası”nın 2.1.3-cü yarımbəndindən “və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti” sözləri çıxarılmışdır.
