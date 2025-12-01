@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 “Elektrik gücü çatmadıqda, sistemin dayanıqlılığını təmin etmək üçün elektrik enerjisinin təminatına məhdudiyyətlər tətbiq edilməyən istehlakçıların siyahısı”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Elektroenergetika haqqında” Azərbaycan Respublikasının 2023-cü il 11 aprel tarixli 858-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 19 may tarixli 2143 nömrəli Fərmanının 2.2.4-cü yarımbəndinin 3-cü abzasının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -10,6 +11,7 @@ Bakı şəhəri, 2 may 2024-cü il
 Elektrik gücü çatmadıqda, sistemin dayanıqlılığını təmin etmək üçün elektrik enerjisinin təminatına məhdudiyyətlər tətbiq edilməyən istehlakçıların
 SİYAHISI
 1. Azərbaycan Respublikası Prezidentinin iqamətgahları, Azərbaycan Respublikası Prezidentinin Administrasiyasının və Azərbaycan Respublikası Prezidentinin İşlər İdarəsinin inzibati binaları və balansında olan digər binalar;
+1-1. Azərbaycan Respublikası Prezidentinin Protokol Xidmətinin inzibati binası;[^1]
 2. Azərbaycan Respublikası Xüsusi Tibb Xidmətinin inzibati binası, həmçinin tabeliyində olan təşkilatların inzibati binaları;
 3. Azərbaycan Respublikası Nazirlər Kabinetinin inzibati binası;
 4. Azərbaycan Respublikası Milli Məclisinin inzibati binası;
@@ -29,7 +31,7 @@ SİYAHISI
 18. Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin inzibati binaları. Xidmət üzrə: istintaq təcridxanası, struktur bölmələri, şəhər (rayon) idarə və şöbələrinin inzibati binaları;
 19. Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin inzibati binası və obyekti;
 20. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin inzibati binası və hərbi hissələri;
-21. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin aparatının inzibati binası. Xidmət üzrə: regional miqrasiya baş idarələrinin və regional miqrasiya idarələrinin inzibati binaları və onların Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində miqrasiya şöbələri (bölmələri) və müvəqqəti yerləşdirmə mərkəzləri;[^1]
+21. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin aparatının inzibati binası. Xidmət üzrə: regional miqrasiya baş idarələrinin və regional miqrasiya idarələrinin inzibati binaları və onların Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində miqrasiya şöbələri (bölmələri) və müvəqqəti yerləşdirmə mərkəzləri;[^2]
 22. Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti Aparatının inzibati binası. Xidmət üzrə: Mərkəzi çağırış məntəqəsi kompleksi, Qəbələ şöbəsinin inzibati binası;
 23. Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin inzibati binası, ixrac boru kəmərləri keçən şəhər və rayon mərkəzlərində regional idarələrinin inzibati binaları;
 24. Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin inzibati binası və texniki obyektləri;
@@ -50,6 +52,8 @@ SİYAHISI
 39. Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na uyğun olaraq dövlət informasiya sistemlərinin saxlanıldığı binalar.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 avqust 2025-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Xalq” qəzeti, 5 avqust 2025-ci il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 802)
+2. 1 dekabr 2025-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Xalq” qəzeti, 4 dekabr 2025-ci il, № 256)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 1 avqust 2025-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik gücü çatmadıqda, sistemin dayanıqlılığını təmin etmək üçün elektrik enerjisinin təminatına məhdudiyyətlər tətbiq edilməyən istehlakçıların Siyahısı”nın 21-ci hissəsində “qanunsuz miqrantların saxlanılması” sözləri “müvəqqəti yerləşdirmə” sözləri ilə əvəz edilmişdir.
+[^1]: 1 dekabr 2025-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik gücü çatmadıqda, sistemin dayanıqlılığını təmin etmək üçün elektrik enerjisinin təminatına məhdudiyyətlər tətbiq edilməyən istehlakçıların siyahısı”na yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
+[^2]: 1 avqust 2025-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik gücü çatmadıqda, sistemin dayanıqlılığını təmin etmək üçün elektrik enerjisinin təminatına məhdudiyyətlər tətbiq edilməyən istehlakçıların Siyahısı”nın 21-ci hissəsində “qanunsuz miqrantların saxlanılması” sözləri “müvəqqəti yerləşdirmə” sözləri ilə əvəz edilmişdir.
