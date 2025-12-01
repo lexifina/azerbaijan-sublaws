@@ -23,12 +23,14 @@ Azərbaycan Tibb Universitetinin Tədris-Cərrahiyyə Klinikası | qaraciyər, b
 “Dünya Göz Azərbaycan” MMC | gözün buynuz qişası
 Bakı Sağlamlıq Mərkəzi | qaraciyər, ağciyər, böyrəklər
 Baku Medical Plaza | ağciyər
-Bona Dea Beynəlxalq Xəstəxanası | ürək, böyrəklər, qaraciyər, mədəaltı vəzi, nazik bağırsağın bir hissəsi, gözün buynuz qişası[^1]
+Bona Dea Beynəlxalq Xəstəxanası | ürək, böyrəklər, qaraciyər, mədəaltı vəzi, nazik bağırsağın bir hissəsi, gözün buynuz qişası, sümük iliyi[^1]
 “Yeni Klinika” publik hüquqi şəxs | qaraciyər, böyrəklər[^2]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 yanvar 2022-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 yanvar 2022-ci il, № 4, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 56)
 2. 13 iyul 2024-cü il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2024-cü il, “Xalq” qəzeti, 18 iyul 2024-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 899)
+3. 1 dekabr 2025-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Xalq” qəzeti, 4 dekabr 2025-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1204)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 yanvar 2022-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”na yeni məzmunda on dördüncü sətir əlavə edilmişdir.
+    1 dekabr 2025-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”nın on dördüncü sətrinə “gözün buynuz qişası” sözlərindən sonra “, sümük iliyi” sözləri əlavə edilmişdir.
 [^2]: 13 iyul 2024-cü il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”na yeni məzmunda on beşinci sətir əlavə edilmişdir.
