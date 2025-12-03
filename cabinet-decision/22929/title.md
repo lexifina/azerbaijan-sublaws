@@ -322,7 +322,7 @@ QAYDALARI
 6.7.1.10. borclunun ölkədən getmək hüququnun müvəqqəti məhdudlaşdırılması haqqında məlumatlar;
 6.7.1.11. miqrasiya sahəsində qanunvericiliyin tələblərini pozmuş əcnəbilər haqqında məlumatlar;
 6.7.1.12. intizam xarakterli hərbi hissədə saxlanılan şəxslər haqqında məlumatlar;
-6.7.1.12-1. müddətli həqiqi hərbi xidmətə çağırılan vətəndaşlar haqqında məlumatlar;[^34]
+6.7.1.12-1. müddətli həqiqi hərbi xidmətə çağırılan, habelə müddətli həqiqi hərbi xidmətə və səfərbərlik üzrə hərbi xidmətə çağırışdan boyun qaçıran vətəndaşlar haqqında məlumatlar;[^34]
 6.7.1.12-2. hərbi xidmət üzrə məhdudlaşdırma cəzasına məhkum olunmuş şəxslər haqqında məlumatlar;
 6.7.1.12-3. inzibati xəta törətmiş əcnəbilər və vətəndaşlığı olmayan şəxslər haqqında məlumatlar;
 6.7.1.13. etibarsız hesab edilmiş, itmiş, oğurlanmış və saxta pasportlar, vizalar, vəsiqələr haqqında məlumatlar;
@@ -451,6 +451,7 @@ Qeyd. "Giriş-çıxış və qeydiyyat" idarələrarası avtomatlaşdırılmış 
 18. 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 386)
 19. 25 avqust 2022-ci il tarixli 337 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 31 avqust 2022-ci il, “Xalq” qəzeti, 2 sentyabr 2022-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1024)
 20. 5 avqust 2023-cü il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 12 avqust 2023-cü il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1266)
+21. 2 dekabr 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Xalq” qəzeti, 5 dekabr 2025-ci il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1216)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sisteminin istismarının təşkili Qaydaları”nın 3.3.3.2-ci yarımbənddə “Milli Təhlükəsizlik Nazirliyi” sözləri “Dövlət Təhlükəsizliyi Xidməti” sözləri ilə əvəz edilmişdir.
@@ -499,6 +500,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     6.7.1.8. azadlıqdan məhrumetmə növündə cəzaya məhkum edilmiş, lakin hökmün icrası təxirə salınan şəxslər haqqında məlumatlar;
 [^34]: 5 may 2014-cü il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.7.1.12-1-ci-6.7.1.12-3-cü yarımbəndlər əlavə edilmişdir.
+    2 dekabr 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sisteminin istismarının təşkili Qaydaları”nın 6.7.1.12-1-ci yarımbəndinə “çağırılan” sözündən sonra “, habelə müddətli həqiqi hərbi xidmətə və səfərbərlik üzrə hərbi xidmətə çağırışdan boyun qaçıran” sözləri əlavə edilmişdir.
 [^35]: 24 avqust 2016-cı il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sisteminin istismarının təşkili Qaydaları”na 6.7.4.2-ci yarımbənd əlavə edilmişdir.
 [^36]: 16 yanvar 2017-ci il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.7.4.2-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 6.7.4.3-cü yarımbənd əlavə edilmişdir.
 [^37]: 24 avqust 2016-cı il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sisteminin istismarının təşkili Qaydaları”na 6.7-1-ci bənd əlavə edilmişdir.
