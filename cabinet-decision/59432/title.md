@@ -29,7 +29,7 @@ QAYDASI
 2.1.2. istismarçılar – hava limanının (aeroportun) və ya aerodromun istismarçıları.
 2.2. Bu Qaydada istifadə olunan digər anlayışlar Qanunda, Əlavə 16-nın 1–4-cü cildləri və “Doc 9184, ikinci hissə, ərazidən istifadə və ətraf mühitin idarə edilməsi” sənədlərinin tələbləri və Azərbaycan Respublikasının digər normativ hüquqi aktları ilə müəyyənləşdirilmiş mənaları ifadə edir.
 3. Aviasiya fəaliyyətləri ilə əlaqəli ətraf mühitə təsirlər və ətraf mühitin idarə edilməsi
-3.1. Yeni hava limanlarının inşasına və ya mövcud hava limanlarının genişləndirilməsinə dair layihələrin ətraf mühitə təsirinin qiymətləndirilməsi, o cümlədən transsərhəd təsirinin qiymətləndirilməsi Qanunun 12.3-cü maddəsinin birinci cümləsinə uyğun olaraq aparılmalıdır.
+3.1. Yeni hava limanlarının inşasına və ya mövcud hava limanlarının genişləndirilməsinə dair layihələrin ətraf mühitə təsirinin qiymətləndirilməsi, o cümlədən transsərhəd təsirinin qiymətləndirilməsi Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi ilə razılaşdırılmaqla “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada həyata keçirilir.[^1]
 3.2. Hava limanlarında (aeroportlarda) və ya aerodromlarda genişləndirilmə zamanı ətraf ərazilərdə torpaq eroziyasının qarşısını almaq üçün istismarçılar tərəfindən bitki örtüyü bərpa olunmalıdır.
 3.3. Aerodrom və aerodromyanı ərazilərdə hava gəmilərinin quşlar ilə toqquşma risklərini azaltmaq üçün quşların miqrasiya marşrutlarının nəzərə alınması, quşları ərazidən uzaqlaşdırma, ərazini quşlar üçün az cəlbedici hala gətirmək ilə bağlı tədbirlərin görülməsi istismarçılar tərəfindən təmin edilməlidir.
 3.4. Hava limanı (aeroport) və ya aerodrom ərazisində əkinə yararlı torpaqlar müxtəlif bitkilərin becərilməsi üçün istifadə edildikdə, həmin bitki növləri quşlar və heyvanları cəlb etməyəcək şəkildə seçilməli və becərilməlidir.
@@ -77,3 +77,8 @@ QAYDASI
 7.4. Enerji səmərəliliyini artırmaq üçün hava gəmisinin istismarçıları tərəfindən uçuş marşrutları üzrə ən optimal yolların seçilməsi üzrə tədqiqatlar aparılmalıdır.
 7.5. Hava limanında (aeroportda) avtomobillərin parklanma yerlərində elektrikdoldurma stansiyalarının sayı artırılmalı və bu avtomobillərə daha az parklanma ödənişi tətbiq edilməsi ilə bağlı təşviqedici tədbirlər görülməlidir.
 7.6. Hava limanında istifadə olunan xüsusi avtonəqliyyatların gündəlik istismar müddətini və sürmə məsafəsini azaltmaq üçün əməliyyat prosedurları mütəmadi təkmilləşdirilməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 dekabr 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Azərbaycan” qəzeti, 4 dekabr 2025-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1215)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 dekabr 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiyanın ətraf mühitə təsirinin azaldılması Qaydası”nın 3.1-ci bəndində “Qanunun 12.3-cü maddəsinin birinci cümləsinə uyğun olaraq aparılmalıdır” sözləri “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi ilə razılaşdırılmaqla “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada həyata keçirilir” sözləri ilə əvəz edilmişdir.

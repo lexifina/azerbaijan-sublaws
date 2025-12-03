@@ -14,8 +14,8 @@ QAYDALARI
 1.2. Bu Qaydaların müddəaları aşağıdakı PUA-lara şamil edilmir:
 1.2.1. maksimal qalxma kütləsi 0,25 kq-dən az olan və fərdi məlumatları toplamaq imkanına malik olan cihazlarla təchiz olunmamış, habelə uşaqların istifadəsi üçün nəzərdə tutulmuş oyuncaq PUA-lar;
 1.2.2. uçuş zamanı pilot (operator) tərəfindən idarə edilməsi mümkün olmayan tam avtonom PUA-lar.
-1.3. PUA-ların qeydiyyatı, eləcə də əməliyyat icazəsinin, PUA sistemlərinin (bundan sonra – PUAS) istismarçısı sertifikatının və pilot (operator) şəhadətnaməsinin verilməsi Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.
-1.4. PUAS-ın istismarı ilə bağlı fəaliyyət elektron portal vasitəsilə həyata keçirilir.
+1.3. PUA-ların qeydiyyatı, eləcə də əməliyyat icazəsinin, PUA sistemlərinin (bundan sonra – PUAS) istismarçısı sertifikatının və pilot (operator) şəhadətnaməsinin verilməsi Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra – Nazirlik) tabeliyində Dövlət Mülki Aviasiya Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.[^1]
+1.4. PUAS-ın istismarı ilə bağlı fəaliyyət Nazirliyin elektron portalı vasitəsilə həyata keçirilir.[^2]
 2. Əsas anlayışlar
 2.1. Bu Qaydalarda istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. coğrafi zonanı təyinetmə funksiyası – hava məkanı məhdudiyyətlərinin potensial pozulmasını aşkarlayan və pilotu (operatoru) bu barədə xəbərdar edən funksiya;
@@ -172,7 +172,7 @@ QAYDALARI
 9.2. PUAS əməliyyatının iştirakçıları bu Qaydaların, əməliyyat icazəsinin və istismarçının təlimatının aidiyyəti tələblərinə uyğun olmalıdırlar.
 9.3. Pilot (operator) PUAS əməliyyatı zamanı istehsalçının və istismarçının təsdiq edilmiş təlimatlarına riayət etməlidir.
 9.4. PUAS əməliyyatına başlamazdan əvvəl pilot (operator) aşağıdakıları təmin etməlidir:
-9.4.1. elektron portal vasitəsilə yayımlanan interaktiv xəritədə əks olunan coğrafi zonalar və onlarla əlaqədar məhdudiyyətlər haqqında son məlumatların əldə edilməsi;
+9.4.1. Nazirliyin elektron portalı vasitəsilə yayımlanan interaktiv xəritədə əks olunan coğrafi zonalar və onlarla əlaqədar məhdudiyyətlər haqqında son məlumatların əldə edilməsi;
 9.4.2. PUAS-ın istehsalçının təlimatlarında qeyd olunan tələblərə uyğun olması, habelə tam işlək və uçuşu təhlükəsiz yerinə yetirilməsi üçün lazımi vəziyyətdə olması;
 9.4.3. əməliyyat ərazisinin və mühitin əməliyyatın təhlükəsiz şəkildə keçirilməsi üçün uyğun olması;
 9.4.4. bu Qaydaların 7-ci hissəsində nəzərdə tutulmuş qaydada mərkəzdən icazənin alınması.
@@ -295,3 +295,9 @@ Pilotun (operatorun) fotosu
 __________________________________
 (səlahiyyətli şəxsin adı, soyadı, vəzifəsi və imzası)
  | M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 dekabr 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Azərbaycan” qəzeti, 4 dekabr 2025-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1215)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 dekabr 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülki pilotsuz uçuş aparatlarının istismarı, qeydiyyata alınması və kateqoriyalara bölünməsi Qaydaları”nın 1.3-cü bəndə “Nazirliyinin” sözündən sonra “(bundan sonra – Nazirlik)” sözləri əlavə edilmişdir.
+[^2]: 2 dekabr 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülki pilotsuz uçuş aparatlarının istismarı, qeydiyyata alınması və kateqoriyalara bölünməsi Qaydaları”nın 1.4-cü bənddə və 9.4.1-ci yarımbənddə “elektron portal” sözləri “Nazirliyin elektron portalı” sözləri ilə əvəz edilmişdir.
