@@ -1,0 +1,8 @@
+“Azərbaycan Ordusunun və başqa silahlı birləşmələrin dinc və müharibə (silahlı münaqişə) dövrlərində maddi-texniki vasitələrlə təmin edilməsi Qaydası”nın təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Respublikasının Silahlı Qüvvələri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 7 noyabr tarixli 63-VIIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Silahlı Qüvvələri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 25 fevral tarixli 485-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Silahlı Qüvvələri haqqında” Azərbaycan Respublikasının 2017-ci il 29 dekabr tarixli 955-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 19 yanvar tarixli 1794 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 28 mart tarixli 1639 nömrəli Fərmanında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2024-cü il 24 dekabr tarixli 259 nömrəli Fərmanının 1.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Azərbaycan Ordusunun və başqa silahlı birləşmələrin dinc və müharibə (silahlı münaqişə) dövrlərində maddi-texniki vasitələrlə təmin edilməsi Qaydası” təsdiq edilsin (əlavə olunur).
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 3 dekabr 2025-ci il
+№ 369
