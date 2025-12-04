@@ -1,4 +1,3 @@
-y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun 25.1.1–25.1.6-cı maddələrində nəzərdə tutulmuş məhsulların qeydiyyatının aparılması, qeydiyyatının dayandırılması, bərpa edilməsi, ləğvi və yenidən rəsmiləşdirilməsi Qaydalarının və qeydiyyatın qüvvədəolma müddəti”nin və “Azərbaycan Respublikasının ərazisində yem üçün istifadəsi nəzərdə tutulan genetik modifikasiya olunmuş orqanizmlərin, habelə yalnız genetik modifikasiya olunmuş orqanizmlərdən ibarət olan və ya tərkibində genetik modifikasiya olunmuş orqanizmlər olan və ya tərkibində genetik modifikasiya olunmuş orqanizmlərdən əldə edilmiş məhsul olan yem məhsullarının siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 26 yanvar tarixli 267 nömrəli, “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə bağlı əlavə tədbirlər barədə” 2003-cü il 23 oktyabr tarixli 969 nömrəli fərmanlarının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 24 iyun tarixli 1723 nömrəli Fərmanının 1.1.7-ci və 1.1.10-cu yarımbəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -243,3 +242,6 @@ SİYAHISI
 2. | Soya
 3. | Qarğıdalı
 4. | Kanola (raps)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 dekabr 2025-ci il tarixli 375 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 dekabr 2025-ci il, “Xalq” qəzeti, 10 dekabr 2025-ci il, № 260, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1223) (Bu Qərar 2026-cı il iyunun 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
