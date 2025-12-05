@@ -94,7 +94,13 @@ Bakı şəhəri, 27 dekabr 2023-cü il
 6.3.5.1. sifarişçi tərəfindən tikinti niyyəti barədə məlumatlandırılan orqana (quruma) məlumat verilməsi və məlumata əlavə olunan sənədlərin yoxlanılması məqsədilə göndərilməsi;
 6.3.5.2. məlumatlandırılan orqan (qurum) tərəfindən tikinti obyektinin layihəsinə münasibətdə iradların sifarişçiyə göndərilməsi, Məcəllə ilə müəyyən edilmiş müddətdə hər hansı irad bildirilmədikdə, tikinti niyyəti barədə məlumatların Tikintilərin Dövlət reyestrinə ötürülməsi;
 6.3.5.3. tikinti işlərinin başlanılması üçün Məcəllənin 80.4-cü maddəsində müəyyən olunmuş əsas yarandıqda, bu barədə, habelə tikinti layihəsinin memarlıq-planlaşdırma və tikinti ərazisinin baş planı bölmələri barədə tikintiyə dövlət nəzarətinin həyata keçirilməsi məqsədləri üçün Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinə məlumat verilməsi;
-6.3.5.4. sifarişçi tərəfindən tikinti obyektinin tikintisinin başa çatması barədə məlumatlandırılan orqana (quruma) məlumat verilməsi və həmin məlumatların Tikintilərin Dövlət reyestrinə ötürülməsi.
+6.3.5.4. sifarişçi tərəfindən tikinti obyektinin tikintisinin başa çatması barədə məlumatlandırılan orqana (quruma) məlumat verilməsi və həmin məlumatların Tikintilərin Dövlət reyestrinə ötürülməsi;
+6.3.6. məlumatlandırma mexanizmi sahəsində:[^1]
+6.3.6.1. sifarişçi tərəfindən Azərbaycan Respublikası Torpaq Məcəlləsinin 13-cü maddəsinin 2-ci hissəsinin birinci cümləsində nəzərdə tutulmuş müvəqqəti tikililər (bundan sonra – müvəqqəti tikililər) barədə məlumatlandırılan orqana məlumatların və sənədlərin təqdim edilməsi;
+6.3.6.2. məlumatlandırılan orqan tərəfindən müvəqqəti tikililərin vahid uçotunu aparmaq məqsədilə müvafiq məlumatların və sənədlərin elektron qaydada Tikintilərin Dövlət reyestrinə ötürülməsi;
+6.3.6.3. Tikintilərin Dövlət reyestrində müvəqqəti tikililər barədə məlumatlar və sənədlər təhlil edildikdən sonra sənədlər tam olduğu halda müvəqqəti tikililərə dair məlumatların reyestrdə uçota alınması və bu barədə sifarişçiyə sistem vasitəsilə dərhal bildiriş göndərilməsi, sənədlər tam olmadığı halda isə onların tamamlanması üçün zəruri hərəkətlər barədə məlumatlandırılan orqana və sifarişçiyə məlumat göndərilməsi;
+6.3.6.4. məlumatlandırılan orqan tərəfindən müvəqqəti tikili barədə məlumatların və sənədlərin sistem vasitəsilə EHİS üzərindən Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə, Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə və Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinə ötürülməsi;
+6.3.6.5. məlumatlandırılan orqanı məlumatlandırmaqla, sifarişçi tərəfindən müvəqqəti tikilinin sökülməsi barədə məlumatların Tikintilərin Dövlət reyestrinə ötürülməsi.
 6.4. “Şəhərsalma Nəzarəti” altsisteminə daxil olan modullar vasitəsilə aşağıdakılar təmin edilir:
 6.4.1. kameral qaydada nəzarət zamanı tələb olunan sənədlərin orqanlar (qurumlar) arasında mübadiləsi;
 6.4.2. sahib tərəfindən dövlət şəhərsalma nəzarəti çərçivəsində əsaslandırılmış göstərişlərin göndərilməsi;
@@ -205,3 +211,8 @@ Bakı şəhəri, 27 dekabr 2023-cü il
 12.3. Məhdudiyyət qoyulmayan məlumat istənilən şəxsə onun sorğusuna əsasən təqdim edilir.
 12.4. Sistemdə ödənişlər elektron qaydada həyata keçirilir.
 12.5. Sistemə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə, sahib istifadəçinin Sistemdəki elektron kabinetə giriş hüquqlarını məhdudlaşdıra bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 dekabr 2025-ci il tarixli 544 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 dekabr 2025-ci il, “Xalq” qəzeti, 6 dekabr 2025-ci il, № 258, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1135)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 dekabr 2025-ci il tarixli 544 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhərsalma və tikinti fəaliyyətinin vahid informasiya təminatı sisteminin Əsasnaməsi”nin 6.3.5.4-cü abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 6.3.6-cı yarımbənd əlavə edilmişdir.
