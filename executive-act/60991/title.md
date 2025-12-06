@@ -1,0 +1,10 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT TƏHLÜKƏSİZLİYİ XİDMƏTİ
+QƏRAR
+№ Q/23
+Bakı şəhəri 25 noyabr 2025-ci il
+Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin 2017-ci il 15 may tarixli Q/9 nömrəli Qərarı ilə təsdiq edilmiş “İnformasiyanı mühafizə vasitələrinin sertifikatlaşdırma sistemi haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+“Antiinhisar və istehlak bazarına nəzarət sahələrində idarəetmənin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 27 avqust tarixli 190 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 30 avqust tarixli 457s nömrəli Sərəncamının 4-cü hissəsinin və “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 12 fevral tarixli 327 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 26 fevral tarixli 115s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti haqqında Əsasnamə”nin 5.7.5-ci yarımbəndini rəhbər tutaraq
+qərara alıram:
+1. Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin 2017-ci il 15 may tarixli Q/9 nömrəli Qərarı ilə təsdiq edilmiş “İnformasiyanı mühafizə vasitələrinin sertifikatlaşdırma sistemi haqqında Əsasnamə”nin 3.1.9-cu yarımbəndində “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinə” sözləri “Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə” sözləri ilə əvəz edilsin.
+2. Hüquqi təminat idarəsi: bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunması təmin edilsin.
+Rəis general-polkovnik | Əli Nağıyev
