@@ -2,7 +2,12 @@ Dövlət qulluğu ilə bağlı bəzi məsələlərin tənzimlənməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət qulluqçularının əmək haqlarının artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli 347 nömrəli Sərəncamının 4-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Dövlət orqanlarında şöbə və sektorların yaradılması üçün tələb olunan ştat vahidlərinin minimum say həddi şöbə yaradılması üçün - 8 vahid (dövlət sirrinin mühafizəsi üzrə struktur bölmələrində 3 vahid), sektor yaradılması üçün - 3 vahid müəyyən edilsin.[^1]
-2. Dövlət orqanlarında çalışan dövlət qulluqçusu olmayan işçilərin (qeydiyyatçı, nəzarətçi, təsərrüfat işçisi, xadimə, dalandar, bağban, gözətçi, ocaqçı, ixtisas dərəcəsi olmayan fəhlə və s.) aylıq vəzifə maaşları 2025-ci il yanvarın 1-dən aşağıdakı məbləğdə müəyyən edilsin:[^2]
+1-1. Dövlət orqanlarında (mərkəzi icra hakimiyyəti orqanlarında, mərkəzi icra hakimiyyəti orqanlarının yanında yaradılan dövlət agentlikləri və dövlət xidmətlərində, mərkəzi icra hakimiyyəti orqanlarının tabeliyində olan orqanlarda) kadr qurumları həmin orqanların mövcud ştat sayı dairəsində işçilərinin sayına mütənasib olaraq aşağıdakı cədvələ uyğun olaraq təşkil edilir:[^2]
+Sıra №-si | Vəzifələr nomenklaturu üzrə kadr xidməti göstərilən işçi sayı | Kadr məsələləri üzrə ştat sayı və ya müvafiq struktur bölmə
+1. | işçi sayı 100 nəfərədək olduqda | kadr məsələləri üzrə maksimum 2 ştat vahidi
+2. | işçi sayı 101 nəfərdən 200 nəfərədək olduqda | kadr məsələləri üzrə 2 ştat vahidi və ya sektor
+3. | işçi sayı 200 nəfərdən çox olduqda | sektor və ya şöbə
+2. Dövlət orqanlarında çalışan dövlət qulluqçusu olmayan işçilərin (qeydiyyatçı, nəzarətçi, təsərrüfat işçisi, xadimə, dalandar, bağban, gözətçi, ocaqçı, ixtisas dərəcəsi olmayan fəhlə və s.) aylıq vəzifə maaşları 2025-ci il yanvarın 1-dən aşağıdakı məbləğdə müəyyən edilsin:[^3]
 Sıra №-si | Kateqoriyalar üzrə dövlət orqanları | Aylıq vəzifə maaşının məbləği (manatla)
 1. | Ali kateqoriya dövlət orqanlarında | 460
 2. | 1-ci kateqoriya dövlət orqanlarında | 445
@@ -29,11 +34,13 @@ Bakı şəhəri, 28 sentyabr 2004-cü il
 13. 20 yanvar 2023-cü il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı 21 yanvar 2023-cü il, “Xalq” qəzeti 22 yanvar 2022-ci il, № 14, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 136)
 14. 1 aprel 2024-cü il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 4 aprel 2024-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 437)
 15. 26 dekabr 2024-cü il tarixli 539 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2024-cü il, “Xalq” qəzeti, 29 dekabr 2024-cü il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1444)
+16. 4 dekabr 2025-ci il tarixli 376 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 dekabr 2025-ci il, “Xalq” qəzeti, 16 dekabr 2025-ci il, № 264, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1224)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2005-ci il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bəndində “8 vahid” sözlərindən sonra “(dövlət sirrinin mühafizəsi üzrə struktur bölmələrində 3 vahid)” sözləri əlavə edilmişdir.
     1 aprel 2024-cü il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissə ləğv edilmişdir.
-[^2]: 25 iyul 2008-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndi yeni redaksiyada verilmişdir.
+[^2]: 4 dekabr 2025-ci il tarixli 376 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
+[^3]: 25 iyul 2008-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2. Dövlət orqanlarında çalışan dövlət qulluqçusu olmayan işçilərin (xadimə, dalandar, bağban, gözətçi, ocaqçı, ixtisas dərəcəsi olmayan fəhlə və s.) aylıq vəzifə maaşları 2007-ci il fevralın 1-dən aşağıdakı məbləğlərdə müəyyən edilsin:
      | Aylıq vəzifə maaşının məbləği (manatla)
