@@ -1,14 +1,12 @@
 ”Yüksək İdman Ustalığı Məktəbinin Nümunəvi Əsasnaməsi"nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Gənclər, İdman və Turizm Nazirliyinin Azərbaycan Respublikasının Təhsil Nazirliyi, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Maliyyə Nazirliyi, İqtisadi İnkişaf Nazirliyi, Ədliyyə Nazirliyi ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Yüksək İdman Ustalığı Məktəbinin Nümunəvi Əsasnaməsi" təsdiq edilsin (əlavə olunur).
+1. “Yüksək İdman Ustalığı Məktəbinin Nümunəvi Əsasnaməsi” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 26 oktyabr 2004-cü il
 № 161
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2004-cü il 26 oktyabr tarixli 161 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 26 oktyabr tarixli 161 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Yüksək İdman Ustalığı Məktəbinin Nümunəvi
 ƏSASNAMƏSİ[^1]
 1. ÜMUMİ MÜDDƏALAR
@@ -30,8 +28,8 @@ III. YİUM-un ŞAGİRDLƏRİ
 IV. TƏRBİYƏ İŞLƏRİ
 YİUM-da şagirdlərlə tərbiyə işi məktəbin direktoru tərəfindən təsdiq olunmuş plan üzrə aparılır.
 V. TİBBİ VƏ ELMİ-METODİK TƏMİNAT
-5.1. YİUM-un şagirdlərinin fiziki və psixoloji hazırlığına məktəbin tibb heyəti və Respublika İdman Tibb Mərkəzi müntəzəm və ciddi nəzarət edir.
-5.2. YİUM-da elmi metodik təminatı Dövlət Bədən Tərbiyəsi və İdman Akademiyasının elmi tədqiqat şöbələri və digər aidiyyəti təşkilatlardan cəlb olunan elmi qruplar mülki müqavilə əsasında həyata keçirirlər.
+5.1. YİUM-un şagirdlərinin fiziki və psixoloji hazırlığına məktəbin tibb heyəti və Respublika İdman Tibb Mərkəzi müntəzəm və ciddi nəzarət edir. [^2]
+5.2. YİUM-da elmi metodik təminatı Azərbaycan İdman Akademiyasının elmi tədqiqat şöbələri və digər aidiyyəti təşkilatlardan cəlb olunan elmi qruplar mülki müqavilə əsasında həyata keçirirlər. [^3]
 VI. YİUM-un RƏHBƏRLİYİNİN, MÜTƏXƏSSİSLƏRİNİN VƏ MƏŞQÇİ-MÜƏLLİMLƏRİNİN VƏZİFƏLƏRİ
 6.1. YİUM-a Azərbaycan Respublikasının Gənclər və İdman Nazirliyi tərəfindən vəzifəyə təyin edilən və işdən azad edilən ali bədən tərbiyəsi təhsili və idman məktəbində təşkilati iş təcrübəsi olan direktor rəhbərlik edir.
 Direktor məktəbin fəaliyyətinə rəhbərlik edir, YİUM-un adından iş aparır, məktəbin əmlakım idarə edir, müqavilələr bağlayır, məktəbin işçilərini vəzifəyə təyin edir və vəzifədən azad edir, məşqçi-müəllim heyətini komplektləşdirir, YİUM-un apardığı işin nəticələrinə görə məsuliyyət daşıyır.
@@ -59,6 +57,9 @@ IX. YİUM-un SƏNƏDLƏRİ VƏ HESABATI
 9.2. YİUM Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə və dövlət statistika orqanına müəyyən olunmuş formada hesabat təqdim edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 2 may 2006-cı il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 5, maddə 463)
+10 dekabr 2025-ci il tarixli 390 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Azərbaycan” qəzeti, 16 dekabr 2025-ci il, № 264, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1238)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 may 2006-cı il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yüksək İdman Ustalığı Məktəbinin Nümunəvi Əsasnaməsi”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2004- cü il 26 oktyabr tarixli 161 nömrəli qərarı ilə təsdiq edilmiş “Yüksək İdman Ustalığı Məktəbinin Nümunəvi Əsasnaməsi”nin 1.1-ci, 1.4-cü, 6.1-ci, 7.2-ci və 9.2-ci bəndlərində “Gənclər, İdman və Turizm” sözləri “Gənclər və İdman” sözləri ilə əvəz edilmişdir.
+[^2]: 10 dekabr 2025-ci il tarixli 390 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yüksək İdman Ustalığı Məktəbinin Nümunəvi Əsasnaməsi”nin 5.1-ci bəndindən “və Respublika İdman Tibb Mərkəzi” sözləri çıxarılmışdır.
+[^3]: 10 dekabr 2025-ci il tarixli 390 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yüksək İdman Ustalığı Məktəbinin Nümunəvi Əsasnaməsi”nin 5.2-ci bəndində “Dövlət Bədən Tərbiyəsi və İdman Akademiyasının” sözləri “Azərbaycan İdman Akademiyasının” sözləri ilə əvəz edilmişdir.
