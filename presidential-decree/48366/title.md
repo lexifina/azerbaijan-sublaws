@@ -3,16 +3,16 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, iqtisadiyyatın qeyri-neft sektoruna investisiya qoyuluşunun təşviqi, sahibkarlığın inkişafına dövlət dəstəyi sahəsində idarəetmə sisteminin optimallaşdırılması və səmərəliliyinin yüksəldilməsi, əlaqələndirmənin gücləndirilməsi, bu sahədə şəffaflığın və sahibkar məmnunluğunun daha da artırılması məqsədilə qərara alıram:
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyindəki “Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu” publik hüquqi şəxsin və “Azərbaycan İnvestisiya Şirkəti” Açıq Səhmdar Cəmiyyətinin birləşmə formasında yenidən təşkili yolu ilə Azərbaycan Respublikası İqtisadiyyat Nazirliyinin (bundan sonra – Nazirlik) tabeliyində “Azərbaycan Biznesinin İnkişafı Fondu” (bundan sonra – Fond) publik hüquqi şəxs yaradılsın.
 2. Fond Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun və “Azərbaycan İnvestisiya Şirkəti” Açıq Səhmdar Cəmiyyətinin hüquqi varisidir, onların hüquq və öhdəlikləri, habelə əmlakı Fonda keçir.
-3. Müəyyən edilsin ki:
+3. Müəyyən edilsin ki:[^1]
 3.1. Fond iqtisadiyyatın qeyri-neft sahələrinin inkişafını dəstəkləyən, bu sahədə fəaliyyətin stimullaşdırılmasını təmin edən, habelə sahibkarlığın inkişafına maliyyə dəstəyi göstərən publik hüquqi şəxsdir;
-3.2. Fondun fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün 5 (beş) üzvdən ibarət Müşahidə Şurası yaradılır;[^1]
-3.3. Müşahidə Şurasının 2 (iki) üzvünü Nazirlik, 3 (üç) üzvünü isə aşağıdakı dövlət qurumları (hər qurumdan bir nəfər olmaqla) təyin edirlər: [^2]
+3.2. Fondun fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün 5 (beş) üzvdən ibarət Müşahidə Şurası yaradılır;[^2]
+3.3. Müşahidə Şurasının 2 (iki) üzvünü Nazirlik, 3 (üç) üzvünü isə aşağıdakı dövlət qurumları (hər qurumdan bir nəfər olmaqla) təyin edirlər: [^3]
 3.3.1. Azərbaycan Respublikasının Mərkəzi Bankı;
 3.3.2. Azərbaycan Respublikasının Maliyyə Nazirliyi;
-3.3.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi; [^3]
-3.3.4. Azərbaycan Respublikasının Neft Fondu Agentliyi; [^4]
+3.3.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi; [^4]
+3.3.4. Azərbaycan Respublikasının Neft Fondu Agentliyi; [^5]
 3.4. Müşahidə Şurasının sədri Azərbaycan Respublikasının iqtisadiyyat naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilir;
-3.5. Fondun fəaliyyətinə cari rəhbərliyi sədr və 4 (dörd) müavin olmaqla 5 (beş) üzvdən ibarət İdarə Heyəti həyata keçirir. İdarə Heyətinin üzvlərini, o cümlədən sədrini Azərbaycan Respublikasının iqtisadiyyat naziri vəzifəyə təyin və vəzifədən azad edir. [^5]
+3.5. Fondun fəaliyyətinə cari rəhbərliyi sədr və 4 (dörd) müavin olmaqla 5 (beş) üzvdən ibarət İdarə Heyəti həyata keçirir. İdarə Heyətinin üzvlərini, o cümlədən sədrini Azərbaycan Respublikasının iqtisadiyyat naziri vəzifəyə təyin və vəzifədən azad edir. [^6]
 4. Fondda təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 4.1. Azərbaycan Respublikasının Prezidentinə:
 4.1.1. Fondun nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi, onların dəyişdirilməsi;
@@ -39,13 +39,15 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 oktyabr 2021-ci il
-№1461
+№ 1461
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 dekabr 2024-cü il, “Xalq” qəzeti, 24 dekabr 2024-cü il, № 284, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1364)
+2. 10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Xalq” qəzeti, 11 dekabr 2025-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1136)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “9 (doqquz)” sözləri “5 (beş)” sözləri ilə əvəz edilmişdir.
-[^2]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndin birinci abzasında “5 (beş)” sözləri “2 (iki)” sözləri ilə və “4 (dörd)” sözləri “3 (üç)” sözləri ilə əvəz edilmişdir.
-[^3]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3.3-cü yarımbənd ləğv edilmişdir.
-[^4]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3.4-cü yarımbənddə “Turizm Agentliyi” sözləri “Neft Fondu” sözləri ilə əvəz edilmişdir.
-[^5]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci bəndin birinci cümləsinə “rəhbərliyi” sözündən sonra “sədr və 4 (dörd) müavin olmaqla” sözləri əlavə edilmişdir.
+[^1]: 10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü və 4-cü hissələr ləğv edilmişdir.
+[^2]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “9 (doqquz)” sözləri “5 (beş)” sözləri ilə əvəz edilmişdir.
+[^3]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndin birinci abzasında “5 (beş)” sözləri “2 (iki)” sözləri ilə və “4 (dörd)” sözləri “3 (üç)” sözləri ilə əvəz edilmişdir.
+[^4]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3.3-cü yarımbənd ləğv edilmişdir.
+[^5]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3.4-cü yarımbənddə “Turizm Agentliyi” sözləri “Neft Fondu” sözləri ilə əvəz edilmişdir.
+[^6]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci bəndin birinci cümləsinə “rəhbərliyi” sözündən sonra “sədr və 4 (dörd) müavin olmaqla” sözləri əlavə edilmişdir.

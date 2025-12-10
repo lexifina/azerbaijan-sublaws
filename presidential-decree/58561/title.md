@@ -1,7 +1,7 @@
 Azərbaycan Biznesinin İnkişafı Fondunun fəaliyyətinin təmin edilməsi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında və sərəncamlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
-1. “Azərbaycan Biznesinin İnkişafı Fondunun Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+1. “Azərbaycan Biznesinin İnkişafı Fondunun Nizamnaməsi” təsdiq edilsin (əlavə olunur).[^1]
 2. “Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası” təsdiq edilsin (əlavə olunur).
 3. Ləğvetmə prosesində olan müvəkkil kredit təşkilatları vasitəsilə Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu tərəfindən sahibkarlıq subyektlərinə verilmiş güzəştli kreditlər üzrə 189.751.707,0 (bir yüz səksən doqquz milyon yeddi yüz əlli bir min yeddi yüz yeddi) manat həcmində qalıq aktivlər Sahibkarlığın İnkişaf Fondunun nizamnamə fondundan silinsin və tələb hüququ həmin müvəkkil kredit təşkilatlarının aktivlərinə transfer edilsin.
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -224,15 +224,15 @@ Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda Azərbaycan Biznesinin İnkişafı Fondunun (bundan sonra – Fond) vəsaitindən istifadənin təşkilati və hüquqi əsaslarını müəyyən edir.
-1.2. Fondun vəsaiti Azərbaycan Respublikasının sosial-iqtisadi inkişafının prioritet istiqamətləri çərçivəsində Fondun Müşahidə Şurasının müəyyən etdiyi prioritet sahələrə, o cümlədən qeyri-neft sektorunun inkişafı, innovativ texnologiyaların tətbiqi və ixrac əməliyyatları üzrə maliyyələşdirilmə və ya təminat mexanizmləri vasitəsilə (bundan sonra – dəstək mexanizmləri) sahibkarlığın inkişafına yönəldilir.
+1.2. Fondun vəsaiti Azərbaycan Respublikasının sosial-iqtisadi inkişafının prioritet istiqamətləri çərçivəsində Fondun Müşahidə Şurasının müəyyən etdiyi prioritet sahələrə, o cümlədən qeyri-neft/qaz sektorunun inkişafı, innovativ texnologiyaların tətbiqi və ixrac əməliyyatları üzrə maliyyələşdirilmə və ya təminat mexanizmləri vasitəsilə (bundan sonra – dəstək mexanizmləri) sahibkarlığın inkişafına yönəldilir.[^2]
 1.3. Fondun dəstək mexanizmləri aşağıdakı formalarda həyata keçirilir:
 1.3.1. sahibkarlıq subyektlərinə müvəkkil təşkilatlar vasitəsilə güzəştli kreditlərin verilməsi (yalnız bank və bank olmayan kredit təşkilatları vasitəsilə) və güzəştli şərtlərlə digər maliyyələşdirmə;
 1.3.2. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilən hallarda və qaydada sahibkarlıq subyektlərinin manatla aldıqları kreditlərə zəmanət və faiz subsidiyasının verilməsi;
-1.3.3. “İnvestisiya fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun 8.1.1-ci, 8.1.2-ci və 8.1.5-ci maddələrində göstərilmiş formalarda ölkə daxilində, eləcə də ölkə xaricində yerli biznesin inkişafı ilə əlaqəli olan istiqamətlərdə investisiya qoyuluşu şəklində maliyyələşdirmə.
-1.4. Aşağıdakıları əhatə etməklə, bu Qaydanın 1.3.1-ci və 1.3.3-cü yarımbəndlərində nəzərdə tutulmuş dəstək mexanizmlərinin həyata keçirilməsi qaydasını bu Qaydanın tələbləri nəzərə alınmaqla Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir:
+1.3.3. “İnvestisiya fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun 8.1.1-ci, 8.1.2-ci və 8.1.5 − 8.1.7-ci maddələrində göstərilmiş formalarda ölkə daxilində, eləcə də ölkə xaricində yerli biznesin inkişafı ilə əlaqəli olan istiqamətlərdə investisiya qoyuluşu şəklində maliyyələşdirmə.[^3]
+1.4. Bu Qaydanın 1.3.1-ci və 1.3.3-cü yarımbəndlərində nəzərdə tutulmuş dəstək mexanizmlərinin həyata keçirilməsi qaydasını bu Qaydanın və Fondun Nizamnaməsinin tələbləri nəzərə alınmaqla Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.[^4]
 1.4.1. maliyyələşdirmənin və investisiya qoyuluşunun təfərrüatlı şərtlərini (o cümlədən müddəti və məbləği), onlarla əlaqədar müraciət edilməsi və müraciətə baxılma qaydasını;
 1.4.2. maliyyələşdirmə və investisiya qoyuluşundan imtina hallarını, ayrılmış vəsaitin geri qaytarılması, habelə müvəkkil təşkilatlar tərəfindən Fond qarşısında öhdəliklər icra edilmədikdə görüləcək tədbirləri;
-1.4.3. hesabatların və məlumatların təqdim edilməsi müddətini və qaydasını.
+1.4.3. hesabatların və məlumatların təqdim edilməsi müddətini və qaydasını.[^5]
 1.5. Bu Qaydanın 1.3.2-ci yarımbəndində nəzərdə tutulmuş dəstək mexanizminin həyata keçirilməsi qaydası Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilir.
 2. Əsas anlayışlar
 2.1. Bu Qaydanın məqsədləri üçün istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
@@ -262,3 +262,12 @@ QAYDASI
 7.1. Fond bu Qaydanın 1.3.1-ci və 1.3.3-cü yarımbəndlərində nəzərdə tutulmuş dəstək mexanizmləri üzrə ayrılmış vəsaitdən təyinatı üzrə istifadə edilməsinə nəzarət məqsədilə sahibkarlıq subyektlərində ilkin, növbəti və növbədənkənar monitorinqlər apara bilər.
 7.2. Müvəkkil təşkilat sahibkarlıq subyektlərinin monitorinqini aparır və Fonda hesabat verir.
 7.3. Müvəkkil təşkilatla sahibkarlıq subyekti arasında bağlanılan müqavilədə sahibkarlıq subyektinin fəaliyyətində şəffaflığın təmin edilməsi ilə bağlı tələblər, o cümlədən Fond tərəfindən monitorinq keçirilməsi üçün şərait yaratmaq, habelə vəsaitdən istifadə üzrə tələb olunan sənədləri və məlumatları təqdim etmək öhdəliyi nəzərdə tutulmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Xalq” qəzeti, 11 dekabr 2025-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1136)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın 1-ci hissəsi ləğv edilmişdir.
+[^2]: 10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası”nın 1.2-ci bəndində “qeyri-neft” sözləri “qeyri-neft/qaz” sözləri ilə əvəz edilmişdir.
+[^3]: 10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası”nın 1.3.3-cü yarımbəndində “8.1.5-ci” sözləri “8.1.5 − 8.1.7-ci” sözləri ilə əvəz edilmişdir.
+[^4]: 10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası”nın 1.4-cü bəndinin birinci abzasında “Aşağıdakıları əhatə etməklə, bu” sözləri “Bu” sözü ilə və həmin abzasın sonunda iki nöqtə işarəsi nöqtə işarəsi ilə əvəz olunmuşdur, həmin abzasa “tələbləri” sözündən əvvəl “və Fondun Nizamnaməsinin” sözləri əlavə edilmişdir.
+[^5]: 10 dekabr 2025-ci il tarixli 545 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası”nın 1.4.1–1.4.3-cü yarımbəndləri ləğv edilmişdir.
