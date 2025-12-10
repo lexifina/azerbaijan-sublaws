@@ -1,7 +1,8 @@
 “Ağır, az ağır və yüngül xəsarət növlərinin Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2013-cü il 14 may tarixli 649-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 4 iyul tarixli 937 nömrəli Fərmanının 1.1.3-cü yarımbəndinin ikinci abzasının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-“Ağır, az ağır və yüngül xəsarət növlərinin Siyahısı” təsdiq edilsin (əlavə olunur).
+1. “Ağır, az ağır və yüngül xəsarət növlərinin Siyahısı” təsdiq edilsin (əlavə olunur).
+2. Bu Qərarın 1-ci hissəsi ilə təsdiq edilən Siyahı Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında xidmət keçən diplomatik xidmət orqanı əməkdaşlarına da şamil edilir.[^1]
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 1 avqust 2014-cü il
 № 269
@@ -81,3 +82,8 @@ Qeydlər:
 3.1.6. baş beyin silkələnməsi;
 3.1.7. sağlamlığı qısa müddətə pozan digər zədələnmələr;
 3.1.8. əmək qabiliyyətinin cüzi (10%-ə qədər) dayanıqlı itirilməsinə səbəb olan zədələnmələr.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 dekabr 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Xalq” qəzeti, 18 dekabr 2025-ci il, № 266, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1233)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 dekabr 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ikinci abzas 1-ci hissə hesab edilmişdir və yeni məzmunda 2-ci hissə əlavə edilmişdir.
