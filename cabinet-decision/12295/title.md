@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Azərbaycan Respublikası Gənclər və İdman Nazirliyinin kollegiyasının tərkibi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Gənclər və İdman Nazirliyi haqqında Əsasnamənin, nazirliyin strukturunun təsdiq edilməsi və işçilərinin ümumi say tərkibinin müəyyən edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 392 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Gənclər və İdman Nazirliyi haqqında Əsasnamə”nin 16-cı bəndinə əsasən Gənclər və İdman Nazirliyinin təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:[^1]
@@ -14,9 +13,9 @@ Azərbaycan Respublikası Gənclər və İdman Nazirliyi Aparatının gənclərl
 Azərbaycan Respublikası Gənclər və İdman Nazirliyi Aparatının idman şöbəsinin müdiri
 Milli Olimpiya Komitəsinin vitse-prezidenti
 Bakı Şəhər Gənclər və İdman Baş İdarəsinin rəisi[^4]
-Azərbaycan Dövlət Bədən Tərbiyəsi və İdman Akademiyasının rektoru
-Azərbaycan Respublikası Gənclər və İdman Nazirliyinin regional idarələrinin rəisləri[^5]
-“Azəridmanservis” MMC-nin direktoru.[^6]
+Azərbaycan Dövlət Bədən Tərbiyəsi və İdman Akademiyasının rektoru[^5]
+Azərbaycan Respublikası Gənclər və İdman Nazirliyinin regional idarələrinin rəisləri[^6]
+“Azəridmanservis” MMC-nin direktoru.[^7]
 3. “Azərbaycan Respublikası Gənclər, İdman və Turizm Nazirliyinin kollegiya üzvlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 12 iyun tarixli 111 nömrəli qərarının 1-ci və 2-ci bəndləri və “Azərbaycan Respublikası Gənclər, İdman və Turizm Nazirliyinin kollegiya üzvlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 12 iyul tarixli 111 nömrəli qərarına dəyişikliklər və əlavələr edilməsi haqqında” 2004-cü il 12 aprel tarixli 41 nömrəli qərarı qüvvədən düşmüş hesab edilsin.
 4. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
@@ -39,6 +38,7 @@ Bakı şəhəri, 14 iyun 2006-cı il
 14. 7 yanvar 2022-ci il tarixli 2 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 yanvar 2022-ci il, № 3, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 54)
 15. 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 yanvar 2024-cü il, “Xalq” qəzeti, 9 yanvar 2024-cü il, № 2, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1847)
 16. 12 mart 2024-cü il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 14 mart 2024-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 309)
+17. 10 dekabr 2025-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Azərbaycan” qəzeti, 16 dekabr 2025-ci il, № 264, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1237)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə preambulada “aparatının işçilərinin say həddinin” sözləri “işçilərinin ümumi say tərkibinin” sözləri ilə əvəz edilmişdir.
@@ -82,5 +82,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əliyev Nadir Lətif oğlu | – Azərbaycan Həmkarlar İttifaqları İdman Təşkilatları Assosiasiyasının Prezidenti
     Hacıyev Fərhad Məcid oğlu | – Gənclər və İdman Nazirliyinin gənclərlə iş şöbəsinin müdiri
 [^4]: 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin “Kollegiyanın üzvləri:” bölməsinin yeddinci abzasından “Baş” sözü çıxarılmışdır.
-[^5]: 12 mart 2024-cü il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin “Kollegiyanın üzvləri:” bölməsində “Azərbaycan Dövlət Bədən Tərbiyəsi və İdman Akademiyasının rektoru” sözlərindən sonra “Azərbaycan Respublikası Gənclər və İdman Nazirliyinin regional idarələrinin rəisləri” sözləri əlavə edilmişdir.
-[^6]: 12 mart 2024-cü il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin “Kollegiyanın üzvləri:” bölməsində “Azərbaycan Həmkarlar İttifaqları İdman Təşkilatları Assosiasiyasının prezidenti” sözləri “Azəridmanservis” MMC-nin direktoru” sözləri ilə əvəz edilmişdir.
+[^5]: 10 dekabr 2025-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin “Kollegiyanın üzvləri:” bölməsinin 8-ci abzasından “Dövlət Bədən Tərbiyəsi və” sözləri çıxarılmışdır.
+[^6]: 12 mart 2024-cü il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin “Kollegiyanın üzvləri:” bölməsində “Azərbaycan Dövlət Bədən Tərbiyəsi və İdman Akademiyasının rektoru” sözlərindən sonra “Azərbaycan Respublikası Gənclər və İdman Nazirliyinin regional idarələrinin rəisləri” sözləri əlavə edilmişdir.
+[^7]: 12 mart 2024-cü il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin “Kollegiyanın üzvləri:” bölməsində “Azərbaycan Həmkarlar İttifaqları İdman Təşkilatları Assosiasiyasının prezidenti” sözləri “Azəridmanservis” MMC-nin direktoru” sözləri ilə əvəz edilmişdir.
