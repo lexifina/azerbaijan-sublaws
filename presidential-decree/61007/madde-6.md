@@ -1,0 +1,5 @@
+Maddə 6
+Yardım göstərilməsindən imtina
+1. Əgər sorğu edilən Tərəf sorğunun yerinə yetirilməsinin onun dövlətinin suverenliyinə, ərazi bütövlüyünə, milli təhlükəsizliyinə, ictimai asayişinə zərər yetirə biləcəyini, yaxud onun dövlətinin ərazisində qüvvədə olan məhkəmə qərarı və ya hökmü ilə ziddiyyət təşkil etdiyini, yaxud onun dövlətinin milli qanunvericiliyinə və ya dövlətinin tərəf olduğu beynəlxalq müqavilələrdən irəli gələn öhdəliklərə zidd olduğunu güman etdikdə, bu Saziş çərçivəsində yardım göstərilməsindən tam və ya qismən imtina edir.
+2. Zəruri olduğu təqdirdə sorğu edilən Tərəf bu maddənin 1-ci bəndi əsasında yardım göstərilməsindən imtina barədə qərar çıxarılanadək sorğu edən Tərəflə sorğu edilən Tərəfin zəruri hesab etdiyi şərtlərə riayət edilməklə yardım göstərilməsinin mümkün olması məsələsinə baxılması üçün məsləhətləşmələr aparır. Sorğu edən Tərəf əsasında ona yardımın göstərildiyi şərtlərə riayət edir.
+3. Sorğu edən Tərəf imtinanın səbəbləri göstərilməklə, sorğunun tam və ya qismən icrasından imtina edilməsi barədə yazılı şəkildə xəbərdar edilir.

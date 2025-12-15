@@ -1,0 +1,10 @@
+Maddə 7
+Sorğunun icra edilməsi
+1. Sorğu edilən Tərəf sorğunun operativ və müfəssəl icrasını təmin etmək üçün bütün zəruri tədbirləri görür. Sorğu edən Tərəf sorğunun icrasına mane olan və ya onun icrasını əhəmiyyətli dərəcədə ləngidən hallar barədə dərhal xəbərdar edilir.
+2. Əgər sorğunun icrası sorğu edilən Tərəfin səlahiyyətinə daxil deyildirsə, o, bu barədə sorğu edən Tərəfi dərhal məlumatlandıra və sorğu edən Tərəfin xahişi ilə sorğunu digər səlahiyyətli orqana təqdim edə bilər.
+3. Sorğu edilən Tərəf mülahizəsinə əsasən sorğunun lazımi qaydada icrası üçün zəruri olan əlavə məlumatları sorğu etmək hüququna malikdir. Əgər bu sorğu edilən Tərəfin dövlətinin milli qanunvericiliyinə zidd deyildirsə, sorğu edən Tərəfin xahişi ilə sorğu edilən Tərəf səlahiyyətli nümayəndələrinin zəruri olduqda sorğu edilən Tərəfin razılığı ilə və onun dövlətinin milli qanunvericiliyinə əsasən sorğunun icrasında iştirak edə bilmələri üçün sorğunun icrasının vaxtı və yeri barədə vaxtında məlumat verir.
+4. Əgər sorğu edilən Tərəf sorğunun dərhal icrasının onun dövlətində həyata keçirilən cinayət təqibinə və ya digər icraata mane törədə biləcəyini güman edərsə, sorğunun icrasını təxirə sala və ya onun icrasını sorğu edən Tərəflə məsləhətləşmədən sonra müəyyən edilmiş şərtlərə riayət etməklə əlaqələndirə bilər. Əgər sorğu edən Tərəf təklif olunan şərtlərlə ona yardım göstərilməsi ilə razılaşarsa, o bu şərtlərə riayət etməlidir.
+5. Sorğu edilən Tərəf, sorğu edən Tərəfin xahişi ilə sorğunun qəbul edilməsi faktının, bu sorğunun məzmununun və onu müşayiət edən sənədlərin, habelə yardım göstərilməsi faktının konfidensiallığını təmin etmək üçün zəruri tədbirlər görür.
+Konfidensiallığı təmin etmədən sorğunun icrası mümkün olmadıqda, sorğu edilən Tərəf belə şərtlərlə sorğunun icra edilib-edilməməsi ilə bağlı qərar qəbul edən sorğu edən Tərəfi bu barədə məlumatlandırır.
+6. Sorğu edilən Tərəf sorğu edən Tərəfi sorğunun icrasının nəticələri barədə mümkün qədər qısa müddətdə məlumatlandırır.
+7. Sorğunun icrası zamanı sorğu edilən Tərəfin dövlətinin milli qanunvericiliyi tətbiq olunur.
