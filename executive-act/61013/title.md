@@ -1,0 +1,37 @@
+AZƏRBAYCAN RESPUBLİKASININ RƏQƏMSAL İNKİŞAF VƏ NƏQLİYYAT
+NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-27/3-7-15/2025
+Bakı şəhəri | 05 dekabr 2025-ci il
+Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2022-ci il 19 sentyabr tarixli KQ-10/22 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında radiotezlik spektrindən istifadəyə görə birdəfəlik və müddətli (aylıq və ya illik) ödənişlərin hesablanması Metodikası”nda dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi haqqında Əsasnamə”nin 5.11-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2022-ci il 19 sentyabr tarixli KQ-10/22 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında radiotezlik spektrindən istifadəyə görə birdəfəlik və müddətli (aylıq və ya illik) ödənişlərin hesablanması Metodikası”nda dəyişikliklər təsdiq edilsin (əlavə olunur).
+2. Hüquq şöbəsi bu Qərarın qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. Bu Qərar Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinin elektron variantında dərc edildiyi gündən qüvvəyə minir.
+Kollegiyanın sədri, rəqəmsal inkişaf və nəqliyyat naziri | Rəşad Nəbiyev
+ | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2025-ci il 05 dekabr tarixli 3-27/3-7-15/2025 nömrəli qərarı ilə təsdiq edilmişdir.
+Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2022-ci il 19 sentyabr tarixli KQ-10/22 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında radiotezlik spektrindən istifadəyə görə birdəfəlik və müddətli (aylıq və ya illik) ödənişlərin hesablanması Metodikası”nda edilmiş dəyişikliklər:
+Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2022-ci il 19 sentyabr tarixli KQ-10/22 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında radiotezlik spektrindən istifadəyə görə birdəfəlik və müddətli (aylıq və ya illik) ödənişlərin hesablanması Metodikası”nda aşağıdakı dəyişikliklər edilsin:
+1. 3.1-ci bənd üzrə:
+1.1. birinci abzasda “radiotezliklərdən (radiotezlik kanallarından) istifadəyə görə” sözləri “radiotezliklərdə (radiotezlik kanallarında) işləyən hər bir REV-dən istifadəyə görə ayrı-ayrılıqda” sözləri ilə əvəz edilsin;
+1.2. dördüncü abzasda dördüncü cümlə beşinci cümlə hesab edilsin və həmin abzasa aşağıdakı məzmunda dördüncü cümlə əlavə edilsin:
+“Azərbaycan Respublikasının ərazisində dövlət qeydiyyatına alınmayan kosmik operatorun təşkil etdiyi peyk şəbəkəsindəki radiotezliklərindən istifadə edən yerüstü peyk stansiyaları (SCPC, VSAT-HUB, VSAT abunəçi terminalları, respublikadaxili yerüstü peyk şəbəkəsinin abunəçi terminalları) üzrə müddətli ödənişlər hesablanarkən bu Metodikanın 5 nömrəli Əlavəsində göstərilən M1 sabit dəyər kəmiyyətinə 2 əmsal (televiziya və radio yayımçılarına, habelə büdcədən maliyyələşən və büdcədən maliyyə yardımı alan təşkilatlara münasibətdə 1 əmsal) tətbiq olunur.”.
+2. Aşağıdakı məzmunda 3.3-cü bənd əlavə edilsin:
+“3.3. Müddətli ödənişin məbləği bu Metodikanın 3.1-ci və 3.2-ci bəndlərinə müvafiq olaraq, ayrı-ayrı REV-lər üzrə hesablanmış müddətli ödənişlərin toplanılması yolu ilə müəyyən edilir.”.
+3. 5.1.3-cü yarımbəndə aşağıdakı məzmunda dördüncü abzas əlavə edilsin:
+“• əhalinin, Azərbaycan Respublikasının ərazisində dövlət qeydiyyatına alınmış hüquqi şəxslərin (xarici hüquqi şəxslər, xarici hüquqi şəxslərin filial və nümayəndəlikləri istisna olmaqla), Azərbaycan Respublikasının fərdi sahibkarlarının, habelə büdcədən maliyyələşən və büdcədən maliyyə yardımı alan təşkilatların istifadə etdiyi SCPC tipli YPS, VSAT-HUB, VSAT abunəçi terminalları üzrə (Azərbaycan Respublikasının peyk şəbəkəsi və (və ya) peyki vasitəsilə istifadə edilən halda) - 0,5”.
+4. Aşağıdakı məzmunda 5.1.4-1-ci yarımbənd əlavə edilsin:
+“5.1.4-1. Bu Metodikanın 5.1.1-ci yarımbəndində qeyd edilən şəxslər hasilatın pay bölgüsü haqqında, əsas boru kəməri haqqında və digər bu qəbildən olan sazişlər üzrə podratçı, əməliyyat şirkəti, habelə bu hüquqi şəxslərə xidmət göstərən xarici subpodratçı qismində çıxış etdiyi halda onlar tərəfindən istifadə olunan yerüstü peyk stansiyalarına (SCPC tipli YPS, VSAT-HUB və VSAT abunəçi terminalları) görə bu Metodikanın 3.1-ci bəndinə uyğun olaraq, hesablanmış müddətli ödənişin məbləğinə yalnız bu Metodikanın 5.1.4-cü yarımbəndi üzrə əmsal tətbiq edilir.”.
+5. 5.3-cü bəndə aşağıdakı məzmunda ikinci cümlə əlavə edilsin:
+“Sellülar radiotezlik zolağı istifadə üçün ölkə ərazisinin müəyyən bir hissəsi üzrə ayrıldıqda, bu Metodikanın 4-cü hissəsində qeyd edilən “Təsel – sellülar (mobil) radiotezlik zolaqları üçün eksklüzivlik (müstəsna olaraq bütün ölkə ərazisində istifadə hüququ üzrə) əmsalı” həmin radiotezlik zolağının ayrıldığı ərazinin sahəsinin ölkənin ümumi sahəsinə olan nisbətinə uyğun hesablanmış əmsala (ərazinin sahəsi - km² / 86 600 km²) vurulur.”.
+6. Aşağıdakı məzmunda 5.6-1-ci və 5.6-2-ci bəndlər əlavə edilsin:
+“5.6-1. Yüksək sürətli internet xidməti (məlumat mübadilə sürəti 25 Mbit/s və daha çox olan) göstərən aşağı orbitli peyk şəbəkələrinin səyyar peyk rabitəsi terminallarından əhalinin, Azərbaycan Respublikasının ərazisində dövlət qeydiyyatına alınmış hüquqi şəxslərin (xarici hüquqi şəxslər, xarici hüquqi şəxslərin filial və nümayəndəlikləri istisna olmaqla), Azərbaycan Respublikasının fərdi sahibkarlarının, habelə büdcədən maliyyələşən və büdcədən maliyyə yardımı alan təşkilatların istifadəsinə görə müddətli ödənişlərin hesablanması zamanı radiotezlik zolağının genişliyini nəzərə alan əmsal (M3) 1-ə bərabər götürülür.”;
+“5.6-2. Yüksək sürətli internet xidməti (məlumat mübadilə sürəti 25 Mbit/s və daha çox olan) göstərən geostasionar orbitli xarici peyk şəbəkələrinin VSAT abunəçi terminallarından milli kosmik operator vasitəsilə əhalinin, Azərbaycan Respublikasının ərazisində dövlət qeydiyyatına alınmış hüquqi şəxslərin (xarici hüquqi şəxslər, xarici hüquqi şəxslərin filial və nümayəndəlikləri istisna olmaqla), Azərbaycan Respublikasının fərdi sahibkarlarının, habelə büdcədən maliyyələşən və büdcədən maliyyə yardımı alan təşkilatların istifadəsinə görə müddətli ödənişlərin hesablanması zamanı radiotezlik zolağının genişliyini nəzərə alan əmsal (M3) 1-ə bərabər götürülür.”.
+7. “Qısaltmalar və akronimlər” hissəsinə “Peyk Stansiyası” sözlərindən sonra “(Yer Stansiyası)” sözləri əlavə edilsin.
+8. Metodikanın 5 nömrəli Əlavəsi - “Müddətli ödənişin sabit dəyər kəmiyyəti (M1)”in on birinci sətirinə “TV-Uplink” sözündən əvvəl “o cümlədən” sözləri əlavə edilsin.
+9. Metodikanın 6 nömrəli Əlavəsi – “Radiotezliklərin və eyni şəbəkədə işləyən REV-lərin sayını nəzərə alan əmsal (M2)”nin on birinci sətirində “stansiyaları (” sözləri “stansiyaları, o cümlədən” sözləri ilə əvəz edilsin.
+10. Metodikanın 7 nömrəli Əlavəsi – “İstifadə edilən radiotezliyin (kanalın) zolaq genişliyi əmsalı (M3)” üzrə:
+10.1. iyirmi yeddinci sətirdə “stansiyası (” sözləri “stansiyası, o cümlədən” sözləri ilə əvəz edilsin;
+10.2. otuz dördüncü sətirdən “(7 MHs-dək)” sözləri çıxarılsın;
+10.3. otuz beşinci sətirdən “(1 MHs-dək)” sözləri çıxarılsın.
