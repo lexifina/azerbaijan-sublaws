@@ -30,24 +30,26 @@ Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının
 3. Qumaşın üz tərəfi “Azərbaycan Respublikası Dövlət Bayrağının təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Konstitusiya Qanununun tələblərinə müvafiq olaraq, Azərbaycan Respublikası Dövlət Bayrağının təsviri şəklindədir (şəkil 1).[^2]
 4. Qumaşın arxa tərəfində qırmızı zolağın ortasına ipək parçadan Dövlət Sərhəd Xidmətinin hündürlüyü 55 sm olan emblemi tikilir (şəkil 2-9).
 5. Qumaşın arxa tərəfində yaşıl zolağın aşağı kənarı boyunca qızılı rəngli ipək sapla aşağıdakı sözlər yazılır:
-5.1. Dövlət Sərhəd Xidmətinin döyüş bayrağında - “Dövlət Sərhəd Xidməti”;
-5.2. Sərhəd Qoşunlarının döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Qoşunları”;
-5.3. Çevik Hərəkət Qüvvələrinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Çevik Hərəkət Qüvvələri”;
+5.1. Dövlət Sərhəd Xidmətinin döyüş bayrağında – “Dövlət Sərhəd Xidməti”;
+5.2. Sərhəd Qoşunlarının döyüş bayrağında – “Dövlət Sərhəd Xidməti Sərhəd Qoşunları”;
+5.3. Çevik Hərəkət Qüvvələrinin döyüş bayrağında – “Dövlət Sərhəd Xidməti Çevik Hərəkət Qüvvələri”;
 5.3-1. Xüsusi Hava Əməliyyatları Qüvvələrinin döyüş bayrağında – “Dövlət Sərhəd Xidməti Xüsusi Hava Əməliyyatları Qüvvələri”;[^3]
-5.4. Sahil Mühafizəsinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Sahil Mühafizəsi”;
-5.5. Sərhəd Nəzarətinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Nəzarəti”;
+5.4. Sahil Mühafizəsinin döyüş bayrağında – “Dövlət Sərhəd Xidməti Sahil Mühafizəsi”;
+5.5. Sərhəd Nəzarətinin döyüş bayrağında – “Dövlət Sərhəd Xidməti Sərhəd Nəzarəti”;
 5.6. Naxçıvan Əlahiddə sərhəd diviziyasının döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Qoşunları Naxçıvan Əlahiddə Sərhəd Diviziyası”;
 5.6-1. Qubadlı Əlahiddə sərhəd diviziyasının döyüş bayrağında – “Dövlət Sərhəd Xidməti Sərhəd Qoşunları Qubadlı Əlahiddə Sərhəd Diviziyası”;[^4]
 5.6-2. Qazax Əlahiddə sərhəd diviziyasının döyüş bayrağında – “Dövlət Sərhəd Xidməti Sərhəd Qoşunları Qazax Əlahiddə Sərhəd Diviziyası”;[^5]
-5.7. sərhəd dəstəsinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Qoşunları 00-сı (sərhəd dəstəsinin nömrəsi) sərhəd dəstəsi”;
-5.8. hərbi hissənin döyüş bayrağında - “Dövlət Sərhəd Xidməti 0000 (hərbi hissənin nömrəsi) saylı hərbi hissə” (hərbi hissənin adı göstərilməklə).
+5.7. sərhəd dəstəsinin döyüş bayrağında – “Dövlət Sərhəd Xidməti Sərhəd Qoşunları 00-сı (sərhəd dəstəsinin nömrəsi) sərhəd dəstəsi”;
+5.7-1. Çevik Hərəkət Qüvvələri hərbi hissəsinin döyüş bayrağında – “Dövlət Sərhəd Xidməti Çevik Hərəkət Qüvvələri 0000 (hərbi hissənin nömrəsi) saylı hərbi hissə”;[^6]
+5.8. hərbi hissənin döyüş bayrağında – “Dövlət Sərhəd Xidməti 0000 (hərbi hissənin nömrəsi) saylı hərbi hissə” (hərbi hissənin adı göstərilməklə).
 6. Rəqəmlərin hündürlüyü 7 sm, hərflərin hündürlüyü 4,5 sm-dir. Hərbi hissənin adındakı hərflərin sayından asılı olaraq rəqəmlərin ölçüsü 5 sm-ə, hərflərin ölçüsü 4 sm-ə qədər azaldıla bilər.
 7. Bayrağın dəstəyi en kəsiyinin diametri 4 sm, uzunluğu 250 sm olan girdə taxtadandır.
 8. Dəstək tünd qəhvəyi boya ilə rənglənir, laklanır, aşağı ucunda metal halqa, yuxarı ucunda isə nikellənmiş fiqurlu ucluq olur.
 9. Bayrağın qaytanı eşmə olub, qızılı rəngli ipəkdən hazırlanır, hər iki ucunda qotaz vardır. Qaytanın uzunluğu 270-285 sm-dir.
-Şəkil 4-1. Xüsusi Hava Əməliyyatları Qüvvələrinin döyüş bayrağı (arxa tərəf) [^6]
-Şəkil 7-1. Qubadlı Əlahiddə Sərhəd Diviziyasının döyüş bayrağı (arxa tərəf) [^7]
+Şəkil 4-1. Xüsusi Hava Əməliyyatları Qüvvələrinin döyüş bayrağı (arxa tərəf) [^7]
+Şəkil 7-1. Qubadlı Əlahiddə Sərhəd Diviziyasının döyüş bayrağı (arxa tərəf) [^8]
 Şəkil 7-2. Qazax Əlahiddə Sərhəd Diviziyasının döyüş bayrağı (arxa tərəf)
+Şəkil 8-1. Çevik Hərəkət Qüvvələri hərbi hissəsinin döyüş bayrağı (arxa tərəf)[^9]
  | Azərbaycan Respublikası Prezidentinin 2018-ci il 4 oktyabr tarixli 283 nömrəli Fərmanı ilə təsdiq edilmişdir
 Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin sərhəd hərbi dəniz bayraqlarının təsviri
 1. Sərhəd hərbi dəniz bayraqlarının (şəkil 10-15) yaşıl qumaşı ipək faydan hazırlanır. Bayrağın yuxarı sol dörddə birində (breyd-vımpelin və vımpelin solunda) ağ fonun aşağı kənarı boyunca iki dalğavarı mavi zolaq, ağ fonun üzərində sol tərəfdə qırmızı rəngli aypara və səkkizguşəli ulduz, sağ tərəfdə isə üzərinə lövbər kəndiri dolanmış mavi rəngli lövbər təsvir olunmuşdur.
@@ -62,6 +64,7 @@ Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin sərhəd hərbi dəniz b
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 iyul 2019-cu il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyul 2019-cu il, № 142, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 7, maddə 1218)
 2. 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 18 avqust 2021-ci il, № 172, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 921)
+3. 18 dekabr 2025-ci il tarixli 553 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 dekabr 2025-ci il, “Xalq” qəzeti, 19 dekabr 2025-ci il, № 267, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1144)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqları və sərhəd hərbi dəniz bayraqları haqqında Əsasnamə”nin 2-ci hissəsinə “Çevik Hərəkət Qüvvələri,” sözlərindən sonra “Xüsusi Hava Əməliyyatları Qüvvələri,” sözləri əlavə edilmişdir.
@@ -69,5 +72,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə yeni məzmunda 5.3-1-ci bənd əlavə edilmişdir.
 [^4]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə yeni məzmunda 5.6-1-ci bənd əlavə edilmişdir.
 [^5]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə yeni məzmunda 5.6-2-ci bənd əlavə edilmişdir.
-[^6]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə 4-1 nömrəli şəkil əlavə edilmişdir.
-[^7]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə 7-1 və 7-2 nömrəli şəkillər əlavə edilmişdir.
+[^6]: 18 dekabr 2025-ci il tarixli 553 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə yeni məzmunda 5.7-1-ci bənd əlavə edilmişdir.
+[^7]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə 4-1 nömrəli şəkil əlavə edilmişdir.
+[^8]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə 7-1 və 7-2 nömrəli şəkillər əlavə edilmişdir.
+[^9]: 18 dekabr 2025-ci il tarixli 553 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə 8-1 nömrəli şəkil əlavə edilmişdir.
