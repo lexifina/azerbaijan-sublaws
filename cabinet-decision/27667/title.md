@@ -5,6 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. “İnformasiya sistemlərinin və ehtiyatlarının, elektron xidmətlərin “Elektron hökumət” portalına qoşulması üçün Texniki Tələblər” təsdiq edilsin (2 nömrəli əlavə).
 3. Mərkəzi icra hakimiyyəti orqanları və digər dövlət qurumları bu qərarın 1-ci hissəsi ilə təsdiq edilmiş Siyahıda nəzərdə tutulan informasiya sistemlərinin və ehtiyatlarının “Elektron hökumət” portalına qoşulması üçün zəruri tədbirlər həyata keçirsinlər.
 4. “Elektron hökumət” portalının iştirakçıları portala qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının, elektron xidmətlərinin bu qərarın 2-ci hissəsi ilə təsdiq edilmiş Texniki Tələblərə uyğunluğunu təmin etsinlər.
+5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^1]
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 1 may 2014-cü il
 № 118
@@ -16,42 +17,42 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
  | 1. Daxili İşlər Nazirliyi üzrə
 1.1. | “Giriş-çıxış və qeydiyyat” idarələrarası məlumat axtarış sistemi
 1.2. | Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin Mərkəzi İnformasiya Sistemi
-1.3.[^1] | Daxili İşlər Nazirliyinin Tibb İdarəsinin Xüsusi Həkim Komissiyasının məlumat sistemi
+1.3.[^2] | Daxili İşlər Nazirliyinin Tibb İdarəsinin Xüsusi Həkim Komissiyasının məlumat sistemi
  | 2. Ədliyyə Nazirliyi üzrə
 2.1. | “Əhalinin Dövlət Reyestri” avtomatlaşdırılmış qeydiyyat informasiya sistemi
-2.2. | “Elektron notariat” informasiya sistemi[^2]
+2.2. | “Elektron notariat” informasiya sistemi[^3]
 2.3. | “Sahibkarlıq Sahəsində Aparılan Yoxlamaların Vahid Məlumat Reyestri” informasiya sistemi
-2.4. [^3] | “Fərdi elektron pəncərə” elektron məlumat sistemi
+2.4. [^4] | “Fərdi elektron pəncərə” elektron məlumat sistemi
 2.5. | “Vətəndaşlıq vəziyyəti aktları” avtomatlaşdırılmış qeydiyyat informasiya sistemi
 2.6. | “Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestri” informasiya sistemi
-2.7.[^4] | “Elektron məhkəmə” informasiya sistemi
-2.8.[^5] | Ədliyyə Nazirliyinin Tibb baş idarəsinin hərbi-həkim komissiyasının məlumat sistemi
- | 3. İqtisadiyyat və Sənaye Nazirliyi üzrə[^6]
+2.7.[^5] | “Elektron məhkəmə” informasiya sistemi
+2.8.[^6] | Ədliyyə Nazirliyinin Tibb baş idarəsinin hərbi-həkim komissiyasının məlumat sistemi
+ | 3. İqtisadiyyat və Sənaye Nazirliyi üzrə[^7]
 3.1. | İqtisadiyyat və Sənaye Nazirliyinin Vahid Elektron İdarəetmə Sistemi
-3.2. | “Milli Məkan Məlumatları” informasiya sistemi[^7]
+3.2. | “Milli Məkan Məlumatları” informasiya sistemi[^8]
  | 4. Vergilər Nazirliyi üzrə
 4.1. | Avtomatlaşdırılmış Vergi İnformasiya Sistemi
  | 5. Energetika Nazirliyi üzrə
 5.1. | Energetika Nazirliyi tərəfindən verilən xüsusi razılıqlar (lisenziyalar) üzrə informasiya ehtiyatı
  | 6. Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi üzrə
-6.1.[^8] | Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin mərkəzləşdirilmiş elektron informasiya sistemi[^9]
+6.1.[^9] | Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin mərkəzləşdirilmiş elektron informasiya sistemi[^10]
 6.1-1. | Fərdi uçot sistemində sığortaolunanların məlumat bazası
-6.1-2. | Pensiyaçılar üzrə informasiya ehtiyatı[^10]
+6.1-2. | Pensiyaçılar üzrə informasiya ehtiyatı[^11]
 6.2. | Əlilliyi olan şəxslər üzrə informasiya sistemi
 6.3. | Sosial müavinət və təqaüdlər üzrə informasiya sistemi
-6.4.[^11] | Məşğulluq üzrə vakansiya və müavinətlərin informasiya sistemi
- | 7. Mədəniyyət və Turizm Nazirliyi üzrə[^12]
+6.4.[^12] | Məşğulluq üzrə vakansiya və müavinətlərin informasiya sistemi
+ | 7. Mədəniyyət və Turizm Nazirliyi üzrə[^13]
 7.1. | Dövlət rəsm qalereyalarında saxlanılan əsərlərin reyestri
-7.2. | CİS naviqasiya sistemi (gomap.az)[^13]
- | 8. Elm və Təhsil Nazirliyi üzrə[^14]
-8.1. | Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi[^15]
+7.2. | CİS naviqasiya sistemi (gomap.az)[^14]
+ | 8. Elm və Təhsil Nazirliyi üzrə[^15]
+8.1. | Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi[^16]
  | 9. Səhiyyə Nazirliyi üzrə
 9.1. | Vətəndaşın Elektron Sağlamlıq Kartı Sistemi
 9.2. | Tibbi Müayinə Kartı Sistemi
 9.3. | Tibb kadrlarının vahid reyestri
 9.4. | Dərman vasitələrinin dövlət reyestri
-9.5. | Dərman vasitələrinin təqib və izləmə sistemi[^16]
- | 10. Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə[^17]
+9.5. | Dərman vasitələrinin təqib və izləmə sistemi[^17]
+ | 10. Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə[^18]
 10.1. | Azərbaycan Respublikasının Dövlət Gəmi və Berbout-çarter Reyestri
 10.2. | Dənizçinin şəxsiyyət sənədinin fərdiləşdirilməsi üzrə informasiya sistemi
 10.3. | İxrac nəzarətinə düşən mallar (işlər, xidmətlər, əqli fəaliyyətin nəticələri) üzrə icazənin verilməsi ilə bağlı informasiya ehtiyatı
@@ -62,20 +63,20 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 12.1. | Kənd təsərrüfatı subyektlərinin informasiya və monitorinq sistemi
 12.2. | Kənd təsərrüfatı məhsulları istehsalçılarının qeydiyyat sistemi
  | 13. Dövlət Şəhərsalma və Arxitektura Komitəsi üzrə
-13.1. [^18] | Şəhərsalma və tikinti fəaliyyətinin vahid informasiya təminatı sistemi
+13.1. [^19] | Şəhərsalma və tikinti fəaliyyətinin vahid informasiya təminatı sistemi
  | 14. Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi üzrə
 14.1. | Respublikanın müxtəlif regionlarında faktiki məskunlaşan və elektrik enerjisi istehlakçıları olan məcburi köçkünlərin elektron formatda adlı siyahılarından ibarət informasiya ehtiyatı
 14.2. | Verilmiş status sənədləri üzrə informasiya ehtiyatı
-14.3.[^19] | Müavinət alan məcburi köçkünlərin adlı siyahıdan ibarət informasiya ehtiyatı
+14.3.[^20] | Müavinət alan məcburi köçkünlərin adlı siyahıdan ibarət informasiya ehtiyatı
  | 15. Dövlət Gömrük Komitəsi üzrə
 15.1. | Gömrük xidmətinin vahid avtomatlaşdırılmış idarəetmə sistemi
-15.2.[^20] | Dövlət Gömrük Komitəsinin Tibbi Xidmət İdarəsinin Həkim-Tibb Komissiyasının məlumat sistemi
- | 16. Dövlət Torpaq və Xəritəçəkmə Komitəsi üzrə[^21]
+15.2.[^21] | Dövlət Gömrük Komitəsinin Tibbi Xidmət İdarəsinin Həkim-Tibb Komissiyasının məlumat sistemi
+ | 16. Dövlət Torpaq və Xəritəçəkmə Komitəsi üzrə[^22]
 16.1. | Hüquqi və fiziki şəxslərə verilmiş torpaq sahələri üzrə informasiya ehtiyatı
  | 17. Əmlak Məsələləri Dövlət Komitəsi üzrə
 17.1. | Daşınmaz Əmlakın Qeydiyyatı, Kadastrı və İdarə Edilməsi Sistemi
 17.2. | Ünvan Reyestri İnformasiya Sistemi
-17.3. | İpoteka Kağızının Elektron Sistemi[^22]
+17.3. | İpoteka Kağızının Elektron Sistemi[^23]
  | 18. Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi üzrə
 18.1. | Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı
 18.2. | Məişət zorakılığı ilə bağlı məlumat bankı
@@ -91,25 +92,25 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 20.4. | Akkreditasiya olunmuş laboratoriyalar üzrə informasiya ehtiyatı
 20.5. | Dövlət standartları üzrə informasiya ehtiyatı
 20.6. | İnzibati qərarların informasiya ehtiyatı
- | 21. Dövlət Sosial Müdafiə Fondu üzrə[^23]
+ | 21. Dövlət Sosial Müdafiə Fondu üzrə[^24]
 21.1. | Fərdi uçot sistemində sığortaolunanların məlumat bazası
 21.2. | Pensiyaçılar üzrə informasiya ehtiyatı
- | 22. Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi üzrə[^24]
-22.1. | Azərbaycan Respublikasının Dövlət Qulluqçuları Reyestri
-22.2. | Tələbə-məzun” dövlət elektron məlumat sistemi[^25]
-22.3. | “Şagird-məzun” dövlət elektron məlumat sistemi[^26]
+ | 22. Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi üzrə[^25]
+22.1. | Dövlət qulluqçularının reyestri[^26]
+22.2. | Tələbə-məzun” dövlət elektron məlumat sistemi[^27]
+22.3. | “Şagird-məzun” dövlət elektron məlumat sistemi[^28]
  | 23. Dövlət Miqrasiya Xidməti üzrə
 23.1. | Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin vahid miqrasiya məlumat sistemi
- | 24. Əqli Mülkiyyət Agentliyi üzrə[^27]
+ | 24. Əqli Mülkiyyət Agentliyi üzrə[^29]
 24.1. | “Qeydiyyat” elektron məlumat bazası
  | 25. Satınalmalar üzrə Dövlət Agentliyi üzrə
 25.1. | Açıq tender elanları üzrə informasiya ehtiyatı
 25.2. | Satınalma müqavilələri üzrə informasiya ehtiyatı
 25.3. | Təkliflər sorğusu elanları üzrə informasiya ehtiyatı
 25.4. | Kotirovka sorğusu elanları üzrə informasiya ehtiyatı
- | 26. Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi üzrə[^28]
+ | 26. Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi üzrə[^30]
 26.1. | Bərpa olunan enerji mənbələri üzrə elektron kadastr və məlumatların emalı sistemi
- | 27. Dövlət Dəniz Administrasiyası üzrə[^29]
+ | 27. Dövlət Dəniz Administrasiyası üzrə[^31]
 27.1. | Azərbaycan Respublikasının Dövlət gəmi və Berbout-çarter Reyestri
 27.2. | Dənizçinin şəxsiyyət sənədinin fərdiləşdirilməsi üzrə informasiya sistemi
  | 28. Dövlət Mülki Aviasiya Administrasiyası üzrə
@@ -119,45 +120,45 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 29.1. | Elektron arxiv məlumat sistemi
  | 30. “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə
 30.1. | “Azərsu” ASC-nin Abonent Sistemi və Coğrafi İnformasiya Sistemi
- | 31. “Azərenerji” Açıq Səhmdar Cəmiyyəti üzrə[^30]
+ | 31. “Azərenerji” Açıq Səhmdar Cəmiyyəti üzrə[^32]
 31.1. | Enerji Təchizatının Avtomatlaşdırılmış İdarəetmə sistemi
- | 32. “Azərişıq” Açıq Səhmdar Cəmiyyəti üzrə[^31]
+ | 32. “Azərişıq” Açıq Səhmdar Cəmiyyəti üzrə[^33]
 32.1. | “Azərişıq” ASC-nin abunəçiləri üzrə “Əhali” abunə informasiya bazası
  | 33. Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi üzrə
 33.1. | Qaz abunəçiləri üzrə informasiya ehtiyatı
- | 34. Müdafiə Nazirliyi üzrə[^32]
+ | 34. Müdafiə Nazirliyi üzrə[^34]
 34.1. | Müdafiə Nazirliyinin xüsusi təyinatlı təhsil müəssisələrinin vahid məlumat sistemi
-34.2[^33] | Müdafiə Nazirliyinin hərbi-həkim komissiyasının (hərbi-uçuş komissiyasının) məlumat sistemi
- | 35. Tələbə Qəbulu üzrə Dövlət Komissiyası üzrə[^34]
+34.2[^35] | Müdafiə Nazirliyinin hərbi-həkim komissiyasının (hərbi-uçuş komissiyasının) məlumat sistemi
+ | 35. Tələbə Qəbulu üzrə Dövlət Komissiyası üzrə[^36]
 35.1. | “Tələbə-məzun” dövlət elektron məlumat sistemi
  | 36. Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti üzrə
 36.1. | Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin Vahid elektron informasiya sistemi
- | 37. Maliyyə Bazarlarına Nəzarət Palatası üzrə[^35]
+ | 37. Maliyyə Bazarlarına Nəzarət Palatası üzrə[^37]
 37.1. | Maliyyə Bazarlarına Nəzarət Palatasının Mərkəzləşdirilmiş Kredit Reyestri
  | 38. Yerli icra hakimiyyəti başçısının inzibati ərazi dairəsi və sahə inzibati ərazi dairəsi üzrə nümayəndəlikləri üzrə
 38.1. | Ailə tərkibi və təsərrüfatı barədə məlumatlar
 38.2. | Qəyyumluqda (himayədə) olan uşaqlar barədə məlumatlar
- | 39. Fövqəladə Hallar Nazirliyi üzrə[^36]
+ | 39. Fövqəladə Hallar Nazirliyi üzrə[^38]
 39.1. | Fövqəladə Hallar Nazirliyinin Tibb Xidmətinin Xüsusi Həkim Ekspertiza Komissiyasının məlumat sistemi
  | 40. Dövlət Sərhəd Xidməti üzrə
 40.1. | Dövlət Sərhəd Xidmətinin Hərbi-Həkim Komissiyasının məlumat sistemi
- | 41. “Azərsığorta” Açıq Səhmdar Cəmiyyəti üzrə[^37]
+ | 41. “Azərsığorta” Açıq Səhmdar Cəmiyyəti üzrə[^39]
 41.1. | Sığortaolunanlar barədə informasiya ehtiyatı
- | 42. Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondu üzrə:[^38]
-42.1. | “Elektron ipoteka və kredit zəmanət” sistemi[^39]
- | 43. Azərbaycan Respublikasının Prezidenti yanında Mənzil İnşaatı Dövlət Agentliyi üzrə:[^40]
+ | 42. Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondu üzrə:[^40]
+42.1. | “Elektron ipoteka və kredit zəmanət” sistemi[^41]
+ | 43. Azərbaycan Respublikasının Prezidenti yanında Mənzil İnşaatı Dövlət Agentliyi üzrə:[^42]
 43.1. | “Güzəştli mənzil” sistemi
- | 44. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi üzrə:[^41]
+ | 44. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi üzrə:[^43]
 44.1. | Dövlət Xidmətlərinin Elektron Reyestri
- | 44-1. Dövlət Turizm Agentliyi üzrə:[^42]
+ | 44-1. Dövlət Turizm Agentliyi üzrə:[^44]
 44-1.1. | CİS naviqasiya sistemi (gomap.az)
- | 45. Kredit büroları üzrə[^43]
+ | 45. Kredit büroları üzrə[^45]
 45.1. | Kredit tarixçələrinin məlumat bazası
- | 46. Azərbaycan Respublikasının Baş Prokurorluğu üzrə:[^44]
+ | 46. Azərbaycan Respublikasının Baş Prokurorluğu üzrə:[^46]
 46.1. | “Elektron prokurorluq” informasiya sistemi
- | 47. Azərbaycan Respublikasının Medianın İnkişafı Agentliyi üzrə:[^45]
+ | 47. Azərbaycan Respublikasının Medianın İnkişafı Agentliyi üzrə:[^47]
 47.1. | “Media Reyestri” informasiya ehtiyatı
-Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^46]
+Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^48]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 1 may tarixli 118 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 2 nömrəli əlavə
 İnformasiya sistemlərinin və ehtiyatlarının, elektron xidmətlərin “Elektron hökumət” portalına qoşulması üçün Texniki Tələblər
 1. Ümumi müddəalar
@@ -260,7 +261,7 @@ Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002
 6.6. Portala qoşulmuş informasiya sistemləri arasında avtomatik sorğular əsasında aparılan informasiya mübadiləsi zamanı sorğunun təşəbbüskarı olan Portal iştirakçısının məlumat mübadiləsinin aparılması üzrə səlahiyyətli şəxs (şəxslər) elektron xidmət istifadəçisi hesab edilir.
 6.7. İnformasiya sisteminə Portal istifadəçisinin müraciət hüquqları Portal iştirakçısı tərəfindən müəyyənləşdirilməlidir.
 6.8. Portaldan istifadə prosesində informasiya təhlükəsizliyi ilə bağlı baş verən problemlər haqqında məlumatlar Portalın operatoru tərəfindən qeydə alınmalı və saxlanılmalıdır.
-Qeyd. Bu Texniki Tələblərdə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^47]
+Qeyd. Bu Texniki Tələblərdə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^49]
  | “İnformasiya sistemlərinin və ehtiyatlarının, elektron xidmətlərin “Elektron hökumət” portalına qoşulması üçün Texniki Tələblər”ə 1 nömrəli əlavə
 İnformasiya sistemlərinin və ehtiyatlarının “Elektron hökumət” portalına qoşulması üçün
 Ərizə
@@ -300,69 +301,74 @@ Qeyd. Bu Texniki Tələblərdə dəyişikliklər Azərbaycan Respublikası Prezi
 31. 19 aprel 2024-cü il tarixli 218 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2024-cü il, “Xalq” qəzeti, 21 aprel 2024-ci il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 470)
 32. 21 noyabr 2024-cü il tarixli 487 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 noyabr 2024-cü il, “Xalq” qəzeti, 26 noyabr 2024-ci il, № 260, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1263)
 33. 15 iyul 2025-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 iyul 2025-ci il, “Xalq” qəzeti, 23 iyul 2025-ci il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 715)
+34. 18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 dekabr 2025-ci il, “Xalq” qəzeti, 6 yanvar 2026-cı il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1248)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
-[^2]: 15 noyabr 2016-cı il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 2.2-ci bəndində “Notariat Sənədlərinin Elektron Məlumat Bankı” sözləri “Elektron notariat” sözləri ilə əvəz edilmişdir.
-[^3]: 14 sentyabr 2017-ci il tarixli 375 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 2.4-cü bəndi yeni redaksiyada verilmişdir.
+[^1]: 18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 5-ci hissə əlavə edilmişdir.
+[^2]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
+[^3]: 15 noyabr 2016-cı il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 2.2-ci bəndində “Notariat Sənədlərinin Elektron Məlumat Bankı” sözləri “Elektron notariat” sözləri ilə əvəz edilmişdir.
+[^4]: 14 sentyabr 2017-ci il tarixli 375 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 2.4-cü bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.4. | “Qeyri-kommersiya hüquqi şəxslər” avtomatlaşdırılmış qeydiyyat informasiya sistemi
-[^4]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.7-ci bənd əlavə edilmişdir.
-[^5]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 2.8-ci bənd əlavə edilmişdir.
+[^5]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.7-ci bənd əlavə edilmişdir.
+[^6]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 2.8-ci bənd əlavə edilmişdir.
     14 sentyabr 2017-ci il tarixli 375 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 2.8-ci bəndi ləğv edilmişdir.
-[^6]: 13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 3-cü hissəsindən və 3.1-ci bəndindən “və Sənaye” sözləri çıxarılmışdır.
-[^7]: 15 iyul 2025-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 3.2-ci bənd əlavə edilmişdir.
-[^8]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci bənd yeni redaksiyada verilmişdir.
+[^7]: 13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 3-cü hissəsindən və 3.1-ci bəndindən “və Sənaye” sözləri çıxarılmışdır.
+[^8]: 15 iyul 2025-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 3.2-ci bənd əlavə edilmişdir.
+[^9]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     6.1. | Ünvanlı sosial yardım alan ailələr üzrə informasiya sistemi
-[^9]: 4 fevral 2019-cu il tarixli 33 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 6.1-ci bəndinə “mərkəzləşdirilmiş” sözündən sonra “elektron” sözü əlavə edilmişdir.
-[^10]: 21 sentyabr 2016-cı il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 6.1-1-ci və 6.1-2-ci bəndlər əlavə edilmişdir.
+[^10]: 4 fevral 2019-cu il tarixli 33 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 6.1-ci bəndinə “mərkəzləşdirilmiş” sözündən sonra “elektron” sözü əlavə edilmişdir.
+[^11]: 21 sentyabr 2016-cı il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 6.1-1-ci və 6.1-2-ci bəndlər əlavə edilmişdir.
     8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 6.1-1-ci və 6.1-2-ci bəndləri ləğv edilmişdir.
-[^11]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.2 - 6.4-cü bəndlər ləğv edilmişdir.
-[^12]: 5 fevral 2021-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 7-ci hissəsinin adından “və Turizm” sözləri çıxarılmışdır.
-[^13]: 5 fevral 2021-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 7.2-ci bəndi ləğv edilmişdir.
-[^14]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 8-ci hissəsində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^15]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 8.1-ci bəndində “Milli Təhsil Məlumat Bazası” sözləri “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi” sözləri ilə əvəz edilmişdir.
-[^16]: 21 noyabr 2024-cü il tarixli 487 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 9.4-cü və 9.5-ci bəndlər əlavə edilmişdir.
-[^17]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 10-cu hissəsi yeni redaksiyada verilmişdir.
+[^12]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.2 - 6.4-cü bəndlər ləğv edilmişdir.
+[^13]: 5 fevral 2021-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 7-ci hissəsinin adından “və Turizm” sözləri çıxarılmışdır.
+[^14]: 5 fevral 2021-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 7.2-ci bəndi ləğv edilmişdir.
+[^15]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 8-ci hissəsində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^16]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 8.1-ci bəndində “Milli Təhsil Məlumat Bazası” sözləri “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi” sözləri ilə əvəz edilmişdir.
+[^17]: 21 noyabr 2024-cü il tarixli 487 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 9.4-cü və 9.5-ci bəndlər əlavə edilmişdir.
+[^18]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 10-cu hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
      | 10. Nəqliyyat Nazirliyi üzrə
     10.1. | Nəqliyyat Nazirliyi tərəfindən avtomobil nəqliyyatı ilə sərnişin və yük daşımalarına verilmiş xüsusi razılıqlar (lisenziyalar)
-[^18]: 19 aprel 2024-cü il tarixli 218 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 13.1-ci bəndi yeni redaksiyada verilmişdir.
+[^19]: 19 aprel 2024-cü il tarixli 218 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 13.1-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     13.1. | Dövlət Şəhərsalma və Arxitektura Komitəsi tərəfindən verilən xüsusi razılıq (lisenziya) üzrə informasiya ehtiyatı
-[^19]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 14.3-cü bənd əlavə edilmişdir.
-[^20]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 15.2-ci bənd əlavə edilmişdir.
-[^21]: 4 noyabr 2015-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 16-cı hissəsi ləğv edilmişdir.
-[^22]: 18 aprel 2019-cu il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 17.3-cü bənd əlavə edilmişdir.
-[^23]: 21 sentyabr 2016-cı il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 21-ci hissəsi ləğv edilmişdir.
-[^24]: 23 dekabr 2016-cı il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 22-ci hissədə “ Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilmişdir.
-[^25]: 23 dekabr 2016-cı il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 22.2-ci bənd əlavə edilmişdir.
-[^26]: 28 noyabr 2018-ci il tarixli 508 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 22.3-cü bənd əlavə edilmişdir.
-[^27]: 4 fevral 2019-cu il tarixli 33 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 24-cü hissəsində “Müəllif Hüquqları Agentliyi” sözləri “Əqli Mülkiyyət Agentliyi” sözləri ilə əvəz edilmişdir.
-[^28]: 13 yanvar 2024-cü il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 26-cı hissəsindən “Alternativ və” sözləri çıxarılsın və 26.1-ci bəndində “Alternativ və bərpa” sözləri “Bərpa” sözü ilə əvəz edilmişdir.
-[^29]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 27-ci və 28-ci hissələri ləğv edilmişdir.
-[^30]: 7 iyun 2016-cı il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 31-ci hissəsi və 31.1-ci bəndi ləğv edilmişdir.
-[^31]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 32-ci hissədə və 32.1-ci bənddə “Bakıelektrikşəbəkə” sözü “Azərişıq” sözü ilə əvəz edilmişdir.
-[^32]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 34 - 38-ci hissələr əlavə edilmişdir.
-[^33]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 34.2-ci bənd əlavə edilmişdir.
-[^34]: 23 dekabr 2016-cı il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 35-ci hissə ləğv edilmişdir.
-[^35]: 3 mart 2017-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 37-ci hissə yeni redaksiyada verilmişdir.
+[^20]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 14.3-cü bənd əlavə edilmişdir.
+[^21]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 15.2-ci bənd əlavə edilmişdir.
+[^22]: 4 noyabr 2015-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 16-cı hissəsi ləğv edilmişdir.
+[^23]: 18 aprel 2019-cu il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 17.3-cü bənd əlavə edilmişdir.
+[^24]: 21 sentyabr 2016-cı il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 21-ci hissəsi ləğv edilmişdir.
+[^25]: 23 dekabr 2016-cı il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 22-ci hissədə “ Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^26]: 18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 22.1-ci bəndində “Azərbaycan Respublikasının Dövlət Qulluqçuları Reyestri” sözləri “Dövlət qulluqçularının reyestri” sözləri ilə əvəz edilmişdir.
+[^27]: 23 dekabr 2016-cı il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 22.2-ci bənd əlavə edilmişdir.
+[^28]: 28 noyabr 2018-ci il tarixli 508 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 22.3-cü bənd əlavə edilmişdir.
+[^29]: 4 fevral 2019-cu il tarixli 33 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 24-cü hissəsində “Müəllif Hüquqları Agentliyi” sözləri “Əqli Mülkiyyət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^30]: 13 yanvar 2024-cü il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 26-cı hissəsindən “Alternativ və” sözləri çıxarılsın və 26.1-ci bəndində “Alternativ və bərpa” sözləri “Bərpa” sözü ilə əvəz edilmişdir.
+[^31]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 27-ci və 28-ci hissələri ləğv edilmişdir.
+[^32]: 7 iyun 2016-cı il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 31-ci hissəsi və 31.1-ci bəndi ləğv edilmişdir.
+[^33]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 32-ci hissədə və 32.1-ci bənddə “Bakıelektrikşəbəkə” sözü “Azərişıq” sözü ilə əvəz edilmişdir.
+[^34]: 24 avqust 2015-ci il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 34 - 38-ci hissələr əlavə edilmişdir.
+[^35]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 34.2-ci bənd əlavə edilmişdir.
+[^36]: 23 dekabr 2016-cı il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 35-ci hissə ləğv edilmişdir.
+[^37]: 3 mart 2017-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 37-ci hissə yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
      | 37. Mərkəzi Bank üzrə
     37.1. | Mərkəzi Bankın Mərkəzləşdirilmiş Kredit Reyestri
     11 sentyabr 2018-ci il tarixli 383 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 37-ci hissəsi ləğv edilmişdir.
-[^36]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 39 - 41-ci hissələr əlavə edilmişdir.
-[^37]: 2 fevral 2023-cü il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 41-ci hissəsində “Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkəti” sözləri “Azərsığorta” Açıq Səhmdar Cəmiyyəti” sözləri ilə əvəz edilmişdir.
-[^38]: 28 mart 2017-ci il tarixli 111 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 42-ci hissə əlavə edilmişdir.
+[^38]: 30 mart 2016-cı il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 39 - 41-ci hissələr əlavə edilmişdir.
+[^39]: 2 fevral 2023-cü il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 41-ci hissəsində “Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkəti” sözləri “Azərsığorta” Açıq Səhmdar Cəmiyyəti” sözləri ilə əvəz edilmişdir.
+[^40]: 28 mart 2017-ci il tarixli 111 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 42-ci hissə əlavə edilmişdir.
     8 may 2018-ci il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 42-ci hissəsində “Azərbaycan İpoteka Fondu” Açıq Səhmdar Cəmiyyəti” sözləri “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondu” sözləri ilə əvəz edilmişdir.
-[^39]: 19 sentyabr 2018-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 42.1-ci bəndində “Elektron ipoteka” sözləri “Elektron ipoteka və kredit zəmanət” sözləri ilə əvəz edilmişdir.
-[^40]: 29 sentyabr 2017-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 43-cü hissə əlavə edilmişdir.
+[^41]: 19 sentyabr 2018-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 42.1-ci bəndində “Elektron ipoteka” sözləri “Elektron ipoteka və kredit zəmanət” sözləri ilə əvəz edilmişdir.
+[^42]: 29 sentyabr 2017-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 43-cü hissə əlavə edilmişdir.
     8 iyun 2018-ci il tarixli 260 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 43-cü hissəsindən “Prezidenti yanında” sözləri çıxarılmışdır.
-[^41]: 13 fevral 2018-ci il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 44-cü hissə əlavə edilmişdir.
-[^42]: 5 fevral 2021-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 44-1-ci hissə əlavə edilmişdir.
-[^43]: 13 iyun 2018-ci il tarixli 262 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 45-ci hissə əlavə edilmişdir.
-[^44]: 9 avqust 2022-ci il tarixli 293 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 46-cı hissə əlavə edilmişdir.
-[^45]: 6 fevral 2023-cü il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 47-ci hissə əlavə edilmişdir.
-[^46]: 3 mart 2017-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavənin cədvəlindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
-[^47]: 3 mart 2017-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavənin 6.8-ci bəndindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^43]: 13 fevral 2018-ci il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 44-cü hissə əlavə edilmişdir.
+[^44]: 5 fevral 2021-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 44-1-ci hissə əlavə edilmişdir.
+[^45]: 13 iyun 2018-ci il tarixli 262 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 45-ci hissə əlavə edilmişdir.
+[^46]: 9 avqust 2022-ci il tarixli 293 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 46-cı hissə əlavə edilmişdir.
+[^47]: 6 fevral 2023-cü il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda 47-ci hissə əlavə edilmişdir.
+[^48]: 3 mart 2017-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavənin cədvəlindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
+    18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın “Qeyd” hissəsi ləğv edilmişdir.
+[^49]: 3 mart 2017-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavənin 6.8-ci bəndindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
+    18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İnformasiya sistemlərinin və ehtiyatlarının, elektron xidmətlərin “Elektron hökumət” portalına qoşulması üçün Texniki Tələblər”in “Qeyd” hissəsi ləğv edilmişdir.

@@ -1,9 +1,8 @@
-body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 “Dövlət orqanlarının kadr siyasəti və insan resurslarının idarə edilməsi sahəsində illik iş planlarının və həmin planlara əsasən illik hesabatların tərtib edilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2018-ci il 23 noyabr tarixli 739 nömrəli Sərəncamı ilə təsdiq edilmiş “Azərbaycan Respublikasında dövlət qulluğunun inkişafına dair 2019−2025-ci illər üçün Strategiya”nın 2019-2021-ci illərdə icrası üzrə Fəaliyyət Planının 8.2.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət orqanlarının kadr siyasəti və insan resurslarının idarə edilməsi sahəsində illik iş planlarının və həmin planlara əsasən illik hesabatların tərtib edilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 21 dekabr 2022-ci il
@@ -27,7 +26,7 @@ QAYDASI
 2. dövlət qulluğu vəzifələri üzrə müsahibə proqramlarının təsdiqi;
 3. ilk dəfə dövlət qulluğuna qəbul olunmuş işçilərin staj və sınaq keçməsinin təşkili;
 4. müsahibə zamanı müvəffəqiyyət əldə etmiş, lakin vakant inzibati vəzifəyə təyin olunmamış namizədlərin, habelə dövlət qulluqçularının sayı və ya ştatların ixtisarı ilə əlaqədar dövlət qulluğuna xitam verilmiş dövlət qulluqçularının ehtiyat kadrlar siyahısına daxil edilməsinə və analoji vəzifələrə təyin olunmasına dair təkliflərin verilməsi;
-5. dövlət qulluqçuları barədə məlumatların Dövlət Qulluqçularının Reyestrinə daxil edilməsinin Azərbaycan Respublikası Prezidentinin 2006-cı il 21 iyun tarixli 420 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Qulluqçuları Reyestrinin aparılması Qaydaları”na uyğun olaraq təmin olunması;
+5. dövlət qulluqçuları barədə məlumatların Dövlət qulluqçularının reyestrinə daxil edilməsinin Azərbaycan Respublikası Prezidentinin 2025-ci il 17 may tarixli 395 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət qulluqçularının reyestrinin aparılması Qaydası”na uyğun olaraq təmin olunması;[^2]
 6. ehtiyat kadrlar siyahısına daxil edilmiş şəxslərin peşəkarlığının artırılması və təcrübə keçməsi üçün onların təlimlərə cəlb edilməsi;
 7. rəhbər vəzifələrin tutulması üçün ehtiyat kadrların formalaşdırılması işinin təşkili;
 8. dövlət qulluğunda yardımçı vəzifələrin və dövlət qulluğu hesab edilməyən vəzifələrin tutulması üçün dövlət qulluğu və əmək qanunvericiliyi ilə müəyyən edilmiş qaydada tədbirlərin görülməsi;
@@ -43,7 +42,7 @@ QAYDASI
 18. əmək qanunvericiliyinin tələblərinə uyğun olaraq kadr uçotunun təşkili, kadr və əməyin mühafizəsi işlərinin həyata keçirilməsi;
 19. dövlət orqanının və strukturuna daxil olan qurumların kadr siyasətinin formalaşdırılması üçün zəruri təkliflərin verilməsi və həmin siyasətin həyata keçirilməsində iştirak edilməsi;
 20. dövlət orqanının strukturuna daxil olan qurumlarda kadrlarla işin vəziyyətinin yoxlanılması, həmin qurumlarda dövlət qulluğu və əmək qanunvericiliyinin icra vəziyyətinin öyrənilməsi və aşkar olunmuş çatışmazlıqların aradan qaldırılması barədə təkliflərin hazırlanması;
-21. ali və orta ixtisas təhsili müəssisələrinin rəhbərlərinin müraciətləri əsasında həmin müəssisələrin tələbələrinin dövlət orqanında ixtisas üzrə təcrübə keçməsinin müqavilə əsasında təşkili;[^1]
+21. ali və orta ixtisas təhsili müəssisələrinin rəhbərlərinin müraciətləri əsasında həmin müəssisələrin tələbələrinin dövlət orqanında ixtisas üzrə təcrübə keçməsinin müqavilə əsasında təşkili;[^3]
 22. dövlət orqanında və dövlət orqanının strukturuna daxil olan qurumlarda dövlət qulluğu ilə bağlı maarifləndirmə işinin həyata keçirilməsinin təşkili.
 2.6. İllik iş planına daxil edilmiş hər bir tədbirin icrası ilə bağlı əldə edilməsi gözlənilən konkret nəticələr müəyyən edilir.
 2.7. İllik iş planına daxil edilmiş hər bir tədbirin icrasına məsul olan vəzifəli şəxs və ya şəxslər qeyd edilir. Tədbirin icrası ilə bağlı bir neçə məsul şəxs müəyyən edildikdə ilk qeyd edilən şəxs əsas icraçı hesab edilir. Əsas icraçı digər icraçılarla birlikdə tədbirin icrasını təmin edir. İcraçılar tədbirlərin vaxtında və keyfiyyətli icrası üçün eyni dərəcədə məsuliyyət daşıyırlar.
@@ -63,6 +62,13 @@ _________________________ kadr siyasəti və insan resurslarının idarə edilm�
 Sıra №-si | Tədbirin adı | İcraya məsul şəxs | Tam icra olunub | Qismən icra olunub | İcra olunmayıb | Qeyd
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 may 2024-cü il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 may 2024-cü il, “Azərbaycan” qəzeti, 4 may 2024-cü il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 576)
+2. 18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 dekabr 2025-ci il, “Xalq” qəzeti, 6 yanvar 2026-cı il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1248)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 may 2024-cü il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının kadr siyasəti və insan resurslarının idarə edilməsi sahəsində illik iş planlarının və həmin planlara əsasən illik hesabatların tərtib edilməsi Qaydası”nın 2.5.2-ci yarımbəndinin 21-ci abzasında “istehsalat təcrübəsi” sözləri “ixtisas üzrə təcrübə” sözləri ilə əvəz edilmişdir.
+[^1]: 18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+[^2]: 18 dekabr 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının kadr siyasəti və insan resurslarının idarə edilməsi sahəsində illik iş planlarının və həmin planlara əsasən illik hesabatların tərtib edilməsi Qaydası”nın 2.5.2-ci yarımbəndinin 5-ci abzası yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5. dövlət qulluqçuları barədə məlumatların Dövlət Qulluqçularının Reyestrinə daxil edilməsinin Azərbaycan Respublikası Prezidentinin 2006-cı il 21 iyun tarixli 420 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Qulluqçuları Reyestrinin aparılması Qaydaları”na uyğun olaraq təmin olunması;
+[^3]: 2 may 2024-cü il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının kadr siyasəti və insan resurslarının idarə edilməsi sahəsində illik iş planlarının və həmin planlara əsasən illik hesabatların tərtib edilməsi Qaydası”nın 2.5.2-ci yarımbəndinin 21-ci abzasında “istehsalat təcrübəsi” sözləri “ixtisas üzrə təcrübə” sözləri ilə əvəz edilmişdir.
