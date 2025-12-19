@@ -74,6 +74,7 @@ SİYAHISI
 Sıra №-si | Müəssisənin (qan bankının) adı
 Azərbaycan Respublikasının Xüsusi Tibb Xidməti
 1. | Mərkəzi Klinik Xəstəxananın qanköçürmə şöbəsi
+2. | “Gəncə Müalicə Diaqnostika Mərkəzi” MMC-nin qanköçürmə şöbəsi[^3]
 Azərbaycan Respublikasının Səhiyyə Nazirliyi
 1. | Respublika Qan Bankı üzrə:
 1.1. | Respublika Qan Bankının Gəncə bölməsi
@@ -158,6 +159,7 @@ Naxçıvan Muxtar Respublikası
 4. 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 12 aprel 2020-ci il, № 68, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №4, maddə 481)
 5. 10 oktyabr 2020-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 oktyabr 2020-ci il, № 211, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1272)
 6. 4 dekabr 2024-cü il tarixli 511 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 dekabr 2024-cü il, “Xalq” qəzeti, 11 dekabr 2024-cü il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, I kitab, maddə 1316)
+7. 19 dekabr 2025-ci il tarixli 405 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 dekabr 2025-ci il, “Xalq” qəzeti, 6 yanvar 2026-cı il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1250)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qanın, qan komponentlərinin tədarükü, emalı, saxlanması və bölüşdürülməsi ilə məşğul olan qan xidməti müəssisələrinin (qan banklarının) Siyahısı”nın 1-ci hissəsində “B.Eyvazov adına Elmi Tədqiqat Hematologiya və Transfuziologiya İnstitutunun” sözləri “Milli Hematologiya və Transfuziologiya Mərkəzinin” sözləri ilə əvəz edilmişdir.
@@ -241,3 +243,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     66. | Yevlax Mərkəzi Rayon Xəstəxanasının qanköçürmə şöbəsi
     67. | Zaqatala Mərkəzi Rayon Xəstəxanasının qanköçürmə şöbəsi
     68. | Zərdab Mərkəzi Rayon Xəstəxanasının qanköçürmə şöbəsi
+[^3]: 19 dekabr 2025-ci il tarixli 405 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qanın, qan komponentlərinin tədarükü, emalı, saxlanması və bölüşdürülməsi ilə məşğul olan qan xidməti müəssisələrinin (qan banklarının) Siyahısı”nın “Azərbaycan Respublikasının Xüsusi Tibb Xidməti” bölməsinə yeni məzmunda 2-ci hissə əlavə edilmişdir.
