@@ -1020,7 +1020,7 @@ Rəhbərlik
 Başçının birinci müavini | 1
 Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
 Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^101] | 1
+Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^108] | 1
 Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
  | 5
 Sektor müdiri — baş mühasib | 1
@@ -1039,13 +1039,13 @@ Böyük məsləhətçi | 1
  | 3
 Hüquq şöbəsi
 Şöbə müdiri | 1
-Məsləhətçi | 1[^108]
+Məsləhətçi | 1[^109]
  | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^109]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^110]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 2[^110]
+Baş məsləhətçi | 2[^111]
  | 3
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^111]
+Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^112]
 Şöbə müdirinin müavini | 1
 Baş məsləhətçi | 3
 Aparıcı məsləhətçi | 2
@@ -1053,11 +1053,11 @@ Aparıcı məsləhətçi | 2
 Sektor müdiri | 1
 Aparıcı məsləhətçi | 1
  | 8
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^112]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^113]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
-Aqrar məsələlər şöbəsi[^107]
+Aqrar məsələlər şöbəsi[^114]
 Baş məsləhətçi (aqronom) | 1
 Baş məsləhətçi (zootexnik) | 1
 Aparıcı məsləhətçi (iqtisadçı) | 1
@@ -1107,11 +1107,11 @@ Böyük məsləhətçi | 1
  | 3
 Hüquq şöbəsi
 Şöbə müdiri | 1
-Məsləhətçi | 1[^113]
+Məsləhətçi | 1[^115]
  | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^114]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^116]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 2[^115]
+Baş məsləhətçi | 2[^117]
  | 3
 Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
 Baş məsləhətçi | 1
@@ -1120,7 +1120,7 @@ Aparıcı məsləhətçi | 1
 Sektor müdiri | 1
 Böyük məsləhətçi | 1
  | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^116]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^118]
 Şöbə müdiri | 1
 Böyük məsləhətçi | 1
  | 2
@@ -1150,7 +1150,7 @@ Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
  | 3
 Sektor müdiri — baş mühasib | 1
 Sektor müdiri — dini qurumlarla işin təşkilatçısı | 1
-Sektor müdiri — Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkilatçısı[^117] | 1
+Sektor müdiri — Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkilatçısı[^119] | 1
 Başçının köməkçisi | 1
 Baş məsləhətçi (ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə işin aparıcısı) | 1
 Baş məsləhətçi (hüquqşünas) | 1
@@ -1163,19 +1163,19 @@ Böyük mütəxəssis | 1
 İnformasiya təminatı və təhlil sektoru
 Sektor müdiri | 1
 Aparıcı məsləhətçi | 1
- | 14[^118]
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^119]
+ | 14[^120]
+Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^121]
 Baş məsləhətçi | 1
 Aparıcı məsləhətçi | 1
  | 2
 Şəhər təsərrüfatı şöbəsi
 Baş məsləhətçi | 1
-Böyük məsləhətçi (aqronom)[^120] | 1
+Böyük məsləhətçi (aqronom)[^122] | 1
  | 2
 Memarlıq və tikinti şöbəsi
 Şöbə müdiri — baş memar | 1
 Baş məsləhətçi (mühəndis) | 1
-Aparıcı məsləhətçi (mühəndis) | 1[^121]
+Aparıcı məsləhətçi (mühəndis) | 1[^123]
  | 2
 Baş mütəxəssis — sürücü | 2
 Baş mütəxəssis — komendant | 1
@@ -1189,7 +1189,7 @@ Rəhbərlik
 İcra hakimiyyətinin başçısı | 1 | 1 | 1
 Başçının birinci müavini | - | 1 | 1
 Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1 | 1 | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^122] | 1 | 1 | 1
+Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^124] | 1 | 1 | 1
 Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1 | 1 | 1
  | 3 | 4 | 4
 Sektor müdiri — baş mühasib | 1 | 1 | 1
@@ -1209,23 +1209,23 @@ Böyük məsləhətçi | 1 | 1 | 1
  | 3 | 3 | 4
 Hüquq şöbəsi
 Şöbə müdiri | 1 | 1 | 1
-Məsləhətçi | 1[^123] | 1 | 1
+Məsləhətçi | 1[^125] | 1 | 1
  | 2 | 2 | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^124]
+İctimai-siyasi və humanitar məsələlər şöbəsi[^126]
 Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1 | 1 | 1
-Baş məsləhətçi | 3[^125] | 3 | 3
+Baş məsləhətçi | 3[^127] | 3 | 3
  | 4 | 4 | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^126]
+Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^128]
 Şöbə müdirinin müavini | 1 | 1 | 1
 Baş məsləhətçi | 1 | 3 | 3
 Böyük məsləhətçi | 2 | - | -
 Aparıcı məsləhətçi | 1 | 1 | 1
  | 5 | 5 | 5
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^127]
+Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^129]
 Şöbə müdiri | 1 | 1 | 1
 Böyük məsləhətçi | 1 | 1 | 1
  | 2 | 2 | 2
-Aqrar məsələlər şöbəsi[^107]
+Aqrar məsələlər şöbəsi[^130]
 Baş məsləhətçi (aqronom) | - | 1 | 1
 Böyük məsləhətçi (aqronom) | 1 | - | -
 Baş məsləhətçi (zootexnik) | - | 1 | 1
@@ -1351,8 +1351,9 @@ Xadimə | 1 | 1
 68. 15 aprel 2024-cü il tarixli 32 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 aprel 2024-cü il, “Xalq” qəzeti, 16 aprel 2024-cü il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 379)
 69. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
 70. 22 may 2025-ci il tarixli 397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 23 may 2025-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 459)
-71. 13 avqust 2025-ci il tarixli 478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 avqust 2025-ci il, “Azərbaycan” qəzeti, 15 avqust 2025-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 763) (Bu Fərman 2026-cı il yanvarın 1-dən qüvvəyə minir.)
+71. 13 avqust 2025-ci il tarixli 478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 avqust 2025-ci il, “Azərbaycan” qəzeti, 15 avqust 2025-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 763)
 72. 28 noyabr 2025-ci il tarixli 539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+73. 19 dekabr 2025-ci il tarixli 556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 dekabr 2025-ci il, “Azərbaycan” qəzeti, 20 dekabr 2025-ci il, № 268)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2384 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4 - 3.6-cı bəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
@@ -1731,14 +1732,15 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
      | 5
 [^106]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
 [^107]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
-[^108]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^109]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^108]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+[^109]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^110]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 4
      | 4
-[^110]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
-[^111]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^111]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
+[^112]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 1
@@ -1747,38 +1749,40 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Sektor müdiri | 1
     Aparıcı məsləhətçi | 1
      | 4
-[^112]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^113]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^114]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^113]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^114]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
+[^115]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^116]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 4
      | 4
-[^115]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
-[^116]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^117]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin yeddinci sətirdən sonra yeni məzmunda yeni səkkizinci sətir əlavə edilmişdir.
-[^118]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Rəhbərlik” bölməsinin on doqquzuncu sətrində “12” rəqəmi “13” rəqəmi ilə əvəz edilmişdir və altıncı (“Sektor müdiri — baş mühasib”) sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
+[^117]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
+[^118]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^119]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin yeddinci sətirdən sonra yeni məzmunda yeni səkkizinci sətir əlavə edilmişdir.
+[^120]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Rəhbərlik” bölməsinin on doqquzuncu sətrində “12” rəqəmi “13” rəqəmi ilə əvəz edilmişdir və altıncı (“Sektor müdiri — baş mühasib”) sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
     7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin iyirminci sətirdə “13” rəqəmləri “14” rəqəmləri ilə əvəz edilmişdir.
-[^119]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^121]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 2
     Aparıcı məsləhətçi | 1
      | 3
-[^120]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Şəhər təsərrüfatı şöbəsi” bölməsinin üçüncü sətrindən “(aqronom)” sözü çıxarılmışdır.
-[^121]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Memarlıq və tikinti şöbəsi” bölməsinin dördüncü sətri ləğv edilmişdir və həmin bölmənin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^122]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin beşinci sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi (hər üç halda) çıxarılmışdır, yeddinci sətrində “4” və “5” rəqəmləri müvafiq olaraq “3” və “4” rəqəmləri ilə əvəz edilmişdir.
-[^123]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində hər üç halda “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^124]: 26 fevral 2016-cı il tarixli 809 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^122]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Şəhər təsərrüfatı şöbəsi” bölməsinin üçüncü sətrindən “(aqronom)” sözü çıxarılmışdır.
+[^123]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Memarlıq və tikinti şöbəsi” bölməsinin dördüncü sətri ləğv edilmişdir və həmin bölmənin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^124]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin beşinci sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi (hər üç halda) çıxarılmışdır, yeddinci sətrində “4” və “5” rəqəmləri müvafiq olaraq “3” və “4” rəqəmləri ilə əvəz edilmişdir.
+[^125]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində hər üç halda “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+[^126]: 26 fevral 2016-cı il tarixli 809 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5 | 5 | 5
      | 5 | 5 | 5
-[^125]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində hər üç halda “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^126]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^127]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində hər üç halda “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+[^128]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 1 | 1 | 1
     Aparıcı məsləhətçi | 1 | 1 | 1
      | 2 | 2 | 2
-[^127]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^129]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+[^130]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
