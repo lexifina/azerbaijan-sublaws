@@ -56,24 +56,24 @@ Sıra №-si | Xərclərin istiqamətləri | Məbləğ (manatla)
 3.3.2. | “İnnovasiya və Təchizat Mərkəzi” publik hüquqi şəxsin saxlanılma xərcləri | 10 100 000,00
 3.3.3. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki digər hüquqi şəxslərin saxlanılma xərcləri | 10 700 000,00
 3.4. | İcbari tibbi sığorta ödənişləri və dotasiya məbləği, cəmi | 2 655 721 292,00
-3.4.1. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələri üzrə icbari tibbi sığorta ödənişləri və dotasiya məbləği üzrə xərclər | 1 720 956 292,00
+3.4.1. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələri üzrə icbari tibbi sığorta ödənişləri və dotasiya məbləği üzrə xərclər | 1 642 956 292,00[^1]
  | o cümlədən:
-3.4.1.1. | Tibb müəssisələrində kadr potensialının gücləndirilməsi ilə bağlı xərclər | 6 000 000,00
-3.4.1.2. | İşğaldan azad olunmuş ərazilərdə mobil hospitalların saxlanılma xərcləri | 2 500 000,00
-3.4.2. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin dərman, sarğı ləvazimatlarının və materiallarının, maddi-texniki bazasının, kadr təminatının və digər xərclərin maliyyələşdirilməsi | 464 765 000,00
+3.4.1.1. | Tibb müəssisələrində kadr potensialının gücləndirilməsi ilə bağlı xərclər | 3 000 000,00[^2]
+3.4.1.2. | İşğaldan azad olunmuş ərazilərdə mobil hospitalların saxlanılma xərcləri | 1 000 000,00[^3]
+3.4.2. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin dərman, sarğı ləvazimatlarının və materiallarının, maddi-texniki bazasının, kadr təminatının və digər xərclərin maliyyələşdirilməsi | 497 765 000,00[^4]
  | o cümlədən:
 3.4.2.1. | Səhiyyə sahəsində dövlət proqramlarına və tədbirlərə ayrılan vəsait | 149 765 000,00
-3.4.2.2. | Dərman, sarğı ləvazimatlarının və materiallarının alınması üzrə xərclər | 200 000 000,00
-3.4.2.3. | Tibb müəssisələri üçün ərzaq məhsullarının alınması və təminatı üzrə xərclər | 25 000 000,00
-3.4.2.4. | Tibb müəssisələri üçün zəruri tibbi avadanlıq və inventarın alınması | 28 000 000,00
+3.4.2.2. | Dərman, sarğı ləvazimatlarının və materiallarının alınması üzrə xərclər | 190 000 000,00[^5]
+3.4.2.3. | Tibb müəssisələri üçün ərzaq məhsullarının alınması və təminatı üzrə xərclər | 21 300 000,00[^6]
+3.4.2.4. | Tibb müəssisələri üçün zəruri tibbi avadanlıq və inventarın alınması | 63 500 000,00[^7]
 3.4.2.5. | Tibb müəssisələrində daşınmaz əmlakın əsaslı təmiri, yüngül inşaat konstruksiyalarından inşa edilən və asanlıqla quraşdırılıb-sökülə bilən tikililərin, kənd yerlərində modul tipli tibb məntəqələrinin tikintisi və quraşdırılması xərcləri | 35 000 000,00
-3.4.2.6. | Xidməti və xüsusi təyinatlı nəqliyyat vasitələrinin alınması | 10 000 000,00
+3.4.2.6. | Xidməti və xüsusi təyinatlı nəqliyyat vasitələrinin alınması | 21 200 000,00[^8]
 3.4.2.7. | İcbari tibbi sığorta sisteminin rəqəmsallaşdırılması üçün tibb müəssisələrində İT infrastrukturunun qurulması ilə bağlı xərclər | 17 000 000,00
  | o cümlədən:
 3.4.2.7.1. | “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” publik hüquqi şəxsin məlumat mərkəzlərində informasiya təhlükəsizliyinin qorunması və elektron sistemlərin davamlı fəaliyyətinin təmin edilməsi (qeyri-maddi aktivlərin və avadanlığın alınması, quraşdırılması, sazlanması, proqram təminatı, texniki dəstək və lisenziyalar) xərcləri | 15 000 000,00
 3.4.2.7.2. | Digər xərclər | 2 000 000,00
-3.4.3. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyində olmayan tibb müəssisələrinə tibbi xidmətlərə görə sığorta ödənişləri | 430 000 000,00
-3.4.4. | Aptek təşkilatlarına ambulator şəraitdə istifadə olunan dərman vasitələrinə görə sığorta ödənişi | 40 000 000,00
+3.4.3. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyində olmayan tibb müəssisələrinə tibbi xidmətlərə görə sığorta ödənişləri | 495 000 000,00[^9]
+3.4.4. | Aptek təşkilatlarına ambulator şəraitdə istifadə olunan dərman vasitələrinə görə sığorta ödənişi | 20 000 000,00[^10]
 3.5. | Sair xərclər | 20 000 000,00
 3.6. | Sığorta ehtiyatları | 96 877 000,00
 3.6.1. | o cümlədən Naxçıvan Muxtar Respublikası üzrə | 3 387 668,00
@@ -95,3 +95,17 @@ Sıra №-si | Xərclərin istiqamətləri | Məbləğ (manatla)
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 10 fevral 2025-ci il
 № 324
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 dekabr 2025-ci il, “Xalq” qəzeti, 26 dekabr 2025-ci il, № 272, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1148)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.1-ci yarımbəndin “Məbləğ (manatla)” sütununda “1 720 956 292,00” rəqəmləri “1 642 956 292,00” rəqəmləri ilə əvəz edilmişdir.
+[^2]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.1.1-ci abzasın “Məbləğ (manatla)” sütununda “6 000 000,00” rəqəmləri “3 000 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^3]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.1.2-ci abzasın “Məbləğ (manatla)” sütununda “2 500 000,00” rəqəmləri “1 000 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.2-ci yarımbəndin “Məbləğ (manatla)” sütununda “464 765 000,00” rəqəmləri “497 765 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^5]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.2.2-ci abzasın “Məbləğ (manatla)” sütununda “200 000 000,00” rəqəmləri “190 000 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^6]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.2.3-cü abzasın “Məbləğ (manatla)” sütununda “25 000 000,00” rəqəmləri “21 300 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^7]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.2.4-cü abzasın “Məbləğ (manatla)” sütununda “28 000 000,00” rəqəmləri “63 500 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^8]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.2.6-cı abzasın “Məbləğ (manatla)” sütununda “10 000 000,00” rəqəmləri “21 200 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^9]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.3-cü yarımbəndin “Məbləğ (manatla)” sütununda “430 000 000,00” rəqəmləri “495 000 000,00” rəqəmləri ilə əvəz edilmişdir.
+[^10]: 25 dekabr 2025-ci il tarixli 557 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4.4-cü yarımbəndin “Məbləğ (manatla)” sütununda “40 000 000,00” rəqəmləri “20 000 000,00” rəqəmləri ilə əvəz edilmişdir.
