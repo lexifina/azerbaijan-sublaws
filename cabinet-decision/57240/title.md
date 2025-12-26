@@ -2518,7 +2518,7 @@ SİYAHISI
 4. Azərbaycan Respublikasının Daxili İşlər Nazirliyi.
 5. Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi.
 6. Azərbaycan Respublikasının Dövlət Turizm Agentliyi (tabeliyindəki qoruqların və abidələrin mühafizə zonalarının ərazisinə münasibətdə).
-7. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti.
+7. Azərbaycan Respublikasının Dövlət Mühafizə Xidməti.[^2]
 8. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti.
 9. Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi.
 10. Azərbaycan Dövlət Su Ehtiyatları Agentliyi.
@@ -2533,7 +2533,9 @@ SİYAHISI
 19. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti.
 20. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 29 oktyabr 2025-ci il, № 231)
+1. 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 29 oktyabr 2025-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 993)
+2. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1257)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik şəbəkəsinə dair Qaydalar”ın 154.11-ci bəndində “istismarına” sözü “istismara buraxılmasına” sözləri ilə əvəz edilmişdir və həmin bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^2]: 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik şəbəkəsinə dair Qaydalar”a 12 nömrəli əlavə - “Trassanın (yolun) razılaşdırılması ilə bağlı rəyinin alınması tələb olunan orqanların (qurumların) Siyahısı”nın 7-ci hissəsində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.

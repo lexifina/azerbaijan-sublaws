@@ -124,7 +124,7 @@ SİYAHISI
 13. “Azərenerji” Açıq Səhmdar Cəmiyyəti.
 14. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti.
 15. Azərbaycan Respublikasının Dövlət Turizm Agentliyi (tabeliyindəki qoruqların və abidələrin mühafizə zonalarının ərazisinə münasibətdə).
-16. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti.
+16. Azərbaycan Respublikasının Dövlət Mühafizə Xidməti.[^9]
 17. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti.
 18. Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi.
 19. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
@@ -133,7 +133,8 @@ SİYAHISI
 2. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
 3. 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2025-ci il, “Azərbaycan” qəzeti, 26 fevral 2025-ci il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 204)
 4. 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 25 sentyabr 2025-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 877)
-5. 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Azərbaycan” qəzeti, 3 dekabr 2025-ci il, № 255)
+5. 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Azərbaycan” qəzeti, 3 dekabr 2025-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1209)
+6. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1257)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.3-cü bənd əlavə edilmişdir.
@@ -148,3 +149,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     3.15. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 oktyabr tarixli 167 nömrəli Qərarı ilə təsdiq edilmiş “Təhlükə potensiallı obyektlərin dövlət reyestrində qeydiyyatdan keçirilməsi Qaydası”nın tələblərinə uyğun olaraq qazpaylayıcı şəbəkəyə qoşulan təhlükə potensiallı obyektlər kateqoriyasına aid olan tikinti obyektləri təhlükə potensiallı obyektlərin dövlət reyestrində qeydiyyatdan keçirilir.
 [^8]: 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavəyə - “Ərazi planlaşdırılması sənədləri təsdiq edilmiş ərazilərdə (məişət qaz qurğuları quraşdırılan və mövcud qazpaylayıcı şəbəkəyə qoşulan tikinti obyektləri istisna olmaqla), habelə ərazi planlaşdırılması sənədləri təsdiq edilməyən ərazilərdə tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulma müqaviləsi”nə əlavə – “TEXNİKİ ŞƏRTLƏR”dən “M.Y.” hissəsi çıxarılmışdır.
+[^9]: 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5 nömrəli əlavə - “Trassanın (yolun) razılaşdırılması ilə bağlı rəyinin alınması tələb olunan qurumların Siyahısı”nın 16-cı hissəsində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmmişdir.

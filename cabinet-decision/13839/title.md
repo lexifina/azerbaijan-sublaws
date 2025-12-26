@@ -220,7 +220,7 @@ II. | Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları:
 43. | Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi[^100]
 43.1. | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin:
 43.1.1. | regional bölmələri
-44. | Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti[^101]
+44. | Azərbaycan Respublikasının Dövlət Mühafizə Xidməti[^101]
 45. | Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti
 46. | Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi
 47. [^102] | Azərbaycan Dövlət Su Ehtiyatları Agentliyi
@@ -346,8 +346,9 @@ V. | Qanuna əsasən inzibati akt qəbul etmək səlahiyyəti verilmiş hər han
 101. 21 sentyabr 2024-cü il tarixli 437 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2024-cü il, “Xalq” qəzeti, 28 sentyabr 2024-cü il, № 212, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1100)
 102. 1 avqust 2025-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Xalq” qəzeti, 5 avqust 2025-ci il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 802)
 103. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
-104. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217)
+104. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
 105. 2 dekabr 2025-ci il tarixli 365 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 dekabr 2025-ci il, “Xalq” qəzeti, 4 dekabr 2025-ci il, № 256)
+106. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 oktyabr 2020-ci il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı “İnzibati orqanların Təsnifatı”nın II bölməsinin 11-ci hissəsindən (hər iki halda), 11.1-ci, 11.2-ci bəndlərindən “və Turizm” sözləri, 11.3-cü bəndindən “və turizm” sözləri çıxarılmışdır və həmin bölməyə yeni məzmunda 11-1 -ci hissə əlavə edilmişdir.
@@ -602,6 +603,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^99]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 42.1-ci bəndi çıxarılmışdır.
 [^100]: 5 fevral 2018-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 43-cü hissə əlavə edilmişdir.
 [^101]: 25 avqust 2022-ci il tarixli 337 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 44-cü, 45-ci və 46-cı hissələr əlavə edilmişdir.
+    25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 44-cü hissəsində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
 [^102]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 47-ci hissə əlavə edilmişdir.
 [^103]: 4 iyul 2022-ci il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda II-I bölmə əlavə edilmişdir.
 [^104]: 8 fevral 2017-ci il tarixli 42 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsinə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.

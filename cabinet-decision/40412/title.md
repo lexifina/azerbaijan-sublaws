@@ -1543,25 +1543,22 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 39. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti | 1264
 40. | Azərbaycan Respublikasının Xüsusi Tibb Xidməti | 1268
 41. | Azərbaycan Respublikası Maliyyə Nazirliyinin Dövlət Maliyyə Nəzarəti Xidməti | 1274
-42. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti | 1278
-43. | Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti | 1296
-44. | Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti | 1297
-45. | Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti | 1451
-46. | Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidməti | 1462
-47. | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti | 1477
-48. | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Təminat Xidməti | 1479
-49. | Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti | 1482
-50. | Azərbaycan Dövlət Su Ehtiyatları Agentliyi yanında Suların İstifadəsinə və Mühafizəsinə Dövlət Nəzarəti Xidməti | 1634
-51. | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti | 1855
-52. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Dövlət Ekoloji Təhlükəsizlik Xidməti | 1861
-53. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Meşələrin İnkişafı Xidməti | 1862
-54. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Milli Hidrometeorologiya Xidməti | 1863
-55. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti | 1864
-56. | Naxçıvan Muxtar Respublikasının Dövlət Nəqliyyat Xidməti | 1867
-57. | Azərbaycan Respublikasının Təhlükəsizlik Şurası katibinin xidməti | 1870
-58. | Naxçıvan Muxtar Respublikasının Dövlət Baytarlıq Xidməti | 1874
-59. | Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti | 1880
-60. | Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti | 1881
+42. | Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti | 1296
+43. | Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti | 1297
+44. | Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti | 1451
+45. | Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidməti | 1462
+46. | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti | 1477
+47. | Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti | 1482
+48. | Azərbaycan Dövlət Su Ehtiyatları Agentliyi yanında Suların İstifadəsinə və Mühafizəsinə Dövlət Nəzarəti Xidməti | 1634
+49. | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti | 1855
+50. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Dövlət Ekoloji Təhlükəsizlik Xidməti | 1861
+51. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Meşələrin İnkişafı Xidməti | 1862
+52. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Milli Hidrometeorologiya Xidməti | 1863
+53. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti | 1864
+54. | Azərbaycan Respublikasının Təhlükəsizlik Şurası katibinin xidməti | 1870
+55. | Azərbaycan Respublikasının Dövlət Mühafizə Xidməti[^305] | 1880
+56. | Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti | 1881
+57. | Azərbaycan Respublikası Prezidentinin Protokol Xidməti | 1921
  | Fondlar
 61. | Meşələrin qorunub saxlanması və təkrar istehsalı fondu | 1519
 62. | Ətraf mühitin mühafizəsi üzrə dövlət fondu | 1520
@@ -1719,7 +1716,7 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 203. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “Tikilməkdə Olan Obyektlərin Müdiriyyəti” publik hüquqi şəxs | 1636
 204. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “Su və Meliorasiya Kompleksinin Layihələndirilməsi İnstitutu” publik hüquqi şəxs | 1637
 205. | “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs | 1641
-205-1.[^305] | “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs | 1642
+205-1.[^306] | “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs | 1642
 206. | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində “Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxs | 1811
 207. | Bakı Şəhər İcra Hakimiyyətinin tabeliyində “Bakı Nəqliyyat Agentliyi” publik hüquqi şəxs | 1814
 208. | “Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi” publik hüquqi şəxs | 1824
@@ -1742,7 +1739,7 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 225. | Bakı Şəhər İcra Hakimiyyəti başçısının tabeliyində “Dendrologiya Bağı” publik hüquqi şəxs | 1895
 226. | Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində “Təhsildə Keyfiyyət Təminatı Agentliyi” publik hüquqi şəxs | 1896
 227. | “Şuşa şəhəri Dövlət Qoruğu İdarəsi” publik hüquqi şəxs | 1897
-228[^306]. | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxs | 1898
+228[^307]. | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxs | 1898
 229. | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin tabeliyində “Azərbaycan Qida Təhlükəsizliyi İnstitutu” publik hüquqi şəxs | 1899
 230. | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində “Azərbaycan Biznesinin İnkişafı Fondu” publik hüquqi şəxs | 1913
  | Digər tədbirlər
@@ -1811,7 +1808,7 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 293. | İşğaldan azad edilmiş ərazilərdə ödənilmiş kommunal xidmətlərə və məcburi dövlət sosial sığorta haqlarına görə 10 il müddətinə dövlət büdcəsinin vəsaiti hesabına maliyyə yardımının göstərilməsi | 1923
 294. | Azərbaycan Respublikasının maraqlarının beynəlxalq hüquq çərçivəsində qorunması, beynəlxalq məhkəmələrdə təmsil edilməsi və həmin məhkəmələrin qərarlarının icrası ilə bağlı xərclər | 1924
 295. | Dövlət təltiflərinin hazırlanması | 1925
-Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı[^307] Büdcə xərclərinin proqram təsnifatı büdcə sisteminə daxil olan büdcələrin proqramlar üzrə xərclərinin qruplaşmasından ibarətdir. Proqram təsnifatı sektor, proqram, altproqram və tədbir səviyyəsində nəzərdə tutulmaqla, ilk iki rəqəmi sektoru, növbəti iki rəqəmi proqramı, sonrakı iki rəqəmi altproqramı və son üç rəqəmi tədbiri göstərir.
+Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı[^308] Büdcə xərclərinin proqram təsnifatı büdcə sisteminə daxil olan büdcələrin proqramlar üzrə xərclərinin qruplaşmasından ibarətdir. Proqram təsnifatı sektor, proqram, altproqram və tədbir səviyyəsində nəzərdə tutulmaqla, ilk iki rəqəmi sektoru, növbəti iki rəqəmi proqramı, sonrakı iki rəqəmi altproqramı və son üç rəqəmi tədbiri göstərir.
 Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | Tədbirin kodu
 1 | 2 | 3 | 4 | 5 | 6
  | “Təhsil” sektoru | 04 | 00 | 00 | 000
@@ -1915,7 +1912,7 @@ Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | 
 6.1.7. | Azərbaycan Tibb Universitetinin Elmi Tədqiqat Mərkəzinin fəaliyyəti | 04 | 06 | 01 | 074
 6.1.8. | Azərbaycan Respublikası Baş Prokurorluğunun Elm-Tədris Mərkəzinin fəaliyyəti | 04 | 06 | 01 | 075
 6.1.9. | Rəhbər kadrların inkişafı üçün Rəqəmsal Akademiyanın yaradılması | 04 | 06 | 01 | 076
-6.1.10 | Diplomatik sancalıxidmət əməkdaşlarının əlavə təhsilinin təşkili[^308] | 04 | 06 | 01 | 077
+6.1.10 | Diplomatik sancalıxidmət əməkdaşlarının əlavə təhsilinin təşkili[^309] | 04 | 06 | 01 | 077
 6.2. | Altproqram. Dövlət qulluğunda effektivliyin artırılması | 04 | 06 | 02 | 000
 6.2.1. | Dövlət sektorunda insan kapitalının inkişaf etdirilməsi (Yüksəliş proqramından istifadə daxil olmaqla) istiqamətində təşəbbüs göstərmək | 04 | 06 | 02 | 078
 6.2.2. | Dövlət qulluğunda sertifikasiya sisteminin təkmilləşdirilməsi | 04 | 06 | 02 | 079
@@ -1960,7 +1957,7 @@ Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | 
 12.1. | Altproqram. Bitkiçilik məhsulları istehsalının dəstəklənməsi | 09 | 01 | 01 | 000
 12.1.1. | Əkin subsidiyasının verilməsi | 09 | 01 | 01 | 001
 12.1.2. | Məhsul subsidiyasının verilməsi | 09 | 01 | 01 | 002
-12.1.3. | Dincə qoyulmuş torpaq subsidiyasının verilməsi[^309] | 09 | 01 | 01 | 031
+12.1.3. | Dincə qoyulmuş torpaq subsidiyasının verilməsi[^310] | 09 | 01 | 01 | 031
 12.2. | Altproqram. Toxum və ting istehsalının dəstəklənməsi | 09 | 01 | 02 | 000
 12.2.1. | Toxum subsidiyasının verilməsi | 09 | 01 | 02 | 003
 12.2.2. | Ozonlaşdırma texnologiyasını tətbiq etməklə yerli sortların məhsuldarlığının artırılması | 09 | 01 | 02 | 004
@@ -4006,9 +4003,10 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     270. | Azərbaycan Respublikasının 2022-2026-cı illərdə sosial-iqtisadi inkişaf strategiyasının layihələrinin maliyyələşdirilməsi | 1915
     271. | Vətən müharibəsi nəticəsində zərər çəkmiş yaşayış və qeyri-yaşayış sahələrinin bərpası və yenidən qurulması | 1916
     272. | Xüsusi təhlükəli heyvan xəstəlikləri ilə əlaqədar zərər çəkən hüquqi və fiziki şəxslərə dəymiş maddi ziyanın ödənilməsi | 1917
-[^305]: 17 dekabr 2024-cü il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 205-1-ci hissə əlavə edilmişdir.
-[^306]: 21 sentyabr 2024-cü il tarixli 436 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 228-ci hissəsi ləğv edilmişdir.
-[^307]: 15 aprel 2023-cü il tarixli 117 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”ndan sonra “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” əlavə edilmişdir.
+[^305]: 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 55-ci hissəsində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
+[^306]: 17 dekabr 2024-cü il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 205-1-ci hissə əlavə edilmişdir.
+[^307]: 21 sentyabr 2024-cü il tarixli 436 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 228-ci hissəsi ləğv edilmişdir.
+[^308]: 15 aprel 2023-cü il tarixli 117 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”ndan sonra “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” əlavə edilmişdir.
     27 iyun 2024-cü il tarixli 320 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı
@@ -4254,5 +4252,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     164. | Qaçqın və məcburi köçkünlərin yaşayış məntəqələrində sanitar təmizlik | 025 | 3 | 164
      | Proqram. “Ətraf mühitin mühafizəsi” bölməsində nəzərdə tutulmuş ehtiyat vəsait | 026 | 0 | 000
     Qeyd. “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” Ortamüddətli Xərclər Çərçivəsinin və nəticəəsaslı büdcə mexanizminin pilot əsasda tətbiq edildiyi büdcə xərclərinin funksional təsnifatının “Təhsil”, “Kənd Təsərrüfatı” və “Ətraf mühitin mühafizəsi” bölmələrini əhatə edir.
-[^308]: 10 dekabr 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 6.1.10-cu sırasında “Yerli diplomatların” sözləri “Diplomatik sancalıxidmət əməkdaşlarının” sözləri ilə əvəz edilmişdir.
-[^309]: 15 iyul 2025-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”na yeni məzmunda 12.1.3-cü yarımbənd əlavə edilmişdir.
+[^309]: 10 dekabr 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 6.1.10-cu sırasında “Yerli diplomatların” sözləri “Diplomatik sancalıxidmət əməkdaşlarının” sözləri ilə əvəz edilmişdir.
+[^310]: 15 iyul 2025-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”na yeni məzmunda 12.1.3-cü yarımbənd əlavə edilmişdir.

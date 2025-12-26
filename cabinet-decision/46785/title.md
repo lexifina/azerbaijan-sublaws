@@ -17,7 +17,7 @@ Azərbaycan Respublikası səhiyyə nazirinin müavini
 Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin rəisinin müavini
 Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin rəisinin müavini
 Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin rəisinin müavini
-Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin rəisinin müavini
+Azərbaycan Respublikası Dövlət Mühafizə Xidmətinin rəisinin müavini[^1]
 Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin rəisinin müavini.
 2. Komissiyaya tapşırılsın ki, Vətən müharibəsi iştirakçılarına “Müharibə veteranı” adının verilməsi üçün müharibə iştirakçılarının siyahısını müəyyən etsin və müvafiq təkliflərini Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsin.
 3. Müəyyən edilsin ki:
@@ -27,3 +27,8 @@ Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış �
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 yanvar 2021-ci il
 № 24
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1257)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Komissiyanın üzvləri:” bölməsinin on birinci abzasında “Prezidentinin Təhlükəsizlik” sözləri “Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.

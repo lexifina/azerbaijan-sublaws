@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Şəhid və şəhid ailəsi statusu almış şəxslərin reyestrinin aparılması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlər haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 23 aprel tarixli 295-VIQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 17 iyun tarixli 1366 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -66,7 +65,7 @@ QAYDASI
 2. fərdi identifikasiya nömrəsi (FİN-i);
 3. şəhid statusu almış şəxslə qohumluq əlaqəsi;
 4. şəhid ailəsi statusunu təsdiq edən vəsiqənin nömrəsi və verilməsi tarixi.
-6.2. Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti bu Qaydanın 6.1-ci bəndində nəzərdə tutulan məlumatların kağız və elektron daşıyıcılarda Reyestrin sahibinə təqdim olunmasını təmin etməlidirlər.[^3]
+6.2. Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti və Azərbaycan Respublikasının Dövlət Mühafizə Xidməti bu Qaydanın 6.1-ci bəndində nəzərdə tutulan məlumatların kağız və elektron daşıyıcılarda Reyestrin sahibinə təqdim olunmasını təmin etməlidirlər.[^3]
 7. Reyestrdən istifadə
 7.1. Reyestrin istifadəçilərinin Reyestrdən istifadəsi onların informasiya ehtiyatları və sistemləri Qaydaların 4-cü hissəsinə uyğun olaraq Reyestrə inteqrasiya edildikdən sonra məlumat mübadiləsinin həyata keçirilməsi yolu ilə təmin edilir.
 7.2. Hüquqi və fiziki şəxslər Reyestrdə olan açıq məlumatlarla tanış ola bilərlər.
@@ -76,8 +75,10 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 fevral 2024-cü il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 mart 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 242)
 2. 5 mart 2024-cü il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 10 mart 2024-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 297)
+3. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1257)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2024-cü il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
 [^2]: 28 fevral 2024-cü il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhid və şəhid ailəsi statusu almış şəxslərin reyestrinin aparılması Qaydası”nın 2.1.2-ci yarımbəndindən “Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti,” sözləri çıxarılmışdır.
 [^3]: 28 fevral 2024-cü il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhid və şəhid ailəsi statusu almış şəxslərin reyestrinin aparılması Qaydası”nın 6.2-ci bəndində (birinci halda) “və” sözü vergül işarəsi ilə əvəz olunmuşdur və həmin bəndə “Kəşfiyyat Xidməti” sözlərindən sonra “və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti” sözləri əlavə edilmişdir.
+    25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhid və şəhid ailəsi statusu almış şəxslərin reyestrinin aparılması Qaydası”nın 6.2-ci bəndində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.

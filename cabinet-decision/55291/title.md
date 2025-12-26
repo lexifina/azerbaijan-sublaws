@@ -382,7 +382,7 @@ SİYAHISI
 2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi.
 3. Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi.
 4. Azərbaycan Respublikasının Dövlət Turizm Agentliyi (tabeliyindəki qoruqların və abidələrin mühafizə zonalarının ərazisinə münasibətdə).
-5. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti.
+5. Azərbaycan Respublikasının Dövlət Mühafizə Xidməti.[^8]
 6. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti.
 7. Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi.
 8. Azərbaycan Avtomobil Yolları Dövlət Agentliyi.
@@ -399,6 +399,7 @@ SİYAHISI
 1. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
 2. 3 aprel 2024-cü il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 aprel 2024-cü il, “xalq” qəzeti, 7 aprel 2024-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 450)
 3. 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2025-ci il, “Azərbaycan” qəzeti, 26 fevral 2025-ci il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 204)
+4. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2-1-ci hissə əlavə edilmişdir.
@@ -412,3 +413,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     9.1. Müəssisə tərəfindən göstərilən istilik təchizatı xidmətlərinə görə hesablaşmalar Azərbaycan Respublikasının Tarif (qiymət) Şurası tərəfindən müəyyən edilmiş tariflərlə, isti su təchizatı xidmətlərinə görə hesablaşmalar isə müqavilə ilə müəyyən edilmiş tariflərlə həyata keçirilir.
 [^6]: 3 aprel 2024-cü il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İstilik enerjisindən istifadə qaydaları”nın 2 nömrəli əlavə - “İstilik və isti su təchizatı xidmətlərinə dair Müqavilə”nin 3.1.1-ci yarımbəndində “Azərbaycan Respublikasının Tarif (qiymət) Şurası tərəfindən” sözləri “bu Müqavilə ilə” sözləri ilə əvəz edilmişdir.
 [^7]: 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 nömrəli əlavə – “Mövcud və ya inşa ediləcək tikinti obyektlərinin istilik şəbəkəsinə qoşulması müqaviləsi”nə əlavə – “İstilik mənbələrinə qoşulma və ya əlavə enerji (güc) alınması üçün TEXNİKİ ŞƏRTLƏR”dən “İmza” hissəsi çıxarılmışdır.
+[^8]: 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5 nömrəli əlavə - “Trassanın (yolun) razılaşdırılması ilə bağlı rəyinin alınması tələb olunan orqanların (qurumların) Siyahısı”nın 5-ci hissəsində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.

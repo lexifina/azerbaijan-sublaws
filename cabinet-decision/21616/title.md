@@ -1,6 +1,6 @@
 “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə bağlı bəzi normativ hüquqi aktların təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-“İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli, 280 nömrəli Fərmanının 1.3-1.7-ci bəndlərinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli 280 nömrəli Fərmanının 1.3-1.7-ci bəndlərinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərin qoruyucu vasitələrlə təmin olunması Qaydası” təsdiq edilsin (1 nömrəli əlavə).
 2. “İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərin işləməsinə yol verilməyən peşə növləri və vəzifələrin Siyahısı” təsdiq edilsin (2 nömrəli əlavə).
 3. “İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərə dövlət büdcəsinin vəsaiti hesabına göstərilən tibbi yardımın həcmi” təsdiq edilsin (3 nömrəli əlavə).
@@ -13,7 +13,7 @@ Bakı şəhəri, 27 aprel 2011-ci il
 Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 27 aprel tarixli 62 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 1 nömrəli əlavə
 İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərin qoruyucu vasitələrlə təmin olunması
 Q A Y D A S I
-1. Bu Qayda “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli, 280 nömrəli Fərmanının 1.3-cü bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu (İİV) ilə yaşayan şəxslərin qoruyucu vasitələrlə təmin edilməsi qaydalarını müəyyən edir.
+1. Bu Qayda “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli 280 nömrəli Fərmanının 1.3-cü bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu (İİV) ilə yaşayan şəxslərin qoruyucu vasitələrlə təmin edilməsi qaydalarını müəyyən edir.
 2. Şəxsin İİV-ə yoluxma faktı təsdiq edildikdə, onunla aşağıdakı qaydada iş aparılır:
 2.1. İİV-ə yoluxmuş şəxsə tibb personalı tərəfindən virusun ötürülmə yolları (o cümlədən, cinsi əlaqələr vasitəsilə) haqqında məlumatlar verilir;
 2.2. İİV-li şəxslərə infeksiyanın yayılmasının qarşısının alınması qaydalarına riayət etmək tapşırılır və yoluxma təhlükəsi yaratmağa və ya qəsdən başqasını yoluxdurmağa görə cinayət məsuliyyəti daşımaları haqqında xəbərdarlıq edilir;
@@ -27,17 +27,17 @@ Q A Y D A S I
 Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 27 aprel tarixli 62 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 2 nömrəli əlavə
 İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərin işləməsinə yol verilməyən peşə növləri və vəzifələrin
 S İ Y A H I S I
-1. Bu Siyahı “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli, 280 nömrəli Fərmanının 1.4-cü bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu ilə yaşayan şəxslərin işləməsinə yol verilməyən peşə növləri və vəzifələrin siyahısını müəyyən edir.
+1. Bu Siyahı “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli 280 nömrəli Fərmanının 1.4-cü bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu ilə yaşayan şəxslərin işləməsinə yol verilməyən peşə növləri və vəzifələrin siyahısını müəyyən edir.
 2. İİV-lə yaşayan şəxslərin səhhətinə mənfi təsir göstərən, immun sistemini zəiflədən peşə və vəzifələr aşağıdakılardır:
 2.1. yüksək, yaxud aşağı temperatur və təzyiq altında (isti, soyuq, kesson və yüksəklik şəraitli iş yerləri), vibrasiya, ionlaşdırma, şüalanma və radiasiyalı iş prosesi olan peşə və vəzifələr;
 2.2. kimya sənayesi sexlərində (laklar, boyalar, plastmas, dəri istehsalı, neft-qaz-kimya prosesləri, sement, toz istehsalı və s.), kimya-əczaçılıq (dərman preparatları), kimya-biologiya (vaksinlər, zərdablar, bioaktiv tədqiqat və müalicə materialları) müəssisələrində bilavasitə kimyəvi amillərin orqanizmə zərərli təsiri ilə bağlı olan peşə və vəzifələr;
 2.3. sənaye, mədən və digər istehsalat sahələrində, mədənçıxarma obyektlərində (kömür, neft, qaz, filiz), sənaye (turşular, reaktivlər, polimerlər istehsalı və s.) müəssisələrində aerozolların və digər maddələrin bilavasitə orqanizmə zərərli təsiri ilə bağlı olan peşə və vəzifələr;
-2.4. fiziki hazırlıq və fiziki gərginlik tələb edən (müdafiə, ədliyyə, dövlət təhlükəsizliyi, xarici kəşfiyyat, Azərbaycan Respublikası Prezidentinin təhlükəsizliyi, xüsusi rabitə və informasiya təhlükəsizliyi, strateji obyektlərin mühafizəsi daxili işlər, sərhəd xidməti və digər hüquq mühafizə orqanlarının hərbiləşdirilmiş hissələri üzrə) peşə və vəzifələr;[^1]
+2.4. fiziki hazırlıq və fiziki gərginlik tələb edən (müdafiə, ədliyyə, dövlət təhlükəsizliyi, xarici kəşfiyyat, dövlət mühafizəsi, xüsusi rabitə və informasiya təhlükəsizliyi, strateji obyektlərin mühafizəsi daxili işlər, sərhəd xidməti və digər hüquq mühafizə orqanlarının hərbiləşdirilmiş hissələri üzrə) peşə və vəzifələr;[^1]
 2.5. tibb müəssisələrində invaziv müdaxilələrlə məşğul olan (başqalarını yoluxdurmaq riski yüksək olan) bütün peşə və vəzifələr.
 Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 27 aprel tarixli 62 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 3 nömrəli əlavə
 İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərə dövlət büdcəsinin vəsaiti hesabına göstərilən tibbi yardımın
 H Ə C M İ
-Bu sənəd “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli, 280 nömrəli Fərmanının 1.5-ci bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu ilə yaşayan şəxslərə dövlət büdcəsinin vəsaiti hesabına göstərilən tibbi yardımın həcmini müəyyən edir (1-3 nömrəli cədvəllər).
+Bu sənəd “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli 280 nömrəli Fərmanının 1.5-ci bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu ilə yaşayan şəxslərə dövlət büdcəsinin vəsaiti hesabına göstərilən tibbi yardımın həcmini müəyyən edir (1-3 nömrəli cədvəllər).
 Laboratoriya müayinələri
  |  | 1 nömrəli cədvəl
 Sıra №-si | Müayinələrin növü | Məqsəd qrupları, müayinələrin keçirilməsinin müddətləri və halları
@@ -96,7 +96,7 @@ Qeyd. Bu tədbirlərin icrası ilə əlaqədar tələb olunan xərclər Azərbay
 Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 27 aprel tarixli 62 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 4 nömrəli əlavə
 İnsanın immunçatışmazlığı virusu ilə yaşayan analardan doğulmuş bir yaşadək uşaqların qida məhsulları ilə pulsuz təmin olunması
 Q A Y D A S I
-1. Bu Qayda “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli, 280 nömrəli Fərmanının 1.6-cı bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu (İİV) ilə yaşayan analardan doğulmuş bir yaşadək uşaqların qida məhsulları ilə pulsuz təmin olunması qaydalarını müəyyən edir.
+1. Bu Qayda “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 iyun tarixli 280 nömrəli Fərmanının 1.6-cı bəndinin icrası ilə əlaqədar hazırlanmışdır və insanın immunçatışmazlığı virusu (İİV) ilə yaşayan analardan doğulmuş bir yaşadək uşaqların qida məhsulları ilə pulsuz təmin olunması qaydalarını müəyyən edir.
 2. İİV-lə yaşayan ana infeksiyanın anadan uşağa ötürülməsi yolları (o cümlədən, ana südü vasitəsilə ötürülmə), həmçinin uşaq qida məhsullarının istifadəsinin əhəmiyyəti barədə tibb personalı tərəfindən məlumatlandırılır.
 3. İİV-lə yaşayan analardan doğulmuş bir yaşadək uşaqların qida məhsulları ilə təminatı onlara ərazi üzrə xidmət göstərən ambulator-poliklinika şəbəkəsi tərəfindən sahə həkiminin (pediatr) və ya ailə həkiminin nəzarəti altında həyata keçirilir.
 4. Penitensiar müəssisələrdə saxlanılan İİV-lə yaşayan analardan doğulmuş bir yaşadək uşaqların qida məhsulları ilə təminatı həmin müəssisələr vasitəsilə hər ikisinin İİV statusu haqqında məlumatın konfidensiallığının qorunması şərtilə pulsuz qaydada həyata keçirilir.
@@ -124,7 +124,9 @@ Q A Y D A S I
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti 30 sentyabr 2016-cı il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 9, maddə 1585)
 2. 25 avqust 2022-ci il tarixli 337 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 31 avqust 2022-ci il, “Xalq” qəzeti, 2 sentyabr 2022-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1024)
+3. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1257)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərin işləməsinə yol verilməyən peşə növləri və vəzifələrin Siyahısı”nın 2.4-cü bəndində “milli təhlükəsizlik,” sözləri “dövlət təhlükəsizliyi, xarici kəşfiyyat,” sözləri ilə əvəz edilmişdir.
     25 avqust 2022-ci il tarixli 337 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərin işləməsinə yol verilməyən peşə növləri və vəzifələrin Siyahısı”nın 2.4-cü bəndinə “xarici kəşfiyyat,” sözlərindən sonra “Azərbaycan Respublikası Prezidentinin təhlükəsizliyi, xüsusi rabitə və informasiya təhlükəsizliyi, strateji obyektlərin mühafizəsi” sözləri əlavə edilmişdir.
+    25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İnsanın immunçatışmazlığı virusu ilə yaşayan şəxslərin işləməsinə yol verilməyən peşə növləri və vəzifələrin Siyahısı”nın 2.4-cü bəndində “Azərbaycan Respublikası Prezidentinin təhlükəsizliyi” sözləri “dövlət mühafizəsi” sözləri ilə əvəz edilmişdir.

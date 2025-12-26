@@ -14,7 +14,7 @@ Hərbi-həkim ekspertizası haqqında[^1]
 ƏSASNAMƏ[^2]
 I. Ümumi müddəalar
 1.1. Bu Əsasnamə “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin Fərmanına, “Hərbi vəzifə və hərbi xidmət haqqında” və “Hərbi xidmətkeçmə haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikasının qanunlarına əsasən hazırlanmışdır və müvafiq olaraq hərbi-həkim ekspertizasının təşkili və aparılması qaydalarını, hərbi qulluqçuların, hərbi xidmətə çağırılan və ya hərbi xidmətə könüllü (bağlaşma əsasında) daxil olan vətəndaşların sağlamlıq vəziyyətinə dair tələbləri müəyyən edir.[^3]
-1.2. Hərbi-həkim ekspertizası dinc və müharibə dövrlərində Azərbaycan Respublikasının Təhlükəsizlik Şurası katibinin xidmətində, Azərbaycan Ordusunda, Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq yaradılmış başqa silahlı birləşmələrdə (bundan sonra — digər qoşunlar), Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi, Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti, və gömrük orqanlarında (bundan sonra — orqanlar) Azərbaycan Respublikası vətəndaşlarının (bundan sonra — vətəndaşlar) sağlamlıq vəziyyətlərinə görə hərbi xidmətə və orqanlarda xidmətə yararlılıq kateqoriyasını, habelə vətəndaşların aldıqları xəsarətlərin (yaralanmaların, travmaların, kontuziyaların), xəstəliklərin hərbi xidmətlə (hərbi toplanışla), orqanlarda xidmət keçməklə səbəb əlaqəsini (bundan sonra — xəsarətlərin, xəstəliklərin səbəb əlaqəsi) təyin etmək məqsədi ilə keçirilir.[^4]
+1.2. Hərbi-həkim ekspertizası dinc və müharibə dövrlərində Azərbaycan Respublikasının Təhlükəsizlik Şurası katibinin xidmətində, Azərbaycan Ordusunda, Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq yaradılmış başqa silahlı birləşmələrdə (bundan sonra — digər qoşunlar), Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti, Azərbaycan Respublikasının Dövlət Mühafizə Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi, Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti, və gömrük orqanlarında (bundan sonra — orqanlar) Azərbaycan Respublikası vətəndaşlarının (bundan sonra — vətəndaşlar) sağlamlıq vəziyyətlərinə görə hərbi xidmətə və orqanlarda xidmətə yararlılıq kateqoriyasını, habelə vətəndaşların aldıqları xəsarətlərin (yaralanmaların, travmaların, kontuziyaların), xəstəliklərin hərbi xidmətlə (hərbi toplanışla), orqanlarda xidmət keçməklə səbəb əlaqəsini (bundan sonra — xəsarətlərin, xəstəliklərin səbəb əlaqəsi) təyin etmək məqsədi ilə keçirilir.[^4]
 1.3. Hərbi-həkim ekspertizasını və tibbi şəhadətləndirilməni (bundan sonra — şəhadətləndirilmə) keçirmək üçün Azərbaycan Respublikasının Silahlı Qüvvələrində, digər qoşunlarda və orqanlarda ştatlı və ştatdankənar hərbi-həkim komissiyaları (həkim-uçuş komissiyaları) yaradılır.
 Bəzi hallarda Azərbaycan Respublikasının Səhiyyə Nazirliyi ilə razılaşdırılmaqla, hərbi xidmətə könüllü (bağlaşma əsasında) daxil olmuş, çağırış üzrə hərbi xidmət keçən (bundan sonra — hərbi qulluqçular) və orqanlarda xidmət keçən vətəndaşların tibbi müayinəsinin və müalicəsinin aparıldığı dövlət tibb müəssisələrində də Azərbaycan Respublikasının Səhiyyə Nazirliyi və ya Tibbi Ərazi Bölmələrini İdarəetmə Birliyi ilə razılaşdırılmaqla, hərbi-həkim komissiyaları yaradıla bilər.[^5]
 1.4. Hərbi-həkim komissiyalarına həvalə olunur:
@@ -945,7 +945,7 @@ Maddə | Xəstəliklərin adı, funksiyaların pozulma dərəcəsi | Hərbi xidm
 I qrafa | II qrafa | III qrafa
 33 | Refraksiyanın və akkomodasiyanın pozulmaları:
 a) hər hansı gözün meridianlardan birində 12,0 DPTR-dən artıq yaxıngörməsi və ya uzaqgörməsi, hər iki gözdə iki əsas meridianda 6,0 DPTR-dən artıq refraksiya fərqi ilə hər növ astiqmatizm | D | D | D
-b) hər hansı gözün meridianlardan birində 8,0 DPTR-dən artıq və 12,0 DPTR-ə qədər yaxıngörməsi və ya uzaqgör-məsi, yaxud hər hansı gözdə iki əsas meridianda 4,0 DPTR-dən artıq və 6,0 DPTR-ə qədər refraksiya fərqi ilə hər növ astiqmatizm | C | C | C və ya B FƏRDİ
+b) hər hansı gözün meridianlardan birində 8,0 DPTR-dən artıq və 12,0 DPTR-ə qədər yaxıngörməsi və ya uzaqgörməsi, yaxud hər hansı gözdə iki əsas meridianda 4,0 DPTR-dən artıq və 6,0 DPTR-ə qədər refraksiya fərqi ilə hər növ astiqmatizm | C | C | C və ya B FƏRDİ
 c) hər hansı gözün meridianlardan birində 6,0 DPTR-dən artıq və 8,0 DPTR-ə qədər yaxıngörməsi, anizometropiya hallarında gözlər arasında 5,0 DPTR-dən artıq istənilən refraksiya fərqinin olması | C | C | B
 ç) hər hansı gözün meridianlardan birində 3,0 DPTR-dən artıq və 6,0 DPTR-ə qədər yaxıngörməsi və ya hər hansı gözün meridianlardan birində 6,0 DPTR-dən artıq və 8,0 DPTR-ə qədər uzaqgörməsi, yaxud hər hansı gözdə iki əsas meridianda 2,0 DPTR-dən artıq və 4,0 DPTR-ə qədər refraksiya fərqi ilə hər növ astiqmatizm | A-3 | A | A, HDQ, ÜH, DP, XQ-də FƏRDİ
 Refraksiya anomaliyalarının növü və dərəcəsi skiaskopiya və ya refraktometriyanın köməyi ilə təyin edilir.
@@ -1195,7 +1195,7 @@ b) II–III mərhələ düyünlərin düşməsi ilə | C | C | B
 c) müalicə uğurlu olduqda nadir kəskinləşmələrlə | A-3 | A | A, HDQ, ÜH, DP, XQ-də FƏRDİ
 ç) cərrahi müalicədən sonra qan dövranı sisteminin müvəqqəti funksional pozulmaları | Ç | Ç | Ç
 Bu maddə ilə “Xəstəliklər cədvəli”nin bütün qrafaları üzrə şəhadətləndirilənlərə tibbi göstərişlərə görə cərrahi və ya konservativ müalicə təklif edilir. Müalicənin nəticələri qeyri-qənaətbəxş olduqda və ya ondan imtina edildikdə, ikincili anemiyanın ifadə olunma dərəcəsindən və kəskinləşmələrin tezliyindən asılı olaraq, şəhadətləndirilmə “a”, “b” və ya “c” bəndi üzrə keçirilir.
-Babasilin tez-tez təkrarlanan kəskinləşmələrinə şəhadətləndi-rilən şəxsin qanaxmaya, tromboz və iltihaba, yaxud hemorroidal düyünlərin II–III dərəcəli düşməsinə görə ildə 3 dəfə və daha çox uzunmüddətli (1 ay və artıq) stasionar müalicədə olması, habelə xəstəliyin stasionar müalicə tələb edən təkrar qanaxmalarla fəsadlaşması halları aiddir.
+Babasilin tez-tez təkrarlanan kəskinləşmələrinə şəhadətləndirilən şəxsin qanaxmaya, tromboz və iltihaba, yaxud hemorroidal düyünlərin II–III dərəcəli düşməsinə görə ildə 3 dəfə və daha çox uzunmüddətli (1 ay və artıq) stasionar müalicədə olması, habelə xəstəliyin stasionar müalicə tələb edən təkrar qanaxmalarla fəsadlaşması halları aiddir.
 Cərrahi xəstəliklərə görə aparılmış operativ müdaxilələrdən sonra fəsadlaşmalar olmadıqda, müalicə müəssisəsindən çıxarıldıqdan sonra hərbi xidmətə çağırış zamanı vətəndaşlar “Xəstəliklər cədvəli”nin 43-cı maddəsinin “ç” bəndi üzrə hərbi xidmətə müvəqqəti yararsız sayılırlar və 3 ay müddətinədək müvəqqəti yararsızlığı, hərbi qulluqçulara isə 15 gün müddətinə xəstəliyə görə məzuniyyət verilməsi barədə qərar çıxarılır. Operativ müdaxilələrdən sonra fəsadlaşma olduqda və hərbi xidmət vəzifələrini icraetmə qabiliyyətinin tam bərpası üçün bir aydan artıq müddət tələb olunduğu hallarda hərbi qulluqçulara 30 (otuz) gün müddətinə xəstəliyə görə məzuniyyət verilməsinin barədə qərar çıxarılır.
 Maddə | Xəstəliklərin adı, funksiyaların pozulma dərəcəsi | Hərbi xidmətə yararlılıq kateqoriyası
 I qrafa | II qrafa | III qrafa
@@ -1285,8 +1285,8 @@ b) orta-ağır dərəcəli | C | C | C və ya B FƏRDİ
 c) yüngül dərəcəli | C | C | B
 ç) bronxların dəyişilmiş reaktivliyinin saxlanması ilə 3 il və daha artıq müddətdə tutmaların olmaması | B | B | A, HDQ, DP, ÜH, XQ-də yararsız
 Bronxial astma diaqnozu stasionar müayinədən sonra təyin edilməlidir. Bronxial astma diaqnozu ixtisaslaşdırılmış müalicə müəssisəsində təyin edildikdən sonra ambulator qaydada şəhadətləndirilə bilər.
-“a” bəndinə xəstənin təkrar stasionar müalicəsini tələb edən, hormonal asılılıqlı, II–III dərəcəli ağciyər və ağciyər-ürək çatışmaz-lığı ilə müşayiət olunan, ağır və tez-tez baş verən boğulma tutmaları ilə təzahür edən (hər həftə, çox vaxt astmatik hal), nəfəsvermənin zirvə sürətinin (NMS) (PEF beynəlxalq akronim), yaxud sürətləndirilmiş nəfəsvermə həcminin (GNH1)(FEF beynəlxalq akronim) birinci saniyə ərzində normal göstəricilərin 20%-dən çox gündəlik dəyişmələri və tutmalararası dövrdə NMS-nin, yaxud GNH1-nin normal göstəricilərin 60%-dən az olması ilə xarakterizə olunan bronxial astma aiddir.
-“b” bəndinə ayda bir dəfədən az olmayaraq təkrarlanan, müxtəlif bronxgenişləndirici dərmanların yeridilməsi ilə aradan qaldırılan boğulma tutmaları, NMS-nin, yaxud GNH1-nin göstərici-lərinin 20%-dən çox gündəlik dəyişmələri və tutmalararası dövrdə NMS-nin, yaxud GNH1-nin normal göstəricilərin 60–80% arasında olması ilə xarakterizə olunan bronxial astma aiddir.
+“a” bəndinə xəstənin təkrar stasionar müalicəsini tələb edən, hormonal asılılıqlı, II–III dərəcəli ağciyər və ağciyər-ürək çatışmazlığı ilə müşayiət olunan, ağır və tez-tez baş verən boğulma tutmaları ilə təzahür edən (hər həftə, çox vaxt astmatik hal), nəfəsvermənin zirvə sürətinin (NMS) (PEF beynəlxalq akronim), yaxud sürətləndirilmiş nəfəsvermə həcminin (GNH1)(FEF beynəlxalq akronim) birinci saniyə ərzində normal göstəricilərin 20%-dən çox gündəlik dəyişmələri və tutmalararası dövrdə NMS-nin, yaxud GNH1-nin normal göstəricilərin 60%-dən az olması ilə xarakterizə olunan bronxial astma aiddir.
+“b” bəndinə ayda bir dəfədən az olmayaraq təkrarlanan, müxtəlif bronxgenişləndirici dərmanların yeridilməsi ilə aradan qaldırılan boğulma tutmaları, NMS-nin, yaxud GNH1-nin göstəricilərinin 20%-dən çox gündəlik dəyişmələri və tutmalararası dövrdə NMS-nin, yaxud GNH1-nin normal göstəricilərin 60–80% arasında olması ilə xarakterizə olunan bronxial astma aiddir.
 “c” bəndinə bronxgenişləndirici dərmanlarla asan aradan qaldırılan, ildə 2–3 dəfədən artıq olmayaraq qısamüddətli boğulma tutmaları olan, tutmadan kənar dövrdə simptomların olmaması və ağ ciyərlərin normal funksiyası ilə, NMS-nin, yaxud GNH1-nin 20 %-dən çox gündəlik dəyişmələri və tutmalararası dövrdə NMS-nin, yaxud GNH1-nin normal göstəricilərin 80%-dən çox olması ilə xarakterizə olunan bronxial astma aiddir.
 Digər xəstəliklərin fəsadlaşmaları olan bronxospastik (obturasion, endokrin-humoral, nevrogen, toksiki və s.) sindromlar zamanı, hərbi xidmətə yararlılıq kateqoriyası əsas xəstəliyin gedişindən asılı olaraq “Xəstəliklər cədvəli”nin müvafiq maddələri üzrə təyin edilir.
 Diaqnostik çətinlik olduqda 3 həftədən az olmayaraq stasionar şəraitdə müşahidə aparılması və ən azı iki həkim mütəxəssisin tərtib etdiyi akta əsasən xəstə bu maddə ilə şəhadətləndirilə bilər.
@@ -1436,7 +1436,7 @@ d) kəskin xəstəlikdən, xroniki xəstəliyin kəskinləşməsindən və ya c�
 1. cərrahi müalicə tələb etməyən, kliniki təzahürlərlə qida borusunun divertikulları;
 2. konservativ müalicənin nəticələri qənaətbəxş olduqda, qida borusunun çapıq daralmaları və sinir-əzələ xəstəlikləri;
 3. təkrar və uzunmüddətli (2 aydan artıq) stasionar müalicə tələb edən və stasionar müalicəsi uğursuzluqla nəticələnən, sekretor, turşu ifrazetmə funksiyalarının pozulması, tez-tez kəskinləşmələr və həzm prosesinin pozulması ilə (BKİ - 18,5-19,0 və az) müşayiət olunan enteritlər;
-4. həzm funksiyasının pozulması dərəcəsindən və kəskinləş-mələrin tezliyindən asılı olmayaraq, xroniki residivləşən qeyri-spesifik xoralı kolitlər, Kron xəstəliyi;
+4. həzm funksiyasının pozulması dərəcəsindən və kəskinləşmələrin tezliyindən asılı olmayaraq, xroniki residivləşən qeyri-spesifik xoralı kolitlər, Kron xəstəliyi;
 5. nazik bağırsağın (1 m-dən az olmayaraq) və ya yoğun bağırsağın (20 sm-dən az olmayaraq) rezeksiyası, dempinq-sindromun nadir təzahür etməsi ilə mədə-bağırsaq anastomozu;
 6. təkrar stasionar müalicə tələb edən və təxliyə funksiyasının pozulması ilə müşayiət olunan qarın boşluğunda bitişmə prosesi (periton bitişmələri), (bitişmə prosesi rentgenoloji və endoskopik müayinənin məlumatları ilə təsdiq olunmalıdır);
 7. fiziki yük zamanı düz bağırsağın düşməsi (II mərhələ);
@@ -2110,7 +2110,7 @@ I qrafa | II qrafa | III qrafa
 a) bədən çəkisi 45 kq-dan az və boy 148 sm-dən az olduqda | C | C | C
 b) həmin fiziki göstəricilər, ilkin hərbi qeydiyyata alınarkən və ya hərbi xidmətə çağırılarkən ilk dəfə aşkar edildikdə | Ç | - | -
 Yaxşı fiziki inkişafı və qidalanması, mütənasib bədən quruluşu olan, boyu 148 sm-dən və bədən çəkisi 45 kq-dan az olmayan, “Xəstəliklər cədvəli”nin I və II qrafaları üzrə şəhadətləndirilən şəxslər hərbi xidmətə yararlı hesab edilirlər və ƏTC-yə müvafiq olaraq Silahlı Qüvvələrin növləri və qoşun növləri üzrə təyin edilirlər.
-Bədən çəkisi 45 kq-dan az və (və ya) boyu 148 sm-dən az olan, “Xəstəliklər cədvəli”nin I qrafası üzrə şəhadətləndirilənlər endokrinoloq tərəfindən müayinə edilməlidirlər. Bu şəxslər “b” bəndinə əsasən 12 ay müddətinə hərbi xidmətə müvəqqəti yararsız hesab edilirlər. Fiziki inkişaf çatışmazlığı saxlandıqda, şəhadətlən-dirilmə “a” bəndi üzrə keçirilir.
+Bədən çəkisi 45 kq-dan az və (və ya) boyu 148 sm-dən az olan, “Xəstəliklər cədvəli”nin I qrafası üzrə şəhadətləndirilənlər endokrinoloq tərəfindən müayinə edilməlidirlər. Bu şəxslər “b” bəndinə əsasən 12 ay müddətinə hərbi xidmətə müvəqqəti yararsız hesab edilirlər. Fiziki inkişaf çatışmazlığı saxlandıqda, şəhadətləndirilmə “a” bəndi üzrə keçirilir.
 II və III qrafalar üzrə şəhadətləndirilənlər ilk dəfə aşkar olunan çəkisi 45 kq-dan az və ya boyu 148 sm-dən az olduqda stasionar müalicə və 6 (altı) ay dispanser müşahidədən sonra müalicə səmərəsiz olduqda qərar “a” bəndi üzrə çıxarılır.
 1 nömrəli cədvəl[^48]
 Tənəffüs (ağciyər) çatışmazlığı dərəcələrinin göstəriciləri
@@ -2156,15 +2156,15 @@ Vətəndaşların sağlamlıq vəziyyətinə dair əlavə tələblər
 a) ilkin hərbi qeydiyyata alınan, hərbi xidmətə çağırılan, hərbi xidmətə könüllü daxil olan vətəndaşlar, həqiqi hərbi xidmətdə olan şəxslər (hərbi qulluqçular)
 Fiziki inkişaf göstəriciləri. Xəstəliklərin və “Xəstəliklər cədvəli”nin maddələrinin siyahısı | Təyinat göstəriciləri. Qoşunların, hərbi hissələrin növləri
 1 | 2 | 3 | 4
-Xüsusi təyinatlı hissələr, dəniz piyadası, hava-desant, desant-hücum hərbi hissələri | Suüstü gəmilər | Tankların, özügedən artilleriya qurğularının, tank və dartıcılar üzərində qurulmuş mühəndis maşınlarının sürücüləri və ekipaj üzvləri | PDM-lərin, zirehli maşınların və raket hissələrinin buraxıcı qurğularının sürücüləri, yanğınsöndürmə əməliyyat avtomobillərinin sürücüləri və ekipaj üzvləri | Sərhəd mühafizə orqanları | Azərbaycan Respublikası DİN-in Daxili Qoşun-larının hissələri, qarovul hissələri | Kimya hissələri, yanacaqdoldurma və saxlama mütəxəssisləri | Zenit-raket hissələri, döyüş raket komplekslərinin müdafiə və mühafizə mütəxəssisləri | Xüsusi qurğular | Radio-texniki hissələr, rabitə hissələri | Digər qoşunların, orqanların qalan hissələri
+Xüsusi təyinatlı hissələr, dəniz piyadası, hava-desant, desant-hücum hərbi hissələri | Suüstü gəmilər | Tankların, özügedən artilleriya qurğularının, tank və dartıcılar üzərində qurulmuş mühəndis maşınlarının sürücüləri və ekipaj üzvləri | PDM-lərin, zirehli maşınların və raket hissələrinin buraxıcı qurğularının sürücüləri, yanğınsöndürmə əməliyyat avtomobillərinin sürücüləri və ekipaj üzvləri | Sərhəd mühafizə orqanları | Azərbaycan Respublikası DİN-in Daxili Qoşunlarının hissələri, qarovul hissələri | Kimya hissələri, yanacaqdoldurma və saxlama mütəxəssisləri | Zenit-raket hissələri, döyüş raket komplekslərinin müdafiə və mühafizə mütəxəssisləri | Xüsusi qurğular | Radio-texniki hissələr, rabitə hissələri | Digər qoşunların, orqanların qalan hissələri
  | Q R A F A L A R
  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
 GÖRMƏ ORQANI | boy (sm-lə) | hündür olmayaraq | 185 | 185 | 175 | 180 |  |  |  |  | 180
 aşağı olmayaraq | 170 |  |  |  | 155 | 155
-görmə itiliyi, uzaq üçün, aşağı olmayaraq | korrek-siyasız | 0,6//0,6 | 0,5//0,4 | 0,5//0,4 sürücülər - 0,8/0,4 | 0,5//0,1 sürücülər - 0,8/0,4 | 0,5/0,5 | 0,5//0,1 | 0,5//0,1 | 0,5//0,1 | 0,5//0,1
-korrek-siya ilə |  |  |  |  |  |  |  |  |  | 0,5//0,1 | 0,5//0,1 və ya 0,4//0,4
-rəng duy-ğusu | dixromaziya | YS | YS | sürücülər-YS | sürücülər-YS | YS |  | YS |  | YS
-rəng duy-ğusu zəif-liyi | III və ya II dərəcə | YS |  | sürücülər-YS | sürücülər-YS |  |  | YS |  | YS
+görmə itiliyi, uzaq üçün, aşağı olmayaraq | korreksiyasız | 0,6//0,6 | 0,5//0,4 | 0,5//0,4 sürücülər - 0,8/0,4 | 0,5//0,1 sürücülər - 0,8/0,4 | 0,5/0,5 | 0,5//0,1 | 0,5//0,1 | 0,5//0,1 | 0,5//0,1
+korreksiya ilə |  |  |  |  |  |  |  |  |  | 0,5//0,1 | 0,5//0,1 və ya 0,4//0,4
+rəng duyğusu | dixromaziya | YS | YS | sürücülər-YS | sürücülər-YS | YS |  | YS |  | YS
+rəng duyğusu zəifliyi | III və ya II dərəcə | YS |  | sürücülər-YS | sürücülər-YS |  |  | YS |  | YS
  | I dərəcə |  |  |  |  |  |  | YS
 Eşitmə | pıçıltı nitqi (m), az olmayaraq | 6/6 | 6/6 | 6/6; ekipaj üzvləri - 1/4 və ya 3/3 | 6/6; ekipaj üzvləri - 1/4 və ya 3/3 | 6/6 | 6/6 | 5/5 | 5/5 | 5/5 | 5/5 | 1/4 və ya 3/3
 Tam sağalma ilə nəticələnmiş və 12 ay müddətində remissiyanın davamlılığı ilə keçirilmiş virus hepatitindən, tifo-paratifoz xəstəliklərindən sonrakı hallar | YS | YS | YS |  |  |  |  |  | YS
@@ -2190,7 +2190,7 @@ Maddə – 56 d | YS | YS | YS |  | YS |  | YS |  | YS
 Maddələr – 58 ç, 60 ç | YS | YS | YS |  |  |  |  |  | YS
 Oynaqların funksiyasının pozulması olmadan Osqud-Şlatter xəstəliyi | YS
 Maddələr – 65 ç, 66 ç, 68 ç | YS | YS | YS | YS
-Travma və ya qeyri-vərəm və ya xoşxassəli xarakterli xəstəliklərə görə cərrahi əməliyyat nəticəsin-də bir xayanın olmaması | YS
+Travma və ya qeyri-vərəm və ya xoşxassəli xarakterli xəstəliklərə görə cərrahi əməliyyat nəticəsində bir xayanın olmaması | YS
 Anamnezində 64 maddəyə görə çağırışdan möhlət alması | YS | YS | YS | YS | YS |  |  |  | YS
 Qeydlər: 1. Bədən çəkisi 90 kq-dan artıq olan şəxslər hava-desant və desant-hücum hissələrində hərbi xidmətə yararsızdırlar. 2. Təlim hissələrində hərbi xidmət üçün təyinat göstəricisi Azərbaycan Respublikası Silahlı Qüvvələrinin növünə və qoşun növünə müvafiq olaraq təyin edilir. 3. 5-ci qrafanın müddəaları sərhəd mühafizə orqanlarına həqiqi hərbi xidmətə qəbul olunan və ya hərbi xidmət keçən aşağıdakı kateqoriya şəxslərə şamil edilir: - çağırış üzrə sərhəd mühafizə orqanlarına müddətli həqiqi hərbi xidmətə qəbul olunan hərbi vəzifəlilərə; - hərbi xidmətə könüllü daxil olan və Azərbaycan Respublikası dövlət sərhədinin bilavasitə mühafizəsini həyata keçirən əsas bölmələrdə xidmət etməsi nəzərdə tutulan hərbi vəzifəlilərə; - Azərbaycan Respublikası dövlət sərhədinin bilavasitə mühafizəsini həyata keçirən əsas bölmələrdə hərbi xidmət keçən hərbi qulluqçulara.
 b) RM, İŞM, RYK, EMS və lazer şüalanması mənbələri, I–II qrup patogenli mikroorqanizmlərlə xidmət keçənlər (işləyənlər) və həmin xidmətlər (işlər) üçün seçilənlər
@@ -2244,48 +2244,48 @@ Qeydlər:
 1. “Xəstəliklər cədvəli”nin III qrafası üzrə, “dinc dövründə hərbi xidmətə yararsız, müharibə dövründə məhdud yararlı” və ya “həm dinc dövrdə, həm də müharibə dövründə hərbi xidmətə yararsız”lıq nəzərdə tutan xəstəliklərə görə RM, İŞM, RYK, EMS və lazer şüalanması mənbələri və I–II qrup patogenli mikroorqanizmlərlə işləyən və ya işləmək üçün seçilən Azərbaycan Respublikası Silahlı Qüvvələrinin, digər qoşunların hərbi qulluqçuları ixtisası üzrə işə yararsız sayılırlar.
 2. RM, İŞM, RYK, EMS, lazer şüalanması mənbələri və I–II qrup patogenli mikroorqanizmlərlə xidmət üçün seçilən hərbi qulluqçular əgər bu cədvəldə yararlılıq dərəcəsi “fərdi” nəzərdə tutulmuşdursa işə yararsız sayılırlar.
 c) Təlim (xidmət) üçün seçilən hərbi qulluqçular, bəzi hərbi uçot ixtisasları üzrə təlim üçün seçilən və hərbi xidmət keçən hərbi qulluqçular.
-Fiziki inkişaf göstəriciləri. Xəstə-liklərin və “Xəstəliklər cədvəli”nin maddələrinin siyahısı | Dərin sularda işləyən dalğıc, akvanavt, komando-təməl və komando ixtisas (snayper, paraşütdən tullanma, axtarış-xilasetmə, minaaxtaran və s.) göndərilən hərbi qulluqçular | Dalğıc, dalğıclıq mütəxəssisi; yüksək təzyiqli qaz mühiti şəraitində işləyən digər mütəxəssislər | Gəmini texniki vasitələrlə idarəetmə mütəxəssisi (sükançı, sükançı-siqnalçı); görmə rabitəsi və müşahidə üzrə mütəxəssis (siqnalçı); optik ölçü vasitələrinin mütəxəssisi (məsafəölçən, vizirçi); raket silahını idarəetmə vasitələrinin mütəxəssisi (raket silahının şturman elektriki, atışı cihazla idarəetmə üzrə mütəxəssis) | Hava balışı üzərində gəmini (kateri) texniki vasitələrlə idarəetmə üzrə mütəxəssis, gəmi (kater) sürücüsü, mərkəzi idarəetmə postunun operatoru | Gəmiəleyhinə silahı idarəetmə vasitələrinin mütəxəssisi (torpeda elektriki, torpedaçı, gəmiəleyhinə silahdan müdafiə üzrə operator-mütəxəssis) | Radiotexniki müşahidə vasitələrinin (hidroakustik, radiometrist) mütəxəssisi | Radio-rabitə vasitələrini idarəetmə üzrə mütəxəssis (radioteleqrafçı) | Aviasiya mexaniki | HHQ-nin təminat hissə və bölmələrinin mexaniki (istilik maşınlarının mütəxəssisi, oksigençi, kompressorçu və s.) | Radiolokasiya stansiyasının operatoru, həmçinin displeylərlə və informasiya əksetdirən digər bloklarla işləyən şəxslər | Tankəleyhinə idarəolunan reaktiv mərminin operatoru | Kəlləçarxçı; qülləli, keçiyəbənzər, körpülü, tırtıllı avtomobil, dəmiryol və üzən kranların krançısı | Dəmiryol nəqliyyatı sürücüsü | Elektromontyor, elektroçilingər, işləyən elektrik qurğularına xidmət edən personal | Yanğınsöndürən | Qazanxana operatoru (ocaqçı)
+Fiziki inkişaf göstəriciləri. Xəstəliklərin və “Xəstəliklər cədvəli”nin maddələrinin siyahısı | Dərin sularda işləyən dalğıc, akvanavt, komando-təməl və komando ixtisas (snayper, paraşütdən tullanma, axtarış-xilasetmə, minaaxtaran və s.) göndərilən hərbi qulluqçular | Dalğıc, dalğıclıq mütəxəssisi; yüksək təzyiqli qaz mühiti şəraitində işləyən digər mütəxəssislər | Gəmini texniki vasitələrlə idarəetmə mütəxəssisi (sükançı, sükançı-siqnalçı); görmə rabitəsi və müşahidə üzrə mütəxəssis (siqnalçı); optik ölçü vasitələrinin mütəxəssisi (məsafəölçən, vizirçi); raket silahını idarəetmə vasitələrinin mütəxəssisi (raket silahının şturman elektriki, atışı cihazla idarəetmə üzrə mütəxəssis) | Hava balışı üzərində gəmini (kateri) texniki vasitələrlə idarəetmə üzrə mütəxəssis, gəmi (kater) sürücüsü, mərkəzi idarəetmə postunun operatoru | Gəmiəleyhinə silahı idarəetmə vasitələrinin mütəxəssisi (torpeda elektriki, torpedaçı, gəmiəleyhinə silahdan müdafiə üzrə operator-mütəxəssis) | Radiotexniki müşahidə vasitələrinin (hidroakustik, radiometrist) mütəxəssisi | Radio-rabitə vasitələrini idarəetmə üzrə mütəxəssis (radioteleqrafçı) | Aviasiya mexaniki | HHQ-nin təminat hissə və bölmələrinin mexaniki (istilik maşınlarının mütəxəssisi, oksigençi, kompressorçu və s.) | Radiolokasiya stansiyasının operatoru, həmçinin displeylərlə və informasiya əksetdirən digər bloklarla işləyən şəxslər | Tankəleyhinə idarəolunan reaktiv mərminin operatoru | Kəlləçarxçı; qülləli, keçiyəbənzər, körpülü, tırtıllı avtomobil, dəmiryol və üzən kranların krançısı | Dəmiryol nəqliyyatı sürücüsü | Elektromontyor, elektroçilingər, işləyən elektrik qurğularına xidmət edən personal | Yanğınsöndürən | Qazanxana operatoru (ocaqçı)
  | QRAFALAR
  | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32
 Boy (sm-lə) | 160[^49]-180 | 170-180
-Gör-mə or-qanı | görmə itiliyi, az olmaya-raq | korreksi-yasız | uzaq üçün | 0,6/0,6 | 0,6/ 0,6 zabit-lər, miç-manlar 0,3/0,3-dən 0,5/0,5-dək FƏRDİ | 1,0/1,0 | 1,0/1,0 | 0,8/ 0,8 |  |  |  |  |  | 0,6/ 0,6 | kəllə çırxçı 0,5/ 0,2 krançı 0,8/ 0,4 | 1,0/ 1,0 |  | 0,8/ 0,5
-yax-ın üçün |  |  | 1,0/1,0 | 0,8/0,8 | 0,8/ 0,8 | 0,8/ 0,8 |  |  |  |  | 1,0/ 1,0 |  | 1,0/ 1,0
+Görmə orqanı | görmə itiliyi, az olmayaraq | korreksiyasız | uzaq üçün | 0,6/0,6 | 0,6/ 0,6 zabitlər, miçmanlar 0,3/0,3-dən 0,5/0,5-dək FƏRDİ | 1,0/1,0 | 1,0/1,0 | 0,8/ 0,8 |  |  |  |  |  | 0,6/ 0,6 | kəllə çırxçı 0,5/ 0,2 krançı 0,8/ 0,4 | 1,0/ 1,0 |  | 0,8/ 0,5
+yaxın üçün |  |  | 1,0/1,0 | 0,8/0,8 | 0,8/ 0,8 | 0,8/ 0,8 |  |  |  |  | 1,0/ 1,0 |  | 1,0/ 1,0
 korreksiya ilə uzaq üçün |  |  |  |  |  | 0,8/ 0,8 |  | 0,5/0,2 | 0,5/ 0,5 | 0,5/ 0,5 | 0,7/ 0,5 |  |  | 0,5/ 0,2 |  | 0,5/0,2
-refraksiya (DPTR), çox olmayaraq | yaxıngör-mə | 0,5/0,5 | 0,5/ 0,5 | YS | YS | 0,5/ 0,5 | 3,0/ 3,0 | 6,0/6,0 | 6,0/6,0 | 6,0/ 6,0 | 6,0/ 6,0 | 2,0/ 2,0 |  | 0,5/ 0,5
-uzaqgör-mə |  | 1,0/ 1,0 | YS | YS | YS | YS | 3,0/3,0 | 3,0/3,0 | 3,0/ 3,0 | 3,0/ 3,0 | 2,0/ 2,0 |  | 1,0/ 1,0
-astiq-matizm | 0,5/0,5 | 0,5/ 0,5 | YS | sadə 0,5/0,5 | 0,5/ 0,5 | 1,0/ 1,0 | 2,0/2,0 | 2,0/2,0 | 2,0/ 2,0 | 2,0/ 2,0 | 1,0/ 1,0 |  | 0,5/ 0,5
-rəng duy-ğusu | dixromaziya | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS
-rəng duyğusu zəifliyi | III və ya II dərə-cə | YS | YS | YS | YS | YS | YS | YS |  |  | YS | YS |  | YS
-I dərə-cə |  |  | YS | YS |  |  |  |  |  |  |  |  | YS
-Eşitmə | pıçıltı nitqi (m-lə), az olmayaraq | 6/6 | 6/6, zabit-lər, miçm-anlar – 4/4 | 6/6 | 6/6 | 6/6 | 6/6 | 6/6 |  |  | 6/6 | 6/6 | 1/4 və ya 3/3 | 6/6 | 1/4 və ya 3/3 | 6/6 | 1/4 və ya 3/3
+refraksiya (DPTR), çox olmayaraq | yaxıngörmə | 0,5/0,5 | 0,5/ 0,5 | YS | YS | 0,5/ 0,5 | 3,0/ 3,0 | 6,0/6,0 | 6,0/6,0 | 6,0/ 6,0 | 6,0/ 6,0 | 2,0/ 2,0 |  | 0,5/ 0,5
+uzaqgörmə |  | 1,0/ 1,0 | YS | YS | YS | YS | 3,0/3,0 | 3,0/3,0 | 3,0/ 3,0 | 3,0/ 3,0 | 2,0/ 2,0 |  | 1,0/ 1,0
+astiqmatizm | 0,5/0,5 | 0,5/ 0,5 | YS | sadə 0,5/0,5 | 0,5/ 0,5 | 1,0/ 1,0 | 2,0/2,0 | 2,0/2,0 | 2,0/ 2,0 | 2,0/ 2,0 | 1,0/ 1,0 |  | 0,5/ 0,5
+rəng duyğusu | dixromaziya | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS
+rəng duyğusu zəifliyi | III və ya II dərəcə | YS | YS | YS | YS | YS | YS | YS |  |  | YS | YS |  | YS
+I dərəcə |  |  | YS | YS |  |  |  |  |  |  |  |  | YS
+Eşitmə | pıçıltı nitqi (m-lə), az olmayaraq | 6/6 | 6/6, zabitlər, miçmanlar – 4/4 | 6/6 | 6/6 | 6/6 | 6/6 | 6/6 |  |  | 6/6 | 6/6 | 1/4 və ya 3/3 | 6/6 | 1/4 və ya 3/3 | 6/6 | 1/4 və ya 3/3
 Maddələr – 2-ç, 3-ç | YS | YS |  |  |  |  |  |  |  |  |  |  |  |  | YS | YS
 Çoxsaylı ziyilli və piqment nevusları | YS | YS
 Zəif qidalanma | YS | YS | YS | YS | YS | YS |  |  |  |  |  | YS |  |  | YS
 I dərəcəli piylənmə | YS
 II dərəcəli piylənmə | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
 Maddələr – 14-ç, 16-ç, 17-ç | YS | YS | YS | YS | YS | YS |  |  |  |  |  | YS | YS |  | YS
-Maddə – 22-ç | YS | YS zabit-lər, miçmanlar – fərdi | YS | YS | YS | YS |  |  |  |  | YS | YS | YS
+Maddə – 22-ç | YS | YS zabitlər, miçmanlar – fərdi | YS | YS | YS | YS |  |  |  |  | YS | YS | YS
 Nadir rast gəlinən sadə və qıcolma tutmaları ilə bayılmalar, maddə – 23-c | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS
 Maddələr – 25-ç, 27-ç | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  | YS |  | YS
-Maddə – 26-ç | YS | YS zabit-lər, miçmanlar – fərdi | YS | YS | YS | YS |  |  |  |  |  | YS | YS |  | YS
-Maddələr – 28 c, 29 c | YS | YS zabit-lər, miçmanlar – fərdi | YS | YS | YS | YS |  |  |  |  |  |  | YS |  | YS
+Maddə – 26-ç | YS | YS zabitlər, miçmanlar – fərdi | YS | YS | YS | YS |  |  |  |  |  | YS | YS |  | YS
+Maddələr – 28 c, 29 c | YS | YS zabitlər, miçmanlar – fərdi | YS | YS | YS | YS |  |  |  |  |  |  | YS |  | YS
 Binokulyar görmə olmadıqda çəpgözlük | YS | YS | YS | YS | YS | YS |  |  |  |  | YS | YS | YS | YS | YS
-Heç olmasa, bir gözdə görmə sahəsinin göstəri-ləndən çox məhdud-laşması: | 10 dərə-cə |  |  | YS | YS |  |  |  | YS | YS
-20 dərə-cə | YS | YS | YS | YS | YS | YS |  | YS | YS |  | YS | YS | YS | YS | YS | YS
+Heç olmasa, bir gözdə görmə sahəsinin göstəriləndən çox məhdudlaşması: | 10 dərəcə |  |  | YS | YS |  |  |  | YS | YS
+20 dərəcə | YS | YS | YS | YS | YS | YS |  | YS | YS |  | YS | YS | YS | YS | YS | YS
 Akkomodasiyanın və qaranlığa adaptasiyanın pozulması | YS | YS | YS | YS | YS | YS |  |  |  | YS | YS | YS | YS |  | YS
 Mühüm dərəcəli nistaqm, göz almasının yellənən spazmı | YS | YS | YS | YS | YS | YS |  |  |  |  | YS | YS | YS |  | YS
 Xarici qulaq keçəcəyinin və qulaq seyvanının ekzeması, maddə – 36 c | YS | YS | YS | YS | YS | YS | YS |  |  | YS | YS |  |  |  | YS
 Maddə – 37 c | YS | YS | YS | YS | YS | YS |  |  |  |  | YS | YS | YS |  | YS
-Maddələr – 39 ç, 42 ç, 43 c | YS | YS zabit-lər, miç-manlar - fərdi | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
+Maddələr – 39 ç, 42 ç, 43 c | YS | YS zabitlər, miçmanlar - fərdi | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
 Maddələr – 40 c, 41 c | YS | YS | YS | YS | YS | YS |  |  |  |  |  | YS | YS |  | YS
-Maddə – 44 b | YS | YS zabit-lər, miç-manlar - fərdi | YS | YS | YS | YS |  |  |  |  |  | YS | YS |  | YS
+Maddə – 44 b | YS | YS zabitlər, miçmanlar - fərdi | YS | YS | YS | YS |  |  |  |  |  | YS | YS |  | YS
 Maddələr – 45 c, 45 ç, 45 d, 46 c | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
 Maddələr – 47 c, 48 c, | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS | YS
 Dodaqarxasını tutmağa mane olan dişlərin olmaması; çıxarılan diş protezlərinin olması | YS | YS |  |  |  |  |  |  |  |  |  |  |  |  | YS
 Maddələr – 49 b, 50 b | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
-Maddə – 50 c | YS | YS zabit-lər, miç-manlar - fərdi |  |  |  |  |  |  |  |  |  |  |  |  | YS
+Maddə – 50 c | YS | YS zabitlər, miçmanlar - fərdi |  |  |  |  |  |  |  |  |  |  |  |  | YS
 Maddə – 51 c 60% və daha çox çeynəmə aktivliyi ilə II dərəcəli dişləm anomaliyaları | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
-Maddə – 51 ç I dərəcəli dişləm anomaliyaları | YS | YS zabit-lər, miçm-anlar - fərdi
+Maddə – 51 ç I dərəcəli dişləm anomaliyaları | YS | YS zabitlər, miçmanlar - fərdi
 Maddələr – 52 b, 53 b, 54 b | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  | YS |  | YS
 Maddələr – 52 c, 53 c, 54 c. | YS | YS | YS | YS | YS | YS
 Həzm funksiyası pozulmadan bağırsaq rezeksiyasından sonrakı hal | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
@@ -2293,9 +2293,9 @@ Maddə – 55 c | YS | YS | YS | YS | YS | YS |  |  |  |  |  | YS |  |  | YS
 Maddə – 56 b | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS |  | YS
 Maddə – 56 c | YS | YS | YS | YS | YS | YS
 Maddələr – 58 b, 58 c, 58 ç | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
-Oynağın funksiyası pozulmadan Osqud-Şlatter xəstəliyi | YS | YS zabit-lər, miç-manlar - fərdi |  |  |  |  |  |  |  |  |  |  |  |  | YS
-Maddələr – 59 c, 59 ç | YS | YS zabit-lər, miç-manlar - fərdi | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
-Maddələr – 60 b, 60 c, 60 ç, 61 b, 61 c, 61 ç, 62 b, 62 c, 62 ç | YS | YS zabit-lər, miç-manlar - fərdi | YS | YS | YS | YS |  |  |  |  | YS | YS |  |  | YS
+Oynağın funksiyası pozulmadan Osqud-Şlatter xəstəliyi | YS | YS zabitlər, miçmanlar - fərdi |  |  |  |  |  |  |  |  |  |  |  |  | YS
+Maddələr – 59 c, 59 ç | YS | YS zabitlər, miçmanlar - fərdi | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
+Maddələr – 60 b, 60 c, 60 ç, 61 b, 61 c, 61 ç, 62 b, 62 c, 62 ç | YS | YS zabitlər, miçmanlar - fərdi | YS | YS | YS | YS |  |  |  |  | YS | YS |  |  | YS
 Maddə – 64 b, 57 b | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  | YS |  | YS
 Maddələr – 72-b, 72-c, 72-ç, 73-b, 73-c, 73-ç, 75-b, 75-c, 76-b, 76-c, 77-b | YS | YS | YS | YS | YS | YS |  |  |  |  |  |  |  |  | YS
 Maddələr – 72 b, 72 c | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS | YS
@@ -2309,7 +2309,7 @@ Qeydlər:
 1. “Xəstəliklər cədvəli”nin III qrafası ilə hərbi xidmətə yararsızlıq və ya hərbi xidmətə yararlılığın fərdi qiymətləndirilməsini nəzərdə tutan xəstəlikləri olan zabitlər, gizirlər, miçmanlar və müddətdən artıq həqiqi hərbi xidmət hərbi qulluqçuları bu cədvəldə nəzərdə tutulan hərbi uçot ixtisasları üzrə işə yararsız sayılırlar.
 2. Zabitlər gizirlər, miçmanlar və müddətdən artıq həqiqi hərbi xidmət hərbi qulluqçularının sağlamlıq vəziyyətinə tələblər bu cədvəldə nəzərdə tutulmadığı hallarda, onların hərbi uçot ixtisası üzrə xidmətə yararlılığı “Xəstəliklər cədvəli”nin III qrafası ilə təyin edilir.
 ç) hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələrinə, hərbi liseylərə və Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin Xüsusi Məktəbinə daxil olanlar
-Fiziki inkişaf göstəriciləri. Xəstəliklərin və “Xəstəliklər cədvəli”nin maddələrinin siyahısı | Hərbi liseylər, DSX Xüsusi Mək-təbi | Hərbi xidmətdə olmayan vətəndaşlar, zabit rütbəsi olmayan hərbi qulluqçular | Zabitlər
+Fiziki inkişaf göstəriciləri. Xəstəliklərin və “Xəstəliklər cədvəli”nin maddələrinin siyahısı | Hərbi liseylər, DSX Xüsusi Məktəbi | Hərbi xidmətdə olmayan vətəndaşlar, zabit rütbəsi olmayan hərbi qulluqçular | Zabitlər
 AR Dövlət Sərhəd Xidmətinin Akademiyası və digər hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələri, hərbi dəniz məktəbləri və digər hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələrinin bu profilli fakültələri | hava-desant hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələri (fakültələri) | tankçı zabit və gizirlər hazırlayan fakültələr və hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələri | hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələrinin raket, zenit-raket, kimya, topoqrafiya, avtomobil hərbi fakültələri | başqa hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələri və dövlət ali ixtisas təhsili müəssisələri nəzdində hərbi fakültələr | hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələrinin hərbi dəniz fakültələri | başqa hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisələri
 Q R A F A L A R
 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40
@@ -2319,8 +2319,8 @@ Görmə orqanları | görmə itiliyi, aşağı olmayaraq | korreksiyasız | uzaq
 yaxın üçün | 1,0/1,0 | 1,0/1,0 | 0,8/0,8 | 0,8/0,8 | 0,8/0,8 | 0,8/0,5 | 0,8/0,8
 korreksiya ilə | uzaq üçün |  |  |  |  |  |  | 0,8/0,8
 yaxın üçün |  |  |  |  |  |  |  | 0,6/0,4
-refraksiya (DPTR), çox olmayaraq | yaxın-görmə | 0,5/0,5 | 1,0/1,0 | 2,0/2,0 | 2,0/2,0 | 3,0/3,0 | 2,0/2,0 | 3,0/3,0 | 6,0/6,0
-uzaq-görmə | 2,0/2,0 | 2,0/2,0 | 2,0/2,0 | 2,0/2,0 | 3,0/3,0 | 2,0/2,0 | 3,0/3,0 | 6,0/6,0
+refraksiya (DPTR), çox olmayaraq | yaxıngörmə | 0,5/0,5 | 1,0/1,0 | 2,0/2,0 | 2,0/2,0 | 3,0/3,0 | 2,0/2,0 | 3,0/3,0 | 6,0/6,0
+uzaqgörmə | 2,0/2,0 | 2,0/2,0 | 2,0/2,0 | 2,0/2,0 | 3,0/3,0 | 2,0/2,0 | 3,0/3,0 | 6,0/6,0
 astiqmatizm | 0,5/0,5 | 1,0/1,0 | 1,0/1,0 | 1,0/1,0 | 1,0/1,0 | 1,0/1,0 | 2,0/2,0 | 3,0/3,0
 rəng duyğusu | dixromaziya | YS | YS | YS | YS | YS | YS | YS | YS
 rəng duyğusu zəifliyi | III və ya II dərəcə | YS | YS | YS | YS | YS | YS | YS | YS
@@ -2347,7 +2347,7 @@ Maddə – 50 c | YS | YS | YS | YS | YS | YS
 Davamlı, müalicə olunmayan stomatitlər, gingivitlər, xeylitlər | YS | YS | YS | YS | YS | YS | YS | YS
 Maddələr – 51 c, 51 ç | YS | YS | YS | YS | YS | YS
 Maddə – 53 c | YS | YS | YS | YS | YS | YS | FƏRDİ | FƏRDİ
-Xroniki qastroduodenit, xolesistit, ödçı-xarıcı yolların diskineziyası, xoşxassəli hiperbilirubinemiya | YS | YS | YS | YS | YS | YS | FƏRDİ | FƏRDİ
+Xroniki qastroduodenit, xolesistit, ödçıxarıcı yolların diskineziyası, xoşxassəli hiperbilirubinemiya | YS | YS | YS | YS | YS | YS | FƏRDİ | FƏRDİ
 Nadir kəskinləşən xroniki pankreatit, xroniki hepatit | YS | YS | YS | YS | YS | YS | YS | YS
 Maddələr – 55 c | YS | YS | YS | YS | YS | YS | FƏRDİ | FƏRDİ
 Maddələr – 56 d, 58 c, 59 ç, 60 ç, 61 ç, 62 ç | YS | YS | YS | YS | YS | YS
@@ -2415,6 +2415,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 24. 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 504)
 25. 2 dekabr 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Xalq” qəzeti, 5 dekabr 2025-ci il, № 257)
 26. 3 dekabr 2025-ci il tarixli 371 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Xalq” qəzeti, 5 dekabr 2025-ci il, № 257)
+27. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 2 oktyabr 2013-cü il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Hərbi-həkim ekspertizası haqqında Əsasnamə"nin mətn üzrə "hərbi təhsil" sözləri "hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil" sözləri ilə əvəz edilmişdir.
@@ -2428,6 +2429,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     27 aprel 2020-ci il tarixli 150 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-həkim ekspertizası haqqında Əsasnamə”nin 1.2-ci bəndinə “Azərbaycan Ordusunda” sözlərindən əvvəl “Azərbaycan Respublikasının Təhlükəsizlik Şurası katibinin xidmətində,” sözləri əlavə edilmişdir.
     25 avqust 2022-ci il tarixli 328 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-həkim ekspertizası haqqında Əsasnamə”nin 1.2-ci bəndində “Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti” sözləri “Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
     2 dekabr 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-həkim ekspertizası haqqında Əsasnamə”nin 1.2-ci bənddə “sülh” sözü “dinc” sözü ilə əvəz edilmişdir.
+    25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-həkim ekspertizası haqqında Əsasnamə”nin 1.2-ci bəndində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
 [^5]: 11 dekabr 2012-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-həkim ekspertizası haqqında Əsasnamə”nin 1.3-cü bəndin ikinci abzasında “(kontrakt üzrə)” sözləri “(bağlaşma əsasında)” sözləri ilə əvəz edilmişdir.
     30 noyabr 2020-ci il tarixli 470 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-həkim ekspertizası haqqında Əsasnamə”nin 1.3-cü bəndin ikinci abzasından “Azərbaycan Respublikasının Səhiyyə Nazirliyi ilə razılaşdırılmaqla,” sözləri çıxarılmışdır və həmin abzasda “səhiyyə sistemi müəssisələrində də” sözləri “tibb müəssisələrində də Azərbaycan Respublikasının Səhiyyə Nazirliyi və ya İcbari Tibbi Sığorta üzrə Dövlət Agentliyi ilə razılaşdırılmaqla,” sözləri ilə əvəz edilmişdir.
     9 avqust 2022-ci il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-həkim ekspertizası haqqında Əsasnamə”də 1.3-cü bəndin ikinci abzasına “Azərbaycan Respublikasının Səhiyyə Nazirliyi” sözlərindən sonra “, “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs” sözləri əlavə edilmişdir.

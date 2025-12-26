@@ -138,7 +138,7 @@ SİYAHISI
 3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi.
 4. Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi.
 5. Azərbaycan Respublikasının Dövlət Turizm Agentliyi (turizm və rekreasiya zonalarında və tabeliyindəki dövlət qoruqlarının ərazilərinə münasibətdə).
-6. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti.
+6. Azərbaycan Respublikasının Dövlət Mühafizə Xidməti.[^1]
 7. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti.
 8. Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi.
 9. Azərbaycan Avtomobil Yolları Dövlət Agentliyi.
@@ -151,3 +151,8 @@ SİYAHISI
 16. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti.
 17. “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi (tabeliyindəki qoruqların və abidələrin mühafizə zonalarının ərazisinə münasibətdə).
 18. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1257)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin su təchizatı və tullantı sularının axıdılması sisteminə qoşulması Qaydası”na 4 nömrəli əlavə - “Trassanın (yolun) razılaşdırılması ilə bağlı rəyinin alınması tələb olunan qurumların Siyahısı”nın 6-cı hissəsində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
