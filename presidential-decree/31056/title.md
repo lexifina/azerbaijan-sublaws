@@ -16,19 +16,19 @@ Bakı şəhəri, 21 oktyabr 2015-ci il
  | Azərbaycan Respublikası Prezidentinin 2015-ci il 21 oktyabr tarixli 654 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşdirilən, fəaliyyət sahələrinə uyğun olaraq Azərbaycan Respublikasının hüquqi və fiziki şəxslərinə, habelə bələdiyyələrə qrant verə bilən qurumların[^2]
 SİYAHISI
-1 Azərbaycan Respublikasının Gənclər və İdman Nazirliyi
-2 Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi[^3]
-3 Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi
-4 Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi[^4]
-5 Azərbaycan Respublikasının Elm və Təhsil Nazirliyi[^5]
-6 Azərbaycan Respublikasının Səhiyyə Nazirliyi
-7 Azərbaycan Respublikasının Maliyyə Nazirliyi
+1. Azərbaycan Respublikasının Gənclər və İdman Nazirliyi
+2. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi[^3]
+3. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi
+4. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi[^4]
+5. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi[^5]
+6. Azərbaycan Respublikasının Səhiyyə Nazirliyi
+7. Azərbaycan Respublikasının Maliyyə Nazirliyi
 7-1. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi[^6]
 7-2. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi[^7]
 7-3. Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi
 7-4. Azərbaycan Respublikasının Dövlət Turizm Agentliyi.[^8]
-8 Azərbaycan Respublikasının Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurası
-9 Azərbaycan Respublikasının Korrupsiyaya qarşı mübarizə üzrə Komissiyası
+8. Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi[^9]
+9. Azərbaycan Respublikasının Korrupsiyaya qarşı mübarizə üzrə Komissiyası.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 dekabr 2016-cı il tarixli 1150 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 9 dekabr 2016-cı il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 12, maddə 2068)
 2. 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 avqust 2017-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 8, maddə 1521)
@@ -37,6 +37,7 @@ SİYAHISI
 5. 31 may 2022-ci il tarixli 1705 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 473)
 6. 3 mart 2023-cü il tarixli 2048 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2023-cü il, “Xalq” qəzeti, 5 mart 2023-cü il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 343)
 7. 4 avqust 2025-ci il tarixli 463 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Xalq” qəzeti, 5 avqust 2025-ci il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 748)
+8. 29 dekabr 2025-ci il tarixli 560 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2025-ci il, “Xalq” qəzeti, 30 dekabr 2025-ci il, № 274, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1151)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2025-ci il tarixli 463 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adına və 1-ci hissəyə “şəxslərinə” sözündən sonra “, habelə bələdiyyələrə” sözləri əlavə edilmişdir.
@@ -48,3 +49,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 8 dekabr 2016-cı il tarixli 1150 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşdirilən, fəaliyyət sahələrinə uyğun olaraq Azərbaycan Respublikasının hüquqi və fiziki şəxslərinə qrant verə bilən qurumların Siyahısı”na yeni məzmunda 7-1-ci hissə əlavə edilmişdir.
 [^7]: 10 dekabr 2018-ci il tarixli 392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşdirilən, fəaliyyət sahələrinə uyğun olaraq Azərbaycan Respublikasının hüquqi və fiziki şəxslərinə qrant verə bilən qurumların Siyahısı”na yeni məzmunda 7-2-ci və 7-3-cü hissələr əlavə edilmişdir.
 [^8]: 27 dekabr 2018-ci il tarixli 445 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşdirilən, fəaliyyət sahələrinə uyğun olaraq Azərbaycan Respublikasının hüquqi və fiziki şəxslərinə qrant verə bilən qurumların Siyahısı”na 7-4-cü hissə əlavə edilmişdir.
+[^9]: 29 dekabr 2025-ci il tarixli 560 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşdirilən, fəaliyyət sahələrinə uyğun olaraq Azərbaycan Respublikasının hüquqi və fiziki şəxslərinə, habelə bələdiyyələrə qrant verə bilən qurumların siyahısı”nın 8-ci hissəsində “Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurası” sözləri “Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi” sözləri ilə əvəz edilmişdir.
