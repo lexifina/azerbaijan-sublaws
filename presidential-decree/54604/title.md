@@ -25,7 +25,8 @@ QAYDASI
 2.1.3. Qanunun 8.1-ci maddəsinə uyğun olaraq, nəzarət subyektləri tərəfindən enerji idarəçilərinin (menecerlərin) təyin olunması;
 2.1.4. Qanunun 11-ci maddəsinə uyğun olaraq, istehlak olunan enerjinin hesablanması;
 2.1.5. Qanunun 12-ci maddəsinə uyğun olaraq, məlumatların istehlakçılara çatdırılması və qorunması;
-2.1.6. Qanunun 13.3-cü maddəsinə uyğun olaraq, enerji effektivliyi potensialının qiymətləndirilmə nəticələri nəzərə alınmaqla, enerji istehsalçıları üçün enerji resurslarından səmərəli istifadəyə dair müəyyən edilmiş öhdəliklərin icrası.
+2.1.6. Qanunun 13.3-cü maddəsinə uyğun olaraq, enerji effektivliyi potensialının qiymətləndirilmə nəticələri nəzərə alınmaqla, enerji istehsalçıları üçün enerji resurslarından səmərəli istifadəyə dair müəyyən edilmiş öhdəliklərin icrası;
+2.1.7. Qanunun 17.3-cü maddəsinə uyğun olaraq, binaların enerji effektivliyi üzrə pasportlaşdırılması.[^1]
 2.2. Nəzarət subyektləri Nazirlik nümayəndələrinin bu Qaydanın 2.3-cü və 3.3-cü bəndlərində nəzərdə tutulmuş tədbirləri həyata keçirmələri üçün şərait yaratmalıdırlar.
 2.3. Nazirliyin bu Qaydanın 2.1-ci bəndində nəzərdə tutulan istiqamətlər üzrə yoxlamalar keçirmək, nəzarət subyektindən sənədlərin surətini (elektron sənədin nüsxəsini) tələb etmək, nəzarət istiqaməti ilə bağlı digər dövlət orqanlarından (qurumlarından) məlumat əldə etmək, nəzarət tədbirlərinin həyata keçirilməsinə mane olan halların aradan qaldırılmasını tələb etmək hüququ vardır.
 2.4. Qanunun 18.1.3-cü maddəsinə uyğun olaraq istehlakçıları enerji resurslarından səmərəli istifadə və enerji effektivliyi, habelə məhsulların enerji səmərəliliyi ilə bağlı zəruri məlumatlarla təmin etmək məqsədilə Nazirlik enerji resurslarından istifadə və istehlak olunmuş enerjiyə dair məlumatların, o cümlədən müvafiq sahə ilə bağlı görülmüş tədbirlərə dair sənədlərin “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun 7-ci maddəsi nəzərə alınmaqla saxlanılmasını təmin edir.
@@ -65,3 +66,8 @@ QAYDASI
 4.3. Nəzarət tədbirlərinin nəticələri barədə akt, həmin tədbirlərin bitmə tarixindən gec olmayaraq, Nazirlik tərəfindən 2 (iki) nüsxədə tərtib edilməli və 1 (bir) nüsxəsi tərtib edildiyi tarixdən 2 (iki) iş günü müddətində barəsində akt tərtib edilmiş nəzarət subyektinə təqdim olunmalı və ya sifarişli poçt göndərişi vasitəsilə göndərilməlidir.
 4.4. Həyata keçirilmiş nəzarət tədbirləri və əldə edilmiş məlumatlar üzrə Nazirlik tərəfindən enerji effektivliyi sahəsində hazırlanmış illik hesabat Nazirliyin rəsmi internet informasiya ehtiyatında, habelə “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş digər mənbələrdə açıqlanır.
 4.5. Nəzarət tədbirlərinin nəticələri üzrə Nazirliyin qərarlarından inzibati qaydada və məhkəməyə şikayət edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+30 dekabr 2025-ci il tarixli 571 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 dekabr 2025-ci il, “Xalq” qəzeti, 31 dekabr 2025-ci il, № 275)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 dekabr 2025-ci il tarixli 571 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji resurslarından səmərəli istifadə və enerji effektivliyi sahəsində dövlət nəzarətinin həyata keçirilməsi Qaydası”nın 2.1.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.1.7-ci yarımbənd əlavə edilmişdir.
