@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. “Yerli icra hakimiyyətləri haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
-2. “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı” təsdiq edilsin.
+2. “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı” təsdiq edilsin (əlavə olunur).
 3. Azərbaycan Respublikasının Nazirlər Kabineti:
 3.1. üç ay müddətində Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini hazırlasın və Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 3.2. üç ay müddətində Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -455,831 +455,602 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 2. Azərbaycan Respublikası Maliyyə Nazirliyinin, Kənd Təsərrüfatı Nazirliyinin, Ekologiya və Təbii Sərvətlər Nazirliyinin, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin, Dövlət Torpaq və Xəritəçəkmə Komitəsinin, Dövlət Statistika Komitəsinin və Dövlət Sosial Müdafiə Fondunun yerli bölmələrinin rəhbərlərini yerli icra hakimiyyəti başçısının təqdimatına əsasən müvafiq mərkəzi icra hakimiyyəti orqanlarının rəhbərləri vəzifəyə təyin və vəzifədən azad edirlər.[^75]
 3. Digər mərkəzi icra hakimiyyəti orqanları üçün qanunvericilikdə başqa hallar və başqa qayda nəzərdə tutula bilər.
 4. Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələri istisna olmaqla, dövlətə məxsus müəssisələrin və səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərinin müvafiq inzibati ərazi vahidində fəaliyyət göstərən yerli qurumlarının rəhbərləri yerli icra hakimiyyətinin başçısı ilə razılaşdırılmaqla vəzifəyə təyin və vəzifədən azad edilirlər. [^76]
-Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı[^77]
-Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı[^78]
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-1 | 2
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini | 3
-Aparatın rəhbəri | 1
-Başçının müşaviri | 2
- | 8
-Sektor müdiri - başçının köməkçisi | 1
-Böyük məsləhətçi - Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi - Yetkinlik yaşma çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Məsləhətçi | 1
- | 4
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Şöbə müdirinin müavini | 1
-Baş məsləhətçi | 9
- | 11
-Hüquq və kadr məsələləri şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
-Aparıcı məsləhətçi | 1
-Məsləhətçi[^79] | 1
-Kadrların uçotu sektoru
-Sektor müdiri | 1
-Məsləhətçi | 1
- | 6
-İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi
-Şöbə müdiri | 1
-Şöbə müdirinin müavini-dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 2[^80]
- | 6
-Şəhərin mədəni irsinin qorunması şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 1
- | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 1
- | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^81]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
-Şöbə müdiri | 2
-Ərazinin planlaşdırılması və inkişafı şöbəsi
-Şöbə müdiri | 1
-Şöbə müdirinin müavini | 1
-Baş məsləhətçi (memar) | 2
-Baş məsləhətçi (mühəndis) | 2
-Mühəndis təminatı sektoru
-Sektor müdiri | 1
-Böyük məsləhətçi | 2
-Aparıcı məsləhətçi | 1
-Toponimika, memarlıq abidələri və ayrılmış ərazilərin qeydiyyatı sektoru
-Sektor müdiri | 1
-Böyük məsləhətçi | 2
- | 13
-Şəhər təsərrüfatı şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 3
-Böyük məsləhətçi | 3
- | 7
-Tikinti məsələləri şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
- | 3
-Mənzil fondunun uçotu şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 3
- | 4
-Xarici iqtisadi və beynəlxalq əlaqələr şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 1
- | 4
-Nəzarət-təftiş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 5
- | 6
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Şöbə müdirinin müavini | 1
-Baş məsləhətçi (məxfi sənədlərlə işin aparıcısı) | 1
-Baş məsləhətçi (məsul növbətçi işinin apancısı) | 1
-Böyük məsləhətçi (məsul növbətçi işinin aparıcısı) | 2
-Baş məsləhətçi (informasiya texnologiyaları üzrə işin apancısı) | 1
-Böyük məsləhətçi (informasiya texnologiyalan üzrə işin apancısı) | 2
-Böyük məsləhətçi (arxiv üzrə işin aparıcısı) | 1
-Məsləhətçi (arxiv üzrə işin apancısı) | 1
-Baş mütəxəssis | 1
-Böyük mütəxəssis | 8
-Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
-Sektor müdiri | 1
-Baş məsləhətçi (vətəndaşların qəbulu üzrə işin apancısı) | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 1
-Məsləhətçi | 6
-Sənədləri rəsmiləşdirmə və protokollaşdırma sektoru
-Sektor müdiri | 1
-Məsləhətçi | 3
-Tərcümə və redaktə sektoru
-Sektor müdiri | 1
-Baş məsləhətçi | 1
- | 37
-İcra hakimiyyətinin fəaliyyətinin təminatı sektoru
-Sektor müdiri | 1
-Baş mütəxəssis-sürücü | 13
-Baş mütəxəssis-komendant | 1
-Baş mütəxəssis-anbardar | 1
-Baş mütəxəssis-texnik-elektrik | 1
-Böyük mütəxəssis-dülgər | 1
-Xadimə | 9
-Gözətçi | 3
- | 30
-Mətbuat xidməti
-Xidmətin rəhbəri | 1
-Baş məsləhətçi | 2
- | 3
-Mühasibat
-Sektor müdiri-baş mühasib | 1
-Böyük məsləhətçi (mühasib) | 1
-Apancı məsləhətçi (mühasib) | 1
- | 3
-Cəmi: | 155.
-Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini | 2
- | 4
-Sektor müdiri — baş mühasib | 1
-Başçının köməkçisi | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Böyük mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 7
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 1
- | 4
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1
- | 2[^82]
-İctimai-siyasi və humanitar məsələlər şöbəsi[^83]
-Şöbə müdiri | 1
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^84]
- | 5
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Aparıcı məsləhətçi | 1
- | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^85]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
- | 3
-Rayon təsərrüfatı şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi (memar) | 1
- | 4
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
-Məsləhətçi | 2
- | 6
-Baş mütəxəssis — sürücü | 3
-Baş mütəxəssis — komendant | 1
-Xadimə | 2
- | 6
- | Cəmi: | 44
-Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı[^86]
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-icra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini | 2
- | 4
-Sektor müdiri — baş mühasib | 1
-Başçının köməkçisi | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Böyük mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 7
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 3
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1[^87]
- | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^88]
-Şöbə müdiri | 1
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^89]
- | 5
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Aparıcı məsləhətçi | 1
- | 3
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^90]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
- | 3
-Rayon təsərrüfatı şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi (mühəndis) | 1
-Böyük məsləhətçi (memar) | 1
- | 3
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
-Məsləhətçi | 2
- | 6
-Baş mütəxəssis — sürücü | 3
-Baş mütəxəssis — komendant | 1
-Xadimə | 2
- | 6
- | Cəmi: | 41
-Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı[^91]
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini | 1
-Başçının müavini - Şəhər təsərrüfatı şöbəsinin müdiri | 1
-Başçının müavini - Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini - İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
- | 6
-Başçının köməkçisi | 1
-Böyük məsləhətçi - Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi - Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Baş mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 6
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 3
-Böyük məsləhətçi | 3
- | 7
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
-Məsləhətçi | 1
- | 4
-İctimai-siyasi və humanitar məsələlər şöbəsi
-Şöbə müdirinin müavini - dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3
-Böyük məsləhətçi | 1
-Aparıcı məsləhətçi | 1
- | 6
-Şəhərin mədəni irsinin qorunması şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 3
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
-Baş məsləhətçi | 3
-Aparıcı məsləhətçi | 2
-Məsləhətçi | 1
-İstehsal və xidmət sahələri sektoru
-Sektor müdiri | 1
-Baş məsləhətçi | 1
- | 8
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Memarlıq və tikinti şöbəsi
-Şöbə müdiri - baş memar | 1
-Baş məsləhətçi (mühəndis) | 2
-Böyük məsləhətçi (mühəndis) | 2
- | 5
-Şəhər təsərrüfatı şöbəsi
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 2
-Aparıcı məsləhətçi | 1
- | 5
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Aparıcı məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi | 1
-Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
-Məsləhətçi | 6
- | 12
-Mühasibat
-Sektor müdiri — baş mühasib | 1
-Aparıcı məsləhətçi (mühasib) | 1
- | 2
-Baş mütəxəssis - sürücü | 5
-Baş mütəxəssis - komendant | 1
-Xadimə | 3
- | 9
-Cəmi: | 75
-Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı[^92]
-Vəzifələr | Ştat vahidləri
-İcra hakimiyyətinin başçısı | 1
-Başçının müavini | 1
-Sektor müdiri-baş mühasib | 1
-Baş məsləhətçi (ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə işin aparıcısı) | 1
-Baş məsləhətçi (sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması üzrə işin aparıcısı) | 1
-Baş məsləhətçi (ictimai-siyasi və humanitar məsələlər üzrə işin aparıcısı) | 1
-Baş məsləhətçi (hüquqşünas) | 1
-Böyük məsləhətçi (sənədlərlə və vətəndaşların müraciətləri ilə işin aparıcısı) | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Məsləhətçi (informasiya təminatı və inkişaf proseslərinin təhlili üzrə işin aparıcısı) | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Baş mütəxəssis — sürücü | 2
-Baş mütəxəssis — komendant | 1
-Böyük mütəxəssis | 1
-Xadimə | 1
- | Cəmi: | 17
-Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini | 1
-Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
-Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
- | 6
-Başçının köməkçisi | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Baş mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektorun müdiri | 1
-Aparıcı məsləhətçi | 1
- | 6
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 1
- | 4
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1[^93]
- | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^94]
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^95]
- | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
-Baş məsləhətçi | 3
-Aparıcı məsləhətçi | 1
-İstehsal və xidmət sahələri sektoru
-Sektor müdiri | 1
-Baş məsləhətçi | 2
- | 7
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^96]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Memarlıq və tikinti şöbəsi
-Şöbə müdiri — baş memar | 1
-Baş məsləhətçi (mühəndis) | 1
-Böyük məsləhətçi (mühəndis) | 1
- | 3
-Şəhər təsərrüfatı şöbəsi
-Baş məsləhətçi | 3
-Böyük məsləhətçi | 2
- | 5
-Mənzil təsərrüfatı və mənzillərin uçotu şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1
-Məsləhətçi | 1
- | 3
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi | 1
-Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
-Sektor müdiri | 1
-Məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi | 5
- | 10
-Mühasibat
-Sektor müdiri - baş mühasib | 1
-Aparıcı məsləhətçi (mühasib) | 1
- | 2
-Baş mütəxəssis — sürücü | 5
-Baş mütəxəssis — komendant | 1
-Xadimə | 4
- | 10
- | Cəmi: | 64
-Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
-Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
- | 5
-Sektor müdiri - baş mühasib | 1
-Başçının köməkçisi | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Baş mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 7
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 3
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1[^97]
- | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^98]
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^99]
- | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
-Baş məsləhətçi | 1
-Aparıcı məsləhətçi | 1
-İstehsal və xidmət sahələri sektoru
-Sektor müdiri | 1
-Baş məsləhətçi | 1
- | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^100]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Memarlıq və tikinti şöbəsi
-Şöbə müdiri — baş memar | 1
-Baş məsləhətçi (mühəndis) | 1
-Böyük məsləhətçi (mühəndis) | 1
- | 3
-Şəhər təsərrüfatı şöbəsi
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 2
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
-Məsləhətçi | 1
- | 5
-Baş mütəxəssis — sürücü | 4
-Baş mütəxəssis — komendant | 1
-Xadimə | 2
- | 7
- | Cəmi: | 44
-Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
-Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^101] | 1
-Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
- | 5
-Sektor müdiri — baş mühasib | 1
-Başçının köməkçisi | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Baş mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 7
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 2
-Böyük məsləhətçi | 1
- | 4
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1[^102]
- | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^103]
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 3[^104]
- | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^105]
-Şöbə müdirinin müavini | 1
-Baş məsləhətçi | 3
-Aparıcı məsləhətçi | 3
-İstehsal və xidmət sahələri sektoru
-Sektor müdiri | 1
-Baş məsləhətçi | 1
- | 9
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^106]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Aqrar məsələlər şöbəsi[^107]
-Baş məsləhətçi (aqronom) | 1
-Baş məsləhətçi (zootexnik) | 1
-Aparıcı məsləhətçi (iqtisadçı) | 1
- | 3
-Memarlıq və tikinti şöbəsi
-Şöbə müdiri — baş memar | 1
-Baş məsləhətçi (mühəndis) | 1
-Böyük məsləhətçi (mühəndis) | 1
- | 3
-Şəhər təsərrüfatı şöbəsi
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 2
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
-Məsləhətçi | 3
- | 7
-Baş mütəxəssis-sürücü | 4
-Baş mütəxəssis - komendant | 1
-Xadimə | 2
- | 7
- | Cəmi: | 52
-Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
-Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^108] | 1
-Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
- | 5
-Sektor müdiri — baş mühasib | 1
-Başçının köməkçisi | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Baş mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 7
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 3
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1[^109]
- | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^110]
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 2[^111]
- | 3
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^112]
-Şöbə müdirinin müavini | 1
-Baş məsləhətçi | 3
-Aparıcı məsləhətçi | 2
-İstehsal və xidmət sahələri sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 8
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^113]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Aqrar məsələlər şöbəsi[^114]
-Baş məsləhətçi (aqronom) | 1
-Baş məsləhətçi (zootexnik) | 1
-Aparıcı məsləhətçi (iqtisadçı) | 1
- | 3
-Memarlıq və tikinti şöbəsi
-Şöbə müdiri — baş memar | 1
-Baş məsləhətçi (mühəndis) | 1
-Böyük məsləhətçi (mühəndis) | 1
- | 3
-Şəhər təsərrüfatı şöbəsi
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 2
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
-Məsləhətçi | 1
- | 5
-Baş mütəxəssis — sürücü | 4
-Baş mütəxəssis — komendant | 1
-Xadimə | 2
- | 7
- | Cəmi: | 47
-Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının birinci müavini | 1
-Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
- | 4
-Sektor müdiri — baş mühasib | 1
-Başçının köməkçisi | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Böyük mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 7
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1
-Baş məsləhətçi | 1
-Böyük məsləhətçi | 1
- | 3
-Hüquq şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi | 1[^115]
- | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^116]
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
-Baş məsləhətçi | 2[^117]
- | 3
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
-Baş məsləhətçi | 1
-Aparıcı məsləhətçi | 1
-İstehsal və xidmət sahələri sektoru
-Sektor müdiri | 1
-Böyük məsləhətçi | 1
- | 4
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^118]
-Şöbə müdiri | 1
-Böyük məsləhətçi | 1
- | 2
-Şəhər təsərrüfatı, memarlıq və tikinti şöbəsi
-Şöbə müdiri — baş memar | 1
-Baş məsləhətçi (mühəndis) | 1
-Böyük məsləhətçi (mühəndis) | 1
- | 3
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Məsləhətçi (dəftərxana işinin aparıcısı) | 1
-Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
-Məsləhətçi | 1
- | 5
-Baş mütəxəssis — sürücü | 4
-Baş mütəxəssis — komendant | 1
-Xadimə | 2
- | 7
- | Cəmi: | 40
-Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Ştat vahidləri
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1
-Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
-Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
- | 3
-Sektor müdiri — baş mühasib | 1
-Sektor müdiri — dini qurumlarla işin təşkilatçısı | 1
-Sektor müdiri — Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkilatçısı[^119] | 1
-Başçının köməkçisi | 1
-Baş məsləhətçi (ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə işin aparıcısı) | 1
-Baş məsləhətçi (hüquqşünas) | 1
-Baş məsləhətçi (ictimai-siyasi və humanitar məsələlər üzrə işin aparıcısı) | 1
-Böyük məsləhətçi (sənədlərlə və vətəndaşların müraciətləri ilə işin aparıcısı) | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
-Böyük mütəxəssis | 1
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1
-Aparıcı məsləhətçi | 1
- | 14[^120]
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^121]
-Baş məsləhətçi | 1
-Aparıcı məsləhətçi | 1
- | 2
-Şəhər təsərrüfatı şöbəsi
-Baş məsləhətçi | 1
-Böyük məsləhətçi (aqronom)[^122] | 1
- | 2
-Memarlıq və tikinti şöbəsi
-Şöbə müdiri — baş memar | 1
-Baş məsləhətçi (mühəndis) | 1
-Aparıcı məsləhətçi (mühəndis) | 1[^123]
- | 2
-Baş mütəxəssis — sürücü | 2
-Baş mütəxəssis — komendant | 1
-Xadimə | 1
- | 4
- | Cəmi: | 27
-Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
-Struktur bölmələr və vəzifələr | Əhalinin sayı (nəfər)
-50 minədək | 50-100 min | 100 mindən çox
-Rəhbərlik
-İcra hakimiyyətinin başçısı | 1 | 1 | 1
-Başçının birinci müavini | - | 1 | 1
-Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1 | 1 | 1
-Başçının müavini — Aqrar məsələlər şöbəsinin müdiri[^124] | 1 | 1 | 1
-Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1 | 1 | 1
- | 3 | 4 | 4
-Sektor müdiri — baş mühasib | 1 | 1 | 1
-Başçının köməkçisi | 1 | 1 | 1
-Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1 | 1 | 1
-Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1 | 1 | 1
-Baş mütəxəssis | - | 1 | 1
-Böyük mütəxəssis | 1 | - | -
-İnformasiya təminatı və təhlil sektoru
-Sektor müdiri | 1 | 1 | 1
-Aparıcı məsləhətçi | 1 | 1 | 1
- | 7 | 7 | 7
-Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
-Şöbə müdiri | 1 | 1 | 1
-Baş məsləhətçi | 1 | 1 | 2
-Böyük məsləhətçi | 1 | 1 | 1
- | 3 | 3 | 4
-Hüquq şöbəsi
-Şöbə müdiri | 1 | 1 | 1
-Məsləhətçi | 1[^125] | 1 | 1
- | 2 | 2 | 2
-İctimai-siyasi və humanitar məsələlər şöbəsi[^126]
-Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1 | 1 | 1
-Baş məsləhətçi | 3[^127] | 3 | 3
- | 4 | 4 | 4
-Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi[^128]
-Şöbə müdirinin müavini | 1 | 1 | 1
-Baş məsləhətçi | 1 | 3 | 3
-Böyük məsləhətçi | 2 | - | -
-Aparıcı məsləhətçi | 1 | 1 | 1
- | 5 | 5 | 5
-Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi[^129]
-Şöbə müdiri | 1 | 1 | 1
-Böyük məsləhətçi | 1 | 1 | 1
- | 2 | 2 | 2
-Aqrar məsələlər şöbəsi[^130]
-Baş məsləhətçi (aqronom) | - | 1 | 1
-Böyük məsləhətçi (aqronom) | 1 | - | -
-Baş məsləhətçi (zootexnik) | - | 1 | 1
-Böyük məsləhətçi (zootexnik) | 1 | - | -
- | 2 | 2 | 2
-Memarlıq və tikinti şöbəsi
-Şöbə müdiri — baş memar | 1 | 1 | 1
-Böyük məsləhətçi (mühəndis) | - | 1 | 1
-Aparıcı məsləhətçi (mühəndis) | 1 | 1 | 1
- | 2 | 3 | 3
-Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
-Şöbə müdiri | 1 | 1 | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | - | 1 | 1
-Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1 | - | -
-Məsləhətçi | 1 | 2 | 2
- | 3 | 4 | 4
-Baş mütəxəssis — sürücü | 3 | 4 | 4
-Baş mütəxəssis — komendant | 1 | 1 | 1
-Xadimə | 2 | 2 | 2
- | 6 | 7 | 7
- | Cəmi: | 37 | 41 | 42
-İcra hakimiyyəti başçısının şəhər inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
-Vəzifələr | Əhalinin sayı (nəfər)
-20 minədək | 20 mindən çox
-İcra hakimiyyəti başçısının nümayəndəsi | 1 | 1
-Nümayəndənin müavini | 1 | 1
-Baş məsləhətçi — baş mühasib | 1 | 1
-Məsləhətçi (mühəndis) | - | 1
-Baş mütəxəssis — sürücü | 1 | 1
-Aparıcı mütəxəssis | 1 | 1
-Xadimə | 1 | 1
- | Cəmi: | 6 | 7
-İcra hakimiyyəti başçısının qəsəbə və ya kənd inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
-Vəzifələr | Əhalinin sayı ( nəfər)
-10 minədək | 10-20 min | 20 mindən çox
-İcra hakimiyyəti başçısının nümayəndəsi | 1 | 1 | 1
-Nümayəndənin müavini | 1 | 1 | 1
-Baş məsləhətçi — baş mühasib | 1 | 1 | 1
-Məsləhətçi (mühəndis) | - | - | 1
-Baş mütəxəssis — sürücü | - | 1 | 1
-Aparıcı mütəxəssis | - | 1 | 1
-Xadimə | 1 | 1 | 1
- | Cəmi: | 4 | 6 | 7
-İcra hakimiyyəti başçısının sahə inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
-Vəzifələr | Əhalinin sayı (nəfər)
-30 minədək | 30 mindən çox
-İcra hakimiyyəti başçısının nümayəndəsi | 1 | 1
-Nümayəndənin müavini | 1 | 1
-Baş məsləhətçi — baş mühasib | 1 | 1
-Məsləhətçi (mühəndis) | - | 1
-Baş mütəxəssis — sürücü | 1 | 1
-Aparıcı mütəxəssis | 1 | 1
-Xadimə | 1 | 1
- | Cəmi: | 6 | 7
+Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçıları aparatlarının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı[^77]
+Sıra №-si | Struktur bölmələr və vəzifələr | Ştat vahidləri
+1. | Bakı Şəhər İcra Hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+1.1. | Rəhbərlik
+1.1.1. | İcra hakimiyyətinin başçısı | 1
+1.1.2. | Başçının birinci müavini | 1
+1.1.3. | Başçının müavini | 3
+1.1.4. | Aparatın rəhbəri | 1
+1.1.5. | Başçının müşaviri | 2
+1.1.6. | Sektor müdiri – başçının köməkçisi | 1
+1.1.7. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+1.1.8. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+1.1.9. | Məsləhətçi | 1
+1.1.10. | Cəmi | 12
+1.2. | Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+1.2.1. | Şöbə müdiri | 1
+1.2.2. | Şöbə müdirinin müavini | 1
+1.2.3. | Baş məsləhətçi | 9
+1.2.4. | Cəmi | 11
+1.3. | Hüquq və kadr məsələləri şöbəsi
+1.3.1. | Şöbə müdiri | 1
+1.3.2. | Baş məsləhətçi | 1
+1.3.3. | Böyük məsləhətçi | 1
+1.3.4. | Aparıcı məsləhətçi | 1
+1.3.5. | Kadrların uçotu sektoru
+1.3.5.1. | Sektor müdiri | 1
+1.3.5.2. | Məsləhətçi | 1
+1.3.6. | Cəmi | 6
+1.4. | İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi
+1.4.1. | Şöbə müdiri | 1
+1.4.2. | Şöbə müdirinin müavini – dini qurumlarla işin təşkilatçısı | 1
+1.4.3. | Baş məsləhətçi | 2
+1.4.4. | Böyük məsləhətçi | 2
+1.4.5. | Cəmi | 6
+1.5. | Şəhərin mədəni irsinin qorunması şöbəsi
+1.5.1. | Şöbə müdiri | 1
+1.5.2. | Baş məsləhətçi | 2
+1.5.3. | Böyük məsləhətçi | 1
+1.5.4. | Cəmi | 4
+1.6. | Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+1.6.1. | Şöbə müdiri | 1
+1.6.2. | Baş məsləhətçi | 2
+1.6.3. | Böyük məsləhətçi | 1
+1.6.4. | Cəmi | 4
+1.7. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+1.7.1. | Şöbə müdiri | 1
+1.7.2. | Böyük məsləhətçi | 1
+1.7.3. | Cəmi | 2
+1.8. | Ərazinin planlaşdırılması və inkişafı şöbəsi
+1.8.1. | Şöbə müdiri | 1
+1.8.2. | Şöbə müdirinin müavini | 1
+1.8.3. | Baş məsləhətçi (memar) | 2
+1.8.4. | Baş məsləhətçi (mühəndis) | 2
+1.8.5. | Mühəndis təminatı sektoru
+1.8.5.1. | Sektor müdiri | 1
+1.8.5.2. | Böyük məsləhətçi | 2
+1.8.5.3. | Aparıcı məsləhətçi | 1
+1.8.6. | Toponimika, memarlıq abidələri və ayrılmış ərazilərin qeydiyyatı sektoru
+1.8.6.1. | Sektor müdiri | 1
+1.8.6.2. | Böyük məsləhətçi | 2
+1.8.7. | Cəmi | 13
+1.9. | Şəhər təsərrüfatı şöbəsi
+1.9.1. | Şöbə müdiri | 1
+1.9.2. | Baş məsləhətçi | 3
+1.9.3. | Böyük məsləhətçi | 3
+1.9.4. | Cəmi | 7
+1.10. | Tikinti məsələləri şöbəsi
+1.10.1. | Şöbə müdiri | 1
+1.10.2. | Baş məsləhətçi | 2
+1.10.3. | Cəmi | 3
+1.11. | Mənzil fondunun uçotu şöbəsi
+1.11.1. | Şöbə müdiri | 1
+1.11.2. | Baş məsləhətçi | 3
+1.11.3. | Cəmi | 4
+1.12. | Xarici iqtisadi və beynəlxalq əlaqələr şöbəsi
+1.12.1. | Şöbə müdiri | 1
+1.12.2. | Baş məsləhətçi | 2
+1.12.3. | Böyük məsləhətçi | 1
+1.12.4. | Cəmi | 4
+1.13. | Nəzarət-təftiş şöbəsi
+1.13.1. | Şöbə müdiri | 1
+1.13.2. | Baş məsləhətçi | 5
+1.13.3. | Cəmi | 6
+1.14. | Sənədlərlə və vətəndaş müraciətləri ilə iş şöbəsi
+1.14.1. | Şöbə müdiri | 1
+1.14.2. | Şöbə müdirinin müavini | 1
+1.14.3. | Baş məsləhətçi (məxfi sənədlərlə işin aparıcısı) | 1
+1.14.4. | Baş məsləhətçi (məsul növbətçi işinin aparıcısı) | 1
+1.14.5. | Baş məsləhətçi (informasiya texnologiyaları üzrə işin aparıcısı) | 1
+1.14.6. | Böyük məsləhətçi (məsul növbətçi işinin aparıcısı) | 2
+1.14.7. | Böyük məsləhətçi (informasiya texnologiyaları üzrə işin aparıcısı) | 2
+1.14.8. | Böyük məsləhətçi (arxiv üzrə işin aparıcısı) | 1
+1.14.9. | Məsləhətçi (arxiv üzrə işin aparıcısı) | 1
+1.14.10. | Baş mütəxəssis | 1
+1.14.11. | Böyük mütəxəssis | 8
+1.14.12. | Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
+1.14.12.1. | Sektor müdiri | 1
+1.14.12.2. | Baş məsləhətçi (vətəndaşların qəbulu üzrə işin aparıcısı) | 1
+1.14.12.3. | Baş məsləhətçi | 2
+1.14.12.4. | Böyük məsləhətçi | 1
+1.14.12.5. | Məsləhətçi | 6
+1.14.13. | Sənədləri rəsmiləşdirmə və protokollaşdırma sektoru
+1.14.13.1. | Sektor müdiri | 1
+1.14.13.2. | Məsləhətçi | 3
+1.14.14. | Tərcümə və redaktə sektoru
+1.14.14.1. | Sektor müdiri | 1
+1.14.14.2. | Baş məsləhətçi | 1
+1.14.15. | Cəmi | 37
+1.15. | İcra hakimiyyətinin fəaliyyətinin təminatı sektoru
+1.15.1. | Sektor müdiri | 1
+1.15.2. | Baş mütəxəssis – sürücü | 13
+1.15.3. | Baş mütəxəssis – komendant | 1
+1.15.4. | Baş mütəxəssis – anbardar | 1
+1.15.5. | Baş mütəxəssis – texnik-elektrik | 1
+1.15.6. | Böyük mütəxəssis – dülgər | 1
+1.15.7. | Xadimə | 9
+1.15.8. | Gözətçi | 3
+1.15.9. | Cəmi | 30
+1.16. | Mətbuat xidməti (sektor hüququnda)
+1.16.1. | Xidmətin rəhbəri | 1
+1.16.2. | Baş məsləhətçi | 2
+1.16.3. | Cəmi | 3
+1.17. | Mühasibat (sektor hüququnda)
+1.17.1. | Sektor müdiri – baş mühasib | 1
+1.17.2. | Böyük məsləhətçi (mühasib) | 1
+1.17.3. | Aparıcı məsləhətçi (mühasib) | 1
+1.17.4. | Cəmi | 3
+1.18. | Yekun | 155
+2. | Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı, Binəqədi, Səbail, Nəsimi, Nərimanov, Nizami, Xətai, Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+2.1. | Rəhbərlik
+2.1.1. | İcra hakimiyyətinin başçısı | 1
+2.1.2. | Başçının birinci müavini | 1
+2.1.3. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+2.1.4. | Başçının müavini – Sosial-iqtisadi, memarlıq-tikinti məsələləri və rayon təsərrüfatı şöbəsinin müdiri | 1
+2.1.5. | Başçının köməkçisi | 1
+2.1.6. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+2.1.7. | Cəmi | 6
+2.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+2.2.1. | Ərazi-təşkilat məsələləri sektoru
+2.2.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+2.2.1.2. | Baş məsləhətçi | 1
+2.2.1.3. | Böyük məsləhətçi | 1
+2.2.2. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+2.2.2.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+2.2.2.2. | Böyük məsləhətçi | 1
+2.2.2.3. | Məsləhətçi | 1
+2.2.3. | İctimai-siyasi və humanitar məsələlər sektoru
+2.2.3.1. | Sektor müdiri | 1
+2.2.3.2. | Baş məsləhətçi | 1
+2.2.3.3. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+2.2.4. | Cəmi | 9
+2.3. | Sosial-iqtisadi, memarlıq-tikinti məsələləri və rayon təsərrüfatı şöbəsi
+2.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+2.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+2.3.1.2. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+2.3.1.3. | Aparıcı məsləhətçi | 2
+2.3.1.4. | Aparıcı məsləhətçi (operator) | 1
+2.3.2. | Memarlıq-tikinti məsələləri və rayon təsərrüfatı sektoru
+2.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+2.3.2.2. | Baş məsləhətçi | 1
+2.3.2.3. | Böyük məsləhətçi | 1
+2.3.3. | Cəmi | 8
+2.4. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+2.4.1. | Şöbə müdiri | 1
+2.4.2. | Sənədlərlə və vətəndaş müraciətləri ilə iş sektoru
+2.4.2.1. | Sektor müdiri | 1
+2.4.2.2. | Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+2.4.2.3. | Məsləhətçi (vətəndaş müraciətləri üzrə işin aparıcısı) | 1
+2.4.2.4. | Baş mütəxəssis | 1
+2.4.3. | İnzibati işlər sektoru
+2.4.3.1. | Sektor müdiri – baş mühasib | 1
+2.4.3.2. | Aparıcı məsləhətçi (mühasib) | 1
+2.4.3.3. | Baş mütəxəssis – sürücü | 4
+2.4.3.4. | Baş mütəxəssis – komendant | 1
+2.4.3.5. | Xadimə | 2
+2.4.4. | Cəmi | 14
+2.5. | Hüquq və kadr məsələləri sektoru
+2.5.1. | Sektor müdiri | 1
+2.5.2. | Məsləhətçi | 2
+2.5.3. | Cəmi | 3
+2.6. | Yekun | 40
+3. | Gəncə Şəhər İcra Hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+3.1. | Rəhbərlik
+3.1.1. | İcra hakimiyyətinin başçısı | 1
+3.1.2. | Başçının birinci müavini | 1
+3.1.3. | Başçının müavini | 1
+3.1.4. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+3.1.5. | Başçının müavini – Sosial-iqtisadi və memarlıq-tikinti məsələləri şöbəsinin müdiri | 1
+3.1.6. | Başçının müavini – Şəhər təsərrüfatı və mədəni irsin qorunması şöbəsinin müdiri | 1
+3.1.7. | Başçının köməkçisi | 1
+3.1.8. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+3.1.9. | Cəmi | 8
+3.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+3.2.1. | Ərazi-təşkilat məsələləri sektoru
+3.2.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+3.2.1.2. | Baş məsləhətçi | 1
+3.2.1.3. | Böyük məsləhətçi | 2
+3.2.1.4. | Aparıcı məsləhətçi | 1
+3.2.1.5. | Məsləhətçi | 3
+3.2.2. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+3.2.2.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+3.2.2.2. | Böyük məsləhətçi | 1
+3.2.2.3. | Məsləhətçi | 1
+3.2.3. | İctimai-siyasi və humanitar məsələlər sektoru
+3.2.3.1. | Sektor müdiri | 1
+3.2.3.2. | Baş məsləhətçi | 2
+3.2.3.3. | Böyük məsləhətçi | 1
+3.2.3.4. | Aparıcı məsləhətçi | 2
+3.2.3.5. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+3.2.4. | Cəmi | 18
+3.3. | Sosial-iqtisadi və memarlıq-tikinti məsələləri şöbəsi
+3.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+3.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+3.3.1.2. | Baş məsləhətçi | 1
+3.3.1.3. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+3.3.1.4. | Aparıcı məsləhətçi | 3
+3.3.1.5. | Aparıcı məsləhətçi (operator) | 1
+3.3.1.6. | Məsləhətçi | 1
+3.3.2. | Memarlıq-tikinti məsələləri sektoru
+3.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+3.3.2.2. | Baş məsləhətçi | 2
+3.3.2.3. | Böyük məsləhətçi | 2
+3.3.3. | Cəmi | 13
+3.4. | Şəhər təsərrüfatı və mədəni irsin qorunması şöbəsi
+3.4.1. | Şəhər təsərrüfatı sektoru
+3.4.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+3.4.1.2. | Baş məsləhətçi | 2
+3.4.1.3. | Böyük məsləhətçi | 2
+3.4.2. | Mədəni irsin qorunması sektoru
+3.4.2.1. | Sektor müdiri | 1
+3.4.2.2. | Böyük məsləhətçi | 1
+3.4.2.3. | Aparıcı məsləhətçi | 1
+3.4.3. | Cəmi | 8
+3.5. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+3.5.1. | Şöbə müdiri | 1
+3.5.2. | Sənədlərlə və vətəndaş müraciətləri ilə iş sektoru
+3.5.2.1. | Sektor müdiri | 1
+3.5.2.2. | Aparıcı məsləhətçi | 1
+3.5.2.3. | Məsləhətçi | 5
+3.5.3. | İnzibati işlər sektoru
+3.5.3.1. | Sektor müdiri – baş mühasib | 1
+3.5.3.2. | Baş məsləhətçi | 1
+3.5.3.3. | Aparıcı məsləhətçi (mühasib) | 1
+3.5.3.4. | Məsləhətçi | 1
+3.5.3.5. | Baş mütəxəssis | 1
+3.5.3.6. | Baş mütəxəssis – sürücü | 6
+3.5.3.7. | Baş mütəxəssis – komendant | 1
+3.5.3.8. | Xadimə | 3
+3.5.4. | Cəmi | 23
+3.6. | Hüquq və kadr məsələləri sektoru
+3.6.1. | Sektor müdiri | 1
+3.6.2. | Baş məsləhətçi | 1
+3.6.3. | Böyük məsləhətçi | 1
+3.6.4. | Məsləhətçi | 2
+3.6.5. | Cəmi | 5
+3.7. | Yekun | 75
+4. | Sumqayıt Şəhər İcra Hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+4.1. | Rəhbərlik
+4.1.1. | İcra hakimiyyətinin başçısı | 1
+4.1.2. | Başçının birinci müavini | 1
+4.1.3. | Başçının müavini | 1
+4.1.4. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+4.1.5. | Başçının müavini – Sosial-iqtisadi və memarlıq-tikinti məsələləri şöbəsinin müdiri | 1
+4.1.6. | Başçının müavini – Şəhər təsərrüfatı və mədəni irsin qorunması şöbəsinin müdiri | 1
+4.1.7. | Başçının köməkçisi | 1
+4.1.8. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+4.1.9. | Cəmi | 8
+4.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+4.2.1. | Ərazi-təşkilat məsələləri sektoru
+4.2.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+4.2.1.2. | Baş məsləhətçi | 1
+4.2.1.3. | Böyük məsləhətçi | 1
+4.2.1.4. | Aparıcı məsləhətçi | 1
+4.2.2. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+4.2.2.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+4.2.2.2. | Böyük məsləhətçi | 1
+4.2.2.3. | Məsləhətçi | 1
+4.2.3. | İctimai-siyasi və humanitar məsələlər sektoru
+4.2.3.1. | Sektor müdiri | 1
+4.2.3.2. | Baş məsləhətçi | 1
+4.2.3.3. | Böyük məsləhətçi | 1
+4.2.3.4. | Aparıcı məsləhətçi | 1
+4.2.3.5. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+4.2.4. | Cəmi | 12
+4.3. | Sosial-iqtisadi və memarlıq-tikinti məsələləri şöbəsi
+4.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+4.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+4.3.1.2. | Baş məsləhətçi | 1
+4.3.1.3. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+4.3.1.4. | Aparıcı məsləhətçi | 3
+4.3.1.5. | Aparıcı məsləhətçi (operator) | 1
+4.3.2. | Memarlıq-tikinti məsələləri sektoru
+4.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+4.3.2.2. | Baş məsləhətçi | 1
+4.3.2.3. | Böyük məsləhətçi | 1
+4.3.3. | Cəmi | 10
+4.4. | Şəhər təsərrüfatı və mədəni irsin qorunması şöbəsi
+4.4.1. | Şəhər təsərrüfatı sektoru
+4.4.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+4.4.1.2. | Baş məsləhətçi | 2
+4.4.1.3. | Böyük məsləhətçi | 2
+4.4.2. | Mədəni irsin qorunması sektoru
+4.4.2.1. | Sektor müdiri | 1
+4.4.2.2. | Məsləhətçi | 2
+4.4.3. | Cəmi | 8
+4.5. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+4.5.1. | Şöbə müdiri | 1
+4.5.2. | Sənədlərlə və vətəndaş müraciətləri ilə iş sektoru
+4.5.2.1. | Sektor müdiri | 1
+4.5.2.2. | Məsləhətçi | 5
+4.5.3. | İnzibati işlər sektoru
+4.5.3.1. | Sektor müdiri – baş mühasib | 1
+4.5.3.2. | Aparıcı məsləhətçi (mühasib) | 1
+4.5.3.3. | Məsləhətçi | 2
+4.5.3.4. | Baş mütəxəssis | 1
+4.5.3.5. | Baş mütəxəssis – sürücü | 6
+4.5.3.6. | Baş mütəxəssis – komendant | 1
+4.5.3.7. | Xadimə | 4
+4.5.4. | Cəmi | 23
+4.6. | Hüquq və kadr məsələləri sektoru
+4.6.1. | Sektor müdiri | 1
+4.6.2. | Məsləhətçi | 2
+4.6.3. | Cəmi | 3
+4.7. | Yekun | 64
+5. | Mingəçevir və Şirvan şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+5.1. | Rəhbərlik
+5.1.1. | İcra hakimiyyətinin başçısı | 1
+5.1.2. | Başçının birinci müavini | 1
+5.1.3. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+5.1.4. | Başçının müavini – Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsinin müdiri | 1
+5.1.5. | Başçının köməkçisi | 1
+5.1.6. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+5.1.7. | Cəmi | 6
+5.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+5.2.1. | Ərazi-təşkilat məsələləri sektoru
+5.2.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+5.2.1.2. | Baş məsləhətçi | 1
+5.2.1.3. | Böyük məsləhətçi | 1
+5.2.2. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+5.2.2.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+5.2.2.2. | Böyük məsləhətçi | 1
+5.2.2.3. | Məsləhətçi | 1
+5.2.3. | İctimai-siyasi və humanitar məsələlər sektoru
+5.2.3.1. | Sektor müdiri | 1
+5.2.3.2. | Baş məsləhətçi | 1
+5.2.3.3. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+5.2.4. | Cəmi | 9
+5.3. | Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsi
+5.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+5.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+5.3.1.2. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+5.3.1.3. | Aparıcı məsləhətçi | 1
+5.3.1.4. | Aparıcı məsləhətçi (operator) | 1
+5.3.2. | Memarlıq-tikinti məsələləri sektoru
+5.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+5.3.2.2. | Baş məsləhətçi | 1
+5.3.2.3. | Böyük məsləhətçi | 1
+5.3.3. | Şəhər təsərrüfatı və mədəni irsin qorunması sektoru
+5.3.3.1. | Sektor müdiri | 1
+5.3.3.2. | Aparıcı məsləhətçi | 1
+5.3.3.3. | Məsləhətçi | 1
+5.3.4. | Cəmi | 10
+5.4. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+5.4.1. | Şöbə müdiri | 1
+5.4.2. | Sənədlərlə və vətəndaş müraciətləri ilə iş sektoru
+5.4.2.1. | Sektor müdiri | 1
+5.4.2.2. | Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+5.4.2.3. | Məsləhətçi (vətəndaş müraciətləri üzrə işin aparıcısı) | 1
+5.4.2.4. | Baş mütəxəssis | 1
+5.4.3. | İnzibati işlər sektoru
+5.4.3.1. | Sektor müdiri – baş mühasib | 1
+5.4.3.2. | Aparıcı məsləhətçi (mühasib) | 1
+5.4.3.3. | Baş mütəxəssis | 1
+5.4.3.4. | Baş mütəxəssis – sürücü | 4
+5.4.3.5. | Baş mütəxəssis – komendant | 1
+5.4.3.6. | Xadimə | 2
+5.4.4. | Cəmi | 15
+5.5. | Hüquq və kadr məsələləri sektoru
+5.5.1. | Sektor müdiri | 1
+5.5.2. | Məsləhətçi | 2
+5.5.3. | Cəmi | 3
+5.6. | Yekun | 43
+6. | Naxçıvan Şəhər İcra Hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+6.1. | Rəhbərlik
+6.1.1. | İcra hakimiyyətinin başçısı | 1
+6.1.2. | Başçının birinci müavini | 1
+6.1.3. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+6.1.4. | Başçının müavini – Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsinin müdiri | 1
+6.1.5. | Başçının köməkçisi | 1
+6.1.6. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+6.1.7. | Cəmi | 6
+6.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+6.2.1. | Ərazi-təşkilat məsələləri sektoru
+6.2.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+6.2.1.2. | Baş məsləhətçi | 1
+6.2.1.3. | Böyük məsləhətçi | 1
+6.2.2. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+6.2.2.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+6.2.2.2. | Böyük məsləhətçi | 1
+6.2.2.3. | Məsləhətçi | 1
+6.2.3. | İctimai-siyasi və humanitar məsələlər sektoru
+6.2.3.1. | Sektor müdiri | 1
+6.2.3.2. | Baş məsləhətçi | 1
+6.2.3.3. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+6.2.4. | Cəmi | 9
+6.3. | Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsi
+6.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+6.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+6.3.1.2. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+6.3.1.3. | Aparıcı məsləhətçi | 2
+6.3.1.4. | Aparıcı məsləhətçi (operator) | 1
+6.3.2. | Memarlıq-tikinti məsələləri, şəhər təsərrüfatı və mədəni irsin qorunması sektoru
+6.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+6.3.2.2. | Baş məsləhətçi | 1
+6.3.2.3. | Böyük məsləhətçi | 1
+6.3.3. | Cəmi | 8
+6.4. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+6.4.1. | Şöbə müdiri | 1
+6.4.2. | Sənədlərlə və vətəndaş müraciətləri ilə iş sektoru
+6.4.2.1. | Sektor müdiri | 1
+6.4.2.2. | Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+6.4.2.3. | Məsləhətçi (vətəndaş müraciətləri üzrə işin aparıcısı) | 1
+6.4.2.4. | Baş mütəxəssis | 1
+6.4.3. | İnzibati işlər sektoru
+6.4.3.1. | Sektor müdiri – baş mühasib | 1
+6.4.3.2. | Aparıcı məsləhətçi (mühasib) | 1
+6.4.3.3. | Baş mütəxəssis – sürücü | 4
+6.4.3.4. | Baş mütəxəssis – komendant | 1
+6.4.3.5. | Xadimə | 2
+6.4.4. | Cəmi | 14
+6.5. | Hüquq və kadr məsələləri sektoru
+6.5.1. | Sektor müdiri | 1
+6.5.2. | Məsləhətçi | 2
+6.5.3. | Cəmi | 3
+6.6. | Yekun | 40
+7. | Naftalan Şəhər İcra Hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+7.1. | Rəhbərlik
+7.1.1. | İcra hakimiyyətinin başçısı | 1
+7.1.2. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+7.1.3. | Başçının müavini – Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsinin müdiri | 1
+7.1.4. | Başçının köməkçisi | 1
+7.1.5. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+7.1.6. | Cəmi | 5
+7.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+7.2.1. | Baş məsləhətçi (ərazi-təşkilat məsələləri üzrə işin aparıcısı) | 1
+7.2.2. | Baş məsləhətçi (hüquqşünas) | 1
+7.2.3. | Böyük məsləhətçi (müharibə iştirakçıları və şəhid ailələri ilə işin təşkilatçısı) | 1
+7.2.4. | Böyük məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+7.2.5. | Aparıcı məsləhətçi (ictimai-siyasi və humanitar məsələlər üzrə işin aparıcısı) | 1
+7.2.6. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+7.2.7. | Məsləhətçi | 1
+7.2.8. | Cəmi | 7
+7.3. | Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsi
+7.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+7.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+7.3.1.2. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+7.3.1.3. | Aparıcı məsləhətçi | 1
+7.3.1.4. | Məsləhətçi (operator) | 1
+7.3.2. | Memarlıq-tikinti məsələləri, şəhər təsərrüfatı və mədəni irsin qorunması sektoru
+7.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+7.3.2.2. | Baş məsləhətçi | 1
+7.3.2.3. | Böyük məsləhətçi | 1
+7.3.3. | Cəmi | 7
+7.4. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+7.4.1. | Şöbə müdiri | 1
+7.4.2. | Baş məsləhətçi – baş mühasib | 1
+7.4.3. | Aparıcı məsləhətçi (mühasib) | 1
+7.4.4. | Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+7.4.5. | Məsləhətçi (vətəndaş müraciətləri üzrə işin aparıcısı) | 1
+7.4.6. | Baş mütəxəssis – sürücü | 3
+7.4.7. | Baş mütəxəssis – komendant | 1
+7.4.8. | Böyük mütəxəssis | 1
+7.4.9. | Xadimə | 1
+7.4.10. | Cəmi | 11
+7.5. | Yekun | 30
+8. | Lənkəran, Şəki və Yevlax şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+8.1. | Rəhbərlik
+8.1.1. | İcra hakimiyyətinin başçısı | 1
+8.1.2. | Başçının birinci müavini | 1
+8.1.3. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+8.1.4. | Başçının müavini – Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsinin müdiri | 1
+8.1.5. | Başçının köməkçisi | 1
+8.1.6. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+8.1.7. | Cəmi | 6
+8.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+8.2.1. | Ərazi-təşkilat məsələləri sektoru
+8.2.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+8.2.1.2. | Baş məsləhətçi | 1
+8.2.1.3. | Böyük məsləhətçi | 1
+8.2.2. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+8.2.2.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+8.2.2.2. | Böyük məsləhətçi | 1
+8.2.2.3. | Məsləhətçi | 1
+8.2.3. | İctimai-siyasi və humanitar məsələlər sektoru
+8.2.3.1. | Sektor müdiri | 1
+8.2.3.2. | Baş məsləhətçi | 1
+8.2.3.3. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+8.2.4. | Cəmi | 9
+8.3. | Sosial-iqtisadi, memarlıq-tikinti məsələləri və şəhər təsərrüfatı şöbəsi
+8.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+8.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+8.3.1.2. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+8.3.1.3. | Aparıcı məsləhətçi | 1
+8.3.1.4. | Aparıcı məsləhətçi (operator) | 1
+8.3.2. | Memarlıq-tikinti məsələləri, şəhər təsərrüfatı və mədəni irsin qorunması sektoru
+8.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+8.3.2.2. | Baş məsləhətçi | 1
+8.3.2.3. | Böyük məsləhətçi | 1
+8.3.3. | Cəmi | 7
+8.4. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+8.4.1. | Şöbə müdiri | 1
+8.4.2. | Sənədlərlə və vətəndaş müraciətləri ilə iş sektoru
+8.4.2.1. | Sektor müdiri | 1
+8.4.2.2. | Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+8.4.2.3. | Məsləhətçi (vətəndaş müraciətləri üzrə işin aparıcısı) | 1
+8.4.2.4. | Baş mütəxəssis | 1
+8.4.3. | İnzibati işlər sektoru
+8.4.3.1. | Sektor müdiri-baş mühasib | 1
+8.4.3.2. | Aparıcı məsləhətçi (mühasib) | 1
+8.4.3.3. | Baş mütəxəssis | 1
+8.4.3.4. | Baş mütəxəssis – sürücü | 4
+8.4.3.5. | Baş mütəxəssis – komendant | 1
+8.4.3.6. | Xadimə | 2
+8.4.4. | Cəmi | 15
+8.5. | Hüquq və kadr məsələləri sektoru
+8.5.1. | Sektor müdiri | 1
+8.5.2. | Məsləhətçi | 2
+8.5.3. | Cəmi | 3
+8.6. | Yekun | 40
+9. | Rayon icra hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+9.1. | Rəhbərlik
+9.1.1. | İcra hakimiyyətinin başçısı | 1
+9.1.2. | Başçının birinci müavini | 1
+9.1.3. | Başçının müavini – Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsinin müdiri | 1
+9.1.4. | Başçının müavini – Sosial-iqtisadi və memarlıq-tikinti məsələləri şöbəsinin müdiri | 1
+9.1.5. | Başçının köməkçisi | 1
+9.1.6. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+9.1.7. | Cəmi | 6
+9.2. | Ərazi-təşkilat və ictimai-siyasi məsələlər şöbəsi
+9.2.1. | Ərazi-təşkilat məsələləri sektoru
+9.2.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+9.2.1.2. | Baş məsləhətçi | 1
+9.2.1.3. | Böyük məsləhətçi | 1
+9.2.2. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+9.2.2.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+9.2.2.2. | Böyük məsləhətçi | 1
+9.2.2.3. | Məsləhətçi | 1
+9.2.3. | İctimai-siyasi və humanitar məsələlər sektoru
+9.2.3.1. | Sektor müdiri | 1
+9.2.3.2. | Baş məsləhətçi | 1
+9.2.3.3. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+9.2.4. | Cəmi | 9
+9.3. | Sosial-iqtisadi və memarlıq-tikinti məsələləri şöbəsi
+9.3.1. | Sosial-iqtisadi məsələlər, informasiya təminatı və təhlili sektoru
+9.3.1.1. | Şöbə müdirinin müavini – sektor müdiri | 1
+9.3.1.2. | Baş məsləhətçi (əhali ilə görüşlərin təşkilatçısı) | 1
+9.3.1.3. | Aparıcı məsləhətçi (operator) | 1
+9.3.1.4. | Məsləhətçi | 1
+9.3.2. | Memarlıq-tikinti məsələləri sektoru
+9.3.2.1. | Şöbə müdirinin müavini – sektor müdiri (baş memar) | 1
+9.3.2.2. | Böyük məsləhətçi | 1
+9.3.2.3. | Aparıcı məsləhətçi | 1
+9.3.3. | Cəmi | 7
+9.4. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
+9.4.1. | Şöbə müdiri | 1
+9.4.2. | Sənədlərlə və vətəndaş müraciətləri ilə iş sektoru
+9.4.2.1. | Sektor müdiri | 1
+9.4.2.2. | Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+9.4.2.3. | Məsləhətçi (vətəndaş müraciətləri üzrə işin aparıcısı) | 1
+9.4.3. | İnzibati işlər sektoru
+9.4.3.1. | Sektor müdiri – baş mühasib | 1
+9.4.3.2. | Aparıcı məsləhətçi (mühasib) | 1
+9.4.3.3. | Baş mütəxəssis – sürücü | 4
+9.4.3.4. | Baş mütəxəssis – komendant | 1
+9.4.3.5. | Xadimə | 2
+9.4.4. | Cəmi | 13
+9.5. | Hüquq və kadr məsələləri sektoru
+9.5.1. | Sektor müdiri | 1
+9.5.2. | Məsləhətçi | 2
+9.5.3. | Cəmi | 3
+9.6. | Yekun | 38
+10. | İcra hakimiyyəti başçısının şəhər və ya sahə inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
+10.1. | İcra hakimiyyəti başçısının nümayəndəsi | 1
+10.2. | Baş məsləhətçi – ev təsərrüfatlarının uçotu işinin aparıcısı | 1
+10.3. | Məsləhətçi (mühəndis) | 1
+10.4. | Aparıcı mütəxəssis | 1
+10.5. | Xadimə | 1
+10.6. | Cəmi | 5
+11. | İcra hakimiyyəti başçısının qəsəbə və ya kənd inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
+ | Vəzifələr | Əhalinin sayı (nəfər)
+10 minədək | 10 mindən çox
+11.1. | İcra hakimiyyəti başçısının nümayəndəsi | 1 | 1
+11.2. | Baş məsləhətçi – ev təsərrüfatlarının uçotu işinin aparıcısı | 1 | 1
+11.3. | Məsləhətçi |  | 1
+11.4. | Xadimə | 1 | 1
+11.5. | Cəmi | 3 | 4
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 yanvar 2013-cü il tarixli 808 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 19 yanvar 2013-cü il, № 12; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 01, maddə 29)
 2. 6 fevral 2013-cü il tarixli 823 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 7 fevral 2013-cü il, № 28; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 02, maddə 117)
@@ -1353,7 +1124,8 @@ Xadimə | 1 | 1
 70. 22 may 2025-ci il tarixli 397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 23 may 2025-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 459)
 71. 13 avqust 2025-ci il tarixli 478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 avqust 2025-ci il, “Azərbaycan” qəzeti, 15 avqust 2025-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 763)
 72. 28 noyabr 2025-ci il tarixli 539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
-73. 19 dekabr 2025-ci il tarixli 556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 dekabr 2025-ci il, “Azərbaycan” qəzeti, 20 dekabr 2025-ci il, № 268)
+73. 10 dekabr 2025-ci il tarixli 546 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı
+74. 19 dekabr 2025-ci il tarixli 556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 dekabr 2025-ci il, “Azərbaycan” qəzeti, 20 dekabr 2025-ci il, № 268)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2384 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4 - 3.6-cı bəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
@@ -1482,13 +1254,14 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavənin 2-ci hissəsinə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
     31 may 2022-ci il tarixli 1707 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavənin 2-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^76]: 2 noyabr 2021-ci il tarixli 1473 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə Əlavə”nin 4-cü hissəsində “Dövlətə” sözü “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələri istisna olmaqla, dövlətə” sözləri ilə əvəz edilmişdir.
-[^77]: 29 may 2014-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəllərində “Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi” bölmələri ləğv edilmişdir və həmin cədvəllərin sonuncu sıralarında “131”, “47”, “44” rəqəmləri, müvafiq olaraq, “128”, “44”, “41” rəqəmləri ilə əvəz edilmişdir.
-[^78]: 13 mart 2013-cü il tarixli 844 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə cədvəlin “Hüquq şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+[^77]: 13 mart 2013-cü il tarixli 844 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə cədvəlin “Hüquq şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Hüquq şöbəsi
     Şöbə müdiri | 1
     Məsləhətçi | 2
      | 3
+    13 mart 2013-cü il tarixli 844 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə cədvəlin sonuncu sırasında “128” rəqəmləri “131” rəqəmləri ilə əvəz edilmişdir.
+    29 may 2014-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”, “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəllərində “Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi” bölmələri ləğv edilmişdir və həmin cədvəllərin sonuncu sıralarında “131”, “47”, “44” rəqəmləri, müvafiq olaraq, “128”, “44”, “41” rəqəmləri ilə əvəz edilmişdir.
     4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
@@ -1496,7 +1269,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Baş məsləhətçi | 3
     Böyük məsləhətçi | 3
      | 7
-    13 mart 2013-cü il tarixli 844 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə cədvəlin sonuncu sırasında “128” rəqəmləri “131” rəqəmləri ilə əvəz edilmişdir.
     10 dekabr 2018-ci il tarixli 381 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nda “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Struktur bölmələr və vəzifələr | Ştat vahidləri
@@ -1597,29 +1369,29 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Aparıcı məsləhətçi (mühasib) | 1
      | 3
      | Cəmi: | 128
-[^79]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq və kadr məsələləri şöbəsi” bölməsinin altıncı sətri ləğv edilmişdir və həmin bölmənin onuncu sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
-[^80]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi” bölməsinin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin altıncı sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
-[^81]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra aşağıdakı məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^82]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^83]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq və kadr məsələləri şöbəsi” bölməsinin altıncı sətri ləğv edilmişdir və həmin bölmənin onuncu sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi” bölməsinin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin altıncı sətrində “7” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra aşağıdakı məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Şöbə müdiri | 1
     Baş məsləhətçi | 5
      | 6
-[^84]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
-[^85]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^86]: 17 yanvar 2013-cü il tarixli 808 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” hissəsinin adında “Suraxanı” sözündən sonra “, Pirallahı” sözü əlavə edilmişdir.
-[^87]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^88]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    17 yanvar 2013-cü il tarixli 808 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” hissəsinin adında “Suraxanı” sözündən sonra “, Pirallahı” sözü əlavə edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Şöbə müdiri | 1
     Baş məsləhətçi | 5
      | 6
-[^89]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
-[^90]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^91]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin beşinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
     4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
@@ -1696,32 +1468,32 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Xadimə | 3
      | 8
      | Cəmi: | 55
-[^92]: 1 aprel 2022-ci il tarixli 1641 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı” üzrə “Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəli ləğv edilmişdir.
-[^93]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^94]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    1 aprel 2022-ci il tarixli 1641 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı” üzrə “Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəli ləğv edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5
      | 5
-[^95]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^96]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^97]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^98]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5
      | 5
-[^99]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^100]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^101]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
-[^102]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^103]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5
      | 5
-[^104]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^105]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 1
@@ -1730,17 +1502,17 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Sektor müdiri | 1
     Baş məsləhətçi | 1
      | 5
-[^106]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^107]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
-[^108]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
-[^109]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^110]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin altıncı sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi çıxarılmışdır, səkkizinci sətrində “6” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 4
      | 4
-[^111]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
-[^112]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 1
@@ -1749,40 +1521,867 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Sektor müdiri | 1
     Aparıcı məsləhətçi | 1
      | 4
-[^113]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^114]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
-[^115]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^116]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 4
      | 4
-[^117]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
-[^118]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^119]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin yeddinci sətirdən sonra yeni məzmunda yeni səkkizinci sətir əlavə edilmişdir.
-[^120]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Rəhbərlik” bölməsinin on doqquzuncu sətrində “12” rəqəmi “13” rəqəmi ilə əvəz edilmişdir və altıncı (“Sektor müdiri — baş mühasib”) sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində “3” rəqəmi “2” rəqəmi ilə və həmin bölmənin dördüncü sətrində “4” rəqəmi “3” rəqəmi ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin yeddinci sətirdən sonra yeni məzmunda yeni səkkizinci sətir əlavə edilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Rəhbərlik” bölməsinin on doqquzuncu sətrində “12” rəqəmi “13” rəqəmi ilə əvəz edilmişdir və altıncı (“Sektor müdiri — baş mühasib”) sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
     7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rəhbərlik” bölməsinin iyirminci sətirdə “13” rəqəmləri “14” rəqəmləri ilə əvəz edilmişdir.
-[^121]: 4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    4 dekabr 2015-ci il tarixli 694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 2
     Aparıcı məsləhətçi | 1
      | 3
-[^122]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Şəhər təsərrüfatı şöbəsi” bölməsinin üçüncü sətrindən “(aqronom)” sözü çıxarılmışdır.
-[^123]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Memarlıq və tikinti şöbəsi” bölməsinin dördüncü sətri ləğv edilmişdir və həmin bölmənin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^124]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin beşinci sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi (hər üç halda) çıxarılmışdır, yeddinci sətrində “4” və “5” rəqəmləri müvafiq olaraq “3” və “4” rəqəmləri ilə əvəz edilmişdir.
-[^125]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində hər üç halda “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
-[^126]: 26 fevral 2016-cı il tarixli 809 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “Şəhər təsərrüfatı şöbəsi” bölməsinin üçüncü sətrindən “(aqronom)” sözü çıxarılmışdır.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Memarlıq və tikinti şöbəsi” bölməsinin dördüncü sətri ləğv edilmişdir və həmin bölmənin beşinci sətrində “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rəhbərlik” bölməsinin beşinci sətrindən “Başçının müavini - Aqrar məsələlər şöbəsinin müdiri” sözləri və “1” rəqəmi (hər üç halda) çıxarılmışdır, yeddinci sətrində “4” və “5” rəqəmləri müvafiq olaraq “3” və “4” rəqəmləri ilə əvəz edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Hüquq şöbəsi” bölməsinin üçüncü sətrində hər üç halda “2” rəqəmi “1” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “3” rəqəmi “2” rəqəmi ilə əvəz edilmişdir.
+    26 fevral 2016-cı il tarixli 809 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı” cədvəlinin “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İctimai-siyasi və humanitar məsələlər şöbəsi
     Baş məsləhətçi | 5 | 5 | 5
      | 5 | 5 | 5
-[^127]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində hər üç halda “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
-[^128]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “İctimai-siyasi və humanitar məsələlər şöbəsi” bölməsinin üçüncü sətrində hər üç halda “4” rəqəmi “3” rəqəmi ilə və həmin bölmənin dördüncü sətrində hər üç halda “5” rəqəmi “4” rəqəmi ilə əvəz edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
     Baş məsləhətçi | 1 | 1 | 1
     Aparıcı məsləhətçi | 1 | 1 | 1
      | 2 | 2 | 2
-[^129]: 7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
-[^130]: 18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
+    7 yanvar 2021-ci il tarixli 1246 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı”nın “Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi” bölməsindən sonra yeni məzmunda “Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi” bölməsi əlavə edilmişdir.
+    18 mart 2015-ci il tarixli 491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqrar məsələlər şöbəsi” bölməsi ləğv edilmişdir.
+    10 dekabr 2025-ci il tarixli 546 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçıları aparatlarının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçısı aparatının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı
+    Bakı Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    1 | 2
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini | 3
+    Aparatın rəhbəri | 1
+    Başçının müşaviri | 2
+     | 8
+    Sektor müdiri - başçının köməkçisi | 1
+    Böyük məsləhətçi - Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi - Yetkinlik yaşma çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Məsləhətçi | 1
+     | 4
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Şöbə müdirinin müavini | 1
+    Baş məsləhətçi | 9
+     | 11
+    Hüquq və kadr məsələləri şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+    Aparıcı məsləhətçi | 1
+    Məsləhətçi | 1
+    Kadrların uçotu sektoru
+    Sektor müdiri | 1
+    Məsləhətçi | 1
+     | 6
+    İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi
+    Şöbə müdiri | 1
+    Şöbə müdirinin müavini-dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 2
+     | 6
+    Şəhərin mədəni irsinin qorunması şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 1
+     | 4
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 1
+     | 4
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+    Şöbə müdiri | 2
+    Ərazinin planlaşdırılması və inkişafı şöbəsi
+    Şöbə müdiri | 1
+    Şöbə müdirinin müavini | 1
+    Baş məsləhətçi (memar) | 2
+    Baş məsləhətçi (mühəndis) | 2
+    Mühəndis təminatı sektoru
+    Sektor müdiri | 1
+    Böyük məsləhətçi | 2
+    Aparıcı məsləhətçi | 1
+    Toponimika, memarlıq abidələri və ayrılmış ərazilərin qeydiyyatı sektoru
+    Sektor müdiri | 1
+    Böyük məsləhətçi | 2
+     | 13
+    Şəhər təsərrüfatı şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 3
+    Böyük məsləhətçi | 3
+     | 7
+    Tikinti məsələləri şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+     | 3
+    Mənzil fondunun uçotu şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 3
+     | 4
+    Xarici iqtisadi və beynəlxalq əlaqələr şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 1
+     | 4
+    Nəzarət-təftiş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 5
+     | 6
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Şöbə müdirinin müavini | 1
+    Baş məsləhətçi (məxfi sənədlərlə işin aparıcısı) | 1
+    Baş məsləhətçi (məsul növbətçi işinin apancısı) | 1
+    Böyük məsləhətçi (məsul növbətçi işinin aparıcısı) | 2
+    Baş məsləhətçi (informasiya texnologiyaları üzrə işin apancısı) | 1
+    Böyük məsləhətçi (informasiya texnologiyalan üzrə işin apancısı) | 2
+    Böyük məsləhətçi (arxiv üzrə işin aparıcısı) | 1
+    Məsləhətçi (arxiv üzrə işin apancısı) | 1
+    Baş mütəxəssis | 1
+    Böyük mütəxəssis | 8
+    Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
+    Sektor müdiri | 1
+    Baş məsləhətçi (vətəndaşların qəbulu üzrə işin apancısı) | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 1
+    Məsləhətçi | 6
+    Sənədləri rəsmiləşdirmə və protokollaşdırma sektoru
+    Sektor müdiri | 1
+    Məsləhətçi | 3
+    Tərcümə və redaktə sektoru
+    Sektor müdiri | 1
+    Baş məsləhətçi | 1
+     | 37
+    İcra hakimiyyətinin fəaliyyətinin təminatı sektoru
+    Sektor müdiri | 1
+    Baş mütəxəssis-sürücü | 13
+    Baş mütəxəssis-komendant | 1
+    Baş mütəxəssis-anbardar | 1
+    Baş mütəxəssis-texnik-elektrik | 1
+    Böyük mütəxəssis-dülgər | 1
+    Xadimə | 9
+    Gözətçi | 3
+     | 30
+    Mətbuat xidməti
+    Xidmətin rəhbəri | 1
+    Baş məsləhətçi | 2
+     | 3
+    Mühasibat
+    Sektor müdiri-baş mühasib | 1
+    Böyük məsləhətçi (mühasib) | 1
+    Apancı məsləhətçi (mühasib) | 1
+     | 3
+    Cəmi: | 155.
+    Bakı şəhəri Səbail, Nəsimi, Nərimanov, Nizami, Xətai və Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini | 2
+     | 4
+    Sektor müdiri — baş mühasib | 1
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Böyük mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 7
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 1
+     | 4
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+     | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdiri | 1
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 3
+     | 5
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Aparıcı məsləhətçi | 1
+     | 4
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+     | 3
+    Rayon təsərrüfatı şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi (memar) | 1
+     | 4
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
+    Məsləhətçi | 2
+     | 6
+    Baş mütəxəssis — sürücü | 3
+    Baş mütəxəssis — komendant | 1
+    Xadimə | 2
+     | 6
+     | Cəmi: | 44
+    Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı və Binəqədi rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    icra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini | 2
+     | 4
+    Sektor müdiri — baş mühasib | 1
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Böyük mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 7
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 3
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+     | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdiri | 1
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 3
+     | 5
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Aparıcı məsləhətçi | 1
+     | 3
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Qaçqınlarla və məcburi köçkünlərlə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+     | 3
+    Rayon təsərrüfatı şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi (mühəndis) | 1
+    Böyük məsləhətçi (memar) | 1
+     | 3
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
+    Məsləhətçi | 2
+     | 6
+    Baş mütəxəssis — sürücü | 3
+    Baş mütəxəssis — komendant | 1
+    Xadimə | 2
+     | 6
+     | Cəmi: | 41
+    Gəncə Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini | 1
+    Başçının müavini - Şəhər təsərrüfatı şöbəsinin müdiri | 1
+    Başçının müavini - Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
+    Başçının müavini - İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
+     | 6
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi - Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi - Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Baş mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 6
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 3
+    Böyük məsləhətçi | 3
+     | 7
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+    Məsləhətçi | 1
+     | 4
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdirinin müavini - dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 3
+    Böyük məsləhətçi | 1
+    Aparıcı məsləhətçi | 1
+     | 6
+    Şəhərin mədəni irsinin qorunması şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 3
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Baş məsləhətçi | 3
+    Aparıcı məsləhətçi | 2
+    Məsləhətçi | 1
+    İstehsal və xidmət sahələri sektoru
+    Sektor müdiri | 1
+    Baş məsləhətçi | 1
+     | 8
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Memarlıq və tikinti şöbəsi
+    Şöbə müdiri - baş memar | 1
+    Baş məsləhətçi (mühəndis) | 2
+    Böyük məsləhətçi (mühəndis) | 2
+     | 5
+    Şəhər təsərrüfatı şöbəsi
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 2
+    Aparıcı məsləhətçi | 1
+     | 5
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Aparıcı məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi | 1
+    Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+    Məsləhətçi | 6
+     | 12
+    Mühasibat
+    Sektor müdiri — baş mühasib | 1
+    Aparıcı məsləhətçi (mühasib) | 1
+     | 2
+    Baş mütəxəssis - sürücü | 5
+    Baş mütəxəssis - komendant | 1
+    Xadimə | 3
+     | 9
+    Cəmi: | 75
+    Gəncə şəhəri Kəpəz və Nizami rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+    Vəzifələr | Ştat vahidləri
+    İcra hakimiyyətinin başçısı | 1
+    Başçının müavini | 1
+    Sektor müdiri-baş mühasib | 1
+    Baş məsləhətçi (ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə işin aparıcısı) | 1
+    Baş məsləhətçi (sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması üzrə işin aparıcısı) | 1
+    Baş məsləhətçi (ictimai-siyasi və humanitar məsələlər üzrə işin aparıcısı) | 1
+    Baş məsləhətçi (hüquqşünas) | 1
+    Böyük məsləhətçi (sənədlərlə və vətəndaşların müraciətləri ilə işin aparıcısı) | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Məsləhətçi (informasiya təminatı və inkişaf proseslərinin təhlili üzrə işin aparıcısı) | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Baş mütəxəssis — sürücü | 2
+    Baş mütəxəssis — komendant | 1
+    Böyük mütəxəssis | 1
+    Xadimə | 1
+     | Cəmi: | 17
+    Sumqayıt Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini | 1
+    Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
+    Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
+    Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
+     | 6
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Baş mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektorun müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 6
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 1
+     | 4
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+     | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 3
+     | 4
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Baş məsləhətçi | 3
+    Aparıcı məsləhətçi | 1
+    İstehsal və xidmət sahələri sektoru
+    Sektor müdiri | 1
+    Baş məsləhətçi | 2
+     | 7
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Memarlıq və tikinti şöbəsi
+    Şöbə müdiri — baş memar | 1
+    Baş məsləhətçi (mühəndis) | 1
+    Böyük məsləhətçi (mühəndis) | 1
+     | 3
+    Şəhər təsərrüfatı şöbəsi
+    Baş məsləhətçi | 3
+    Böyük məsləhətçi | 2
+     | 5
+    Mənzil təsərrüfatı və mənzillərin uçotu şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+    Məsləhətçi | 1
+     | 3
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi | 1
+    Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
+    Sektor müdiri | 1
+    Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi | 5
+     | 10
+    Mühasibat
+    Sektor müdiri - baş mühasib | 1
+    Aparıcı məsləhətçi (mühasib) | 1
+     | 2
+    Baş mütəxəssis — sürücü | 5
+    Baş mütəxəssis — komendant | 1
+    Xadimə | 4
+     | 10
+     | Cəmi: | 64
+    Şirvan və Mingəçevir şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
+    Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
+    Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
+     | 5
+    Sektor müdiri - baş mühasib | 1
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Baş mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 7
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 3
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+     | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 3
+     | 4
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Baş məsləhətçi | 1
+    Aparıcı məsləhətçi | 1
+    İstehsal və xidmət sahələri sektoru
+    Sektor müdiri | 1
+    Baş məsləhətçi | 1
+     | 4
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Memarlıq və tikinti şöbəsi
+    Şöbə müdiri — baş memar | 1
+    Baş məsləhətçi (mühəndis) | 1
+    Böyük məsləhətçi (mühəndis) | 1
+     | 3
+    Şəhər təsərrüfatı şöbəsi
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
+    Məsləhətçi | 1
+     | 5
+    Baş mütəxəssis — sürücü | 4
+    Baş mütəxəssis — komendant | 1
+    Xadimə | 2
+     | 7
+     | Cəmi: | 44
+    Lənkəran Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
+    Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
+    Başçının müavini — Aqrar məsələlər şöbəsinin müdiri | 1
+    Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
+     | 5
+    Sektor müdiri — baş mühasib | 1
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Baş mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 7
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 2
+    Böyük məsləhətçi | 1
+     | 4
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+     | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 3
+     | 4
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Şöbə müdirinin müavini | 1
+    Baş məsləhətçi | 3
+    Aparıcı məsləhətçi | 3
+    İstehsal və xidmət sahələri sektoru
+    Sektor müdiri | 1
+    Baş məsləhətçi | 1
+     | 9
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Aqrar məsələlər şöbəsi
+    Baş məsləhətçi (aqronom) | 1
+    Baş məsləhətçi (zootexnik) | 1
+    Aparıcı məsləhətçi (iqtisadçı) | 1
+     | 3
+    Memarlıq və tikinti şöbəsi
+    Şöbə müdiri — baş memar | 1
+    Baş məsləhətçi (mühəndis) | 1
+    Böyük məsləhətçi (mühəndis) | 1
+     | 3
+    Şəhər təsərrüfatı şöbəsi
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
+    Məsləhətçi | 3
+     | 7
+    Baş mütəxəssis-sürücü | 4
+    Baş mütəxəssis - komendant | 1
+    Xadimə | 2
+     | 7
+     | Cəmi: | 52
+    Yevlax və Şəki şəhərləri icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
+    Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
+    Başçının müavini — Aqrar məsələlər şöbəsinin müdiri | 1
+    Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
+     | 5
+    Sektor müdiri — baş mühasib | 1
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Baş mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 7
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 3
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+     | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 2
+     | 3
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Şöbə müdirinin müavini | 1
+    Baş məsləhətçi | 3
+    Aparıcı məsləhətçi | 2
+    İstehsal və xidmət sahələri sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 8
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Aqrar məsələlər şöbəsi
+    Baş məsləhətçi (aqronom) | 1
+    Baş məsləhətçi (zootexnik) | 1
+    Aparıcı məsləhətçi (iqtisadçı) | 1
+     | 3
+    Memarlıq və tikinti şöbəsi
+    Şöbə müdiri — baş memar | 1
+    Baş məsləhətçi (mühəndis) | 1
+    Böyük məsləhətçi (mühəndis) | 1
+     | 3
+    Şəhər təsərrüfatı şöbəsi
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
+    Məsləhətçi | 1
+     | 5
+    Baş mütəxəssis — sürücü | 4
+    Baş mütəxəssis — komendant | 1
+    Xadimə | 2
+     | 7
+     | Cəmi: | 47
+    Naxçıvan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının birinci müavini | 1
+    Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
+    Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1
+     | 4
+    Sektor müdiri — baş mühasib | 1
+    Başçının köməkçisi | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Böyük mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 7
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi | 1
+     | 3
+    Hüquq şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi | 1
+     | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1
+    Baş məsləhətçi | 2
+     | 3
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Baş məsləhətçi | 1
+    Aparıcı məsləhətçi | 1
+    İstehsal və xidmət sahələri sektoru
+    Sektor müdiri | 1
+    Böyük məsləhətçi | 1
+     | 4
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1
+    Böyük məsləhətçi | 1
+     | 2
+    Şəhər təsərrüfatı, memarlıq və tikinti şöbəsi
+    Şöbə müdiri — baş memar | 1
+    Baş məsləhətçi (mühəndis) | 1
+    Böyük məsləhətçi (mühəndis) | 1
+     | 3
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Məsləhətçi (dəftərxana işinin aparıcısı) | 1
+    Məsləhətçi (vətəndaşların müraciətləri üzrə işin aparıcısı) | 1
+    Məsləhətçi | 1
+     | 5
+    Baş mütəxəssis — sürücü | 4
+    Baş mütəxəssis — komendant | 1
+    Xadimə | 2
+     | 7
+     | Cəmi: | 40
+    Naftalan Şəhər İcra Hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Ştat vahidləri
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1
+    Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1
+    Başçının müavini — Şəhər təsərrüfatı şöbəsinin müdiri | 1
+     | 3
+    Sektor müdiri — baş mühasib | 1
+    Sektor müdiri — dini qurumlarla işin təşkilatçısı | 1
+    Sektor müdiri — Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkilatçısı | 1
+    Başçının köməkçisi | 1
+    Baş məsləhətçi (ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə işin aparıcısı) | 1
+    Baş məsləhətçi (hüquqşünas) | 1
+    Baş məsləhətçi (ictimai-siyasi və humanitar məsələlər üzrə işin aparıcısı) | 1
+    Böyük məsləhətçi (sənədlərlə və vətəndaşların müraciətləri ilə işin aparıcısı) | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1
+    Böyük mütəxəssis | 1
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1
+    Aparıcı məsləhətçi | 1
+     | 14
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Baş məsləhətçi | 1
+    Aparıcı məsləhətçi | 1
+     | 2
+    Şəhər təsərrüfatı şöbəsi
+    Baş məsləhətçi | 1
+    Böyük məsləhətçi (aqronom) | 1
+     | 2
+    Memarlıq və tikinti şöbəsi
+    Şöbə müdiri — baş memar | 1
+    Baş məsləhətçi (mühəndis) | 1
+    Aparıcı məsləhətçi (mühəndis) | 1
+     | 2
+    Baş mütəxəssis — sürücü | 2
+    Baş mütəxəssis — komendant | 1
+    Xadimə | 1
+     | 4
+     | Cəmi: | 27
+    Rayon icra hakimiyyəti başçısı aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    Struktur bölmələr və vəzifələr | Əhalinin sayı (nəfər)
+    50 minədək | 50-100 min | 100 mindən çox
+    Rəhbərlik
+    İcra hakimiyyətinin başçısı | 1 | 1 | 1
+    Başçının birinci müavini | - | 1 | 1
+    Başçının müavini — Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsinin müdiri | 1 | 1 | 1
+    Başçının müavini — Aqrar məsələlər şöbəsinin müdiri | 1 | 1 | 1
+    Başçının müavini — İctimai-siyasi və humanitar məsələlər şöbəsinin müdiri | 1 | 1 | 1
+     | 3 | 4 | 4
+    Sektor müdiri — baş mühasib | 1 | 1 | 1
+    Başçının köməkçisi | 1 | 1 | 1
+    Böyük məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1 | 1 | 1
+    Aparıcı məsləhətçi — Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyanın uşaqlarla iş üzrə məsləhətçi-psixoloqu | 1 | 1 | 1
+    Baş mütəxəssis | - | 1 | 1
+    Böyük mütəxəssis | 1 | - | -
+    İnformasiya təminatı və təhlil sektoru
+    Sektor müdiri | 1 | 1 | 1
+    Aparıcı məsləhətçi | 1 | 1 | 1
+     | 7 | 7 | 7
+    Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    Şöbə müdiri | 1 | 1 | 1
+    Baş məsləhətçi | 1 | 1 | 2
+    Böyük məsləhətçi | 1 | 1 | 1
+     | 3 | 3 | 4
+    Hüquq şöbəsi
+    Şöbə müdiri | 1 | 1 | 1
+    Məsləhətçi | 1 | 1 | 1
+     | 2 | 2 | 2
+    İctimai-siyasi və humanitar məsələlər şöbəsi
+    Şöbə müdirinin müavini — dini qurumlarla işin təşkilatçısı | 1 | 1 | 1
+    Baş məsləhətçi | 3 | 3 | 3
+     | 4 | 4 | 4
+    Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    Şöbə müdirinin müavini | 1 | 1 | 1
+    Baş məsləhətçi | 1 | 3 | 3
+    Böyük məsləhətçi | 2 | - | -
+    Aparıcı məsləhətçi | 1 | 1 | 1
+     | 5 | 5 | 5
+    Vətən müharibəsi iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    Şöbə müdiri | 1 | 1 | 1
+    Böyük məsləhətçi | 1 | 1 | 1
+     | 2 | 2 | 2
+    Aqrar məsələlər şöbəsi
+    Baş məsləhətçi (aqronom) | - | 1 | 1
+    Böyük məsləhətçi (aqronom) | 1 | - | -
+    Baş məsləhətçi (zootexnik) | - | 1 | 1
+    Böyük məsləhətçi (zootexnik) | 1 | - | -
+     | 2 | 2 | 2
+    Memarlıq və tikinti şöbəsi
+    Şöbə müdiri — baş memar | 1 | 1 | 1
+    Böyük məsləhətçi (mühəndis) | - | 1 | 1
+    Aparıcı məsləhətçi (mühəndis) | 1 | 1 | 1
+     | 2 | 3 | 3
+    Sənədlərlə və vətəndaşların müraciətləri ilə iş şöbəsi
+    Şöbə müdiri | 1 | 1 | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | - | 1 | 1
+    Məsləhətçi (kadrlar üzrə işin aparıcısı) | 1 | - | -
+    Məsləhətçi | 1 | 2 | 2
+     | 3 | 4 | 4
+    Baş mütəxəssis — sürücü | 3 | 4 | 4
+    Baş mütəxəssis — komendant | 1 | 1 | 1
+    Xadimə | 2 | 2 | 2
+     | 6 | 7 | 7
+     | Cəmi: | 37 | 41 | 42
+    İcra hakimiyyəti başçısının şəhər inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
+    Vəzifələr | Əhalinin sayı (nəfər)
+    20 minədək | 20 mindən çox
+    İcra hakimiyyəti başçısının nümayəndəsi | 1 | 1
+    Nümayəndənin müavini | 1 | 1
+    Baş məsləhətçi — baş mühasib | 1 | 1
+    Məsləhətçi (mühəndis) | - | 1
+    Baş mütəxəssis — sürücü | 1 | 1
+    Aparıcı mütəxəssis | 1 | 1
+    Xadimə | 1 | 1
+     | Cəmi: | 6 | 7
+    İcra hakimiyyəti başçısının qəsəbə və ya kənd inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
+    Vəzifələr | Əhalinin sayı ( nəfər)
+    10 minədək | 10-20 min | 20 mindən çox
+    İcra hakimiyyəti başçısının nümayəndəsi | 1 | 1 | 1
+    Nümayəndənin müavini | 1 | 1 | 1
+    Baş məsləhətçi — baş mühasib | 1 | 1 | 1
+    Məsləhətçi (mühəndis) | - | - | 1
+    Baş mütəxəssis — sürücü | - | 1 | 1
+    Aparıcı mütəxəssis | - | 1 | 1
+    Xadimə | 1 | 1 | 1
+     | Cəmi: | 4 | 6 | 7
+    İcra hakimiyyəti başçısının sahə inzibati ərazi dairəsi üzrə nümayəndəliyinin nümunəvi strukturu və ştat vahidlərinin sayı
+    Vəzifələr | Əhalinin sayı (nəfər)
+    30 minədək | 30 mindən çox
+    İcra hakimiyyəti başçısının nümayəndəsi | 1 | 1
+    Nümayəndənin müavini | 1 | 1
+    Baş məsləhətçi — baş mühasib | 1 | 1
+    Məsləhətçi (mühəndis) | - | 1
+    Baş mütəxəssis — sürücü | 1 | 1
+    Aparıcı mütəxəssis | 1 | 1
+    Xadimə | 1 | 1
+     | Cəmi: | 6 | 7
