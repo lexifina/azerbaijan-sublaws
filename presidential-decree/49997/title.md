@@ -32,10 +32,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 iyul 2022-ci il
-№1757
+№ 1757
  | Azərbaycan Respublikası Prezidentinin 2022-ci il 21 iyul tarixli 1757 nömrəli Fərmanı ilə təsdiq edilmişdir
-Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin[^3]
-NİZAMNAMƏSİ
+Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin
+NİZAMNAMƏSİ[^3]
 1. Ümumi müddəalar
 1.1. Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti (bundan sonra – Xidmət) adları çəkilən rayonlara (bundan sonra – müvafiq ərazi) əhalinin qayıdışı ilə əlaqədar çoxmənzilli binaların və fərdi yaşayış evlərinin tikintisinin təşkili, bu qaydada tikilmiş çoxmənzilli binaların idarə edilməsi, habelə müvafiq ərazidə abadlaşdırma, yaşıllaşdırma və mənzil-kommunal təsərrüfatı sahələrində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir.[^4]
 1.2. Xidmət öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
@@ -57,10 +57,11 @@ NİZAMNAMƏSİ
 3.1.2. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binaların qorunmasını və saxlanılmasını təmin etmək, həmin binalardakı mənzillər sakinlərə tam təhvil verilənədək müvəqqəti olaraq bu binaları idarə etmək;
 3.1.3. idarə etdiyi çoxmənzilli binaları isti su və istiliklə təchiz etmək, həmin binaların istilik enerjisinə olan tələbatının ödənilməsini təmin etmək;
 3.1.4. idarə etdiyi çoxmənzilli binalarda quraşdırılmış liftlərin işlək vəziyyətdə saxlanılmasını, cari və əsaslı təmirini həyata keçirmək, onların istismarına nəzarət etmək;
-3.1.5. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq; [^5]
+3.1.5. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq;[^5]
 3.1.6. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binalara və fərdi yaşayış evlərinə sakinlərin köçməsindən irəli gələn təşkilati və digər tədbirlər görmək;
 3.1.7. müvafiq ərazidə mənzil-kommunal təsərrüfatı sahəsində dövlət siyasətinin həyata keçirilməsində iştirak etmək, kommunal təsərrüfatın və mənzil-istismar sahələrinin yaradılmasını və idarə olunmasını təşkil etmək, mühəndis-kommunikasiya təminatı sistemlərinin saxlanılmasına, cari və əsaslı təmirinə, eləcə də istismarına nəzarət etmək, mənzil-kommunal infrastrukturunun inkişafını təmin etmək;
 3.1.8. müvafiq ərazidə əhaliyə göstərilən kommunal xidmətlərin keyfiyyətinə və həcminə nəzarəti həyata keçirmək;
+3.1.8-1. müvafiq ərazidə bərk məişət tullantılarının, habelə digər təhlükəsiz bərk tullantıların yığılması və daşınması işlərini həyata keçirmək;[^6]
 3.1.9. müvafiq ərazidə içməli su, kanalizasiya, elektrik və qaz şəbəkələri və qurğularının fasiləsiz işinin təmin olunmasına nəzarət etmək, bu sahədə təsərrüfat xidmətlərinin fəaliyyətini əlaqələndirmək;
 3.1.10. idarə etdiyi çoxmənzilli binaların və tikintisini təşkil etdiyi digər obyektlərin, habelə müvafiq ərazidə sosial-mədəni obyektlərin qış mövsümünə istismara hazırlıq işlərinin həyata keçirilməsi üçün müvafiq tədbirlər görmək;
 3.1.11. müvafiq ərazidə müqavilə əsasında isti su və istilik təchizatı xidmətlərini göstərmək və bu xidmətlərə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq (o cümlədən bu Nizamnamənin 3.1.3-cü yarımbəndində göstərilən hallarda);
@@ -106,11 +107,11 @@ NİZAMNAMƏSİ
 4.7.1. təsisçi səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və müvafiq sənədlər (o cümlədən Xidmətin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.7.2. Xidmətin inkişaf istiqamətlərini, strateji məqsədlərini və planlarını müəyyən etmək;
 4.7.3. Xidmətin fəaliyyətinə nəzarət etmək;
-4.7.4. Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^6]
+4.7.4. Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^7]
 4.7.5. Xidmətin təsərrüfat cəmiyyətlərinin yaradılması və onlarda iştirak barədə, həmçinin Xidmətin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. Xidmətin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.7.7. Xidmətin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə Xidmətin idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
-4.7.7-1. bu Nizamnamənin 3.1.5-ci və 3.1.11-ci yarımbəndlərində göstərilən müqavilələr üzrə haqların məbləğlərini təsdiq etmək;[^7]
+4.7.7-1. bu Nizamnamənin 3.1.5-ci və 3.1.11-ci yarımbəndlərində göstərilən müqavilələr üzrə haqların məbləğlərini təsdiq etmək;[^8]
 4.7.8. İcraçı direktorun fəaliyyətinə nəzarət etmək və onun fəaliyyətini yoxlamaq;
 4.7.9. Şura üzvlərinin və İcraçı direktorun müraciətlərinə baxmaq və qərar qəbul etmək;
 4.7.10. Xidmətin fəaliyyətinə dair illik hesabatı dinləmək;
@@ -191,6 +192,7 @@ Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 aprel 2024-cü il, “Xalq” qəzeti, 2 aprel 2024-cü il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 373)
 2. 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 28)
+3. 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 avqust 2025-ci il, “Xalq” qəzeti, 30 avqust 2025-ci il, № 183, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 777)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında, 1-ci və 2-ci hissələrdə “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
@@ -198,7 +200,8 @@ FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin adında “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
 [^4]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 1.1-ci bənddə “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə, “Qarabağ iqtisadi rayonuna daxil olan işğaldan azad olunmuş ərazilərə (Şuşa rayonu istisna olmaqla)” sözləri “adları çəkilən rayonlara” sözləri ilə əvəz edilmişdir.
 [^5]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 3.1.5-ci və 3.1.11-ci yarımbəndlərinə “haqq” sözündən əvvəl “müqavilə ilə müəyyən edilmiş məbləğdə” sözləri əlavə edilmişdir.
-[^6]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.7.4-cü yarımbənd yeni redaksiyada verilmişdir.
+[^6]: 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 3.1.8-1-ci yarımbənd əlavə edilmişdir.
+[^7]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.7.4-cü yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
-[^7]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.
+[^8]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.

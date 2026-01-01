@@ -59,9 +59,10 @@ NİZAMNAMƏSİ
 3.1.3. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binaların qorunmasını və saxlanılmasını təmin etmək, həmin binalardakı mənzillər sakinlərə tam təhvil verilənədək bu binaları müvəqqəti idarə etmək;
 3.1.4. idarə etdiyi çoxmənzilli binaları isti su və istiliklə təchiz etmək, həmin binaların istilik enerjisinə olan tələbatının ödənilməsini təmin etmək;
 3.1.5. idarə etdiyi çoxmənzilli binalarda quraşdırılmış liftlərin işlək vəziyyətdə saxlanılmasını, cari və əsaslı təmirini həyata keçirmək, onların istismarına nəzarət etmək;
-3.1.6. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq; [^1]
+3.1.6. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq;[^1]
 3.1.7. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binalara və fərdi yaşayış evlərinə sakinlərin köçməsindən irəli gələn təşkilati və digər tədbirlər görmək;
 3.1.8. müvafiq ərazidə mənzil-kommunal təsərrüfatı sahəsində dövlət siyasətinin həyata keçirilməsində iştirak etmək, kommunal təsərrüfatın və mənzil-istismar sahələrinin yaradılmasını və idarə olunmasını təşkil etmək, mühəndis-kommunikasiya təminatı sistemlərinin saxlanılmasına, cari və əsaslı təmirinə, eləcə də istismarına nəzarət etmək, mənzil-kommunal infrastrukturunun inkişafını təmin etmək;
+3.1.8-1. müvafiq ərazidə bərk məişət tullantılarının, habelə digər təhlükəsiz bərk tullantıların yığılması və daşınması işlərini həyata keçirmək;[^2]
 3.1.9. müvafiq ərazidə əhaliyə göstərilən kommunal xidmətlərin keyfiyyətinə və həcminə nəzarəti həyata keçirmək;
 3.1.10. müvafiq ərazidə içməli su, kanalizasiya, elektrik və qaz şəbəkələri və qurğularının fasiləsiz işinin təmin olunmasına nəzarət etmək, bu sahədə təsərrüfat xidmətlərinin fəaliyyətini əlaqələndirmək;
 3.1.11. idarə etdiyi çoxmənzilli binaların və tikintisini təşkil etdiyi digər obyektlərin, habelə müvafiq ərazidə sosial-mədəni obyektlərin qış mövsümünə istismara hazırlıq işlərinin həyata keçirilməsi üçün müvafiq tədbirlər görmək;
@@ -113,7 +114,7 @@ NİZAMNAMƏSİ
 4.7.5. Xidmətin təsərrüfat cəmiyyətlərinin yaradılması və onlarda iştirak barədə, həmçinin Xidmətin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. Xidmətin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.7.7. Xidmətin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə Xidmətin idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
-4.7.7-1. bu Nizamnamənin 3.1.6-cı və 3.1.12-ci yarımbəndlərində göstərilən müqavilələr üzrə haqların məbləğlərini təsdiq etmək;[^2]
+4.7.7-1. bu Nizamnamənin 3.1.6-cı və 3.1.12-ci yarımbəndlərində göstərilən müqavilələr üzrə haqların məbləğlərini təsdiq etmək;[^3]
 4.7.8. İcraçı direktorun fəaliyyətinə nəzarət etmək və onun fəaliyyətini yoxlamaq;
 4.7.9. Şura üzvlərinin və İcraçı direktorun müraciətlərinə baxmaq və qərar qəbul etmək;
 4.7.10. Xidmətin fəaliyyətinə dair illik hesabatı dinləmək;
@@ -148,9 +149,9 @@ NİZAMNAMƏSİ
 4.18.4. Şuranın səlahiyyətlərinə aid məsələlərə Şuranın iclaslarında baxılmaq barədə təkliflər verirlər;
 4.18.5. Şuranın qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.19. Şura üzvləri Şuranın iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, Şura üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
-4.20. Xidmətin cari fəaliyyətinə rəhbərliyi İcraçı direktor həyata keçirir. İcraçı direktor Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilir. İcraçı direktorun onun təqdimatı əsasında Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilən 3 (üç) müavini vardır.[^3]
-4.21. İcraçı direktor müvəqqəti olmadıqda, onun səlahiyyətlərini müvafiq əmrlə onun müavinlərindən biri icra edir.[^4]
-4.22. İcraçı direktor və onun müavinləri adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.[^5]
+4.20. Xidmətin cari fəaliyyətinə rəhbərliyi İcraçı direktor həyata keçirir. İcraçı direktor Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilir. İcraçı direktorun onun təqdimatı əsasında Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilən 3 (üç) müavini vardır.[^4]
+4.21. İcraçı direktor müvəqqəti olmadıqda, onun səlahiyyətlərini müvafiq əmrlə onun müavinlərindən biri icra edir.[^5]
+4.22. İcraçı direktor və onun müavinləri adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.[^6]
 4.23. İcraçı direktorun vəzifələri aşağıdakılardır:
 4.23.1. Xidmətin fəaliyyətini təşkil etmək;
 4.23.2. bu Nizamnamə ilə müəyyən edilmiş vəzifələrin yerinə yetirilməsi üçün Şuraya təkliflər vermək və sənədlər təqdim etmək;
@@ -193,11 +194,13 @@ NİZAMNAMƏSİ
 Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 28)
-2. 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 iyul 2025-ci il, “Xalq” qəzeti, 1 avqust 2025-ci il, № 158)
+2. 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 iyul 2025-ci il, “Xalq” qəzeti, 1 avqust 2025-ci il, № 158, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 661)
+3. 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 avqust 2025-ci il, “Xalq” qəzeti, 30 avqust 2025-ci il, № 183, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 777)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 3.1.6-cı və 3.1.12-ci yarımbəndlərinə “haqq” sözündən əvvəl “müqavilə ilə müəyyən edilmiş məbləğdə” sözləri əlavə edilmişdir.
-[^2]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.
-[^3]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.20-ci bəndinin üçüncü cümləsində “bir” sözü “3 (üç)” sözləri ilə əvəz edilmişdir.
-[^4]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.21-ci bəndində “müavini” sözü “müavinlərindən biri” sözləri ilə əvəz edilmişdir.
-[^5]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.22-ci bəndində “müavini” sözü “müavinləri” sözü ilə əvəz edilmişdir.
+[^2]: 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 3.1.8-1-ci yarımbənd əlavə edilmişdir.
+[^3]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.
+[^4]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.20-ci bəndinin üçüncü cümləsində “bir” sözü “3 (üç)” sözləri ilə əvəz edilmişdir.
+[^5]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.21-ci bəndində “müavini” sözü “müavinlərindən biri” sözləri ilə əvəz edilmişdir.
+[^6]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.22-ci bəndində “müavini” sözü “müavinləri” sözü ilə əvəz edilmişdir.

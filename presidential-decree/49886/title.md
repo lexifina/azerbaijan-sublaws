@@ -2,9 +2,9 @@ Tullantıların idarə edilməsi sahəsində əlavə tədbirlər və “Məişə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasında tullantıların idarə edilməsi sisteminin müasir tələblərə uyğun təşkilinin davam etdirilməsi və bu prosesin işğaldan azad olunmuş ərazilərdə də mütəşəkkil qaydada həyata keçirilməsi məqsədilə qərara alıram:
 1. Müəyyən edilsin ki, “Təmiz Şəhər” Açıq Səhmdar Cəmiyyəti aşağıdakı işləri həyata keçirir:
-1.1. Bakı şəhərinin ərazisində əmələ gələn bərk məişət tullantılarının yerləşdirilməsi və zərərsizləşdirilməsi, həmçinin Bakı şəhərinin Qala qəsəbəsinin ərazisində əmələ gələn belə tullantıların yığılması və daşınması;
-1.2. Azərbaycan Respublikasında bərk məişət tullantılarının yeni idarəetmə mexanizmi yaradılanadək, işğaldan azad edilmiş ərazilərdə əmələ gələn bərk məişət tullantılarının yığılması, daşınması, yerləşdirilməsi və zərərsizləşdirilməsi, habelə digər təhlükəsiz bərk tullantıların yerləşdirilməsi və zərərsizləşdirilməsi;
-1.3. Tərtər rayonunda bərk məişət tullantılarının yerləşdirilməsi və zərərsizləşdirilməsi.
+1.1. Bakı şəhərinin ərazisində əmələ gələn bərk məişət tullantılarının yerləşdirilməsi və zərərsizləşdirilməsi, həmçinin “Qala” Dövlət Tarix-Etnoqrafiya Qoruğunun ərazisində əmələ gələn belə tullantıların yığılması və daşınması;[^1]
+1.2. işğaldan azad edilmiş ərazilərdə əmələ gələn bərk məişət tullantılarının, habelə digər təhlükəsiz bərk tullantıların yerləşdirilməsi və zərərsizləşdirilməsi.[^2]
+1.3. Tərtər rayonunda bərk məişət tullantılarının yerləşdirilməsi və zərərsizləşdirilməsi.[^3]
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. bu Fərmanın 1-ci hissəsində göstərilən işlərin həyata keçirilməsinin maliyyələşdirilməsi üçün cari ilin dövlət büdcəsinin ehtiyat fondundan vəsait ayrılmasını, növbəti illərin dövlət büdcəsində isə müvafiq vəsaitin nəzərdə tutulmasını təmin etsin;
 2.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
@@ -25,3 +25,12 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 iyul 2022-ci il
 № 1735
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 avqust 2025-ci il, “Xalq” qəzeti, 30 avqust 2025-ci il, № 183, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 777)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1-ci bənddə “Bakı şəhərinin Qala qəsəbəsinin” sözləri “Qala” Dövlət Tarix-Etnoqrafiya Qoruğunun” sözləri ilə əvəz edilmişdir.
+[^2]: 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1.2. Azərbaycan Respublikasında bərk məişət tullantılarının yeni idarəetmə mexanizmi yaradılanadək, işğaldan azad edilmiş ərazilərdə əmələ gələn bərk məişət tullantılarının yığılması, daşınması, yerləşdirilməsi və zərərsizləşdirilməsi, habelə digər təhlükəsiz bərk tullantıların yerləşdirilməsi və zərərsizləşdirilməsi;
+[^3]: 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bənd ləğv edilmişdir.
