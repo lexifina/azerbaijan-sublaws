@@ -13,14 +13,15 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.9. həmin Qanunun 18.6-cı maddəsində nəzərdə tutulmuş istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta üzrə sığorta ödənişinin təyin edilməsi üçün sənədlərin siyahısını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.10. həmin Qanunun 18.7-ci maddəsində nəzərdə tutulmuş istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta üzrə sığorta ödənişinin təyin edilməsi, verilməsinin dayandırılması və bərpa olunması qaydaların müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.11. öz səlahiyyətləri daxilində “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
-2. Müəyyən edilsin ki:[^1]
-2.1. “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun 2.0.23-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^2]
-2.1-1. “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun 19.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^3]
-2.2. həmin Qanunun 2.0.19, 7.1.2, 7.1.3, 7.2.5, 8.1.3, 9.1.1, 10.1.1, 13.1, 14.1, 17.2, 17.4, 17.5, 18.6, 18.7 və 21.3-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^4]
-2.2-1. həmin Qanunun 19.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;[^5]
-2.3. həmin Qanunun 7.2.10, 9.1.2, 10.1.2, 18.1, 18.4, 18.10, 19.1 və 21.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir;
-2.4. həmin Qanunun 17.3-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Dövlət Statistika Komitəsi həyata keçirir.
-2.5. həmin Qanunun 2.0.23-cü maddəsində “qurum” dedikdə, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur.[^6]
+[^1]2. Müəyyən edilsin ki: [^2]
+2.1. “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun 2.0.5-ci, 2.0.24-cü, 2-1.1-ci, 7.1.6-cı, 7.2.3-cü, 7.2.12-ci, 9.1.4-1-ci, 9-1-ci, 14.4-cü, 16.4-1-ci, 19.2-ci, 20-1.1.2-ci, 20-1.2.3-cü, 20-1.4-cü, 20-1.5-ci maddələrində, 20-2-ci maddəsinin adında və mətnində (hər iki halda), 21.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+2.2. həmin Qanunun 20-1.2.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
+2.3. həmin Qanunun 2.0.19-cu, 7.1.2-ci, 7.1.3-cü, 7.2.5-ci, 8.1.3-cü, 9.1.1-ci, 10.1.1-ci, 13.1-ci, 14.1-ci, 17.2-ci, 17.4-cü, 17.5-ci, 18.6-cı, 18.7-ci və 21.3-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+2.4. həmin Qanunun 9-1-ci, 14.4-cü, 16.4-1-ci, 19.2-ci, 20-1.1.2-ci və 20-1.5-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
+2.5. həmin Qanunun 7.2.10-cu, 9.1.2-ci, 10.1.2-ci, 18.1-ci, 18.4-cü, 18.10-cu, 19.1-ci və 21.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir;
+2.6. həmin Qanunun 7.1.6-cı, 7.2.3-cü, 7.2.12-ci, 9.1.4-1-ci və 20-1.4-cü maddələrində, 20-2-ci maddəsinin adında və mətnində (hər iki halda) və 21.1-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur;
+2.7. həmin Qanunun 17.3-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Dövlət Statistika Komitəsi həyata keçirir;
+2.8. həmin Qanunun 2.0.5-ci, 2.0.24-cü və 2-1.1-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu qismində Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 iyul 2010-cu il
@@ -31,7 +32,8 @@ Bakı şəhəri, 2 iyul 2010-cu il
 3. 17 noyabr 2014-cü il tarixli 355 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 19 noyabr 2014-cü il, № 252; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 11, maddə 1395)
 4. 10 mart 2016-cı il tarixli 833 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 16 mart 2016-cı il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 03, maddə 454)
 5. 31 iyul 2023-cü il tarixli 2268 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 iyul 2023-cü il, “Azərbaycan” qəzeti, 2 avqust 2023-cü il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 993)
-6. 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2025-ci il, “Azərbaycan” qəzeti, 9 noyabr 2025-ci il, № 240)
+6. 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2025-ci il, “Azərbaycan” qəzeti, 9 noyabr 2025-ci il, № 240, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1022)
+7. 29 dekabr 2025-ci il tarixli 563 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2025-ci il, “Azərbaycan” qəzeti, 30 dekabr 2025-ci il, № 274, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1154)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 yanvar 2014-cü il tarixli 92 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bəndinə “9.1.1-ci,” sözlərindən sonra “10.0.1-ci,” sözləri əlavə edilmişdir.
@@ -44,9 +46,19 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2.2. həmin Qanunun 7.2.10-cu, 9.1.2-ci, 10.1.2-ci, 18.1-ci, 18.2-ci, 18.4-cü, 18.10-cu, 19.1-ci və 21.2-ci maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir;
     2.3. həmin Qanunun 11.3-cü, 12.2-ci, 14.4-cü və 15-ci maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirir;
     2.4. həmin Qanunun 17.3-cü maddəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Dövlət Statistika Komitəsi həyata keçirir.
-[^2]: 31 iyul 2023-cü il tarixli 2268 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd ləğv edilmişdir.
-[^3]: 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.1-1-ci bənd əlavə edilmişdir.
-[^4]: 31 iyul 2023-cü il tarixli 2268 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “həmin Qanunun” sözləri “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun” sözləri ilə əvəz edilmişdir.
+    31 iyul 2023-cü il tarixli 2268 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd ləğv edilmişdir.
+    7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.1-1-ci bənd əlavə edilmişdir.
+    31 iyul 2023-cü il tarixli 2268 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “həmin Qanunun” sözləri “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun” sözləri ilə əvəz edilmişdir.
     7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun” sözləri “həmin Qanunun” sözləri ilə əvəz edilmişdir.
-[^5]: 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.2-1-ci bənd əlavə edilmişdir.
-[^6]: 31 iyul 2023-cü il tarixli 2268 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur və 2.5-ci bənd ləğv edilmişdir.
+    7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.2-1-ci bənd əlavə edilmişdir.
+    31 iyul 2023-cü il tarixli 2268 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur və 2.5-ci bənd ləğv edilmişdir.
+[^2]: 29 dekabr 2025-ci il tarixli 563 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2. Müəyyən edilsin ki:
+    2.1. “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun 2.0.23-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+    2.1-1. “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun 19.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+    2.2. həmin Qanunun 2.0.19, 7.1.2, 7.1.3, 7.2.5, 8.1.3, 9.1.1, 10.1.1, 13.1, 14.1, 17.2, 17.4, 17.5, 18.6, 18.7 və 21.3-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+    2.2-1. həmin Qanunun 19.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
+    2.3. həmin Qanunun 7.2.10, 9.1.2, 10.1.2, 18.1, 18.4, 18.10, 19.1 və 21.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir;
+    2.4. həmin Qanunun 17.3-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Dövlət Statistika Komitəsi həyata keçirir.
+    2.5. həmin Qanunun 2.0.23-cü maddəsində “qurum” dedikdə, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur.
