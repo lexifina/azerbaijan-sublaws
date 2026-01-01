@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanının 2-ci bəndinin 30-cu abzasının icrası ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikasının ərazisinə gətirilən aksiz vergisinə cəlb olunan malların aksiz dərəcələri təsdiq edilsin (əlavə olunur).
 1-1. Müəyyən edilsin ki, Azərbaycan Respublikasının Vergi Məcəlləsinin 191.5-ci və “Tibbi sığorta haqqında” Azərbaycan Respublikası Qanununun 15-10.1.7-ci maddələrinə uyğun olaraq, bu Qərarın 1-ci hissəsi ilə “2202100009” və “2202991902” alt yarımmövqeləri üzrə malların hər litrinə görə müəyyən edilmiş aksiz dərəcəsinin 0,1 manatı, “220300” yarımmövqeyi üzrə malların hər litrinə görə müəyyən edilmiş aksiz dərəcəsinin 0,05 manatı, “220820”, “220830”, “220840”, “220850”, “220860” və “220870” yarımmövqeləri və “2208 90 110 0 - 2208 90 780 9 (2208 90 690 1 və 2208 90 780 1 istisna olmaqla)” alt yarımmövqeləri üzrə malların hər litrinə görə müəyyən edilmiş aksiz dərəcəsinin 0,2 manatı, “2402100009”, “2402900003”, “2402900009” alt yarımmövqeləri və “240220” yarımmövqeyi üzrə malların 1000 ədədinə görə müəyyən edilmiş aksiz dərəcəsinin 1,5 manatı vergi ödəyiciləri tərəfindən icbari tibbi sığorta fonduna ödənilir.[^1]
-2. Azərbaycan Respublikası Nazirlər Kabinetinin "MDB hüquqları kənarından gətirilən aksiz vergisinə cəlb edilən malların aksiz dərəcələri haqqında" 1996-cı il 2 iyul tarixli 80 nömrəli və "MDB hüquqları kənarından gətirilən aksiz vergisinə cəlb edilən malların aksiz dərəcəsi haqqında" 1996-cı il 2 iyul tarixli 80 nömrəli qərarına əlavələr və dəyişikliklər edilməsi barədə" 1996-cı il 13 dekabr tarixli 175 nömrəli qərarları qüvvədən düşmüş hesab edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin “MDB hüquqları kənarından gətirilən aksiz vergisinə cəlb edilən malların aksiz dərəcələri haqqında” 1996-cı il 2 iyul tarixli 80 nömrəli və “MDB hüquqları kənarından gətirilən aksiz vergisinə cəlb edilən malların aksiz dərəcəsi haqqında” 1996-cı il 2 iyul tarixli 80 nömrəli qərarına əlavələr və dəyişikliklər edilməsi barədə” 1996-cı il 13 dekabr tarixli 175 nömrəli qərarları qüvvədən düşmüş hesab edilsin.
 3. Bu qərar 2001-ci il yanvarın 1-dən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 19 yanvar 2001-ci il
@@ -56,8 +56,8 @@ Azərbaycan Respublikasının Vergi Məcəlləsinin 190.2-ci maddəsində göst�
 2710 12 900 0 | digər yüngül distilyatlar | 1 ton üçün 1,0 manat
 2710 19 110 0 | orta distilyatlar: emalın spesifik prosesləri üçün | 1 ton üçün 80 manat
 2710 19 150 0 | orta distilyatlar: proseslərdə kimyəvi çevrilmələr üçün, 2710 19 110 0 alt yarımmövqeyində göstərilənlərdən başqa | 1 ton üçün 1,0 manat
-2710 19 210 1[^30] | reaktiv mühərriklər üçün TC-1 markalı yanacaq | 1 ton üçün 80,0 manat (31.12.2025-ci il tarixinədək – 1,0 manat)
-2710 19 210 9[^31] | reaktiv mühərriklər üçün digər yanacaq | 1 ton üçün 80,0 manat (31.12.2025-ci il tarixinədək – 1,0 manat)
+2710 19 210 1[^30] | reaktiv mühərriklər üçün TC-1 markalı yanacaq | 1 ton üçün 80,0 manat (31.12.2026-cı il tarixinədək – 1,0 manat)
+2710 19 210 9[^31] | reaktiv mühərriklər üçün digər yanacaq | 1 ton üçün 80,0 manat (31.12.2026-cı il tarixinədək – 1,0 manat)
 2710 19 250 0 | digər məqsədlər üçün kerosin | 1 ton üçün 80 manat[^32]
 2710 19 290 0 | digər məqsədlər üçün digər orta distilyatlar | 1 ton üçün 80 manat
 2710 19 310 0[^33] | emalın spesifik prosesləri üçün qazoyllar | 1 ton üçün 80 manat
@@ -114,6 +114,7 @@ Azərbaycan Respublikasının Vergi Məcəlləsinin 190.2-ci maddəsində göst�
 31. 23 iyul 2024-cü il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2024-cü il, “Xalq” qəzeti, 26 iyul 2024-cü il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 914)
 32. 3 mart 2025-ci il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 mart 2025-ci il, “Xalq” qəzeti, 8 mart 2025-ci il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 265)
 33. 21 may 2025-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 25 may 2025-ci il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 512)
+34. 30 dekabr 2025-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 dekabr 2025-ci il, “Azərbaycan” qəzeti, 31 dekabr 2025-ci il, № 275)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 fevral 2020-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
@@ -318,9 +319,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     2710 19 210 1 | reaktiv mühərriklər üçün TC-1 markalı yanacaq | 1 ton üçün 80,0 manat (31.12.2023-cü il tarixinədək – 1,0 manat)
     3 mart 2025-ci il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 1” və “2710 19 210 9” alt yarımmövqelərinə aid sətirlərin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütunlarında “31.12.2024-cü” sözləri “31.12.2025-ci” sözləri ilə əvəz edilmişdir.
+    30 dekabr 2025-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 1” alt yarımmövqeinə aid sətirin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütunlarında “31.12.2025-ci” sözləri “31.12.2026-cı” sözləri ilə əvəz edilmişdir.
 [^31]: 31 yanvar 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 9” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 19 210 9 | reaktiv mühərriklər üçün digər yanacaq | 1 ton üçün 80,0 manat (31.12.2023-cü il tarixinədək – 1,0 manat)
+    30 dekabr 2025-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 9” alt yarımmövqeinə aid sətirin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütunlarında “31.12.2025-ci” sözləri “31.12.2026-cı” sözləri ilə əvəz edilmişdir.
 [^32]: 12 aprel 2019-cu il tarixli 166 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 19 210 0 və 2710 19 250 0 alt yarımmövqelərinə aid sətir yeni redaksiyada verilmişdir. (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra (14.05.2019) qüvvəyə minir və 2020-ci il yanvarın 1-dək qüvvədədir.)
     Əvvəlki redaksiyada deyilirdi:
     2710 19 210 0 2710 19 250 0 | digər məqsədlər üçün kerosin | 1 ton üçün 80 manat
