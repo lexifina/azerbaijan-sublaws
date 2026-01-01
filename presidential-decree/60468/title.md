@@ -1,7 +1,9 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 İşğaldan azad olunmuş ərazilərdə tullantılarla bağlı idarəetmənin təkmilləşdirilməsi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında və sərəncamlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasında tullantıların idarə edilməsi sisteminin müasir tələblərə uyğun inkişafının təmin edilməsi və bu fəaliyyətin işğaldan azad olunmuş ərazilərdə sistemli həyata keçirilməsi məqsədilə qərara alıram:
 1. Müəyyən edilsin ki:
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 1.1-ci və 1.2-ci bəndlərinə edilmiş dəyişiklik “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 1.1. işğaldan azad edilmiş ərazilərdə əmələ gələn bərk məişət tullantılarının, habelə digər təhlükəsiz bərk tullantıların yığılması və daşınması aşağıdakı publik hüquqi şəxslər tərəfindən həyata keçirilir:
 1.1.1. Şuşa şəhəri və Şuşa rayonu üzrə – Şuşa Şəhəri Dövlət Qoruğu İdarəsi;
 1.1.2. Cəbrayıl, Qubadlı və Zəngilan rayonları üzrə – Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti;
@@ -44,3 +46,6 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 avqust 2025-ci il
 № 492
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191) (Bu Fərman “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
