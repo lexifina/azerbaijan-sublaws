@@ -10,7 +10,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 4.3. 4.1-ci bənd üzrə:
 4.3.1. birinci abzasda “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilsin;
 4.3.2. ikinci abzasda “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilsin.
-5. “Təhsil haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 82 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 4, maddə 372; 2011, № 3, maddə 235; 2013, № 5, maddə 567; 2014, № 5, maddə 571; 2016, № 6, maddə 1203, № 11, maddə 1967; 2017, № 6, maddə 1222; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 8 noyabr tarixli 478 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin:
+5. “Təhsil haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 82 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 4, maddə 372; 2011, № 3, maddə 235; 2013, № 5, maddə 567; 2014, № 5, maddə 571; 2016, № 6, maddə 1203, № 11, maddə 1967; 2017, № 6, maddə 1222; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 8 noyabr tarixli 478 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin: [^1]
 5.1. 3-cü hissədə “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilsin;
 5.2. həmin Qərarla təsdiq edilmiş “İlk peşə-ixtisas təhsili pilləsində təhsil haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydası” üzrə:
 5.2.1. adında və 2-ci hissəsinin adında “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilsin;
@@ -53,3 +53,5 @@ tam orta təhsil bazasından qəbul olunmuş və yüksək texniki peşə təhsil
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 19 dekabr 2018-ci il
 № 542
+
+[^1]: 7 yanvar 2026-cı il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.

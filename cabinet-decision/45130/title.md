@@ -32,7 +32,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 5.2.2. 1-ci hissədə “maddəsinə” sözü “və “Ümumi təhsil haqqında” Azərbaycan Respublikası Qanununun 13.19-cu maddələrinə” sözləri ilə əvəz edilsin;
 5.2.3. 6-cı (hər iki halda) və 8-ci hissələrdə “medala” sözü “nişana” sözü ilə əvəz edilsin;
 5.2.4. 9-cu hissədə “medal” sözü “nişan” sözü ilə əvəz edilsin.
-6. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 82 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 4, maddə 372; 2011, № 3, maddə 235; 2013, № 5, maddə 567; 2014, № 5, maddə 571; 2016, № 6, maddə 1203, № 11, maddə 1967; 2017, № 6, maddə 1222; 2018, № 11, maddə 2428, № 12 (II kitab), maddə 2738) ilə təsdiq edilmiş “Ümumi təhsil pilləsində təhsil haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+6. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 82 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 4, maddə 372; 2011, № 3, maddə 235; 2013, № 5, maddə 567; 2014, № 5, maddə 571; 2016, № 6, maddə 1203, № 11, maddə 1967; 2017, № 6, maddə 1222; 2018, № 11, maddə 2428, № 12 (II kitab), maddə 2738) ilə təsdiq edilmiş “Ümumi təhsil pilləsində təhsil haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin: [^1]
 6.1. 1.1-ci bəndə “uyğun olaraq” sözlərindən əvvəl “və “Ümumi təhsil haqqında” Azərbaycan Respublikası Qanununun 17.1-ci maddəsinə” sözləri əlavə edilsin;
 6.2. 2.4-cü bənddə, 3.2-ci bəndin ikinci cümləsində (hər iki halda) “medalla” sözü “nişanla” sözü ilə əvəz edilsin;
 6.3. Qaydaya 5 və 6 nömrəli əlavələrdə “MEDAL” sözü “NİŞAN” sözü ilə əvəz edilsin.
@@ -102,3 +102,5 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 27 fevral 2020-ci il
 № 69
+
+[^1]: 7 yanvar 2026-cı il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-cı bənd ləğv edilmişdir.

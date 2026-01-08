@@ -14,7 +14,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 6. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 18 mart tarixli 50 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 3, maddə 261; 2011, № 9, maddə 858; 2013, № 3, maddə 335, № 10, maddə 1229, № 11, maddə 1464; 2016, № 12, maddə 2239; 2017, № 4, maddə 641) ilə təsdiq edilmiş “Rezidentura təhsilinin məzmunu və təşkili Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 6.1. 1.3.1-ci yarımbənddə və 5.12-ci bənddə “baza ali” sözləri “əsas (baza ali)” sözləri ilə əvəz edilsin;
 6.2. 2.1-ci bənddə “qəbul planı” sözləri “müvafiq ixtisaslar üzrə qəbulu” sözləri ilə əvəz edilsin.
-7. “Təhsil haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 82 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 4, maddə 372; 2011, № 3, maddə 235; 2013, № 5, maddə 567; 2014, № 5, maddə 571; 2016, № 6, maddə 1203, № 11, maddə 1967; 2017, № 6, maddə 1222) aşağıdakı dəyişikliklər edilsin:
+7. “Təhsil haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 82 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 4, maddə 372; 2011, № 3, maddə 235; 2013, № 5, maddə 567; 2014, № 5, maddə 571; 2016, № 6, maddə 1203, № 11, maddə 1967; 2017, № 6, maddə 1222) aşağıdakı dəyişikliklər edilsin: [^1]
 7.1. 1-1-ci hissədə “Baza ali” sözləri “Əsas (baza ali)” sözləri ilə əvəz edilsin;
 7.2. həmin Qərarla təsdiq edilmiş “Baza ali tibb təhsili və rezidentura təhsili haqqında dövlət sənədlərinin nümunələri və onların verilməsi Qaydası” üzrə:
 7.2.1. adında, 2-ci hissəsinin adında, 2.1-ci, 2.3-cü bəndlərində, 3-cü hissəsinin adında, 3.1-ci, 3.2-ci bəndlərində, 3.6-cı bəndinin dördüncü cümləsində və 4-cü hissəsinin adında “Baza ali” sözləri “Əsas (baza ali)” sözləri ilə əvəz edilsin;
@@ -37,3 +37,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 8 noyabr 2018-ci il
 № 478
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+7 yanvar 2026-cı il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 yanvar 2026-cı il, “Xalq” qəzeti, 9 yanvar 2026-cı il, № 4, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 73)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 7 yanvar 2026-cı il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd ləğv edilmişdir.
