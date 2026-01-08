@@ -86,7 +86,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 8.2.8-2. təhsil müəssisəsinin rəhbərliyi, psixoloqu və həmkarları ilə əməkdaşlıq etmək, təhsilalanların təlimi və inkişafı ilə bağlı məsləhətləşmələr aparmaq;
 9.2.2-1. təhsil müəssisəsinin daxili intizam qaydalarına riayət etmək, işgüzar nüfuzunu qorumaq;”;
 10.23. 10.13-cü bəndə aşağıdakı məzmunda ikinci cümlə əlavə edilsin:
-“Ümumi təhsil müəssisəsinin ərazisində profilindən kənar müəssisələrin yerləşdirilməsinə və fəaliyyətinə, hər hansı şəxsin (şəxslərin) məskunlaşdırılmasına yol verilmir.”.
+“Ümumi təhsil müəssisəsinin ərazisində profilindən kənar müəssisələrin yerləşdirilməsinə və fəaliyyətinə, hər hansı şəxsin (şəxslərin) məskunlaşdırılmasına yol verilmir.”.[^2]
 11. “Təhsildə xüsusi nailiyyətlərə görə” qızıl və gümüş medalların təsviri”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 14 aprel tarixli 53 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 4, maddə 368) aşağıdakı dəyişikliklər edilsin:
 11.1. adında və 1-ci hissəsində “medalların” sözü “nişanların” sözü ilə əvəz edilsin;
 11.2. həmin Qərarla təsdiq edilmiş “Təhsildə xüsusi nailiyyətlərə görə” qızıl və gümüş medalların təsviri” üzrə:
@@ -102,5 +102,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 27 fevral 2020-ci il
 № 69
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyun 2024-cü il, “Xalq” qəzeti, 15 iyun 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 720)
+2. 7 yanvar 2026-cı il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 yanvar 2026-cı il, “Xalq” qəzeti, 9 yanvar 2026-cı il, № 4, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 73)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 yanvar 2026-cı il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-cı bənd ləğv edilmişdir.
+[^2]: 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10-cu bənd ləğv edilmişdir.
