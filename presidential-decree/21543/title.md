@@ -1,4 +1,3 @@
-body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:35.4pt'>
 “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə bağlı əlavə tədbirlər barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “İnsanın immunçatışmazlığı virusunun törətdiyi xəstəliklə mübarizə haqqında” Azərbaycan Respublikası Qanununun icrasını təmin etmək məqsədi ilə qərara alıram:
@@ -16,7 +15,8 @@ Bakı şəhəri, 20 aprel 2011-ci il
 1. 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 571)
 2. 3 mart 2023-cü il tarixli 2049 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2023-cü il, “Xalq” qəzeti, 5 mart 2023-cü il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 344)
 3. 18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 952)
-4. 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+4. 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1035)
+5. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1-ci bənd 1.1-1-ci bənd hesab edilmişdir və yeni məzmunda 1.1-ci bənd əlavə edilmişdir.
@@ -24,6 +24,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.2. həmin Qanunun 11.5-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini yetkinlik yaşına çatmayan şəxsin yaşayış yeri üzrə yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanları həyata keçirirlər;
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bənddən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
 [^4]: 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bənd ləğv edilmişdir.
 [^5]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.4-cü bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:

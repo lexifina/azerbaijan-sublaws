@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 Elektron Hökumət İnformasiya Sisteminin fəaliyyətinin təmin edilməsi və mərkəzi, yerli icra hakimiyyəti orqanlarının, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin, dövlət adından yaradılan publik hüquqi şəxslərin və digər büdcə təşkilatlarının elektron xidmətlər göstərməsinin təşkili sahəsində bəzi tədbirlər haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
@@ -92,7 +93,7 @@ Elektron Hökumət İnformasiya Sistemi haqqında
 3.6. Sorğuların göndərilməsi və cavablandırılması bu Əsasnamənin 3.4.1-ci yarımbəndində qeyd edilən sahibkarlıq subyektlərinin informasiya sistemlərinin EHİS-ə inteqrasiyası vasitəsilə həyata keçirilir.
 3.7. Bu Əsasnamənin 3.5-ci bəndində qeyd edilən razılıq alınmadıqda “Rəqəmsal Razılıq” altsisteminin sahibi tərəfindən sorğunun icrasından imtina edilir.
 3.8. Bu Əsasnamənin 3.4.1-ci yarımbəndində qeyd edilən sahibkarlıq subyektləri tərəfindən bu Əsasnamənin 4.3-cü bəndində nəzərdə tutulan məlumatların əldə edilməsi ilə bağlı ödənişlərin məbləği “İnformasiya əldə etmək haqqında” Azərbaycan Respublikası Qanununun 26.3-cü və 26.4-cü maddələrinin tələbləri nəzərə alınmaqla, onlarla “Rəqəmsal Razılıq” altsisteminin sahibinin və informasiyanın ilkin mənbəyini formalaşdıran müvafiq iştirakçının qarşılıqlı razılığı əsasında müəyyən edilir.
-3.9. “Rəqəmsal İcra Hakimiyyəti” altsistemi yerli icra hakimiyyəti orqanları tərəfindən elektron xidmətlər göstərilməsini, həmçinin qəyyumluq və himayəçilik orqanlarının (himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə istisna olmaqla) razılığı (icazəsi) ilə əlaqədar həmin orqanların qərarlarının toplanılmasını, emal edilməsini və ötürülməsini təmin edir.
+3.9. “Rəqəmsal İcra Hakimiyyəti” altsistemi yerli icra hakimiyyəti orqanları tərəfindən elektron xidmətlər göstərilməsini, həmçinin qəyyumluq və himayəçilik orqanlarının (himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə istisna olmaqla) razılığı (icazəsi) ilə əlaqədar həmin orqanların qərarlarının toplanılmasını, emal edilməsini və ötürülməsini təmin edir. [^1]
 3.10. “Yerli icra hakimiyyəti orqanları başçılarının qeyri-normativ hüquqi aktlarının reyestri” altsistemi yerli icra hakimiyyəti orqanları başçılarının qəbul etdikləri qeyri-normativ hüquqi aktlara dair məlumatların toplanılmasını, emal edilməsini və ötürülməsini təmin edir.
 3.11. “Rəqəmsal Sənəd Dövriyyəsi” altsistemi dövlət orqanlarının (qurumlarının) elektron sənəd dövriyyəsi sistemləri arasında real vaxt rejimində və təhlükəsiz qaydada sənəd mübadiləsinin aparılması ilə bağlı inteqrasiyanın və sənədlərin hərəkəti üzrə uçotun həyata keçirilməsini təmin edir.
 3.12. “Dövlət informasiya ehtiyatlarının, sistemlərinin və elektron xidmətlərin vahid reyestri” altsistemi dövlət informasiya ehtiyatlarının, sistemlərinin və elektron xidmətlərin vahid reyestrinin aparılmasını təmin edir.
@@ -227,3 +228,8 @@ Elektron Hökumət İnformasiya Sistemi haqqında
 9.1.5. EHİS-in fəaliyyətinin təkmilləşdirilməsinə dair təkliflər vermək;
 9.1.6. EHİS-dən istifadə ilə bağlı hüquqlarının pozulmasından inzibati qaydada və (və ya) məhkəməyə şikayət etmək;
 9.1.7. normativ hüquqi aktlarla müəyyən edilmiş digər hüquqları həyata keçirmək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron Hökumət İnformasiya Sistemi haqqında Əsasnamə”nin 3.9-cu və 4.7-ci bəndlərindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.

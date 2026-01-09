@@ -27,7 +27,8 @@ Bakı şəhəri, 14 iyun 1996-cı il
 21 noyabr 2014-cü il tarixli 366 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 22 noyabr 2014-cü il, № 255; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 11, maddə 1406)
 21 sentyabr 2015-ci il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 22 sentyabr 2015-ci il, № 207, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, №9, maddə 1011)
 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Azərbaycan” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 542)
-28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1036)
+9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
@@ -43,6 +44,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2. Müəyyən edilsin ki, Azərbaycan Respublikası vətəndaşlarının, əcnəbilərin və vətəndaşlarının, əcnəbilərin və vətəndaşlığı olmayan şəxslərin yaşayış yeri üzrə qeydiyyata alınması Azərbaycan Respublikasının Daxili İşlər Nazirliyinin müvafiq qurumları tərəfindən həyata keçirilir.
     28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bənddə “Yetkinlik yaşına çatmayanların işləri və” sözləri “uşaq” sözü ilə əvəz edilmişdir.
 [^6]: 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.5-1-ci bənd əlavə edilmişdir.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-1-ci və 2.6-cı bəndlərdən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
 [^7]: 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.6-cı bənd əlavə edilmişdir.
 [^8]: 13 sentyabr 2013-cü il tarixli 975 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddən “və Azərbaycan Respublikasında 30 gündən artıq yaşamaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin” sözləri çıxarılmışdır.
     4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd 2.7-ci bənd hesab omunmuşdur və həmin bəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir.

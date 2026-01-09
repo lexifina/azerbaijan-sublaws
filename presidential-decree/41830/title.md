@@ -1,4 +1,3 @@
-body lang=AZ-LATIN link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Mediasiya haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1555-VQ nömrəli Qanununun tətbiqi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Mediasiya haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1555-VQ nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
@@ -28,7 +27,8 @@ Bakı şəhəri, 3 aprel 2019-cu il
 № 607
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 avqust 2020-ci il tarixli 1145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 25 avqust 2020-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-cü il, № 8, maddə 1048)
-2. 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+2. 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1035)
+3. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “26.3‒26.6-cı” sözləri “26.6-cı” sözləri ilə əvəz edilmişdir.
@@ -36,3 +36,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.3. həmin Qanunun 26.3-cü, 26.4-cü və 26.5-ci maddələrində “orqan (qurum)” dedikdə yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanları nəzərdə tutulur.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddən “valideynlərini itirmiş və” sözləri çıxarılmışdır.

@@ -58,6 +58,7 @@ Bakı şəhəri, 29 avqust 2013-cü il
 11. 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 mart 2025-ci il, “Xalq” qəzeti, 13 mart 2025-ci il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 226)
 12. 25 aprel 2025-ci il tarixli 378 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Azərbaycan” qəzeti, 27 aprel 2025-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 345)
 13. 12 iyun 2025-ci il tarixli 410 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 iyun 2025-ci il, “Xalq” qəzeti, 13 iyun 2025-ci il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 548)
+14. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 yanvar 2016-cı il tarixli 747 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2016-cı il fevralın 1-dən orta hesabla 10 faiz artırılmışdır.
@@ -135,6 +136,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^19]: 5 iyul 2018-ci il tarixli 168 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.9-cu yarımbənddə “50” rəqəmləri “61” rəqəmləri ilə əvəz edilmişdir.
     15 aprel 2019-cu il tarixli 640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.9-cu yarımbənddə “61” rəqəmləri “100” rəqəmləri ilə əvəz edilmişdir.
     20 dekabr 2021-ci il tarixli 1496 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.9-cu yarımbənddə “100” rəqəmləri “120” rəqəmləri ilə əvəz edilmişdir.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.9-cu yarımbənddən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
 [^20]: 5 iyul 2018-ci il tarixli 168 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.10-cu yarımbənddə “45” rəqəmləri “55” rəqəmləri ilə əvəz edilmişdir.
     20 dekabr 2021-ci il tarixli 1496 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.10-cu yarımbənddə “55” rəqəmləri “70” rəqəmləri ilə əvəz edilmişdir.
     13 yanvar 2023-cü il tarixli 1966 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.10-cu yarımbənddə “70” rəqəmləri “100 (bir yüz)” sözləri ilə əvəz edilmişdir.

@@ -32,7 +32,8 @@ Bakı şəhəri, 4 avqust 2005-ci il
 3. 3 mart 2017-ci il tarixli 1275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 mart 2017-ci il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 3, maddə 353)
 4. 6 dekabr 2022-ci il tarixli 1895 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 dekabr 2022-ci il, “Azərbaycan” qəzeti, 7 dekabr 2022-ci il, № 267, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1405)
 5. 03 mart 2023-cü il tarixli 2050 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 345)
-6. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+6. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1036)
+7. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 avqust 2013-cü il tarixli 972 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndinə “17.2-ci maddəsində” sözlərindən sonra “, 20.4-1-ci maddəsində” sözləri əlavə edilmişdir.
@@ -41,3 +42,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 03 mart 2023-cü il tarixli 2050 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.9-cu bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^4]: 21 noyabr 2014-cü il tarixli 372 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.9-cu bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
 [^5]: 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.10-cu bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.11-ci bənd əlavə edilmişdir.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.11-ci bənddən “valideynlərini itirmiş və” sözləri çıxarılmışdır.

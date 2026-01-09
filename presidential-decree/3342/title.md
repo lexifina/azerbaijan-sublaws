@@ -25,6 +25,7 @@ Bakı şəhəri, 24 avqust 1998-ci il
 4. 24 dekabr 2024-cü il tarixli 262 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 dekabr 2024-cü il, “Azərbaycan” qəzeti, 26 dekabr 2024-cü il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1368)
 5. 17 fevral 2025-ci il tarixli 333 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 fevral 2025-ci il, “Xalq” qəzeti, 18 fevral 2025-ci il, № 36, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 125)
 6. 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Azərbaycan” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 542)
+7. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 may 2007-ci il tarixli 577 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndinin ikinci, üçüncü və beşinci abzaslarında «müdafiəsi üzrə Komissiyalar» sözlərindən sonra «, Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi» sözləri əlavə edilmişdir.
@@ -37,3 +38,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 24 avqust 2002-ci il tarixli 767 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndin ikinci, üçüncü və beşinci abzaslarında "Yetkinlik yaşına çatmamışların işləri" sözləri "Yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi" sözləri ilə əvəz edilmişdir.
     24 dekabr 2024-cü il tarixli 262 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin altıncı abzasında “maddəsində” sözü “maddəsinin birinci hissəsində” sözləri ilə əvəz edilmişdir.
 [^6]: 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsinin yeddinci abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda səkkizinci və doqquzuncu abzaslar əlavə edilmişdir.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin doqquzuncu abzasından “valideynlərini itirmiş və” sözləri çıxarılmışdır.

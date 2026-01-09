@@ -23,6 +23,8 @@ Bakı şəhəri, 16 dekabr 2021-ci il
 № 1487
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 18 noyabr 2023-cü il tarixli 2358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2023-cü il, “Azərbaycan” qəzeti, 19 noyabr 2023-cü il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1512)
+9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 noyabr 2023-cü il tarixli 2358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-ci bənddə “və təhsil müəssisələrinin valideynlərini itirmiş və” sözləri “, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərinin valideynlərini itirmiş və ya” sözləri ilə əvəz edilmişdir.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-ci bənddən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.

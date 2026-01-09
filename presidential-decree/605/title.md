@@ -70,7 +70,8 @@ Bakı şəhəri, 6 mart 2000-ci il
 22. 23 iyul 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyul 2024-cü il, “Azərbaycan” qəzeti, 24 iyul 2024-cü il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 812)
 23. 27 avqust 2024-cü il tarixli 189 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 avqust 2024-cü il, “Xalq” qəzeti, 28 avqust 2024-cü il, № 184, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 956)
 24. 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Azərbaycan” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 542)
-25. 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+25. 28 noyabr 2025-ci il tarixli 537 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1035)
+26. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2021-ci il tarixli 1350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin ikinci – on beşinci abzaslar müvafiq olaraq 2.2 – 2.15-ci bəndlər hesab edilmişdir və yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
@@ -163,3 +164,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^26]: 31 may 2023-cü il tarixli 2160 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.17-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.18-ci bənd əlavə edilmişdir.
     6 iyun 2024-cü il tarixli 89 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.18-ci bənddən “rayon (şəhər)” sözləri çıxarılmışdır.
 [^27]: 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.18-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.19-cu bənd əlavə edilmişdir.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.19-cu bənddən “valideynlərini itirmiş və” sözləri çıxarılmışdır.

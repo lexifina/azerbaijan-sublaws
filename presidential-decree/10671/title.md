@@ -33,7 +33,8 @@ Bakı şəhəri, 9 avqust 2005-ci il
 3. 18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 952)
 4. 13 iyun 2024-cü il tarixli 101 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyun 2024-cü il, “Xalq” qəzeti, 14 iyun 2024-cü il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 667)
 5. 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Azərbaycan” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 542)
-6. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253)
+6. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1036)
+7. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 mart 2007-ci il tarixli 559 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bəndinin 1.8-ci yarımbəndi çıxarılmışdır.
@@ -44,6 +45,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bəndə “Qanununun” sözündən sonra “14.2-ci maddəsində,” sözləri əlavə edilmişdir.
 [^4]: 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “14.0-cı” sözləri “14.1-ci” sözləri ilə əvəz edilmişdir.
     28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndində “yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanları” sözləri “uşaq hüquqlarının müdafiəsi üzrə komissiyalar” sözləri ilə əvəz edilmişdir.
+    9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü və 2.7-ci bəndlərdən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
 [^5]: 18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü və 2.5-ci bəndlərində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
     13 iyun 2024-cü il tarixli 101 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3–2.5-ci bəndlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
