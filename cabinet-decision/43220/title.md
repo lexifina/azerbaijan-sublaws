@@ -46,10 +46,13 @@ QAYDASI
 3.6. Dinləyici imtahanın nəticələrindən Mediasiya Şurasına və (və ya) məhkəməyə şikayət edə bilər.
 3.7. İmtahanın nəticəsi protokolla rəsmiləşdirilir. Protokol komissiya üzvləri tərəfindən imzalanır.
 3.8. İmtahanı müvəffəqiyyətlə keçmiş şəxslərə forması Mediasiya Şurası tərəfindən təsdiq edilən sertifikat təqdim edilir.
+3.9. Mediatorların ilkin hazırlığı üzrə təlimi bitirmiş şəxslərə verilən sertifikatın qüvvədə olma müddəti beş ildir. [^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 sentyabr 2020-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 sentyabr 2020-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1229)
 2. 8 oktyabr 2020-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 oktyabr 2020-ci il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1268)
+3. 9 yanvar 2026-cı il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 77)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 sentyabr 2020-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediatorların hazırlığı və ixtisaslarının artırılması ilə bağlı təlim Qaydası”nın 1.2-ci bəndində “iqtisadi mübahisələr” sözləri “kommersiya mübahisələri” sözləri ilə əvəz edilmişdir.
 [^2]: 8 oktyabr 2020-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediatorların hazırlığı və ixtisaslarının artırılması ilə bağlı təlim Qaydası”na yeni redaksiyada 2.14-1-ci bənd əlavə edilmişdir.
+[^3]: 9 yanvar 2026-cı il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediatorların hazırlığı və ixtisaslarının artırılması ilə bağlı təlim Qaydası”na yeni məzmunda 3.9-cu bənd əlavə edilmişdir.
