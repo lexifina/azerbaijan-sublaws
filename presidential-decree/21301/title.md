@@ -33,7 +33,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 4.4. həmin Konstitusiya Qanununun 82.2-ci maddəsində “rəsmi internet informasiya ehtiyatı” dedikdə Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) informasiya ehtiyatı nəzərdə tutulur.[^7]
 5. Azərbaycan Respublikasının dövlət büdcəsi vəsaitinin istifadəsini nəzərdə tutan hüquqi aktların layihələri Azərbaycan Respublikası Maliyyə Nazirliyinin maliyyə ekspertizasının rəyi əlavə edilməklə Azərbaycan Respublikasının Prezidentinə təqdim edilir.[^8]
 6. Azərbaycan Respublikasının dövlət dilində hüquqi aktlar rəsmi qəzetlərdə aşağıdakı qaydada dərc olunur:[^9]
-6.1. Azərbaycan Respublikasının Konstitusiyası, referendumda qəbul edilmiş aktlar, Azərbaycan Respublikasının Konstitusiya qanunları, həmçinin onların tətbiqi ilə bağlı Azərbaycan Respublikası Prezidentinin fərman və sərəncamları – “Azərbaycan” və “Xalq qəzeti” qəzetlərində;
+6.1. Azərbaycan Respublikasının Konstitusiyası, referendumda qəbul edilmiş aktlar, Azərbaycan Respublikasının Konstitusiya qanunları, həmçinin onların tətbiqi ilə bağlı Azərbaycan Respublikası Prezidentinin fərman və sərəncamları – “Azərbaycan” və “Xalq qəzeti” qəzetlərində;[^10]
 6.2. Azərbaycan Respublikasının qanunları və onların tətbiqi ilə bağlı Azərbaycan Respublikası Prezidentinin fərman və sərəncamları – “Azərbaycan” qəzetində;
 6.3. bu Fərmanın 6.1-ci və 6.2-ci bəndlərində nəzərdə tutulmayan Azərbaycan Respublikası Prezidentinin fərman və sərəncamları, habelə Azərbaycan Respublikası Nazirlər Kabinetinin qərarları – “Xalq qəzeti” qəzetində.
 İlham ƏLİYEV,
@@ -47,6 +47,7 @@ Bakı şəhəri, 16 fevral 2011-ci il
 4. 15 aprel 2019-cu il tarixli 631 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 16 aprel 2019-cu il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №4, maddə 631)
 5. 12 noyabr 2022-ci il tarixli 1876 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 12 noyabr 2022-ci il, “Azərbaycan” qəzeti 13 noyabr 2022-ci il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1253)
 6. 5 avqust 2023-cü il tarixli 2295 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2023-cü il, “Azərbaycan” qəzeti, 6 avqust 2023-cü il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1162)
+7. 15 yanvar 2026-cı il tarixli 579 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2026-cı il, “Xalq” qəzeti, 16 yanvar 2026-cı il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 27)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 oktyabr 2016-cı il tarixli 1070 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.3.4-1-ci yarımbənd əlavə edilmişdir.
@@ -60,3 +61,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^7]: 12 noyabr 2022-ci il tarixli 1876 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 4.4-cü bənd əlavə edilmişdir.
 [^8]: 10 aprel 2013-cü il tarixli 860 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 5-ci hissə əlavə edilmişdir.
 [^9]: 18 oktyabr 2016-cı il tarixli 1070 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 6-cı hissə əlavə edilmişdir.
+[^10]: 15 yanvar 2026-cı il tarixli 579 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.1-ci və 6.3-cü bəndlərdən “qəzeti” sözü çıxarılmışdır.
