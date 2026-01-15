@@ -1,7 +1,7 @@
 Azərbaycan Respublikasında sülh və müharibə dövrlərində Fövqəladə hallarda əhalini mühafizənin əsas prinsipləri haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Nazirlər Kabineti qərara alır:
-Azərbaycan Respublikası Prezidentinin 1992-ci il 31 iyul tarixli 93 nömrəli Fərmanının 3-cü bəndinə müvafiq olaraq Azərbaycan Respublikasında sülh və müharibə dövrlərində Fövqəladə hallarda əhalini mühafizənin Azərbaycan Mülki Müdafiə Qərargahının Azərbaycan Ədliyyə Nazirliyi ilə razılaşdırıb təqdim etdiyi Əsas prinsipləri təsdiq edilsin (əlavə olunur).
+Azərbaycan Respublikası Prezidentinin 1992-ci il 31 iyul tarixli 93 nömrəli Fərmanının 3-cü bəndinə müvafiq olaraq Azərbaycan Respublikasında sülh və müharibə dövrlərində Fövqəladə hallarda əhalini mühafizənin Azərbaycan Mülki Müdafiə Qərargahının Azərbaycan Ədliyyə Nazirliyi ilə razılaşdırıb təqdim etdiyi Əsas Prinsipləri təsdiq edilsin (əlavə olunur).
 Azərbaycan Respublikasının Baş naziri
 R. HÜSEYNOV
 Bakı şəhəri, 28 dekabr 1992-ci il
@@ -14,18 +14,18 @@ Bu vəzifənin yerinə yetirilməsində bütün dövlət hakimiyyəti orqanları
 1.2. Əhali:
 müharibə dövründə - müasir basqın silahlarının və təhlükə potensiallı obyektlər dağıdılarkən yaranan ikinci dərəcəli zədələyici amillərdən;
 sülh dövründə - ehtimal edilən qəzalardan, təbii fəlakətlərdən və adamların həyatı üçün təhlükə törədən digər fövqəladə hallardan mühafizə edilməlidir.
-1.3. Əhalinin mühafizəsi - fövqəladə hallarda adamların həyatının qorunması üçün lazımi şərait yaradılmasını nəzərdə tutur. Mühafizə tədbirlərində məqsəd — fövqəladə halların qarşısının alınması məqsədilə profilaktik tədbirlərin həyata keçirilməsi, fövqəladə hallar zamanı adamların zədələnməsinin qarşısının alınması, yaxud zədələnmənin maksimum azaldılması, fövqəladə halların və onların nəticələrinin aradan qaldırılmasıdır.[^3]
+1.3. Əhalinin mühafizəsi - fövqəladə hallarda adamların həyatının qorunması üçün lazımi şərait yaradılmasını nəzərdə tutur. Mühafizə tədbirlərində məqsəd – fövqəladə halların qarşısının alınması məqsədilə profilaktik tədbirlərin həyata keçirilməsi, fövqəladə hallar zamanı adamların zədələnməsinin qarşısının alınması, yaxud zədələnmənin maksimum azaldılması, fövqəladə halların və onların nəticələrinin aradan qaldırılmasıdır.[^3]
 1.4. Bu prinsiplər:
 müharibə qurbanlarının mühafizəsi haqqında Cenevrə müqavilələrinin və bunlara əlavə edilmiş protokolun əsas müddəalarından, hərbi əməliyyatların ehtimal olunan xarakterindən, müxtəlif fövqəladə hallarda maddi baza yaratmaq və əhalinin mühafizəsini təmin etmək üzrə respublikanın imkanlarından irəli gəlir;
 əhalinin mühafizəsinin ilkin müddəalarını, mühafizənin xüsusiyyətlərini, üsullarını və bunlardan istifadə etmək qaydalarını müəyyən edir;
 dövlət hüquqi-normativ aktlarının, mühəndis-texniki tədbirlər normalarının və mülki müdafiə üzrə digər normativ sənədlərin işlənib hazırlanması üçün ilkin sənəd sayılır.
 2. Əhalinin mühafizəsinin əsas prinsipləri
-2.1. Mühafizə tədbirlərində məqsəd — fövqəladə halların qarşısının alınması məqsədilə profilaktik tədbirlərin həyata keçirilməsi, fövqəladə hallar zamanı adamların zədələnməsinin qarşısının alınması, yaxud zədələnmənin maksimum azaldılması, fövqəladə halların və onların nəticələrinin aradan qaldırılmasıdır.[^4]
+2.1. Mühafizə tədbirlərində məqsəd – fövqəladə halların qarşısının alınması məqsədilə profilaktik tədbirlərin həyata keçirilməsi, fövqəladə hallar zamanı adamların zədələnməsinin qarşısının alınması, yaxud zədələnmənin maksimum azaldılması, fövqəladə halların və onların nəticələrinin aradan qaldırılmasıdır.[^4]
 2.2. Əhali yerləşən rayonların hərbi-siyasi və təbii xarakterindən, burada ehtimal edilən fövqəladə halların növündən, təhlükənin dərəcəsindən asılı olaraq mühafizə tədbirləri fərqli surətdə planlaşdırılır və həyata keçirilir.
 Bu məqsədlə, sülh dövründə baş verə biləcək fövqəladə halların xarakteri və miqyası barədə proqnozlar əsasında, habelə müasir müharibələrin xüsusiyyətləri, başlanması variantları, müxtəlif növlü qırğın vasitələrinin işlədilməsi imkanları nəzərə alınmaqla Azərbaycan Respublikasının ərazisi zonalara, şəhərləri qruplara, təsərrüfat obyektləri isə dərəcələrə bölünür. Mülki müdafiə tədbirləri hərbi komandanlıq orqanları ilə sıx əlaqədə yerinə yetirilir. [^5]
 2.3. Əhalinin mühafizəsinə müxtəlif mühafizə üsullarından kompleks halında istifadə edilməklə nail olunsun ki, bu üsullardan ən əsasları - əhalinin müxtəlif mühafizə qurğularında daldalandırılması, təhlükəli rayonlardan köçürülməsi və eyni zamanda fərdi mühafizə vasitələrindən istifadə olunmasıdır.
 2.4. Əhalinin mühafizəsi üzrə tədbirlər sülh dövründə əvvəlcədən hazırlanır, iqtisadi və sosial inkişaf planlarında nəzərdə tutulur və Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən olunmuş qaydada yerinə yetirilir.
-2.5. Əhalinin mühafizəsi üzrə planlaşdırılan tədbirlərin həcmi «məqsədyönlü və kifayətdir» prinsipi ilə müəyyən edilir.
+2.5. Əhalinin mühafizəsi üzrə planlaşdırılan tədbirlərin həcmi “məqsədyönlü və kifayətdir” prinsipi ilə müəyyən edilir.
 Bu prinsipdə aşağıdakılar nəzərdə tutulur:
 fövqəladə hallarda gözlənilən nəticələrin elmi proqnozu əsasında mühafizənin optimal variantlarının seçilməsi;
 mülki müdafiə vəzifələrinin xalq təsərrüfatı mənafeləri ilə əlaqələndirilməsi;
@@ -78,7 +78,7 @@ bütün mülki müdafiə mühafizə qurğularını əhalinin dərhal daldalanmas
 Mülkiyyət formasından asılı olmayaraq, bütün mövcud mülki müdafiə mühafizə qurğuları fondundan (sığınacaqlar və daldalanacaqlar) mülki müdafiə orqanlarının müəyyən etdiyi qaydalar üzrə təsərrüfat, məişət və mədəni məqsədlər üçün istifadə edilir, onların yenidən quraşdırılmasına icazə verilmir.
 4.5. Təhlükəli rayonlardan və zonalardan (karantin zonasından başqa) əhali onun həyatı və sağlamlığı üçün qorxu yaranan hallarda köçürülür (çıxarılır).
 Təhlükəli rayonlardan bütün əhali və ya əhalinin ayrı-ayrı qrupları (yaşına, məşğuliyyətinə görə) köçürülür.
-Müharibə dövrü üçün səfərbərlik vərəqəsi olan şəxslər köçürülmür, onlar Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin sərəncamına gedirlər. [^8]
+Müharibə dövrü üçün səfərbərlik vərəqəsi olan şəxslər köçürülmür, onlar hərbi qeydiyyatda olduğu Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin, Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin və ya Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin sərəncamına gedirlər.[^8]
 Əhali hər növ nəqliyyat vasitələrindən istifadə edilməklə qısa müddətdə kütləvi şəkildə, ya da yaranmış vəziyyətdən asılı olaraq mərhələ-mərhələ, həm bütün nəqliyyat vasitələrindən istifadə edilməklə, həm də piyada surətdə köçürülə bilər.
 Köçürmənin səmərəliliyi üçün:
 köçürülmə planlarını əvvəlcədən tərtib etmək;
@@ -162,6 +162,7 @@ istehsalat-ərazi mülki müdafiə orqanlarının fəaliyyətə hazırlanması, 
 4. 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2023-cü il, “Xalq” qəzeti, 13 sentyabr 2023-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1340)
 5. 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 79)
 6. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
+7. 14 yanvar 2026-cı il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2026-cı il, “Xalq” qəzeti, 22 yanvar 2026-cı il, № 12, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 84)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 1998-ci il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin birinci abzasında “vəzifəsidir” sözü “vəzifələrindən biridir” sözləri ilə əvəz edilmişdir.
@@ -178,6 +179,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”ndə 4.1-ci bəndin üçüncü abzasında, 4.3-cü bəndin birinci abzasında “ərzaq” sözü “qida” sözü ilə, 4.6-cı bəndin altıncı abzasında “ərzaq mallarına” sözləri “qida məhsullarına” sözləri ilə əvəz edilmişdir.
 [^7]: 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”ndə 4.3-cü bəndin üçüncü abzasında “yeyinti məhsullarının və ərzaq xammalının” sözləri “qida məhsullarının” sözləri ilə əvəz edilmişdir.
 [^8]: 2 oktyabr 2013-cü il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.5-ci bəndinin üçüncü abzasında “hərbi komissarlığın” sözləri “Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
+    14 yanvar 2026-cı il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.5-ci bəndinin üçüncü abzasına “onlar” sözündən sonra “hərbi qeydiyyatda olduğu” sözləri, “Xidmətinin” sözündən sonra “, Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin və ya Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin” sözləri əlavə edilmişdir.
 [^9]: 21 sentyabr 2021-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.6-cı bəndinin üçüncü abzasında “səhiyyə orqanları” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
 [^10]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.8-ci bəndinin beşinci abzasında “vertolyotlarını” sözü “helikopterlərini” sözü ilə əvəz edilmişdir.
 [^11]: 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”ndə 4.9-cu bəndin on səkkizinci abzasında “ərzaqla,” sözü “qida və” sözləri ilə əvəz edilmişdir.

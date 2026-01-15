@@ -33,7 +33,7 @@ QAYDALARI
 5.5. Ərizə verən şəxsin doğumu haqqında və barəsində tərtib edilmiş digər vətəndaşlıq vəziyyəti akt qeydləri başqa qeydiyyat orqanında olduqda, ərizə 3 gün müddətində həmin orqana göndərilir. [^3]
 5.6. Akt qeydlərinin olduğu yerin qeydiyyat şöbəsi və ya konsulluq idarəsi 15 gün müddətində daxil olmuş ərizə əsasında həmin akt qeydlərinə zəruri dəyişiklik edir, dəyişikliyin əsasını və tarixini göstərməklə müvafiq qeydlər aparır. Bu qeydlər onu aparan şəxsin imzası və möhürlə təsdiq edilir. Ərizə verən şəxsə təqdim edilməsi üçün yeni şəhadətnamə ərizəni qəbul etmiş qeydiyyat şöbəsinə və ya konsulluq idarəsinə 3 iş günü müddətində göndərilir.
 5.7. Ərizəni qəbul etmiş qeydiyyat şöbəsi və ya konsulluq idarəsi şəhadətnamənin daxil olması barədə ərizə verən şəxsə 3 iş günü müddətində məlumat verir və ərizə verən şəxs qeydiyyat şöbəsinə və ya konsulluq idarəsinə müraciət etdikdə, şəhadətnaməni imza etdirməklə ona təqdim edir.
-5.8. Qeydiyyat şöbəsi və ya konsulluq idarəsi soyadın sonluğuna dəyişiklik edilməsi haqqında daxili işlər orqanlarının müvafiq qurumlarına, hərbi vəzifəlilərin və çağırışçıların soyadının sonluğuna dəyişiklik edilməsi barədə isə Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli baş idarə, idarə, şöbə və bölməsinə 7 gün müddətində elektron formada, elektron formada mümkün olmadıqda digər vasitələrlə məlumat verir.[^4]
+5.8. Qeydiyyat şöbəsi və ya konsulluq idarəsi soyadın sonluğuna dəyişiklik edilməsi haqqında daxili işlər orqanlarının müvafiq qurumlarına, hərbi vəzifəlilərin və çağırışçıların soyadının sonluğuna dəyişiklik edilməsi barədə isə onların hərbi qeydiyyatda olduğu Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli baş idarə, idarə, şöbə və bölməsinə, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinə və ya Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinə 7 gün müddətində elektron formada, elektron formada mümkün olmadıqda digər vasitələrlə məlumat verir.[^4]
 5.9. Ərizəni qəbul etmiş qeydiyyat şöbəsi və ya konsulluq idarəsi, akt qeydi başqa qeydiyyat şöbəsində və ya konsulluq idarəsində olduqda isə həmin orqan 3 gün müddətində akt qeydlərinə dəyişiklik edilməsi barədə onların ikinci nüsxələrinin saxlandığı Vətəndaşlıq Vəziyyəti Aktlarının Reyestri Xidmətinə bildiriş göndərir.
 5.10. Qeydiyyat şöbəsi və ya konsulluq idarəsi tərəfindən soyadın sonluğuna dəyişiklik edilməsinə şəxs həm yetkinlik yaşına çatanadək, həm də yetkinlik yaşına çatdıqdan sonra yol verilir. Soyadın sonluğuna yetkinlik yaşına çatdıqdan sonra növbəti dəfə dəyişiklik edilməsinə yol verilmir.
 6. ADIN, ATA ADININ VƏ SOYADIN DƏYİŞDİRİLMƏSİ
@@ -80,7 +80,7 @@ Qeyd. Bu Qaydaların 6.9.5-ci və 6.9.6-cı yarımbəndlərində nəzərdə tutu
 6.19. Ad, ata adı, soyad dəyişdirildiyi halda qeydiyyat şöbəsi və ya konsulluq idarəsi 3 iş günü müddətində bu barədə ərizə verən şəxsə məlumat verir və o, qeydiyyat şöbəsinə və ya konsulluq idarəsinə gəldiyi gün adın, ata adının, soyadın dəyişdirilməsini qeydə alır və müvafiq şəhadətnamə verir.
 6.20. Bu Qaydaların 6.12-ci bəndində göstərilən akt qeydlərində dəyişiklik edilməsi və yeni şəhadətnamələrin verilməsi üçün adın, ata adının, soyadın dəyişdirilməsini qeydə almış qeydiyyat şöbəsi və ya konsulluq idarəsi onların olduğu yerin qeydiyyat şöbəsinə və ya konsulluq idarəsinə 3 gün müddətində bildiriş göndərir.
 6.20-1. Adın, ata adının və soyadın dəyişdirilməsinin dövlət qeydiyyatı Azərbaycan Respublikası Ailə Məcəlləsinin 190.2-ci maddəsinə uyğun olaraq “Elektron məhkəmə” informasiya sistemindən Azərbaycan Respublikası Ədliyyə Nazirliyinin “Vətəndaşlıq vəziyyəti aktları” avtomatlaşdırılmış qeydiyyat informasiya sisteminə daxil olmuş adın, ata adının və soyadın dəyişdirilməsi barədə qanuni qüvvəyə minmiş məhkəmə qətnaməsindən çıxarışa əsasən qətnamənin çıxarıldığı yer üzrə qeydiyyat şöbəsi, habelə konsulluq idarəsi tərəfindən aparılır.[^13]
-6.21. Qeydiyyat şöbəsi və ya konsulluq idarəsi adın, ata adının, soyadın dəyişdirilməsi haqqında daxili işlər orqanlarının müvafiq qurumlarına, hərbi vəzifəlilərin və çağırışçıların adının, ata adının, soyadının dəyişdirilməsi barədə Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli baş idarə, idarə, şöbə və bölməsinə, doğumu Azərbaycan Respublikasının ərazisində qeydə alınmış və daimi yaşayan vətəndaşlığı olmayan şəxslərin adının, ata adının və soyadının dəyişdirilməsi barədə Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətinə 7 gün müddətində elektron formada, elektron formada mümkün olmadıqda digər vasitələrlə məlumat verir.
+6.21. Qeydiyyat şöbəsi və ya konsulluq idarəsi adın, ata adının, soyadın dəyişdirilməsi haqqında daxili işlər orqanlarının müvafiq qurumlarına, hərbi vəzifəlilərin və çağırışçıların adının, ata adının, soyadının dəyişdirilməsi barədə onların hərbi qeydiyyatda olduğu Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli baş idarə, idarə, şöbə və bölməsinə, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinə və ya Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinə, doğumu Azərbaycan Respublikasının ərazisində qeydə alınmış və daimi yaşayan vətəndaşlığı olmayan şəxslərin adının, ata adının və soyadının dəyişdirilməsi barədə Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətinə 7 gün müddətində elektron formada, elektron formada mümkün olmadıqda digər vasitələrlə məlumat verir.[^14]
 6.22. Bu Qaydaların 6.12-ci bəndində göstərilən akt qeydlərinin olduğu yerin qeydiyyat şöbəsi və ya konsulluq idarəsi 15 gün müddətində daxil olmuş bildiriş əsasında həmin akt qeydlərinə zəruri dəyişiklik edir və ərizə verən şəxsə təqdim edilməsi üçün yeni şəhadətnaməni ərizəni qəbul etmiş qeydiyyat şöbəsinə və ya konsulluq idarəsinə, 3 gün müddətində isə bildirişi akt qeydlərinin ikinci nüsxəsinin saxlandığı Vətəndaşlıq Vəziyyəti Aktlarının Reyestri Xidmətinə göndərir.
 6.23. Akt qeydlərində müvafiq dəyişikliklər aparılması və yeni şəhadətnamələrin ərizə verən şəxsə təqdim edilməsi bu Qaydaların 5.6-cı və 5.7-ci bəndlərinə uyğun həyata keçirilir.
 6.24. Ər-arvaddan birinin soyadını dəyişdirməsi digərinin soyadının dəyişilməsinə səbəb olmur.
@@ -90,7 +90,7 @@ Qeyd. Bu Qaydaların 6.9.5-ci və 6.9.6-cı yarımbəndlərində nəzərdə tutu
 6.28. Valideynlərdən biri və ya hər ikisi adını, ata adını, soyadını dəyişdirdikdə istər yetkinlik yaşına çatmayan, istərsə də yetkinlik yaşına çatmış övladların doğum haqqında akt qeydlərində valideynlər haqqında məlumata dəyişiklik edilir. Bunun üçün yetkinlik yaşına çatmış övladların ərizəsi tələb olunmur. Övladlığa götürənlər övladlığa götürülənin valideyni qismində yazılmışlarsa, yetkinlik yaşına çatan və çatmayan övladlığa götürülənlərin doğum haqqında akt qeydlərində, övladlığa götürmə haqqında akt qeydində, eləcə də atalığın müəyyən edilməsi haqqında akt qeydində eyni qaydada dəyişiklik edilir.
 6.29. Adın, ata adının, soyadın dəyişdirilməsinə dair sənədlər, o cümlədən qeydiyyat orqanının rəyi qeydiyyat şöbəsində və ya konsulluq idarəsində 75 il müddətində saxlanılır.
 “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”na 1 nömrəli əlavə
-____________________________________________________________________ (qeydiyyat orqanının adı) ADIN, ATA ADININ VƏ SOYADIN DƏYİŞDİRİLMƏSİ HAQQINDA Ə R İ Z Ə Xahiş edirəm mənim __________________________________________________________ (nəyi dəyişdirmək istəyir) _____________________________________________________________________________ (dəyişdirmənin səbəbi) ________________________________________________________________ dəyişdirəsiniz. (daşımaq istədiyi ad, ata adı, soyad)
+____________________________________________________________________ (qeydiyyat orqanının adı) ADIN, ATA ADININ VƏ SOYADIN DƏYİŞDİRİLMƏSİ HAQQINDA Ə R İ Z Ə Xahiş edirəm mənim __________________________________________________________ (nəyi dəyişdirmək istəyir) _____________________________________________________________________________ (dəyişdirmənin səbəbi) _____________________________________________________________ dəyişdirəsiniz. (daşımaq istədiyi ad, ata adı, soyad)
 Sıra №-si | Ərizə verən şəxs haqqında məlumat
 1 | 2 | 3
 1. | Soyadı
@@ -102,7 +102,7 @@ Sıra №-si | Ərizə verən şəxs haqqında məlumat
 7. | Vətəndaşlığı
 8. | Yaşayış yeri
 9. | İş yeri, vəzifəsi
-10. | Hərbi qeydiyyatda olduğu yer[^14]
+10. | Hərbi qeydiyyatda olduğu yer[^15]
 11. | Əvvəllər adını, ata adını, soyadını dəyişdirmişdirsə, nə vaxt və harada
 12. | Ərizə verənədək bağladığı nikahlar və onların pozulması haqqında məlumat (kimlə nikah bağlanıb və ya pozulub, nə vaxt və harada)
 13. | Övladları (adı, atasının adı, soyadı, doğulduğu tarix və yer)
@@ -110,68 +110,67 @@ Sıra №-si | Ərizə verən şəxs haqqında məlumat
 15. | Şəxsiyyətini təsdiq edən sənəd (seriyası, nömrəsi və verilmə tarixi)
 ____ ________________ 20____ il İmza ______________
 “Adın, ata adının və soyadın verilməsi” və dəyişdirilməsi Qaydaları”na 2 nömrəli əlavə
-_____________________________________________________________________________ (soyadı, adı, atasının adı - hansı dəyişdirilirsə)
+___________________________________________________________________________ (soyadı, adı, atasının adı - hansı dəyişdirilirsə)
 DƏYİŞDİRİLMƏSİ HAQQINDA R Ə Y
 _____ _______________ 20___ il ________________________ şəhəri
-Mən, __________________________________________ ____________________________
+Mən, _________________________________________ ___________________________
 (qeydiyyat orqanının adı) | (vəzifəsi)
-______________________________ ___ _______________ _____ ildə doğulmuş vətəndaş
+______________________________ ___ _____________ _____ ildə doğulmuş vətəndaş
 (soyadı, adı, atasının adı) |  | (doğulduğu tarix)
-_____________________________________________________________________________
+___________________________________________________________________________
 (soyadı, adı, atasının adı)
-___________________________________________________________________səbəbindən
+_________________________________________________________________səbəbindən
 (nəyi dəyişdirir və səbəbi)
-_____________________________________________________________________________
-_____________________________________ | ____________________________________
+___________________________________________________________________________
+____________________________________ | __________________________________
 (nədən) | (nəyə)
 dəyişdirilməsi barədə ərizəsinə baxaraq,
 MÜƏYYƏN ETDİM:
-____ _____________ _____ ildə __________________________________________________
+____ ___________ _____ ildə ________________________________________________
  | (qeydiyyat orqanının adı)
-tərəfindən tərtib olunmuş _____________ nömrəli doğum haqqında akt qeydinə əsasən onun soyadı
-___________________ adı _____________________atasının adı _________________dır/dir.
-___________________________________________ ______ __________________ ________
+tərəfindən tərtib olunmuş ____________ nömrəli doğum haqqında akt qeydinə əsasən onun soyadı
+_________________ adı ___________________atasının adı _________________dır/dir.
+_________________________________________ ______ _________________ _______
 (doğulduğu yer) |  | (doğulduğu tarix)
-ildə doğulub, hazırda__________________________________________________________
+ildə doğulub, hazırda______________________________________________________
 (yaşayış yeri)
-yaşayır və _____________________________________________________________ işləyir.
+yaşayır və ___________________________________________________________ işləyir.
 (iş yeri, vəzifəsi)
-Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin __________________ idarəsində (şöbəsində, bölməsində) hərbi qeydiyyatdadır.[^15]
-Atası ________________________________________________________________________
+Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin ___________ idarəsində (şöbəsində, bölməsində) hərbi qeydiyyatdadır.[^16] (hərbi qeydiyyatda olduğu orqanın adı)[^17]
+Atası ____________________________________________________________________
 (soyadı, adı, atasının adı)
-anası __________________________________________________________________ dır/dir.
+anası ______________________________________________________________ dır/dir.
 (soyadı, adı, atasının adı)
-________ _______________ _______ ildə ________________________________ tərəfindən
+_______ _____________ _______ ildə ______________________________ tərəfindən
  | (qeydiyyat orqanının adı)
-aparılmış ______ nömrəli nikah haqqında akt qeydinə əsasən _______________________
+aparılmış ____ nömrəli nikah haqqında akt qeydinə əsasən ____________________
  | (soyadı, adı, atasının adı)
-________________________________________________________________ ilə nikahdadır.
-Övladları ____________________________________________________________________
-(soyadı, adı, atasının adı, doğulduğu tarix və yer, doğum haqqında
-_____________________________________________________________________________
-akt qeydinin nömrəsi və tarixi)
-_____________________________________________________________________________
-_____________________________________________________________________________
-_____________________________________________________________________________
-______________________________________________ rayon (şəhər) polis idarəsi (şöbəsi)
-____ _______________ ______ il tarixində ________________________________________
+_____________________________________________________________ ilə nikahdadır.
+Övladları _________________________________________________________________
+(soyadı, adı, atasının adı, doğulduğu tarix və yer, doğum haqqında akt qeydinin nömrəsi və tarixi)
+__________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+__________________________________________ rayon (şəhər) polis idarəsi (şöbəsi)
+____ _____________ ______ il tarixində _____________________________________
  | (soyadı)
-______________________________ dəyişdirməsinin mümkünlüyü barədə rəy vermişdir.
+____________________________ dəyişdirməsinin mümkünlüyü barədə rəy vermişdir.
 (nəyinin)
 Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 12 may tarixli 79 nömrəli qərarı ilə təsdiq edilmiş "Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları"na müvafiq olaraq,
 HESAB EDİRƏM:
-_____________________________________________________________________________
+__________________________________________________________________________
 (soyadı, adı və atasının adı) | (nəyinin)
-_____________________________________________________________________________
+_________________________________________________________________________
 (nədən) | (nəyə)
 dəyişdirilməsinə icazə verilsin. Aşağıdakı vətəndaşlıq vəziyyəti akt qeydlərində dəyişiklik edilsin:
-_____________________________________________________________________________
-_____________________________________________________________________________
-_____________________________________________________________________________
-_____________________________________________________________________________
-_____________________________________________________________________________
-_____________________________________________________________________________
-Qeydiyyat orqanının vəzifəli şəxsi _____________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+Qeydiyyat orqanının vəzifəli şəxsi ____________________________________
  | (imzası və soyadı)
 möhür yeri
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
@@ -184,7 +183,8 @@ möhür yeri
 7. 27 iyul 2023-cü il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2023-cü il, “Azərbaycan” qəzeti, 29 iyul 2023-cü il, № 158, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1082)
 8. 21 oktyabr 2023-cü il tarixli 375 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 oktyabr 2023-cü il, “Xalq” qəzeti, 25 oktyabr 2023-cü il, № 233, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1455)
 9. 30 yanvar 2024-cü il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2024-cü il, “Xalq” qəzeti, 6 fevral 2024-cü il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 124)
-10. 2 dekabr 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Xalq” qəzeti, 5 dekabr 2025-ci il, № 257)
+10. 2 dekabr 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Xalq” qəzeti, 5 dekabr 2025-ci il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1216)
+11. 14 yanvar 2026-cı il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2026-cı il, “Xalq” qəzeti, 22 yanvar 2026-cı il, № 12, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 84)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 iyul 2022-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 1.1-ci bəndindən “rayon (şəhər)” sözləri çıxarılmışdır.
@@ -195,6 +195,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 11 dekabr 2012-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.8-ci və 6.21-ci bəndlərdə "hərbi komissarlığa" sözləri "Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli idarə, şöbə və bölməsinə" sözləri ilə əvəz edilmişdir.
     5 avqust 2022-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 5.8-ci və 6.21-ci bəndlərinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
     2 dekabr 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 5.8-ci və 6.21-ci bəndlərə “müddətində” sözündən sonra “elektron formada, elektron formada mümkün olmadıqda digər vasitələrlə” sözləri əlavə edilmişdir.
+    14 yanvar 2026-cı il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 5.8-ci bəndinə “Səfərbərlik” sözündən əvvəl “onların hərbi qeydiyyatda olduğu” sözləri, “bölməsinə” sözündən sonra “, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinə və ya Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinə” sözləri əlavə edilmişdir.
 [^5]: 30 yanvar 2024-cü il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 6.6-cı bəndində “yaşayış yeri” sözləri “seçdiyi yer” sözləri ilə əvəz edilmişdir.
 [^6]: 2 oktyabr 2013-cü il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 6.8.7-ci yarımbəndində “hərbi uçot” sözləri “hərbi qeydiyyat” sözləri ilə əvəz edilmişdir.
 [^7]: 11 dekabr 2012-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.9.6-cı yarımbənddə "çağırış məntəqəsinə təhkim olunma vəsiqəsinin" sözləri "ilkin hərbi qeydiyyata alınma haqqında vəsiqənin" sözləri ilə əvəz edilmişdir.
@@ -205,5 +206,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^11]: 27 iyul 2023-cü il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 6.12-ci bənddə “aktların” sözü “akt qeydlərinin” sözləri ilə əvəz edilmişdir.
 [^12]: 27 iyul 2023-cü il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın6.13-cü bəndin ikinci cümləsində “itirilmişdirsə” sözü “itmişdirsə” sözü ilə, “itirilmiş” sözü “itmiş” sözü ilə əvəz edilmişdir.
 [^13]: 30 yanvar 2024-cü il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”na yeni məzmunda 6.20-1-ci bənd əlavə edilmişdir.
-[^14]: 11 dekabr 2012-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavənin cədvəlində "Hərbi uçot yeri" sözləri "Hərbi qeydiyyatda olduğu yer" sözləri ilə əvəz edilmişdir.
-[^15]: 11 dekabr 2012-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavədə "___________ hərbi komissarlığının uçotundadır" sözləri "Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin __________ idarəsində (şöbəsində, bölməsində) hərbi qeydiyyatdadır" sözləri ilə əvəz edilmişdir.
+[^14]: 14 yanvar 2026-cı il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”nın 6.21-ci bəndinə “Səfərbərlik” sözündən əvvəl “onların hərbi qeydiyyatda olduğu” sözləri, “bölməsinə” sözündən sonra “, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinə və ya Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinə” sözləri əlavə edilmişdir.
+[^15]: 11 dekabr 2012-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavənin cədvəlində "Hərbi uçot yeri" sözləri "Hərbi qeydiyyatda olduğu yer" sözləri ilə əvəz edilmişdir.
+[^16]: 11 dekabr 2012-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavədə "___________ hərbi komissarlığının uçotundadır" sözləri "Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin __________ idarəsində (şöbəsində, bölməsində) hərbi qeydiyyatdadır" sözləri ilə əvəz edilmişdir.
+[^17]: 14 yanvar 2026-cı il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Adın, ata adının və soyadın verilməsi və dəyişdirilməsi Qaydaları”na 2 nömrəli əlavədən “Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin” və “idarəsində (şöbəsində, bölməsində)” sözləri çıxarılmışdır və həmin sətrin altına “(hərbi qeydiyyatda olduğu orqanın adı)” sözləri əlavə edilmişdir.
