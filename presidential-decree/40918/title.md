@@ -1,4 +1,3 @@
-lang=AZ-LATIN link=blue vlink=blue style='tab-interval:36.0pt'>
 Dayanıqlı və Operativ Sosial Təminat Agentliyinin fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Əhalinin məşğulluğu, əmək, sosial müdafiə və təminat sahələrində idarəetmənin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 9 avqust tarixli 229 nömrəli Fərmanına uyğun olaraq qərara alıram:
@@ -232,7 +231,7 @@ Sıra №-si | Xidmətlərin adları
 1. | Əmək münasibətləri sahəsində göstərilən xidmətlər
 1.1. | yeni və ya yenidən qurulmuş müəssisələrin, obyektlərin, istehsalat vasitələrinin əməyin mühafizəsi tələblərinə uyğunluğunu təyin edən sertifikat - pasportun verilməsi
 1.2. | işəgötürənlərə və işçilərə əmək qanunvericiliyinin tətbiqi, o cümlədən elektron əmək müqaviləsinin bağlanılması, onda dəyişiklik edilməsi və ya xitam verilməsi ilə bağlı metodiki kömək göstərilməsi
-1.3. | müəssisə və təşkilatlarda əməyin mühafizəsi xidmətlərinin yenidən təşkilinə və ya ləğv edilməsinə razılıq verilməsi
+1.3. | iş yerlərində əməyin mühafizəsi xidmətlərinin yenidən təşkilinə və ya ləğv edilməsinə razılıq verilməsi[^37]
 1.4. | əmək qanunvericiliyinin pozulmasına dair müraciətlərin qəbul edilməsi
 1.5. | əmək münasibətləri sahəsi üzrə arayışlar verilməsi
 2. | Əlillik və “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikası Qanununun 15.3-cü maddəsinə uyğun olaraq yekun tibbi müayinənin aparılması sahəsində göstərilən xidmətlər
@@ -244,7 +243,7 @@ Sıra №-si | Xidmətlərin adları
 2.6. | əlilliyi olan şəxslərin reabilitasiya vasitələri ilə təmin edilməsi
 2.7. | əlilliyi olan şəxslərə Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyindəki reabilitasiya müəssisələrinə göndəriş verilməsi
 2.8. | fərdi reabilitasiya və abilitasiya proqramının tərtib edilməsi
-2.9. | əlilliyi olan şəxsə əmək zəmanətinin müəyyən edilməsi[^37]
+2.9. | əlilliyi olan şəxsə əmək zəmanətinin müəyyən edilməsi[^38]
 2.10. | istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində işçinin peşə əmək qabiliyyətinin itirilmə dərəcəsinin müəyyən edilməsi və rəy verilməsi
 3. | Məşğulluq sahəsində göstərilən xidmətlər
 3.1. | əmək yarmarkaları vasitəsilə məşğulluq xidmətləri göstərilməsi
@@ -267,7 +266,7 @@ Sıra №-si | Xidmətlərin adları
 4.2. | əmək şəraitinə görə güzəştli şərtlərlə yaşa görə əmək pensiyasının təyin edilməsi
 4.3. | hərbi qulluqçulara və xüsusi rütbəli şəxslərə güzəştli şərtlərlə yaşa görə əmək pensiyasının təyin edilməsi
 4.4. | güzəştli şərtlərlə əmək pensiyası hüququ olan digər şəxslərə yaşa görə əmək pensiyasının təyin edilməsi
-4.5. | valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı və ya əlilliyi olan uşağı olan qadınlara və kişilərə yaşa görə əmək pensiyalarının təyin edilməsi[^38]
+4.5. | valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı və ya əlilliyi olan uşağı olan qadınlara və kişilərə yaşa görə əmək pensiyalarının təyin edilməsi[^39]
 4.6. | ailə başçısını itirməyə görə əmək pensiyasının təyin edilməsi
 4.7. | əlilliyə görə əmək pensiyasının təyin edilməsi
 4.8. | müəyyən müddətə və ömürlük azadlıqdan məhrumetmə növündə cəzaya məhkum edilmiş şəxslərə əmək pensiyasının təyin edilməsi
@@ -287,7 +286,7 @@ Sıra №-si | Xidmətlərin adları
 5.3. | radiasiya qəzası nəticəsində zərər çəkmiş şəxslərə hər il müalicə üçün birdəfəlik müavinətin təyin edilməsi
 5.4. | cəza çəkməkdən azad edilmiş tibbi və sosial yardıma ehtiyacı olan şəxslərə birdəfəlik müavinətin təyin edilməsi
 5.5. | Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində işləyən mütəxəssisə ilkin maddi-məişət şəraitinin dəstəklənməsi üçün birdəfəlik müavinətin təyin edilməsi
-5.6. | valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlar, habelə onların arasından olan şəxslər ilk dəfə işə düzələn zaman birdəfəlik müavinətin təyin edilməsi[^39]
+5.6. | valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlar, habelə onların arasından olan şəxslər ilk dəfə işə düzələn zaman birdəfəlik müavinətin təyin edilməsi[^40]
 5.7. | himayədar ailəyə verilmiş uşaqlara mövsümi geyim alınması üçün birdəfəlik müavinətin təyin edilməsi
 5.8. | dövlət qulluqçularına ömürlük sosial müavinətin təyin edilməsi
 5.9. | bir yaşınadək uşağı olan aztəminatlı ailələrə aylıq sosial müavinətin təyin edilməsi
@@ -297,7 +296,7 @@ Sıra №-si | Xidmətlərin adları
 5.13. | himayədar ailəyə verilmiş uşağın, o cümlədən əlilliyi olan uşağın tərbiyə edilməsinə görə aylıq sosial müavinətin təyin edilməsi
 5.14. | vəfat etmiş Azərbaycan Respublikasının keçmiş Prezidentinin arvadına (ərinə) və ya öhdəsində olan uşağına aylıq sosial müavinətin təyin edilməsi
 5.15. | ümumi qaydada yaşa görə aylıq sosial müavinətin təyin edilməsi
-5.16. | valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı və ya əlilliyi olan uşağı olan qadınlara və kişilərə yaşa görə aylıq sosial müavinətlərin təyin edilməsi[^40]
+5.16. | valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı və ya əlilliyi olan uşağı olan qadınlara və kişilərə yaşa görə aylıq sosial müavinətlərin təyin edilməsi[^41]
 5.17. | ümumi xəstəliklə, hərbi xidmət dövrü ilə, istehsalat zədəsi ilə, peşə xəstəliyi ilə, hərbi əməliyyatlar keçirilən zonada olmaqla, Çernobıl AES-də qəzanın ləğvi ilə, terror hadisəsi ilə əlaqədar əlilliyə görə aylıq sosial müavinətin təyin edilməsi
 5.18. | Azərbaycan Respublikasının ərazi bütövlüyünün, müstəqilliyinin və konstitusiya quruluşunun müdafiəsi ilə, 1990-cı ilin 20 Yanvar hadisələri ilə əlaqədar əlilliyə görə aylıq sosial müavinətin təyin edilməsi
 5.19. | Çernobıl AES-də hərbi xidmət vəzifələrini (xidməti vəzifələri) yerinə yetirməklə və ya hərbi xidmət vəzifələrini (xidməti vəzifələri) yerinə yetirməklə əlaqədar əlilliyə görə aylıq sosial müavinətin təyin edilməsi
@@ -344,7 +343,7 @@ Sıra №-si | Xidmətlərin adları
 9.3. | Azərbaycan Respublikası Milli Məclisinin deputatlarına və ya onların vərəsələrinə dövlət icbari şəxsi sığorta ödənişlərinin təyin edilməsi
 9.4. | Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında xidmət keçən diplomatik xidmət orqanı əməkdaşlarına və ya həmin şəxslərin vərəsələrinə dövlət icbari şəxsi sığorta ödənişlərinin təyin edilməsi
 9.5. | dövlət icbari şəxsi sığortası üzrə arayışlar verilməsi
-9-1. [^41] | “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulan hallarda istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta sahəsində göstərilən xidmətlər
+9-1. [^42] | “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulan hallarda istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta sahəsində göstərilən xidmətlər
 9-1.1. | istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta ödənişlərinin təyin edilməsi
 9-1.2. | istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta üzrə arayışlar verilməsi
 10. | Sosial xidmət sahəsində göstərilən xidmətlər
@@ -368,7 +367,7 @@ Sıra №-si | Xidmətlərin adları
 10.18. | sosial-psixoloji xidmətlər göstərilməsi
 10.19. | “Əmək veteranı” adı və vəsiqəsinin verilməsi
 10.20. | “Şəhid ailəsi üzvü” vəsiqəsinin verilməsi
-10.21. | uşaqlar üçün dövlət sosial xidmət müəssisələrinin, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərinin valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş məzunlarının “Məzun evi” sosial xidmət müəssisəsində mənzillə təmin edilməsi[^42]
+10.21. | uşaqlar üçün dövlət sosial xidmət müəssisələrinin, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərinin valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş məzunlarının “Məzun evi” sosial xidmət müəssisəsində mənzillə təmin edilməsi[^43]
 10.22. | normativ hüquqi aktlarda nəzərdə tutulmuş hallarda şəxslərin yaşayış sahəsi ilə təmin edilməsi ilə bağlı məlumat verilməsi
 10.23. | sosial xidmətlər üzrə arayışlar verilməsi
 11. | Övladlığagötürmə sahəsində və valideyn himayəsindən məhrum olmuş uşaqlara göstərilən xidmətlər
@@ -414,17 +413,17 @@ QAYDASI
 3.2.3. mərkəzdə xidmətlər növbəlilik qaydasında həyata keçirilir;
 3.2.4. mərkəzdə xidmətlər bir-biri ilə qarşılıqlı əlaqədə informasiya texnologiyalarından geniş istifadə etməklə həyata keçirilir;
 3.2.5. mərkəzdə hərəkətin və məlumat əldə olunmasının asanlaşdırılması məqsədilə elektron lövhələr və işarələr yerləşdirilir, habelə vətəndaşa müraciət etdiyi xidmətlə bağlı məlumat və elektron növbə verilməsi üçün məlumat köşkü yaradılır;
-3.2.6. mərkəzdə Nazirlik sisteminə daxil olan aidiyyəti qurumların fəaliyyəti təmin olunur;[^43]
+3.2.6. mərkəzdə Nazirlik sisteminə daxil olan aidiyyəti qurumların fəaliyyəti təmin olunur;[^44]
 3.2.7. mərkəzdə “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 23-cü maddəsində nəzərdə tutulan sosial xidmətlər sosial xidmət göstərilməsi üzrə standartlara və bu sahədə digər normativ hüquqi aktlara uyğun olaraq göstərilir, bu məqsədlə yerlər və mütəxəssislər müəyyən olunur;
 3.2.8. göstərilən xidmətlə bağlı müraciətə baxılma və həmin müraciətin nəticəsinin rəsmiləşdirilməsi müraciət edildiyi vaxt mümkün olduğu hallarda, qərar yerində qəbul edilərək vətəndaşa təqdim olunur.
-3.3. Əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların (bundan sonra – əlilliyi olan şəxs) xidmətlərdən istifadəsinin maneəsiz müyəssər olması üçün mərkəzdə:[^44]
+3.3. Əlilliyi olan şəxslərin, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların (bundan sonra – əlilliyi olan şəxs) xidmətlərdən istifadəsinin maneəsiz müyəssər olması üçün mərkəzdə:[^45]
 3.3.1. universal dizayn əsasında, “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq ağlabatan uyğunlaşma təmin edilir;
 3.3.2. müvafiq inzibati ərazi vahidi üzrə fəaliyyət göstərən tibbi-sosial ekspert komissiyalarının işi təşkil olunur, onlar yerlə və mümkün tibbi ləvazimatla təchiz olunurlar;
 3.3.3. əlilliyi olan şəxslərin mümkün reabilitasiya vasitələri ilə təmin edilməsinə şərait yaradılır;
 3.3.4. ilkin tibbi yardım göstərilməsi üçün yer ayrılır və lazımi şərait yaradılır.
 3.4. Mərkəzdə aşağıda qeyd olunan istiqamətlərdə peşə kursları və təlimlər təşkil olunur:
 3.4.1. əmək və sosial qanunvericilik sahəsində təlimlər;
-3.4.2. xüsusi proqramlar üzrə əlilliyi olan şəxslər, habelə işaxtaran və işsiz şəxslər üçün məşğulluq sahəsində peşə kursları.[^45]
+3.4.2. xüsusi proqramlar üzrə əlilliyi olan şəxslər, habelə işaxtaran və işsiz şəxslər üçün məşğulluq sahəsində peşə kursları.[^46]
 3.5. Mərkəzdə vətəndaşların gözləməsi və vaxtını səmərəli keçirməsi üçün uşaq əyləncə mərkəzi, kafe və digər ictimai iaşə məntəqələri fəaliyyət göstərə bilər.
 4. MƏRKƏZDƏ XİDMƏT GÖSTƏRİLMƏSİ QAYDASI
 4.1. Mərkəzdə birbaşa (yerində) xidmət göstərilməsi aşağıdakı qaydada həyata keçirilir:
@@ -433,10 +432,10 @@ QAYDASI
 4.1.3. vətəndaşın əldə etmək istədiyi xidmətlə bağlı ərizənin və ya digər sənədlərin (anketlərin) doldurulmasında köməyə ehtiyacı olduğu halda, o, mərkəzdə fəaliyyət göstərən könüllülərə və ya mərkəzin bu məqsəd üçün ayrılmış əməkdaşına müraciət edə biləcəyi barədə məlumatlandırılır;
 4.1.4. vətəndaş ona verilmiş elektron növbəyə uyğun olaraq müraciət etməli olduğu pəncərənin qarşısında gözləyir və növbəsi çatdıqda tələb olunan sənədləri həmin pəncərəyə təqdim edir;
 4.1.5. vətəndaşın müraciət etdiyi pəncərədə xidmət göstərən əməkdaş sənədlərin qanunauyğunluğunu və düzgünlüyünü yoxlayır, hər hansı bir səhv və ya çatışmazlıq olmadıqda onları qəbul edərək vətəndaşa ərizənin qəbulunu təsdiq edən qəbz verir, əks halda isə sənədlərdə olan səhv və çatışmazlıqlar göstərilməklə, onların aradan qaldırılmasına dair vətəndaşa şifahi izahat verməklə yazılı bildiriş təqdim edir;
-4.1.6. bu Qaydanın 3.2.8-ci yarımbəndində nəzərdə tutulan hal istisna olmaqla, vətəndaşın müraciətinə “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa, habelə müvafiq sahədə yaranan münasibətləri tənzimləyən normativ hüquqi aktlara uyğun olaraq, Nazirlik sisteminə daxil olan aidiyyəti qurumlar baxır, imtina üçün əsaslar olmadıqda, vətəndaşa qanunla müəyyən edilmiş müddətlərdə əldə etmək istədiyi xidmət göstərilir, yaxud müvafiq sənəd verilir, əks halda isə vətəndaşa qanunla nəzərdə tutulmuş müddətdə əsaslandırılmış imtina qərarı təqdim edilir;[^46]
+4.1.6. bu Qaydanın 3.2.8-ci yarımbəndində nəzərdə tutulan hal istisna olmaqla, vətəndaşın müraciətinə “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa, habelə müvafiq sahədə yaranan münasibətləri tənzimləyən normativ hüquqi aktlara uyğun olaraq, Nazirlik sisteminə daxil olan aidiyyəti qurumlar baxır, imtina üçün əsaslar olmadıqda, vətəndaşa qanunla müəyyən edilmiş müddətlərdə əldə etmək istədiyi xidmət göstərilir, yaxud müvafiq sənəd verilir, əks halda isə vətəndaşa qanunla nəzərdə tutulmuş müddətdə əsaslandırılmış imtina qərarı təqdim edilir;[^47]
 4.1.7. vətəndaş müvafiq sahədə məlumat əldə etməklə bağlı bu Qaydanın 4.1.1–4.1.6-cı yarımbəndlərinə uyğun olaraq mərkəzə müraciət etdikdə, onun müraciəti “Vətəndaşların müraciətləri haqqında” və “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının qanunlarında nəzərdə tutulmuş qaydada cavablandırılır;
 4.1.8. mərkəzdə vətəndaşın arzusu ilə informasiya sistemlərindən istifadə yolu ilə onun sosial müdafiə və təminat sahəsində hüquqları müəyyən edilir və həmin hüquqlarla bağlı müvafiq xidməti əldə etmək istəyi olduqda, ona bu Qaydada nəzərdə tutulan formada hüquqi və məsləhət xidmətləri göstərilir.
-4.1-1. Vətəndaşın əldə etmək istədiyi xidmətlə bağlı tələb olunan sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər vətəndaşdan tələb edilmir. Belə sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi vətəndaşın razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya vətəndaş tərəfindən təmin edilir.[^47]
+4.1-1. Vətəndaşın əldə etmək istədiyi xidmətlə bağlı tələb olunan sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər vətəndaşdan tələb edilmir. Belə sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi vətəndaşın razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya vətəndaş tərəfindən təmin edilir.[^48]
 4.2. Vətəndaşa özünəxidmət formasında müvafiq sahədə xidmət göstərilməsi üçün mərkəzdə xüsusi ayrılmış kompüterlərin və ya köşklərin fasiləsiz olaraq internetə qoşulması təmin edilir.
 4.3. Vətəndaş özünəxidmət formasında, siyahısı Nazirlər Kabineti tərəfindən təsdiq edilən elektron xidmətlərin növlərinə uyğun olaraq, Nazirliyin göstərdiyi istənilən elektron xidmətdən yararlanmaq hüququna malikdir.
 4.4. Vətəndaş özünəxidmət formasında xidmətlərdən bilavasitə mərkəzdə istifadə etmək hüququna malikdir.
@@ -474,7 +473,7 @@ QAYDASI
 4.24. Sosial xidmətin həcmi zəmanət verilmiş həcmi keçdikdə və sosial xidmətin növü zəmanət verilmiş xidmət növünə aid olmadıqda, xidmətlərin göstərilməsinə görə ödənişin məbləğini Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.
 4.25. Mərkəz Agentliyin Nizamnaməsinin 3.1.16-cı yarımbəndində nəzərdə tutulmuş layihə və proqramlar çərçivəsində, sosial müdafiəyə xüsusi ehtiyacı olan şəxslərə Agentliyin müəyyən elədiyi inzibati ərazi vahidlərində ödənişsiz əsaslarla səyyar xidmətlər göstərmək hüququna malikdir.
 4.26. Mərkəz, bu Qaydanın 4.25-ci bəndinə uyğun olaraq, xüsusi nəqliyyat və digər səyyar xidmət vasitələrindən istifadə edərək aşağıdakı tələblərə riayət etməklə səyyar xidmət göstərir:
-4.26.1. səyyar xidmətin həyata keçiriləcəyi yer (inzibati ərazi vahidi) və vaxt (başlama və bitmə tarixi) əvvəlcədən müəyyənləşdirilir və xidmətin göstərilməsinə başlamazdan azı 3 (üç) gün əvvəl Agentliyin rəsmi internet saytı, habelə mediada ictimaiyyətə açıqlanır; [^48]
+4.26.1. səyyar xidmətin həyata keçiriləcəyi yer (inzibati ərazi vahidi) və vaxt (başlama və bitmə tarixi) əvvəlcədən müəyyənləşdirilir və xidmətin göstərilməsinə başlamazdan azı 3 (üç) gün əvvəl Agentliyin rəsmi internet saytı, habelə mediada ictimaiyyətə açıqlanır; [^49]
 4.26.2. müvafiq avadanlıqla təchiz edilmiş xüsusi nəqliyyat vasitələri səyyar xidmətin həyata keçiriləcəyi inzibati ərazi vahidində səyyar xidmətin bilavasitə göstəriləcəyi yerdə yerləşdirilir.
 4.27. Bu Qaydanın 4.25-ci bəndində nəzərdə tutulmuş səyyar xidmətin göstərilməsi üçün sosial müdafiəyə xüsusi ehtiyacı olan şəxs şəxsiyyətini təsdiq edən sənədlə həmin xidmətin göstəriləcəyi yerdə quraşdırılmış elektron növbə sistemi vasitəsilə qeydiyyatdan keçir (növbə götürür), xüsusi nəqliyyat və digər səyyar xidmət vasitələrində yerləşdirilmiş xidmət yerinə yaxınlaşır və zəruri sənədləri Mərkəzin nümayəndəsinə təqdim edir.
 4.28. Mərkəzin nümayəndəsi təqdim edilmiş sənədlərin qanunauyğunluğunu və tamlığını yoxladıqdan sonra müraciət edən şəxsə xidmət göstərir. Təqdim olunmuş sənədlərdə səhv və ya çatışmazlıq aşkar edildikdə xidmətin göstərilməsindən imtina olunur və müraciət edən şəxsə onların aradan qaldırılmasına dair məlumat verilir.
@@ -510,9 +509,10 @@ QAYDASI
 21. 23 sentyabr 2024-cü il tarixli 195 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2024-cü il, “Xalq” qəzeti, 24 sentyabr 2024-cü il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1000)
 22. 29 dekabr 2024-cü il tarixli 277 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2024-cü il, “Azərbaycan” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1383)
 23. 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 mart 2025-ci il, “Xalq” qəzeti, 13 mart 2025-ci il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 226)
-24. 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2025-ci il, “Azərbaycan” qəzeti, 9 noyabr 2025-ci il, № 240)
-25. 29 dekabr 2025-ci il tarixli 563 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2025-ci il, “Azərbaycan” qəzeti, 30 dekabr 2025-ci il, № 274)
-26. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5)
+24. 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2025-ci il, “Azərbaycan” qəzeti, 9 noyabr 2025-ci il, № 240, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1022)
+25. 29 dekabr 2025-ci il tarixli 563 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2025-ci il, “Azərbaycan” qəzeti, 30 dekabr 2025-ci il, № 274, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1154)
+26. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
+27. 16 yanvar 2026-cı il tarixli 584 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2026-cı il, “Azərbaycan” qəzeti, 17 yanvar 2026-cı il, № 10, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 32)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.4-cü bənd yeni redaksiyada verilmişdir.
@@ -827,16 +827,17 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     10.7.2. | daşınmaz əmlakın sığortası
     10.8. | notariat xidmətinin təşkil edilməsi
     10.9. | mediasiya xidmətlərinin təşkili
-[^37]: 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 2.9-cu bəndi ləğv edilmişdir.
-[^38]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 4.5-ci bəndindən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.
-[^39]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 5.6-cı və 5.11-ci bəndlərindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
-[^40]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 5.16-cı bəndindən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.
-[^41]: 29 dekabr 2025-ci il tarixli 563 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”na yeni məzmunda 9-1-ci hissə əlavə edilmişdir.
-[^42]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 10.21-ci və 11.5-ci bəndlərindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
-[^43]: 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 3.2.6-cı yarımbənddə “Nazirliyin aidiyyəti qurumlarının” sözləri “Nazirlik sisteminə daxil olan aidiyyəti qurumların” sözləri ilə əvəz edilmişdir.
-[^44]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 3.3-cü bəndində “Əlillərin və” sözləri “Əlilliyi olan şəxslərin, o cümlədən” sözləri ilə əvəz edilmişdir.
+[^37]: 16 yanvar 2026-cı il tarixli 584 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 1.3-cü bəndində “müəssisə və təşkilatlarda” sözləri “iş yerlərində” sözləri ilə əvəz edilmişdir.
+[^38]: 7 noyabr 2025-ci il tarixli 524 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 2.9-cu bəndi ləğv edilmişdir.
+[^39]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 4.5-ci bəndindən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.
+[^40]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 5.6-cı və 5.11-ci bəndlərindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
+[^41]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 5.16-cı bəndindən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.
+[^42]: 29 dekabr 2025-ci il tarixli 563 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”na yeni məzmunda 9-1-ci hissə əlavə edilmişdir.
+[^43]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 10.21-ci və 11.5-ci bəndlərindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
+[^44]: 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 3.2.6-cı yarımbənddə “Nazirliyin aidiyyəti qurumlarının” sözləri “Nazirlik sisteminə daxil olan aidiyyəti qurumların” sözləri ilə əvəz edilmişdir.
+[^45]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 3.3-cü bəndində “Əlillərin və” sözləri “Əlilliyi olan şəxslərin, o cümlədən” sözləri ilə əvəz edilmişdir.
     18 avqust 2021-ci il tarixli 1430 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 3.3-cü bəndinin birinci abzasından “, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqların (bundan sonra – əlilliyi olan şəxs)” sözləri çıxarılmışdır.
-[^45]: 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 3.4-cü bənd ləğv edilmişdir.
-[^46]: 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 4.1.6-cı yarımbənddə “Nazirliyin aidiyyəti qurumları” sözləri “Nazirlik sisteminə daxil olan aidiyyəti qurumlar” sözləri ilə əvəz edilmişdir.
-[^47]: 26 iyul 2023-cü il tarixli 2249 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”na yeni məzmunda 4.1-1 və 4.8-1-ci bəndlər əlavə edilmişdir.
-[^48]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 4.26.1-ci yarımbəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^46]: 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 3.4-cü bənd ləğv edilmişdir.
+[^47]: 12 mart 2025-ci il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 4.1.6-cı yarımbənddə “Nazirliyin aidiyyəti qurumları” sözləri “Nazirlik sisteminə daxil olan aidiyyəti qurumlar” sözləri ilə əvəz edilmişdir.
+[^48]: 26 iyul 2023-cü il tarixli 2249 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”na yeni məzmunda 4.1-1 və 4.8-1-ci bəndlər əlavə edilmişdir.
+[^49]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “DOST” mərkəzlərində xidmət göstərilməsi Qaydası”nın 4.26.1-ci yarımbəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
