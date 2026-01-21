@@ -787,6 +787,9 @@ HAMİLƏ QADINLARIN DOĞUŞAQƏDƏR (ANTENATAL) AMBULATOR MAMA-GİNEKOLOJİ NƏZ
 2.1.631. | 98.27. | Yuxarı ətrafdan kəsik aparılmadan yad cismin çıxarılması, əl istisna olmaqla | *A,*TS, *Dr daxildir | 10
 2.1.632. | 98.28. | Pəncədən kəsik aparılmadan yad cismin çıxarılması | *A,*TS, *Dr daxildir | 10
 2.1.633. | 98.29. | Aşağı ətrafdan kəsik aparılmadan yad cismin çıxarılması, pəncə istisna olmaqla | *A,*TS, *Dr daxildir | 10
+2.1.634. | 95.48. | Eşitməyə köməkçi vasitənin uyğunlaşdırılması – 1 seans (koxlear protezin illik istifadə tamamlandıqdan sonra 4 dəfə nitq prosessorunun tənzimlənməsi xidməti (fitting), konsultasiya daxil) | *TS daxildir | 300
+2.1.635. | 95.49. | Eşitməyə aid digər qeyri-operativ prosedurlar (koxlear protez cihazının xarici komponentləri) koxlear protez cihazı istifadəçisinin hazırda istifadə etdiyi səs (nitq) prosessorunun (minimum 5 (beş) il müddətində istifadə edilmiş olması şərtilə) bir üst modeli ilə əvəzləşdirilməsi (konsultasiya daxil) | *TS daxildir | 15500
+2.1.636.[^28] | Tətbiq edilmir | Eşitməyə aid digər qeyri-operativ prosedurlar (koxlear protez cihazının xarici komponentləri) koxlear protez cihazı istifadəçisinin hazırda istifadə etdiyi səs (nitq) prosessorunun istifadəyə yararsız olduğu təqdirdə eyni model səs (nitq) prosessoru ilə (komplektləşdiricilər xaric) əvəzləşdirilməsi (konsultasiya daxil), (istehsalçı tərəfindən zəmanət şərtlərində nəzərdə tutulmadığı hallarda, minimum 1 (bir) il müddətində istifadə edilmiş olması şərtilə) | *TS daxildir | 5500
 2.2. FİZİOTERAPİYA VƏ REABİLİTASİYA XİDMƏTİ ÜZRƏ
 2.2.1. | Tətbiq edilmir | Nebulayzerlə kompleks inhalyasiyası (1 prosedur) |  | 7
 2.2.2. | Tətbiq edilmir | Qalvanizasiya (20 dəqiqə) |  | 7
@@ -6243,6 +6246,7 @@ SIRA №-si | QEYD | QEYDİN AÇIQLANMASI
 6. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 7. 24 aprel 2025-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 421)
 8. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
+9. 21 yanvar 2026-cı il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 yanvar 2026-cı il, “Xalq” qəzeti, 6 fevral 2026-cı il, № 23)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə yeni məzmunda 1.2-1-ci bənd əlavə edilmişdir.
@@ -11316,3 +11320,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     * "Özəl tibb fəaliyyəti haqqında"Qanuna uyğun olaraq özəl tibb müəssisələri tərəfindən daha aşağı tariflərin tətbiq edilməsi barədə razılıq əldə edilə bilər.
 [^26]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 1.1.31-ci yarımbəndinin üçüncü sütununda “kliniki” sözü “klinik” sözü ilə əvəz edilmişdir.
 [^27]: 27 mart 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.1.546-cı yarımbəndinin “Tibbi xidmətin adı” sütununa “övladlığa götürmə” sözlərindən sonra “və himayədar ailə (himayədar valideyn) olma” sözləri əlavə edilmişdir.
+[^28]: 21 yanvar 2026-cı il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə – “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.1-ci bəndinə yeni məzmunda 2.1.634–2.1.636-cı yarımbəndlər əlavə edilmişdir.
