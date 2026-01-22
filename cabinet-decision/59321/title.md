@@ -31,7 +31,7 @@ QAYDALARI
 2.5. Bu Qaydaların 2.4-cü bəndində qeyd olunmuş müayinənin nəticəsində heyət üzvünün qanında alkoqolun miqdarı 0,2 qram/litr və daha artıq olduqda heyət üzvü alkoqollu içki qəbul etmiş hesab edilir.
 2.6. Bu Qaydaların 2.4-cü bəndində qeyd edilmiş müayinənin keçirilməsi şərtlərinin hava gəmisinin istismarçısının daxili sənədləri ilə müəyyən edilməsinə yol verilir.
 3. Aviasiya tibb ekspertlərinə dair tələblər və sertifikatlaşdırılma
-3.1. Aviasiya tibb ekspertləri tibb ixtisasları üzrə ixtisaslı və praktiki tibb fəaliyyəti ilə məşğul olmaq hüququna malik olmalıdırlar.
+3.1. Aviasiya tibb ekspertləri tibb ixtisasları üzrə ixtisaslı və praktik tibb fəaliyyəti ilə məşğul olmaq hüququna malik olmalıdırlar.[^1]
 3.2. Aviasiya tibb ekspertləri aviasiya-tibbi müayinə üsulları və qiymətləndirmə ilə bağlı praktiki təlimlər daxil olmaqla, aviasiya tibbi sahəsində təlim kurslarını uğurla bitirməli, aviasiya tibbi sahəsində təlimdən dövri olaraq keçməlidirlər.
 3.3. Aviasiya tibb ekspertləri şəhadətnamə və ixtisas qeydləri sahiblərinin iş mühiti ilə bağlı praktiki biliyə və təcrübəyə malik olmalıdırlar.
 3.4. Aviasiya tibb ekspertləri aviasiya-tibbi müayinələrinin aparılması və həkim sirrinin qorunması üçün uyğun şəraitə, sənədlərə və işçi avadanlığına malik olmalıdırlar.
@@ -67,7 +67,7 @@ QAYDALARI
 5.6. Agentlik aşağıdakı hallarda sertifikatı ləğv etməlidir:
 5.6.1. tibbi sənədlərin və ya tibbi sertifikatın saxtalaşdırılması faktı aşkar edildikdə;
 5.6.2. tibbi sertifikata və ya onun sahibinə aid olan faktların gizlədilməsi halları aşkar edildikdə və ya Agentliyə yanlış məlumatlar təqdim edildikdə;
-5.6.3. bu Qaydaların 3.1-ci bəndinə və “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 49-1-ci maddəsinə uyğun olaraq praktiki tibb fəaliyyəti ilə məşğul olmaq üçün sertifikasiya şəhadətnaməsi olmadıqda və ya tibb fəaliyyəti üzrə müəyyən vəzifə tutma və ya müəyyən fəaliyyətlə məşğul olma hüququndan məhrum edildikdə;
+5.6.3. bu Qaydaların 3.1-ci bəndinə və “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 49-1-ci maddəsinə uyğun olaraq praktik tibb fəaliyyəti ilə məşğul olmaq üçün sertifikasiya şəhadətnaməsi olmadıqda və ya qüvvədə olmadıqda və ya tibb fəaliyyəti üzrə müəyyən vəzifə tutma və ya müəyyən fəaliyyətlə məşğul olma hüququndan məhrum edildikdə;[^2]
 5.6.4. məhkəmənin müvafiq qərarı olduqda;
 5.6.5. sertifikat sahibi tərəfindən müvafiq ərizə təqdim edildikdə.
 6. Tibb müəssisələrinə dair tələblər və sertifikatlaşdırılma
@@ -251,3 +251,9 @@ Sıra №-si | Xəstəliklər (o cümlədən vəziyyətlər) | Qeydlər
 130. | Peşə öhdəliklərinin təhlükəsiz şəkildə yerinə yetirilməsinə mane ola bilən funksional pozulmalara gətirib çıxaran yaralar, bədən xəsarətləri və ya əməliyyat nəticələri | Kabinə heyəti yararsız qiymətləndirilir. Müayinədən sonra qənaətbəxş nəticə əldə olunduqda yararlı qiymətləndirilməsinə yol verilir
 131. | Peşə öhdəliklərinin təhlükəsiz şəkildə yerinə yetirilməsinə mane ola bilən funksional pozulmalara gətirib çıxaran həkim tərəfindən təyin edilmiş və ya açıq satışda olan hər hansı terapevtik, diaqnostik və ya profilaktik məqsədlə istifadə olunan dərman vasitələrinin təsiri | Kabinə heyəti yararsız qiymətləndirilir. Müayinədən sonra qənaətbəxş nəticə əldə olunduqda yararlı qiymətləndirilməsinə yol verilir
 Qeyd. Aviasiya-tibbi qiymətləndirmə zamanı kliniki və ya epidemioloji göstərişlər olduqda, Agentliyin tibbi eksperti və ya aviasiya tibb eksperti müraciət edən şəxsin əlavə tibbi müayinə olunmasını və ya yoxlamadan keçməsini tələb etməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 yanvar 2026-cı il, “Xalq” qəzeti, 23 yanvar 2026-cı il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 93)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya personalının dövri olaraq ilkin və təkrar, nəzəri və praktiki testlərdən, psixoloji müayinələrdən keçirilməsi, peşəyə yararlılığını müəyyən edən tibb müəssisələrinin və onların əməkdaşlarının sertifikatlaşdırılması Qaydaları”nın 3.1-ci bəndində “praktiki” sözü “praktik” sözü ilə əvəz edilmişdir.
+[^2]: 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya personalının dövri olaraq ilkin və təkrar, nəzəri və praktiki testlərdən, psixoloji müayinələrdən keçirilməsi, peşəyə yararlılığını müəyyən edən tibb müəssisələrinin və onların əməkdaşlarının sertifikatlaşdırılması Qaydaları”nın 5.6.3-cü yarımbəndində “praktiki” sözü “praktik” sözü ilə əvəz edilmişdir və həmin yarımbəndə “olmadıqda” sözündən sonra “və ya qüvvədə olmadıqda” sözləri əlavə edilmişdir.

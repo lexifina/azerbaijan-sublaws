@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 17 oktyabr 2017-ci il
 № 445
-Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 oktyabr tarixli 445 nömrəli qərarı ilə təsdiq edilmişdir.
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 oktyabr tarixli 445 nömrəli qərarı ilə təsdiq edilmişdir.
 Ədliyyə orqanları işçilərinin attestasiyası
 QAYDASI
 1. Ümumi müddəalar
@@ -18,7 +18,7 @@ QAYDASI
 1.3. Qanunun 17.1-1-ci maddəsinə uyğun olaraq, yalnız müvafiq vəzifələrdə azı 1 (bir) il çalışan işçinin attestasiyası keçirilə bilər. İşçinin attestasiyası 5 (beş) ildə bir dəfədən çox olmayaraq keçirilir.
 1.4. Qanunun 6.2-ci maddəsinə uyğun olaraq, ilk dəfə daimi qulluğa qəbul edilən işçinin attestasiyası bu Qaydanın tələbləri nəzərə alınmaqla keçirilir.
 1.5. Ədliyyə orqanlarında xüsusi rütbə nəzərdə tutulmayan vəzifələrdə çalışan və dövlət qulluqçusu olmayan işçilərin attestasiyası əmək qanunvericiliyi ilə tənzimlənir.
-1.6. Azərbaycan Respublikası Ədliyyə Nazirliyinin (bundan sonra – Nazirlik) tibb xidmətində praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan işçilərin peşəkarlıq səviyyəsinin və peşə yararlılığının yoxlanılması məqsədi ilə həmin işçilər “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada sertifikasiyaya cəlb edilirlər.
+1.6. Azərbaycan Respublikası Ədliyyə Nazirliyinin (bundan sonra – Nazirlik) tibb xidmətində praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan işçilərin peşə bilik və bacarıqlarının qorunub saxlanılması, inkişaf etdirilməsi və peşə yararlılığının yoxlanılması məqsədi ilə həmin işçilər “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada sertifikasiyaya cəlb edilirlər.[^1]
 1.7. Aşağıdakı işçilərin attestasiyası keçirilmir:
 1.7.1. müvafiq vəzifədə bir ildən az qulluq keçən işçilər;
 1.7.2. stajorluq müddətində olan işçilər;
@@ -80,3 +80,8 @@ Attestasiyanın tarixi “____” ________________il
 Attestasiya vərəqəsi ilə tanış olmuşdur
  | (attestasiyadan keçən şəxsin imzası)
 14. | Attestasiyanın nəticələrinə görə rəhbərliyin qərarı və onun qəbul olunduğu tarix
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 yanvar 2026-cı il, “Xalq” qəzeti, 23 yanvar 2026-cı il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 93)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ədliyyə orqanları işçilərinin attestasiyası Qaydası”nın 1.6-cı bəndində “peşəkarlıq səviyyəsinin” sözləri “peşə bilik və bacarıqlarının qorunub saxlanılması, inkişaf etdirilməsi” sözləri ilə əvəz edilmişdir.

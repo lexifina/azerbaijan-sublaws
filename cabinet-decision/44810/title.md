@@ -48,7 +48,7 @@ QAYDASI
 5. Tibbi xidmətin keyfiyyətinin ekspertizasını aparan ekspertlərə dair tələblər
 5.1. Tibbi xidmətin keyfiyyətinin ekspertizasını aparan müstəqil ekspertlərə dair aşağıdakı tələblər müəyyən edilir:
 5.1.1. ali tibb təhsili;
-5.1.2. müvafiq ixtisas sahəsində praktiki tibbi fəaliyyət üzrə azı 10 (on) il iş təcrübəsi (sertifikatlaşdırma dövrləri nəzərə alınır).
+5.1.2. müvafiq ixtisas sahəsində praktik tibb fəaliyyət üzrə azı 10 (on) il iş təcrübəsi (sertifikatlaşdırma dövrləri nəzərə alınır).[^2]
 6. Tibbi xidmətin keyfiyyətinin ekspertizasının nəticələrinin mübahisələndirilməsi qaydası
 6.1. Tibb müəssisəsi tibbi xidmətin keyfiyyətinin ekspertizasının nəticələri ilə tam və ya qismən razı olmadıqda, Agentliyə şikayət ərizəsi ilə müraciət edərək nəticələri mübahisələndirə bilər. Şikayət ərizəsi ekspertizanın nəticələri barədə akt tibb müəssisəsinə təqdim edildikdən sonra 15 (on beş) təqvim günü müddətində Agentliyə verilir.
 6.2. Şikayət ərizəsinə aşağıdakılar əlavə edilir:
@@ -66,6 +66,8 @@ Tibb müəssisəsinin məsul şəxsi (şəxsləri) ______________ ______________
 Qeyd. Tibb müəssisəsi Aktı imzalamaqdan imtina etdiyi halda, bu barədə Aktda qeyd aparılır. Aktı imzalamaqdan imtina edilməsi işin dayandırılması üçün əsas sayılmır. Tibb müəssisəsi Akta imza etməməsinin səbəbini qanunvericilikdə nəzərdə tutulmuş qaydada mubahisələndirə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
+2. 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 yanvar 2026-cı il, “Xalq” qəzeti, 23 yanvar 2026-cı il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 93)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi xidmətin keyfiyyətinin ekspertizasının aparılması Qaydası”nın 2.1.3-cü, 3.3.8-ci yarımbəndlərində və 3.5-ci bəndində “kliniki” sözü “klinik” sözü ilə əvəz edilmişdir.
+[^2]: 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi xidmətin keyfiyyətinin ekspertizasının aparılması Qaydası”nın 5.1.2-ci yarımbəndində “praktiki tibbi” sözləri “praktik tibb” sözləri ilə əvəz edilmişdir.

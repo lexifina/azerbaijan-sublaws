@@ -7,11 +7,11 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 16 oktyabr 2024-cü il
 № 456
- | Azərbaycan Republikası Nazirlər Kabinetinin 2024-cü il 16 oktyabr tarixli 456 nömrəli Qərarı ilə təsdiq edilmişdir.
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 16 oktyabr tarixli 456 nömrəli Qərarı ilə təsdiq edilmişdir.
 “Tibb Müəssisələrinin Akkreditasiyası və Keyfiyyətə Nəzarət Mərkəzi” publik hüquqi şəxsin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. “Tibb Müəssisələrinin Akkreditasiyası və Keyfiyyətə Nəzarət Mərkəzi” publik hüquqi şəxs (bundan sonra - Mərkəz) “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq tibb müəssisələrinin akkreditasiyası, tibbi xidmətlərin keyfiyyətinin və əlçatanlığının yüksəldilməsi üzrə tədbirlər görülməsi, habelə tibb müəssisələrində daxili keyfiyyət təminatı sistemlərinin qurulması və inkişafı ilə bağlı dəstək xidmətlərinin göstərilməsi sahələrində (bundan sonra - müvafiq sahədə) fəaliyyət göstərən publik hüquqi şəxsdir.
+1.1. “Tibb Müəssisələrinin Akkreditasiyası və Keyfiyyətə Nəzarət Mərkəzi” publik hüquqi şəxs (bundan sonra – Mərkəz) “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq tibb müəssisələrinin akkreditasiyası, tibbi xidmətlərin keyfiyyətinin və əlçatanlığının yüksəldilməsi üzrə tədbirlər görülməsi, habelə tibb müəssisələrində daxili keyfiyyət təminatı sistemlərinin qurulması və inkişafı ilə bağlı dəstək xidmətlərinin göstərilməsi sahələrində (bundan sonra – müvafiq sahədə) fəaliyyət göstərən publik hüquqi şəxsdir.
 1.2. Mərkəz Azərbaycan Respublikası Səhiyyə Nazirliyinin (bundan sonra – Nazirlik) tabeliyində fəaliyyət göstərir.
 1.3. Mərkəz öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, “Publik hüquqi şəxslər haqqında”, “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarlarını, həmçinin sərəncamlarını, bu Nizamnaməni, Azərbaycan Respublikasının digər normativ hüquqi aktlarını, Nazirliyin qərar, əmr və sərəncamlarını rəhbər tutur.
 1.4. Mərkəz öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
@@ -28,7 +28,7 @@ NİZAMNAMƏSİ
 2.1.2. tibb müəssisələrində göstərilən tibbi xidmətlərin keyfiyyətinə nəzarəti həyata keçirmək;
 2.1.3. tibbi xidmətlərin keyfiyyətinə dair normativ hüquqi bazanın formalaşdırılmasında və təkmilləşdirilməsində iştirak etmək;
 2.1.4. tibbi xidmətlərin normativ hüquqi aktlara uyğunluğunun təmin edilməsinə dair tibb işçilərinin bilik və bacarıqlarının artırılması istiqamətində konfranslar, müşavirələr, seminarlar keçirmək və digər tədbirlər təşkil etmək;
-2.1.5. qanunla müəyyən edilmiş qaydada praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan tibb mütəxəssislərinin sertifikasiyasını həyata keçirmək, onların davamlı peşəkar inkişafı istiqamətində tədbirlər görmək;
+2.1.5. qanunla müəyyən edilmiş qaydada praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan və ya bu fəaliyyətlə məşğul olmaq istəyən şəxslərin sertifikasiyasını həyata keçirmək, onların davamlı peşəkar inkişafı istiqamətində tədbirlər görmək;[^1]
 2.1.6. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq özəl tibb fəaliyyəti üzrə lisenziyalaşdırılan xidmətlərə və işlərə lisenziyaların, onların dublikatlarının və əlavələrinin verilməsi, onların yenidən rəsmiləşdirilməsi, dayandırılması, bərpası və ya ləğvi ilə bağlı rəy vermək;
 2.1.7. bu Nizamnamədə nəzərdə tutulmuş digər istiqamətlərdə fəaliyyət göstərmək.
 3. Mərkəzin vəzifələri və hüquqları
@@ -36,7 +36,7 @@ NİZAMNAMƏSİ
 3.1.1. əhaliyə göstərilən tibbi xidmətin keyfiyyətinin, tibb müəssisələrinin fəaliyyətinin normativ hüquqi aktların tələblərinə uyğunluğunun müəyyən edilməsi və əhalinin yüksəkkeyfiyyətli tibbi xidmət göstərən tibb müəssisəsi tərəfindən müayinə və müalicə olunması üçün seçim hüququnun təmin edilməsi məqsədilə tibb müəssisələrinin akkreditasiyasını hər 5 (beş) ildən bir həyata keçirmək;
 3.1.2. tibb müəssisələrinin fəaliyyətinin normativ hüquqi aktların tələblərinə uyğunluğunu müəyyən etmək, o cümlədən tibb xidmətlərinin keyfiyyətinə nəzarəti və qiymətləndirməni həyata keçirmək;
 3.1.3. tibbi xidmətlərin keyfiyyətinə dair qabaqcıl beynəlxalq təcrübə nəzərə alınmaqla aidiyyəti üzrə sənədlər hazırlamaq və Nazirliyə təqdim etmək;
-3.1.4. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 49-1-ci maddəsinin ikinci hissəsinə uyğun olaraq, əhaliyə keyfiyyətli tibb xidmətinin göstərilməsinin təmin edilməsi və Azərbaycan Respublikasında praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan şəxslərin (işçilərin) peşəkarlıq səviyyəsinin və peşə yararlılığının yoxlanılması məqsədilə həmin şəxslərin (işçilərin) sertifikasiyasını həyata keçirmək, onların davamlı peşəkar inkişafı istiqamətində tədbirlər görmək;
+3.1.4. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 49-1-ci maddəsinə uyğun olaraq, Azərbaycan Respublikasında praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan və ya bu fəaliyyətlə məşğul olmaq istəyən şəxslərin peşə bilik və bacarıqlarının qorunub saxlanılması, inkişaf etdirilməsi və peşə yararlılığının yoxlanılması məqsədilə sertifikasiyasını həyata keçirmək, onların davamlı peşəkar inkişafı istiqamətində tədbirlər görmək;[^2]
 3.1.5. özəl tibb fəaliyyəti üzrə göstərilən xidmətlərə və görülən işlərə lisenziyaların, onların dublikatlarının və əlavələrinin verilməsi, onların yenidən rəsmiləşdirilməsi, dayandırılması, bərpası və ya ləğvi ilə bağlı rəy vermək;
 3.1.6. tibbi xidmətlər üzrə vahid təsnifat sisteminin tətbiqi və beynəlxalq təsnifat sistemləri ilə əlaqələndirməsinə dair Nazirliyə təkliflər vermək, həmçinin tibb müəssisələrində istifadə edilən elektron informasiya sistemləri ilə əlaqələndirilmiş fəaliyyəti həyata keçirmək;
 3.1.7. tibb müəssisələrində daxili keyfiyyət təminatı sistemlərinin yaradılmasına metodiki kömək göstərmək;
@@ -147,3 +147,11 @@ NİZAMNAMƏSİ
 7.4. Mərkəz öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Mərkəzin ləğvi və yenidən təşkili
 Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 yanvar 2026-cı il, “Xalq” qəzeti, 23 yanvar 2026-cı il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 93)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb Müəssisələrinin Akkreditasiyası və Keyfiyyətə Nəzarət Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 2.1.5-ci yarımbəndində “tibb mütəxəssislərinin” sözləri “və ya bu fəaliyyətlə məşğul olmaq istəyən şəxslərin” sözləri ilə əvəz edilmişdir.
+[^2]: 22 yanvar 2026-cı il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb Müəssisələrinin Akkreditasiyası və Keyfiyyətə Nəzarət Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.1.4. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 49-1-ci maddəsinin ikinci hissəsinə uyğun olaraq, əhaliyə keyfiyyətli tibb xidmətinin göstərilməsinin təmin edilməsi və Azərbaycan Respublikasında praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan şəxslərin (işçilərin) peşəkarlıq səviyyəsinin və peşə yararlılığının yoxlanılması məqsədilə həmin şəxslərin (işçilərin) sertifikasiyasını həyata keçirmək, onların davamlı peşəkar inkişafı istiqamətində tədbirlər görmək;
