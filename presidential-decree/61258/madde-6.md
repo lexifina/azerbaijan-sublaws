@@ -1,0 +1,5 @@
+Maddə 6
+Sorğunun icrasından imtina
+6.1. Əgər sorğu edilən Tərəf sorğunun yerinə yetirilməsinin onun dövlət suverenliyinə, milli təhlükəsizliyinə, ictimai qaydasına zərər yetirə biləcəyini, yaxud onun ərazisində qüvvədə olan məhkəmə qərarı və ya hökmü ilə ziddiyyət təşkil etdiyini, yaxud onun milli qanunvericiliyinə və ya dövlətinin tərəf olduğu beynəlxalq müqavilələrdən irəli gələn öhdəliklərə zidd olduğunu güman edirsə, sorğunun icrasından tam və ya qismən imtina edir.
+6.2. Mümkün olduğu təqdirdə sorğu edilən Tərəf bu maddənin 6.1-ci maddəsinə əsasən sorğunun icrasından imtina barədə qərar çıxarılanadək sorğu edən Tərəflə sorğu edilən Tərəfin zəruri hesab etdiyi şərtlərə riayət edilməklə sorğunun icrasının mümkün olması məsələsinə baxılması üçün məsləhətləşmələr aparır. Əgər sorğu edən Tərəf təklif olunan şərtlərlə sorğunun icrasına yazılı formada razılıq bildiribsə, o həmin şərtlərə riayət etməyə borcludur.
+6.3. İmtinanın səbəbləri göstərilməklə, sorğunun icra edilməsindən tam və ya qismən imtina edilməsi barədə sorğu edən Tərəf yazılı şəkildə məlumatlandırılır.
