@@ -34,7 +34,7 @@ SİYAHISI
 24. Qazın istehsalına və təbii qazın emalına icazə.
 25. Qazın nəqli üçün icazə.
 26. Qazın paylanmasına icazə.
-27. Yeraltı qaz anbarlarının işlənməsi, tikilməsi və istismarına icazə.
+27. Qazın saxlanmasına icazə.[^7]
 28. Sənaye qaz qurğusunun istismarına icazə.
 29. Neft və qaz yataqlarının kəşfiyyatına icazə.
 30. Neft və qaz yataqlarının işlənməsi və hasilatına icazə.
@@ -43,11 +43,11 @@ SİYAHISI
 33. Əcnəbilərin və vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasının ərazisində haqqı ödənilən əmək fəaliyyəti ilə məşğul olmaları üçün iş icazəsi.
 34. İdman mərc oyunlarının həyata keçirilməsi məqsədi ilə hüquqi şəxsin akkreditasiyası haqqında qərar.
 35. Xüsusi iqtisadi zonanın qeydiyyat şəhadətnaməsi.
-36. Qiymətli metallardan hazırlanmış məhsulların, o cümlədən zərgərlik və digər məişət məmulatlarının dövlət əyar damğası. [^7]
+36. Qiymətli metallardan hazırlanmış məhsulların, o cümlədən zərgərlik və digər məişət məmulatlarının dövlət əyar damğası. [^8]
 37. Sənaye parkının qeydiyyat şəhadətnaməsi.
 38. Texnologiyalar parkının qeydiyyat şəhadətnaməsi.
 39. Texnoloji biznes inkubatorunun qeydiyyat şəhadətnaməsi.
-40. Sənaye, texnologiyalar parklarının rezidenti, idarəedici təşkilatı və operatoru, investisiya təşviqi sənədi almış hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların, habelə işğaldan azad edilmiş ərazilər üzrə idxalı əlavə dəyər vergisindən və gömrük rüsumundan azad edilən iqtisadi fəaliyyət sahələri və mal nomenklaturaları üzrə hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların, xammal və materialların idxalı üçün təsdiqedici sənəd.[^8]
+40. Sənaye, texnologiyalar parklarının rezidenti, idarəedici təşkilatı və operatoru, investisiya təşviqi sənədi almış hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların, habelə işğaldan azad edilmiş ərazilər üzrə idxalı əlavə dəyər vergisindən və gömrük rüsumundan azad edilən iqtisadi fəaliyyət sahələri və mal nomenklaturaları üzrə hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların, xammal və materialların idxalı üçün təsdiqedici sənəd.[^9]
 41. İnvestisiya təşviqi sənədi.
 42. Açıq məkanda reklamın yerləşdirilməsinə icazə.
 43. Ümumi istifadədə olan avtomobil yolları istisna olmaqla, avtomobil yollarının qorunma (mühafizə) zolağında sahibkarlıq fəaliyyəti ilə məşğul olmaq istəyən hüquqi və fiziki şəxslərlə bağlanılan müqavilə.
@@ -55,8 +55,8 @@ SİYAHISI
 45. Tikinti obyektinin istismarına icazə.
 46. Audiovizual əsərin, fonoqramın, kompüter proqramının, məlumat toplusunun, kitabın nüsxələrinə verilən nəzarət markası.
 47. Səyyar (mövsümi) ticarət və xidmət yerlərinin müəyyən edilməsinə görə icazə.
-48. Tütün məmulatının idxalını və istehsalını həyata keçirən sahibkarlıq subyektlərinin Reyestrindən çıxarış.[^9]
-Qeyd. Siyahının 40-cı hissəsi işğaldan azad edilmiş ərazilər üzrə idxalı əlavə dəyər vergisindən və gömrük rüsumundan azad edilən iqtisadi fəaliyyət sahələri və mal nomenklaturaları üzrə hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların, xammal və materialların idxalı üçün təsdiqedici sənədə münasibətdə 2023-cü il yanvarın 1-dən tətbiq edilməklə 2033-cü il yanvarın 1-dək qüvvədədir.[^10]
+48. Tütün məmulatının idxalını və istehsalını həyata keçirən sahibkarlıq subyektlərinin Reyestrindən çıxarış.[^10]
+Qeyd. Siyahının 40-cı hissəsi işğaldan azad edilmiş ərazilər üzrə idxalı əlavə dəyər vergisindən və gömrük rüsumundan azad edilən iqtisadi fəaliyyət sahələri və mal nomenklaturaları üzrə hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların, xammal və materialların idxalı üçün təsdiqedici sənədə münasibətdə 2023-cü il yanvarın 1-dən tətbiq edilməklə 2033-cü il yanvarın 1-dək qüvvədədir.[^11]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 noyabr 2018-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2439)
 2. 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 iyun 2021-ci il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 533)
@@ -67,6 +67,7 @@ Qeyd. Siyahının 40-cı hissəsi işğaldan azad edilmiş ərazilər üzrə idx
 7. 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2024-cü il, “Azərbaycan” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1460)
 8. 29 dekabr 2024-cü il tarixli 556 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2024-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1461)
 9. 28 noyabr 2025-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Xalq” qəzeti, 4 dekabr 2025-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1103)
+10. 2 fevral 2026-cı il tarixli 33 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 fevral 2026-cı il, “Xalq” qəzeti, 6 fevral 2026-cı il, № 23, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 172)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 9-cu hissəsində “dövlətlərin” sözü “dövlətlərdə qeydiyyatda olan” sözləri ilə əvəz edilmişdir.
@@ -86,9 +87,12 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 16-cı hissəsində “qeydiyyat vəsiqəsi” sözləri “vəsiqə” sözü ilə əvəz edilmişdir.
 [^5]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 20-ci hissəsində “nəqlinə” sözü “ötürülməsinə” sözü ilə əvəz edilmişdir.
 [^6]: 29 dekabr 2024-cü il tarixli 556 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 23-cü hissəsində “Müvafiq icra hakimiyyəti orqanı tərəfindən müəyyən edilən güc həddindən” sözləri “200 kVt-dan” sözləri ilə əvəz edilmişdir.
-[^7]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 36-cı hissəsindən “məhsulların, o cümlədən” sözləri çıxarılmışdır.
-[^8]: 28 noyabr 2025-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 40-cı hissəsi yeni redaksiyada verilmişdir.
+[^7]: 2 fevral 2026-cı il tarixli 33 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 27-ci hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    27. Yeraltı qaz anbarlarının işlənməsi, tikilməsi və istismarına icazə.
+[^8]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 36-cı hissəsindən “məhsulların, o cümlədən” sözləri çıxarılmışdır.
+[^9]: 28 noyabr 2025-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 40-cı hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     40. Sənaye, yaxud texnologiyalar parklarının rezidenti, idarəedici təşkilatı və operatoru, habelə investisiya təşviqi sənədi almış hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların idxalı üçün təsdiqedici sənəd.
-[^9]: 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”na yeni məzmunda 48-ci hissə əlavə edilmişdir.
-[^10]: 28 noyabr 2025-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 48-ci hissəsindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^10]: 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”na yeni məzmunda 48-ci hissə əlavə edilmişdir.
+[^11]: 28 noyabr 2025-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 48-ci hissəsindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
