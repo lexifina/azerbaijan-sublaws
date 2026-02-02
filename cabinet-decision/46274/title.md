@@ -11,13 +11,13 @@ Bakı şəhəri, 3 noyabr 2020-ci il
 Vergi və gömrük güzəştlərinin səmərəliliyinin qiymətləndirilməsi
 QAYDALARI
 1. Ümumi müddəalar
-1.1. Bu Qaydalar vergi və gömrük sahəsində qüvvədə olan və ya təklif olunan güzəşt və azadolmaların (bundan sonra – güzəşt) səmərəliliyinin qiymətləndirilməsini müəyyən edir.
+1.1. Bu Qaydalar vergi və gömrük sahəsində qüvvədə olan və ya təklif olunan güzəştlərin səmərəliliyinin qiymətləndirilməsini müəyyən edir.[^1]
 1.2. Bu Qaydalarda istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
-1.2.1. güzəştlərin səmərəliliyi - büdcə, iqtisadi və sosial baxımdan güzəştlərin qiymətləndirilən ölçüsü;
-1.2.2. büdcə səmərəliliyi - güzəştlərin vergi və dövlət büdcəsinə daxil olan digər icbari ödənişlərə təsirinin qiymətləndirilməsi ölçüsü;
-1.2.3. iqtisadi səmərəlilik - güzəştlərin bu Qaydaların 4.1.2-ci yarımbəndində qeyd olunan iqtisadi göstəricilərə təsirinin qiymətləndirilməsi ölçüsü;
-1.2.4. sosial səmərəlilik - güzəştlərin bu Qaydaların 4.1.3-cü yarımbəndində qeyd olunan sosial göstəricilərə təsirinin qiymətləndirilməsi ölçüsü;
-1.2.5. büdcə itkiləri - Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 8 fevral tarixli 38 nömrəli Qərarı ilə təsdiq edilmiş “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”na uyğun olaraq güzəştlərin dövlət büdcəsinin gəlirlərinə təsirini qiymətləndirən ölçü.
+1.2.1. güzəştlərin səmərəliliyi – büdcə, iqtisadi və sosial baxımdan güzəştlərin qiymətləndirilən ölçüsü;
+1.2.2. büdcə səmərəliliyi – güzəştlərin vergi və dövlət büdcəsinə daxil olan digər icbari ödənişlərə təsirinin qiymətləndirilməsi ölçüsü;
+1.2.3. iqtisadi səmərəlilik – güzəştlərin bu Qaydaların 4.1.2-ci yarımbəndində qeyd olunan iqtisadi göstəricilərə təsirinin qiymətləndirilməsi ölçüsü;
+1.2.4. sosial səmərəlilik – güzəştlərin bu Qaydaların 4.1.3-cü yarımbəndində qeyd olunan sosial göstəricilərə təsirinin qiymətləndirilməsi ölçüsü;
+1.2.5. büdcə itkiləri – Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 8 fevral tarixli 38 nömrəli Qərarı ilə təsdiq edilmiş “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”na uyğun olaraq güzəştlərin dövlət büdcəsinin gəlirlərinə təsirini qiymətləndirən ölçü.
 1.3. Azərbaycan Respublikasının Maliyyə Nazirliyi (bundan sonra – Maliyyə Nazirliyi) Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların Mərkəzləşdirilmiş Elektron Reyestr Sistemi (bundan sonra – Güzəştlərin Mərkəzləşdirilmiş Elektron Reyestr Sistemi) vasitəsilə vergi və gömrük sahəsində qüvvədə olan və ya təklif olunan güzəştlərin səmərəliliyinin qiymətləndirilməsini həyata keçirir. Maliyyə Nazirliyi tərəfindən güzəştlərin səmərəliliyinin qiymətləndirilməsinə dair arayış bu Qaydaların 6.6-cı və 6.7-ci bəndlərinə uyğun olaraq, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Dövlət Gömrük Komitəsi ilə razılaşdırmaqla, Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.
 1.4. Bu Qaydalarda istifadə olunan digər anlayışlar “Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda, Azərbaycan Respublikasının Vergi Məcəlləsində, Azərbaycan Respublikasının Gömrük Məcəlləsində, “Gömrük tarifi haqqında” Azərbaycan Respublikasının Qanununda və Azərbaycan Respublikasının digər normativ hüquqi aktlarında nəzərdə tutulmuş mənaları ifadə edir.
 2. Güzəştlərin səmərəliliyinin qiymətləndirilməsi mərhələləri
@@ -141,3 +141,8 @@ Qeydlər:
 6.5.5. güzəştlərə yenidən baxılmasına dair təkliflər.
 6.6. Maliyyə Nazirliyi avqust ayının 1-dən gec olmayaraq, güzəştlərin səmərəliliyinin qiymətləndirilməsi üzrə nəticələrə dair arayışı Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə və Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə, həmin qurumlar isə avqust ayının 15-dən gec olmayaraq arayışa dair rəy və təkliflərini Maliyyə Nazirliyinə təqdim edirlər.
 6.7. Maliyyə Nazirliyi güzəştlərin səmərəliliyinin qiymətləndirilməsi üzrə nəticələrə dair arayışı “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun 11.15-ci maddəsinə əsasən növbəti büdcə ili üzrə dövlət büdcəsinin və icmal büdcənin layihəsi və sonrakı 3 (üç) il üçün icmal büdcənin göstəriciləri ilə birlikdə Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 yanvar 2026-cı il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 fevral 2026-cı il, “Azərbaycan” qəzeti, 3 fevral 2026-cı il, № 20, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 100)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 yanvar 2026-cı il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük güzəştlərinin səmərəliliyinin qiymətləndirilməsi Qaydaları”nın 1.1-ci bəndində “güzəşt və azadolmaların (bundan sonra – güzəşt)” sözləri “güzəştlərin” sözləri ilə əvəz edilmişdir.
