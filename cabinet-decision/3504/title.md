@@ -32,11 +32,11 @@ Sıra №-si | Xidmət və işlərin adı | Ölçü vahidi | Ölçü vahidlərin
 6. | Operativ növbətçi xəritədən surəti çıxarılmayan informasiya (məlumat) | vərəq | 29400,0
 7. | Operativ növbətçi xəritədən surəti çıxarılan informasiya | vərəq | 49500,0
 8. | Aeroçəkiliş işləri materiallarının çoxaldılması və digər təşkilata verilməsi üçün icazə | icazə | 70200,0
-9. | Təşkilat və nazirliklərin kənar təşkilat və nazirliklərə materialların verilməsinə icazələr: · obyektlərin bütün sistemlərdə olan coğrafi və geodezik koordinatları; · 1942—1963-cü illərin koordinat sistemlərində olan topoqrafik xəritə və planlar, onların surətləri və üzərilərindən çıxarışlar, fotoplan və fotoxəritələr | icazə | 48000,0
+9. | Təşkilat və nazirliklərin kənar təşkilat və nazirliklərə materialların verilməsinə icazələr: · obyektlərin bütün sistemlərdə olan coğrafi və geodezik koordinatları; · 1942—1963-cü illərin koordinat sistemlərində olan topoqrafik xəritə və planlar, onların surətləri və üzərilərindən çıxarışlar, fotoplan və fotoxəritələr; · obyektlərin UTM-ə (xəritə proyeksiyasına) əsaslanan WGS-84-də (beynəlxalq koordinat sistemində) olan coğrafi və geodezik koordinatları[^1] | icazə | 48000,0
 10. | Tematik, xüsusi və digər xəritələrin tərtibinə və nəşrə hazırlanmasına icazə | icazə | 108000,0
 11. | Kosmik çəkiliş materiallarının çoxaldılması və tabeliyindən asılı olmayaraq bir təşkilatdan digərinə verilməsi üçün icazə | icazə | 48000,0
 12. | Topogeodeziya işlərinin yoxlanması və qəbulu haqqında təlimat, əsasnamə və digər normativ-texniki sənədlərin razılaşdırılması | sənəd | 228300,0
-13. | Hüquqi və fiziki şəxslərə kartoqrafiya işlərinin icrasına lisenziya verilməsi üçün sənədlərin ekspertizası və yekun rəyin verilməsi [^1] | rəy | 228000,0
+13. | Hüquqi və fiziki şəxslərə kartoqrafiya işlərinin icrasına lisenziya verilməsi üçün sənədlərin ekspertizası və yekun rəyin verilməsi [^2] | rəy | 228000,0
 14. | Aeroçəkiliş işlərinin icazə verilməklə razılaşdırılması | obyekt | 213000,0
 15. | Respublika, vilayət və regionların, habelə digər dövlətlərin xəritələrinin ştrixli nümunələrinin ekspertizası | vərəq | 176700,0
 16. | Yaşayış məntəqələri planlarının ekspertizası | vərəq | 28200,0
@@ -122,6 +122,8 @@ Xarici şirkətlərə satılan xəritələrin qiymətləri (qiymətlər ABŞ dol
 Qeyd: Manatla göstərilən qiymətlər yalnız Azərbaycan Respublikasının hüquqi şəxsləri və vətəndaşları üçün nəzərdə tutulub. Xarici dövlətlərin hüquqi şəxsləri, xarici investisiyalı müəssisələr, əcnəbilər və vətəndaşlığı olmayan şəxslər üçün manatla göstərilən qiymətlərə 10 yüksəldici əmsalı tətbiq edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 noyabr 2002-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 11, maddə 675)
+2. 3 fevral 2026-cı il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2026-cı il, “Xalq” qəzeti, 10 fevral 2026-cı il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 175)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 7 noyabr 2002-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə "Geodeziya və kartoqrafiya materiallarından və məlumatlarından istifadəyə görə ödəmə dərəcələri və qaydaları"nın 13-cü bəndindən "topogeodeziya" və "və qravimetriya" sözləri çıxarılmışdır.
+[^1]: 3 fevral 2026-cı il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geodeziya və kartoqrafiya materiallarından istifadəyə görə ödəmə dərəcələri”nin “İstehlakçının birdəfəlik sifarişi (tələbnaməsi) əsasında materialların seçilməsi, ayrılması ilə əlaqədar xidmətlər və işlər” bölməsinin 9-cu hissəsinin üçüncü abzasının sonunda nöqtəli vergül işarəsi qoyulmuşdur və yeni məzmunda dördüncü abzas əlavə edilmişdir.
+[^2]: 7 noyabr 2002-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə "Geodeziya və kartoqrafiya materiallarından və məlumatlarından istifadəyə görə ödəmə dərəcələri və qaydaları"nın 13-cü bəndindən "topogeodeziya" və "və qravimetriya" sözləri çıxarılmışdır.
