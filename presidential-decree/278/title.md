@@ -1,18 +1,18 @@
-"Notariat haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
+“Notariat haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
-"Notariat haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
+“Notariat haqqında” Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, iki ay müddətində:
-qüvvədə olan qanunvericilik aktlarının "Notariat haqqında" Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+qüvvədə olan qanunvericilik aktlarının “Notariat haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
-"Notariat haqqında" Azərbaycan Respublikası Qanununun pozulmasına görə məsuliyyət növlərini müəyyən edən qanunvericilik aktının layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+“Notariat haqqında” Azərbaycan Respublikası Qanununun pozulmasına görə məsuliyyət növlərini müəyyən edən qanunvericilik aktının layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 həmin Qanunun 25-ci maddəsinin dördüncü hissəsində nəzərdə tutulmuş xüsusi notariusların vergilərə və digər məcburi ödəmələrə cəlb edilməsinə dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 həmin Qanunun 27-ci maddəsində nəzərdə tutulmuş notariat hərəkətlərinin aparılması qaydaları haqqında təlimatı təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 həmin Qanunun 43-cü maddəsinin ikinci hissəsində nəzərdə tutulmuş notariat hərəkətlərinin qeydi üçün reyestrlәrin notariat şəhadətnamələrinin, əqdlərdə və təsdiq edilən sənədlərdə təsdiq qeydlərinin formalarını müəyyən etsin;
 həmin Qanunun 76-cı maddəsinin dördüncü hissəsində nəzərdə tutulmuş borcların icra qeydləri əsasında mübahisəsiz qaydada alınmasına əsas olan siyahısını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin.
-öz səlahiyyətləri daxilində "Notariat haqqında" Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
-2. Azərbaycan Respublikasının Ədliyyə Nazirliyinə tapşırılsın ki, "Notariat haqqında" Azərbaycan Respublikası Qanununun 12-ci maddəsinin birinci hissəsində nəzərdə tutulmuş Azərbaycan Respublikasında notariat fəaliyyəti üzrə karküzarlığının aparılması haqqında təminatı iki ay müddətində təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin.
+öz səlahiyyətləri daxilində “Notariat haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyinə tapşırılsın ki, “Notariat haqqında” Azərbaycan Respublikası Qanununun 12-ci maddəsinin birinci hissəsində nəzərdə tutulmuş Azərbaycan Respublikasında notariat fəaliyyəti üzrə karküzarlığının aparılması haqqında təminatı iki ay müddətində təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin.
 [^1]3. Müəyyən edilsin ki: [^2]
-3.1. “Notariat haqqında” Azərbaycan Respublikası Qanununun 40-cı maddəsinin dördüncü hissəsində və 46-cı maddəsinin birinci hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^3]
+3.1. “Notariat haqqında” Azərbaycan Respublikası Qanununun 32-ci maddəsinin on dördüncü hissəsində, 40-cı maddəsinin dördüncü hissəsində və 46-cı maddəsinin birinci hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^3]
 3.1-1. həmin Qanunun 2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti, Azərbaycan Respublikasının Nazirlər Kabineti və Azərbaycan Respublikasının Ədliyyə Nazirliyi həyata keçirirlər;[^4]
 3.2. həmin Qanunun 27-ci maddəsində (birinci halda), 32-ci maddəsinin on birinci (birinci halda), 39-cu və 43-cü maddələrinin ikinci, 74-cü maddəsinin beşinci, 76-cı maddəsinin doqquzuncu və 93-cü maddəsinin ikinci hissələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
 3.3. həmin Qanunun 4-cü maddəsinin birinci, ikinci və beşinci, 5-ci maddəsinin birinci və üçüncü, 6-cı maddəsinin ikinci və üçüncü, 7-ci maddəsinin birinci, ikinci və dördüncü, 7-1-ci maddəsinin birinci, ikinci və dördüncü, 10-cu maddəsinin üçüncü, altıncı və yeddinci, 14-cü maddəsinin birinci, ikinci və yeddinci, 16-cı maddəsinin birinci, ikinci və üçüncü, 17-ci maddəsinin ikinci, 20-ci maddəsinin birinci, ikinci, üçüncü və dördüncü, 21-ci maddəsinin birinci, ikinci (dövlət notariat arxivinin işinin təşkilinə və səlahiyyətinə dair Əsasnamənin təsdiq edilməsi Azərbaycan Respublikasının Milli Arxiv İdarəsi ilə razılaşdırılmaqla), üçüncü və altıncı, 22-ci maddəsinin ikinci, 24-cü maddəsinin birinci, ikinci (hər iki halda), dördüncü (birinci halda), beşinci və altıncı (hər iki halda) hissələrində, 25-ci maddəsinin birinci, ikinci, dördüncü, altıncı və yeddinci hissələrində, 25-1-ci maddəsinin birinci hissəsində, üçüncü hissəsinin birinci və ikinci cümlələrində, doqquzuncu hissəsində, 26-1-ci maddəsinin birinci hissəsində, ikinci hissəsinin birinci və üçüncü cümlələrində, üçüncü və beşinci hissələrində, 26-2-ci maddəsinin yeddinci və 68-ci maddəsinin dördüncü hissələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Ədliyyə Nazirliyi, Naxçıvan Muxtar Respublikasının ərazisində isə Naxçıvan Muxtar Respublikasının Ədliyyə Nazirliyi həyata keçirir;
@@ -25,11 +25,12 @@ həmin Qanunun 76-cı maddəsinin dördüncü hissəsində nəzərdə tutulmuş 
 3.9-1. həmin Qanunun 46-cı maddəsinin birinci hissəsində “orqan (qurum)” dedikdə Baş Dövlət Yol Polisi qismində Azərbaycan Respublikasının Daxili İşlər Nazirliyi nəzərdə tutulur;[^7]
 3.10. həmin Qanunun 46-cı maddəsinin birinci hissəsində “müayinədən keçməsi barədə sənəd” dedikdə avtonəqliyyat vasitəsinin axtarışda olub-olmadığı barədə və həmin avtonəqliyyat vasitəsinin üzərinə həbs qoyulub-qoyulmadığı barədə Azərbaycan Respublikası Daxili İşlər Nazirliyinin Dövlət Yol Polisi İdarəsi tərəfindən verilən arayış nəzərdə tutulur;[^8]
 3.11. həmin Qanunun 32-ci maddəsinin yeddinci hissəsində və 58-ci maddəsinin dördüncü hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;[^9]
-3.12. həmin Qanunun 58-ci maddəsinin üçüncü hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini rayon, şəhər və şəhər rayonu icra hakimiyyəti orqanı yanında uşaq hüquqlarının müdafiəsi üzrə komissiyalar həyata keçirirlər; [^10]
+3.12. həmin Qanunun 58-ci maddəsinin üçüncü hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini rayon, şəhər və şəhər rayonu icra hakimiyyəti orqanı yanında uşaq hüquqlarının müdafiəsi üzrə komissiyalar həyata keçirirlər;[^10]
 3.13. həmin Qanunun 90-cı maddəsinin birinci hissəsinin 1-ci bəndində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının Xarici İşlər Nazirliyi, habelə Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqları həyata keçirirlər;[^11]
 3.14. həmin Qanunun 32-ci maddəsinin doqquzuncu hissəsinin ikinci cümləsində (ikinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir;
 3.15. həmin Qanunun 4-cü maddəsinin dördüncü hissəsində və 14-1-ci maddəsində “müvafiq icra hakimiyyəti orqanının tədris-elm müəssisəsi” dedikdə Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyası başa düşülür;
-3.16. həmin Qanunun 40-cı maddəsinin dördüncü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti nəzərdə tutulur.[^12]
+3.16. həmin Qanunun 40-cı maddəsinin dördüncü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti nəzərdə tutulur;[^12]
+3.17. həmin Qanunun 32-ci maddəsinin on dördüncü hissəsində “orqan (qurum)” dedikdə Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur.[^13]
 Azərbaycan Respublikasının Prezidenti Heydər Əlİyev
 Bakı şəhəri, 18 yanvar 2000-ci il
 № 261
@@ -55,6 +56,7 @@ Bakı şəhəri, 18 yanvar 2000-ci il
 19. 31 may 2023-cü il tarixli 2159 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 may 2023-cü il, “Azərbaycan” qəzeti, 1 iyun 2023-cü il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 663)
 20. 1 fevral 2024-cü il tarixli 2460 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2024-cü il, “Azərbaycan” qəzeti, 2 fevral 2024-cü il, № 22, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 141)
 21. 17 fevral 2025-ci il tarixli 333 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 fevral 2025-ci il, “Xalq” qəzeti, 18 fevral 2025-ci il, № 36, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 125)
+22. 9 fevral 2026-cı il tarixli 596 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2026-cı il, “Azərbaycan” qəzeti, 10 fevral 2026-cı il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 115)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 avqust 2005-ci il tarixli 285 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3-cü bəndin üçüncü abzası çıxarılmışdır.
@@ -87,7 +89,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     22 dekabr 2011-ci il tarixli 552 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3-cü hissəsində on yeddinci bənd əlavə edilmişdir.
     1 fevral 2019-cu il tarixli 509 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3-cü hissəyə yeni məzmunda on doqquzuncu və iyirminci abzaslar əlavə edilmişdir.
 [^2]: 25 iyun 2019-cu il tarixli 754 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3-cü hissəsi yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     3. Müəyyən edilsin ki:
     "Notariat haqqında" Azərbaycan Respublikası Qanununun 2-ci maddəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanları"nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti, Azərbaycan Respublikasının Nazirlər Kabineti və Azərbaycan Respublikasının Ədliyyə Nazirliyi həyata keçirirlər;
     həmin Qanunun 4-cü maddəsinin ikinci hissəsində "müvafiq icra hakimiyyəti orqanlarının aparatları" dedikdə Azərbaycan Respublikası Prezidentinin İcra Aparatının və Azərbaycan Respublikası Nazirlər Kabinetinin İşlər İdarəsinin müvafiq şöbələri, Azərbaycan Respublikasının Ədliyyə Nazirliyi, habelə Azərbaycan Respublikası Daxili İşlər Nazirliyinin və Milli Təhlükəsizlik Nazirliyinin müvafiq bölmələri nəzərdə tutulur;
@@ -111,9 +113,10 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     həmin Qanunun 79-cu maddəsində (birinci və ikinci hallarda) “müvafiq icra hakimiyyəti orqanının informasiya sistemi” dedikdə Azərbaycan Respublikası Ədliyyə Nazirliyinin “Elektron notariat” informasiya sistemi nəzərdə tutulur;
     həmin Qanunun 79-cu maddəsində (üçüncü halda) “müvafiq icra hakimiyyəti orqanının informasiya sistemi” dedikdə Azərbaycan Respublikası Ədliyyə Nazirliyinin “Elektron icra” informasiya sistemi nəzərdə tutulur.
 [^3]: 23 yanvar 2023-cü il tarixli 1990 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci hissə yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     3.1. “Notariat haqqında” Azərbaycan Respublikası Qanununun 2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti, Azərbaycan Respublikasının Nazirlər Kabineti və Azərbaycan Respublikasının Ədliyyə Nazirliyi həyata keçirirlər;
     1 fevral 2024-cü il tarixli 2460 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndə “Qanununun” sözündən sonra “40-cı maddəsinin dördüncü hissəsində və” sözləri əlavə edilmişdir.
+    9 fevral 2026-cı il tarixli 596 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndə “Qanununun” sözündən sonra “32-ci maddəsinin on dördüncü hissəsində,” sözləri əlavə edilmişdir.
 [^4]: 23 yanvar 2023-cü il tarixli 1990 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.1-1-ci bənd əlavə edilmişdir.
 [^5]: 4 avqust 2022-ci il tarixli 1803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bənddə “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^6]: 4 avqust 2022-ci il tarixli 1803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.7-ci bənddə “Vergilər Nazirliyinin yerli qurumları” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin strukturuna daxil olan qurumlar” sözləri ilə əvəz edilmişdir.
@@ -123,3 +126,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^10]: 17 fevral 2025-ci il tarixli 333 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.12-ci bəndində “yetkinlik yaşına çatmayanların işləri və” sözləri “uşaq” sözü ilə əvəz edilmişdir.
 [^11]: 31 may 2023-cü il tarixli 2159 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.13-cü bənddə “hissəsində” sözü “hissəsinin 1-ci bəndində” sözləri ilə əvəz edilmişdir.
 [^12]: 1 fevral 2024-cü il tarixli 2460 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.15-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdır və yeni məzmunda 3.16-cı bənd əlavə edilmişdir.
+[^13]: 9 fevral 2026-cı il tarixli 596 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.16-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.17-ci bənd əlavə edilmişdir.
