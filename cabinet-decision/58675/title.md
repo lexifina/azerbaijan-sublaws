@@ -28,7 +28,7 @@ QAYDASI
 2.3.1. son bir il ərzində fəaliyyətdə olan və müraciət tarixinə Azərbaycan Respublikasında vergilər və digər icbari ödənişlər üzrə vaxtı keçmiş öhdəlikləri olmayan;
 2.3.2. son bir il ərzində işçilərin sayını azaltmayan və ya iş yerlərini ixtisar etməyən;
 2.3.3. Qanunun 18.3-cü maddəsinə uyğun olaraq müvafiq məlumatları vakansiya bankına təqdim edən.
-2.4. İşəgötürənlər müsabiqədə iştirak etmək üçün “Elektron hökumət” və ya “e-sosial” portallarının mövcud autentifikasiya vasitələrindən istifadə etməklə Nazirliyin Mərkəzləşdirilmiş elektron informasiya sisteminin (bundan sonra – MEİS) “Əmək və məşğulluq” altsistemində (bundan sonra – ƏMAS) bu Qaydanın əlavəsinə uyğun olaraq “Məqsədli proqramların həyata keçirilməsində iştirak etmək üçün Ərizə”ni (bundan sonra – Ərizə) dolduraraq elektron imza ilə təsdiq edir.
+2.4. İşəgötürənlər müsabiqədə iştirak etmək üçün Elektron Hökumət İnformasiya Sisteminin və ya “e-sosial” portalının mövcud autentifikasiya vasitələrindən istifadə etməklə Nazirliyin Mərkəzləşdirilmiş elektron informasiya sisteminin (bundan sonra – MEİS) “Əmək və məşğulluq” altsistemində (bundan sonra – ƏMAS) bu Qaydanın əlavəsinə uyğun olaraq “Məqsədli proqramların həyata keçirilməsində iştirak etmək üçün Ərizə”ni (bundan sonra – Ərizə) dolduraraq elektron imza ilə təsdiq edir.[^1]
 2.5. İşəgötürən Ərizəsinə aşağıdakı sənədləri əlavə edir:
 2.5.1. bu Qaydanın 2.3-cü bəndinə uyğunluğunu təsdiq edən sənədlər;
 2.5.2. məqsədli proqramın təşkilinə dair bu Qaydanın 2.7-ci bəndinə uyğun olaraq tərtib edilmiş layihə (bundan sonra – Layihə).
@@ -101,3 +101,8 @@ iş yerinin faktiki ünvanı (şəhər/rayon, küçə)
 2.5. əlaqə vasitəsi (elektron poçt ünvanı, telefon (mobil, stasionar) nömrələri)
 2.5. iş yerinin faktiki ünvanı (şəhər/rayon, küçə)
 * MEİS-dən əldə edilən məlumatlar
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 fevral 2026-cı il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2026-cı il, “Xalq” qəzeti, 12 fevral 2026-cı il, № 27, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 183)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 fevral 2026-cı il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məqsədli proqramların həyata keçirilməsi Qaydası”nın 2.4-cü bəndində “Elektron hökumət” və ya “e-sosial” portallarının” sözləri “Elektron Hökumət İnformasiya Sisteminin və ya “e-sosial” portalının” sözləri ilə əvəz edilmişdir.

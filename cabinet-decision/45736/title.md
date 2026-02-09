@@ -22,7 +22,7 @@ QAYDASI
 1.7. Bu Qaydada istifadə olunan anlayışlar Azərbaycan Respublikasının Mülki Məcəlləsində və Qanunda nəzərdə tutulmuş mənaları ifadə edir.
 2. İpoteka kağızının tərtib edilməsi
 2.1. İpoteka müqaviləsində nəzərdə tutulduğu halda, ipoteka kağızı aşağıdakı qaydada tərtib edilir:
-2.1.1. ipoteka qoyan ipoteka müqaviləsi notariat qaydada təsdiq edildiyi gün “Elektron hökumət” portalında yaratdığı elektron kabinet vasitəsilə gücləndirilmiş elektron imzadan istifadə etməklə elektron sistemdə müəyyən edilmiş formaya uyğun, ipoteka müqaviləsinin əsasında aşağıdakı məlumatları göstərməklə ipoteka kağızını tərtib edir:
+2.1.1. ipoteka qoyan ipoteka müqaviləsi notariat qaydada təsdiq edildiyi gün Elektron Hökumət İnformasiya Sistemində yaratdığı elektron kabinet vasitəsilə gücləndirilmiş elektron imzadan istifadə etməklə elektron sistemdə müəyyən edilmiş formaya uyğun, ipoteka müqaviləsinin əsasında aşağıdakı məlumatları göstərməklə ipoteka kağızını tərtib edir:[^1]
 1. sənədin tərtib edildiyi yer və tarix;
 2. ipoteka qoyanın adı və ünvanı, yaxud ipoteka qoyan hüquqi şəxsdirsə, onun adı və olduğu yer;
 3. ipoteka saxlayanın adı və ünvanı, əgər ipoteka saxlayan hüquqi şəxsdirsə, onun adı və olduğu yer;
@@ -44,7 +44,7 @@ QAYDASI
 2.1.2. ipoteka kağızı ipoteka qoyan tərəfindən, o, üçüncü şəxs olduqda, həm də əsas öhdəlik üzrə borclu tərəfindən gücləndirilmiş elektron imza ilə imzalanır.
 2.2. İpoteka kağızı tərtib edildikdən sonra ipoteka qoyana və ipoteka saxlayana bu barədə elektron sistemdə bildiriş göndərilir. İpoteka kağızının tərtib edilməsi ilə bağlı müvafiq məlumat elektron sistemdə Nazirlik tərəfindən əldə edilir.
 3. İpoteka kağızının dövlət qeydiyyatına alınması
-3.1. İpoteka dövlət qeydiyyatına alındıqdan sonra ipoteka saxlayan “Elektron hökumət” portalında yaratdığı elektron kabinet vasitəsilə ipoteka kağızının dövlət qeydiyyatına alınması üçün tələb olunan dövlət rüsumunu “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə ödədikdən sonra gücləndirilmiş elektron imza ilə imzaladığı ərizə vasitəsilə elektron sistemdə Nazirliyə müraciət edir.[^1]
+3.1. İpoteka dövlət qeydiyyatına alındıqdan sonra ipoteka saxlayan Elektron Hökumət İnformasiya Sistemində yaratdığı elektron kabinet vasitəsilə ipoteka kağızının dövlət qeydiyyatına alınması üçün tələb olunan dövlət rüsumunu “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə ödədikdən sonra gücləndirilmiş elektron imza ilə imzaladığı ərizə vasitəsilə elektron sistemdə Nazirliyə müraciət edir.[^2]
 3.2. Nazirlik ərizəni qəbul etdikdən sonra 1 (bir) iş günü müddətində Qanunda ipoteka kağızına dair nəzərdə tutulan tələblərə əməl edilməsini, ipoteka predmeti barədə məhkəmə mübahisəsinin olub-olmamasını və ya ipoteka predmeti üzərində sərəncam vermək hüququnun məhdudlaşdırılıb-məhdudlaşdırılmamasını araşdırır.
 3.3. Bu Qaydanın 3.2-ci bəndində qeyd edilən hallar olduqda, ipoteka kağızının dövlət qeydiyyatına alınmasından Nazirlik tərəfindən imtina olunur və həmin gün imtinanın səbəbləri göstərilməklə, bu barədə ipoteka saxlayana elektron sistemdə bildiriş göndərilir.
 3.4. Bu Qaydanın 3.2-ci bəndində qeyd edilən hallar olmadıqda, ipoteka kağızı 1 (bir) iş günü müddətində dövlət qeydiyyatına alınır və ipoteka saxlayanın ipoteka kağızına mülkiyyət hüququ rəsmiləşdirilir. Nazirlik tərəfindən ipoteka kağızında onun dövlət qeydiyyatına alındığını təsdiq edən aşağıdakı qeydlər edilir:
@@ -69,6 +69,8 @@ QAYDASI
 5.2. Nazirlik ipoteka kağızına xitam verilməsi ilə bağlı müvafiq reyestrdə qeydlər aparılmasını təmin edir və qeydlərin aparıldığı gün bu barədə ipoteka saxlayana, habelə ipoteka qoyana elektron sistemdə bildiriş göndərilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 fevral 2025-ci il, “Xalq” qəzeti, 22 fevral 2025-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 196)
+2. 9 fevral 2026-cı il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2026-cı il, “Xalq” qəzeti, 12 fevral 2026-cı il, № 27)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Daşınmaz əmlak üzərində ipoteka hüququnu təsbit edən ipoteka kağızının tərtib edilməsi Qaydası”nın 3.1-ci və 4.2-ci bəndlərində “sistemi üzərindən” sözləri “informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə” sözləri ilə əvəz edilmişdir.
+[^1]: 9 fevral 2026-cı il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Daşınmaz əmlak üzərində ipoteka hüququnu təsbit edən ipoteka kağızının tərtib edilməsi Qaydası”nın 2.1.1-ci yarımbəndində və 3.1-ci bəndində “Elektron hökumət” portalında” sözləri “Elektron Hökumət İnformasiya Sistemində” sözləri ilə əvəz edilmişdir.
+[^2]: 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Daşınmaz əmlak üzərində ipoteka hüququnu təsbit edən ipoteka kağızının tərtib edilməsi Qaydası”nın 3.1-ci və 4.2-ci bəndlərində “sistemi üzərindən” sözləri “informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə” sözləri ilə əvəz edilmişdir.
