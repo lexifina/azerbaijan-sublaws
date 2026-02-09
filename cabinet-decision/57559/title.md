@@ -12,28 +12,28 @@ QAYDALARI
 1. Ümumi müddəalar
 1.1. Bu Qaydalar Azərbaycan Respublikasında dəmiryol nəqliyyatı ilə sərnişinlərin, baqajın və yük-baqajın daşınmasının təşkili və həyata keçirilməsi ilə əlaqədar yaranan münasibətləri tənzimləyir.
 1.2. Bu Qaydalarda istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
-1.2.1. baqaj - gediş sənədində (biletdə) göstərilən təyinat dəmiryol stansiyasınadək sərnişin qatarının baqaj vaqonunda daşımaya qəbul edilmiş sərnişinin əmlakı;
-1.2.2. baqaj qəbzi - baqajın daşıma müqaviləsinin bağlanılmasını təsdiq edən sənəd;
-1.2.3. bilet kassası - daşıma müqaviləsinin rəsmiləşdirilməsi üçün daşıyıcı tərəfindən təchiz edilmiş məkan;
-1.2.4. biletsiz şəxs - sərnişin qatarında (vaqonda) gediş hüququnu təsdiq edən daşıma müqaviləsi olmayan şəxs;
-1.2.5. daşıyıcı - haqq müqabilində daşıma müqaviləsi əsasında dəmiryol nəqliyyatı ilə daşıma fəaliyyətini həyata keçirən fiziki və ya hüquqi şəxs;
-1.2.6. dəmiryol vağzalı - yaşayış məntəqələrində sərnişinlərə xidmət göstərilməsi üçün nəzərdə tutulmuş, gözləmə zalı, bilet kassaları, ana və uşaq otağı, əl yüklərinin və baqajların saxlama kameraları, iaşə, mədəni-məişət və sanitariya-gigiyena təyinatlı sahələri, tibbi yardım və polis məntəqələri, inzibati binası və ya xidməti otaqları, sərnişinlərin minib-düşməsi üçün perronu və platforması, habelə şəhər nəqliyyatının və taksi minik avtomobillərinin dayanması üçün sahəsi olan bina və qurğular kompleksi (bundan sonra - vağzal);
-1.2.7. əl yükü - növündən və qablaşma formasından asılı olmayaraq, vaqonların konstruksiya xüsusiyyətlərinə görə əşyaların yerləşdirilməsi üçün nəzərdə tutulmuş yerlərdə çəkisinə və qabaritinə görə asanlıqla yerləşən və asanlıqla daşınan sərnişinə məxsus əşya.
-1.2.8. gediş sənədi (bilet) - sərnişinlə daşıma müqaviləsinin bağlanılmasını təsdiq edən elektron və ya kağız sənəd;
-1.2.9. hərəkəti məhdud olan şəxs - digər sərnişinlər və ya şəxslərlə bərabər nəqliyyat xidmətlərindən səhhəti (sağlamlığı) və ya yaş həddi ilə əlaqədar tam və səmərəli istifadə edə bilməyən yardıma ehtiyacı olan şəxslər;
-1.2.10. ödəniş aləti - daşıma haqqının elektron qaydada ödənilməsi üçün nəzərdə tutulmuş vasitə;
-1.2.11. ödəniş terminalları - özünəxidmət terminalları, avtomatlaşdırılmış köşklər, elektron terminallar və gediş sənədinin (biletin) satışına imkan yaradan istənilən digər texnoloji vasitələr;
-1.2.12. sərnişin - gediş sənədi (bileti) olan və ya gediş haqqını ödəniş alətindən istifadə etməklə ödəyən şəxs;
-1.2.13. sərnişin qatarı - sərnişinlərin, baqajın, yük-baqajın daşınması üçün nəzərdə tutulmuş dəmiryol hərəkət tərkiblərindən ibarət nəqliyyat vasitəsi;
-1.2.14. sərnişin vaqonu - sərnişinlərin və (və ya) baqajın daşınması üçün nəzərdə tutulmuş vaqonlar, həmçinin baqaj vaqonları, vaqon-restoranlar, xidməti vaqonlar, xüsusi təyinatlı sərnişin vaqonları;
-1.2.15. şəhərətrafı qatar - yaşayış məntəqəsindən 100 kilometrədək məsafədə yerləşən rayonlara və şəhərlərə hərəkət edən qatar;
-1.2.16. rayonlararası (şəhərlərarası) sərnişin qatarı - 100 kilometrdən artıq məsafəyə gedən, nömrələnmiş oturacaq və (və ya) yataq yerləri olan sərnişin qatarı;
+1.2.1. baqaj – gediş sənədində (biletdə) göstərilən təyinat dəmiryol stansiyasınadək sərnişin qatarının baqaj vaqonunda daşımaya qəbul edilmiş sərnişinin əmlakı;
+1.2.2. baqaj qəbzi – baqajın daşıma müqaviləsinin bağlanılmasını təsdiq edən sənəd;
+1.2.3. bilet kassası – daşıma müqaviləsinin rəsmiləşdirilməsi üçün daşıyıcı tərəfindən təchiz edilmiş məkan;
+1.2.4. biletsiz şəxs – sərnişin qatarında (vaqonda) gediş hüququnu təsdiq edən daşıma müqaviləsi olmayan şəxs;
+1.2.5. daşıyıcı – haqq müqabilində daşıma müqaviləsi əsasında dəmiryol nəqliyyatı ilə daşıma fəaliyyətini həyata keçirən fiziki və ya hüquqi şəxs;
+1.2.6. dəmiryol vağzalı – yaşayış məntəqələrində sərnişinlərə xidmət göstərilməsi üçün nəzərdə tutulmuş, gözləmə zalı, bilet kassaları, ana və uşaq otağı, əl yüklərinin və baqajların saxlama kameraları, iaşə, mədəni-məişət və sanitariya-gigiyena təyinatlı sahələri, tibbi yardım və polis məntəqələri, inzibati binası və ya xidməti otaqları, sərnişinlərin minib-düşməsi üçün perronu və platforması, habelə şəhər nəqliyyatının və taksi minik avtomobillərinin dayanması üçün sahəsi olan bina və qurğular kompleksi (bundan sonra – vağzal);
+1.2.7. əl yükü – növündən və qablaşma formasından asılı olmayaraq, vaqonların konstruksiya xüsusiyyətlərinə görə əşyaların yerləşdirilməsi üçün nəzərdə tutulmuş yerlərdə çəkisinə və qabaritinə görə asanlıqla yerləşən və asanlıqla daşınan sərnişinə məxsus əşya.
+1.2.8. gediş sənədi (bilet) – sərnişinlə daşıma müqaviləsinin bağlanılmasını təsdiq edən elektron və ya kağız sənəd;
+1.2.9. hərəkəti məhdud olan şəxs – digər sərnişinlər və ya şəxslərlə bərabər nəqliyyat xidmətlərindən səhhəti (sağlamlığı) və ya yaş həddi ilə əlaqədar tam və səmərəli istifadə edə bilməyən yardıma ehtiyacı olan şəxslər;
+1.2.10. ödəniş aləti – daşıma haqqının elektron qaydada ödənilməsi üçün nəzərdə tutulmuş vasitə;
+1.2.11. ödəniş terminalları – özünəxidmət terminalları, avtomatlaşdırılmış köşklər, elektron terminallar və gediş sənədinin (biletin) satışına imkan yaradan istənilən digər texnoloji vasitələr;
+1.2.12. sərnişin – gediş sənədi (bileti) olan və ya gediş haqqını ödəniş alətindən istifadə etməklə ödəyən şəxs;
+1.2.13. sərnişin qatarı – sərnişinlərin, baqajın, yük-baqajın daşınması üçün nəzərdə tutulmuş dəmiryol hərəkət tərkiblərindən ibarət nəqliyyat vasitəsi;
+1.2.14. sərnişin vaqonu – sərnişinlərin və (və ya) baqajın daşınması üçün nəzərdə tutulmuş vaqonlar, həmçinin baqaj vaqonları, vaqon-restoranlar, xidməti vaqonlar, xüsusi təyinatlı sərnişin vaqonları;
+1.2.15. şəhərətrafı qatar – yaşayış məntəqəsindən 100 kilometrədək məsafədə yerləşən rayonlara və şəhərlərə hərəkət edən qatar;
+1.2.16. rayonlararası (şəhərlərarası) sərnişin qatarı – 100 kilometrdən artıq məsafəyə gedən, nömrələnmiş oturacaq və (və ya) yataq yerləri olan sərnişin qatarı;
 1.2.17. vaqon bələdçisi – daşıyıcının sərnişinlərə xidmət göstərən, vaqonun inventar və avadanlıqlarının işlək olmasına, vaqonda sanitariya-gigiyena tələblərinə riayət olunmasına nəzarət edən, həmçinin zəruri elanları dəqiq və vaxtlı-vaxtında sərnişinlərə çatdıran işçisi;
-1.2.18. yığım - dəmiryol stansiyasında və sərnişin vağzalında əməliyyatlara, xidmətlərə və ya işlərə görə tarifə (qiymətə) daxil edilməyən əlavə ödəmə;
-1.2.19. yük-baqaj - gediş sənədi tələb olunmadan sərnişin qatarının baqaj vaqonunda (boş yerlər olduqda) daşıma üçün qəbul edilən yük;
-1.2.20. yük-baqaj qəbzi - yük-baqajın daşıma müqaviləsinin bağlanılmasını təsdiq edən sənəd.
+1.2.18. yığım – dəmiryol stansiyasında və sərnişin vağzalında əməliyyatlara, xidmətlərə və ya işlərə görə tarifə (qiymətə) daxil edilməyən əlavə ödəmə;
+1.2.19. yük-baqaj – gediş sənədi tələb olunmadan sərnişin qatarının baqaj vaqonunda (boş yerlər olduqda) daşıma üçün qəbul edilən yük;
+1.2.20. yük-baqaj qəbzi – yük-baqajın daşıma müqaviləsinin bağlanılmasını təsdiq edən sənəd.
 1.3. Bu Qaydalarda istifadə olunan digər anlayışlar Azərbaycan Respublikasının normativ hüquqi aktlarında nəzərdə tutulmuş mənaları ifadə edir.
-1.4. Dəmiryol nəqliyyatı ilə daşınan sərnişinlər fərdi qəza sığortası üzrə ““İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq icbari qaydada sığorta edilirlər.
+1.4. Dəmiryol nəqliyyatı ilə daşınan sərnişinlər fərdi qəza sığortası üzrə “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq icbari qaydada sığorta edilirlər.
 1.5. Dəmiryol nəqliyyatı ilə sərnişinlərin, baqajın, yük-baqajın daşınması tarifləri (qiymətləri), həmçinin dəmiryol stansiyasında və sərnişin vağzalında əməliyyatlara, xidmətlərə və ya işlərə görə tarifə (qiymətə) daxil edilməyən yığımlar müvafiq olaraq infrastruktur sahibinin, daşıyıcının internet informasiya ehtiyatında dərc edilir.
 1.6. Daşıyıcı sərnişinlərin, baqajın və yük-baqajın daşınmasının təhlükəsizliyini, dəmiryol stansiyasında, dəmiryol vağzalında, sərnişin platformasında və qatarda sərnişinlərə keyfiyyətli xidmətin göstərilməsini, daşınan baqajın, yük-baqajın salamatlığını, sərnişin qatarlarının hərəkət cədvəlinə uyğun hərəkətini, baqajın, yük-baqajın vaxtında çatdırılmasını təmin etməlidir.
 1.7. Sərnişin vaqonları və sərnişinlərə xidmət göstərilməsi üçün nəzərdə tutulmuş obyektlər və qurğular, o cümlədən dəmiryol stansiyalarında talvar və pavilyonlarla təchiz edilmiş sərnişin platformaları, keçid döşənəkləri, tunelləri və körpülər texniki cəhətdən saz vəziyyətdə saxlanılmalı, şəhərsalma və tikinti normalarının və sanitariya-gigiyena tələblərinə uyğun olmalıdır.
@@ -126,7 +126,7 @@ QAYDALARI
 3.31.9. vaqonun daxilinin zibillənməsinə;
 3.31.10. vaqon bələdçisinin və (və ya) qatarın digər işçilərinin işinə maneçilik törədilməsinə;
 3.31.11. sərnişin vaqonunun qapılarına söykənilməsinə, hərəkətdə olan sərnişin qatarının qapılarını mexaniki qaydada açmağa cəhd edilməsinə, qatar dayandıqda qapıların açılmasına və ya bağlanmasına, sərnişinlərin sərbəst hərəkətinə maneçilik törədilməsinə;
-3.31.12. sərnişin vaqonunun şüşələrinin və ya daxili avadanlığının zədələnməsinə;
+3.31.12. dəmiryol nəqliyyatı vasitələrinin və daxili avadanlığının zədələnməsinə;[^2]
 3.31.13. bu Qaydalarla müəyyən edilən digər tələblərə riayət edilməməsinə.
 3.32. Sərnişin dəmir yolunun əmlakını tam və ya qismən itirdiyinə, zədələdiyinə (xarab etdiyinə) görə məsuliyyət daşıyır.
 3.33. Daşıyıcı sərnişinin həyat və sağlamlığına, baqajına, əl yükünə vurduğu zərərə görə məsuliyyət daşıyır.
@@ -175,7 +175,11 @@ QAYDALARI
 9.3. İtirilmiş hesab edilən baqaj, yük-baqajı təyinat stansiyasına çatdıqda onun sahibi daşıyıcıdan itirilən baqaja, yük-baqaja görə əvvəl aldığı məbləği gələn baqaja, yük-baqajına mütənasib qaydada geri qaytarılması şərti ilə təhvil almaq hüququna malikdir.
 9.4. Baqajın və yük-baqajın itməsi, əskik çıxması və zədələnməsi (xarab olması) ilə bağlı məsələlərə dair tələblər daşıyıcı tərəfindən müəyyən edilir və onun internet saytında yerləşdirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 03 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2025-ci il, “Xalq” qəzeti, 29 iyul 2025-ci il, № 155)
+1. 3 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2025-ci il, “Xalq” qəzeti, 29 iyul 2025-ci il, № 155)
+2. 9 fevral 2026-cı il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2026-cı il, “Azərbaycan” qəzeti, 11 fevral 2026-cı il, № 26, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 184)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 03 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə sərnişinlərin, baqajın və yük-baqajın daşınması Qaydaları”nın 3.31.8-ci yarımbəndində “zibil” sözü “tullantı” sözü ilə əvəz edilmişdir.
+[^1]: 3 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə sərnişinlərin, baqajın və yük-baqajın daşınması Qaydaları”nın 3.31.8-ci yarımbəndində “zibil” sözü “tullantı” sözü ilə əvəz edilmişdir.
+[^2]: 9 fevral 2026-cı il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə sərnişinlərin, baqajın və yük-baqajın daşınması Qaydaları”nın 3.31.12-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.31.12. sərnişin vaqonunun şüşələrinin və ya daxili avadanlığının zədələnməsinə;
