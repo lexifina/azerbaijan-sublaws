@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 "Dövlət qeydiyyatına alınmışdır" Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3238 "30" avqust 2006-cı il Nazir______________ Fikrət Məmmədov | "Təsdiq edilmişdir" Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının "09" avqust 2006-cı il tarixli № 10-2-li qərarı ilə Nazir________________ Fizuli Ələkbərov
 FƏHLƏ PEŞƏLƏRİ VƏ İŞLƏRİN VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI
 (hissə 1)
@@ -27,7 +28,7 @@ Briqada üzvü olan fəhləyə ixtisas dərəcəsinin təyin edilməsi və ya ar
 Əsas işindən əlavə briqadaya da rəhbərlik edən fəhləyə ixtisas dərəcəsinin verilməsi ümumi qayda əsasında həyata keçirilməlidir. Briqadaya rəhbərlik həmin fəhlənin dərəcəsinin artırılması üçün əsas sayılmır.
 Bütün sahələr üçün ümumi olan fəhlə peşələrinin adları və dərəcələr diapazonu
 I FƏSİL. Bütün sahələr üçün ümumi olan, əməyin ixtisas dərəcələri üzrə tarifləşdirilməyən fəhlə peşələri
-Sıra №-si | Peşələrin adları | Əməyin ödəniş dərəcələri diapazonu | Səhifə
+Sıra №-si | Peşələrin adları | Əməyin ödəniş dərəcələri diapazonu | Səhifə[^1]
 1 | 2 | 3 | 4
 1 | Abadlaşdırma üzrə fəhlə | 4-5 | 9
 2 | Avtomobil sürücüsü | 4-6 | 10
@@ -79,8 +80,9 @@ Sıra №-si | Peşələrin adları | Əməyin ödəniş dərəcələri diapazon
 48 | Hesablayıcı maşınların operatoru | 3-4 | 38
 49 | Herpetoloq | 7-8 | 38
 50 | Hidrotexniki obyektlərə baxan | 3-4 | 39
+51[^2] | Qaynaqçı | 4-6
 II FƏSİL. Bütün sahələr üçün ümumi olan, əməyin ixtisas dərəcələri üzrə tarifləşdirilən fəhlə peşələri
-Sıra №-si | Peşələrin adları | Əməyin ödəniş dərəcələri diapazonu | Səhifə
+Sıra №-si | Peşələrin adları | Əməyin ödəniş dərəcələri diapazonu | Səhifə[^3]
 1 | 2 | 3 | 4
 1 | Avadanlığın və metal məmulatların konservləşdiricisi | 1-3 | 40
 2 | Avtomobil-yükboşaldıcının maşinisti | 3-4 | 42
@@ -191,6 +193,9 @@ Sıra №-si | Peşələrin adları | Əməyin ödəniş dərəcələri diapazon
 107 | Çəkib-bükücü-qablaşdırıcı maşının maşinisti | 2-5 | 224
 108 | Şüşə məmulatların süni köhnəlməsi laboratoriyasının laborantı | 2 | 226
 109 | Ştabelformalaşdırıcı maşının maşinisti | 5 | 227
+110[^4] | Çəkiclə işləyən dəmirçi | 2-6
+111 | Kontakt qaynaq maşınının qaynaqçısı | 2-5
+112 | Əl ilə qaynaqda elektrik qaynaqçısı | 1-6
 I FƏSİL
 BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ
 ABADLAŞDIRILMA ÜZRƏ FƏHLƏ
@@ -294,7 +299,7 @@ Bilməlidir: plomblama və məftilin burulub bağlanılması qaydasını, plombu
 18. QAPIÇI
 İşin xüsusiyyəti.
 1-ci dərəcə
-Mehmanxanalarda, çoxmərtəbəli binalarda, kinoteatrlarda, sirklərdə, qida, ticarət və s. yerlərdə qapıların açılıb-örtülməsi, müştərilərin (gəlib-gedənlərin) qəbul edilməsi, onların istənilən yerə (nömrəyə, otağa, zala, şöbəyə və s.) getməsinin istiqamətləndirilməsi, gələnlərin binaya daxil olmaq üçün hüququ olub-olmamasının yoxlanılması, baqajın daşınmasına kömək göstərilməsi, binaya daxil olanlara lazımi məlumatların verilməsi, hüququ olmayanların binaya daxil olmasının və digər xoşagəlməz təsadüfi halların qarşısının alınması. Daxil olanlardan biletlərin toplanılması, ictimai yerlərin qarderob və yaxud tualetlərə nəzarət edilməsi. Sifarişlə taksi çağırılması, giriş qapılarının təmiz və saz vəziyyətdə olmasına nəzarət edilməsi. Nasazlıqlar barədə rəhbərliyə məlumat verilməsi. Siqnalizasiya sisteminin, işıq reklamların saz işləməsinin yoxlanılması və onların yandırılıb söndürülməsi.[^1]
+Mehmanxanalarda, çoxmərtəbəli binalarda, kinoteatrlarda, sirklərdə, qida, ticarət və s. yerlərdə qapıların açılıb-örtülməsi, müştərilərin (gəlib-gedənlərin) qəbul edilməsi, onların istənilən yerə (nömrəyə, otağa, zala, şöbəyə və s.) getməsinin istiqamətləndirilməsi, gələnlərin binaya daxil olmaq üçün hüququ olub-olmamasının yoxlanılması, baqajın daşınmasına kömək göstərilməsi, binaya daxil olanlara lazımi məlumatların verilməsi, hüququ olmayanların binaya daxil olmasının və digər xoşagəlməz təsadüfi halların qarşısının alınması. Daxil olanlardan biletlərin toplanılması, ictimai yerlərin qarderob və yaxud tualetlərə nəzarət edilməsi. Sifarişlə taksi çağırılması, giriş qapılarının təmiz və saz vəziyyətdə olmasına nəzarət edilməsi. Nasazlıqlar barədə rəhbərliyə məlumat verilməsi. Siqnalizasiya sisteminin, işıq reklamların saz işləməsinin yoxlanılması və onların yandırılıb söndürülməsi.[^5]
 Maşın dayanacağına nəzarət Digər fəhlələrin işinə göz yetirmək.
 Bilməlidir: müştərilərə xidmət qaydasını, şöbələrin, seksiyaların, ticarət zallarının yerləşməsini, taksi sifariş etmək, təcili yardım maşını, yanğın komandasını çağırmaq üçün telefon nömrələrini, yaxınlıqda yerləşən yeməkxana, ticarət, kommunal təsərrüfat və s. müəssisələrin ünvanlarını, yanğından mühafizə və siqnalizasiya vasitələrinin yerləşməsini və onlardan istifadə qaydasını, gigiyena qaydalarını.
 2-ci dərəcə: böyük mehmanxanalarda qapıçı işlədikdə.
@@ -302,7 +307,7 @@ Bilməlidir: müştərilərə xidmət qaydasını, şöbələrin, seksiyaların,
 İşin xüsusiyyəti.
 2-ci dərəcə
 Üst paltarın, papaqların və başqa şəxsi əşyaların müəssisə (idarə) işçilərindən və ya müştərilərdən qəbulu və təhvil verilən əşyaların qorunmasının təmin edilməsi, İşçilərin və ya müştərilərə əşyaların mühafizə yerinin nömrəsini göstərən jetonun verilməsi və jeton təqdim olunduqda mühafizə üçün verilən əşyaların geri qaytarılması. Qarderob ərazisinin səliqəli və təmiz saxlanılmasının təmin edilməsi.
-Ahıllara və əlilliyi olan şəxslərə soyunub geyinməkdə yardım göstərilməsi.[^2]
+Ahıllara və əlilliyi olan şəxslərə soyunub geyinməkdə yardım göstərilməsi.[^6]
 Bilməlidir: şəxsi əşyaların mühafizə və qəbulu qaydasını, jeton itdiyi halda sənədlərin rəsmiləşdirmə qaydasını, müəssisənin (idarənin) iş rejimini.
 20. QİYMƏTLİ METAL VƏ XAMMAL QƏBULÇUSU
 İşin xüsusiyyəti.
@@ -335,7 +340,7 @@ Bilməlidir: dezinfeksiya, dezinseksiya, deratizasiya və dezodorasiya üçün i
 İşin xüsusiyyəti.
 4-cü dərəcə
 Zəhərli kimyəvi maddələrlə və insektisidlərlə xüsusi maşın və avadanlığın köməyi ilə dezinfeksiya (ziyankar həşəratların artmasının qarşısını almaq və qırmaq), deratizasiya (siçovul, siçan və tarla gəmiricilərinin qırılması) və dezodorasiya aparılması. Dezinfeksiya üçün zəhərləyici və başqa maddələrin hazırlanmasında işlədilən maşın və avadanlığa xidmət göstərilməsi.
-Təlimatın tələblərinə uyğun olaraq, tələ yemini hazırlamaq üçün lazım olan qida və zəhərləyici maddələrin qəbulu, uçotu, mühafizəsi və buraxılması. Mühafizə vasitələrinin keyfiyyət və sazlığının yoxlanılması, əleyhqazlara, xüsusi geyimlərə, inventarlara və s. zəhərləyici maddələrin təsirinin yoxlanılması. [^3]
+Təlimatın tələblərinə uyğun olaraq, tələ yemini hazırlamaq üçün lazım olan qida və zəhərləyici maddələrin qəbulu, uçotu, mühafizəsi və buraxılması. Mühafizə vasitələrinin keyfiyyət və sazlığının yoxlanılması, əleyhqazlara, xüsusi geyimlərə, inventarlara və s. zəhərləyici maddələrin təsirinin yoxlanılması. [^7]
 Bilməlidir: dezinfeksiya, dezinseksiya, dezodorasiya və depatizasiyada istifadə olunan maddələrin təyinatını, tərkibini və hazırlanma üsullarını; kimyəvi zəhərlərlə dezinfeksiya aparan maşın və aparatların işləmə prinsipini və quruluşunu, dezinfeksiya kamerasının quruluşu və iş rejimini; təzyiq altında işləyən avadanlığın hidravlik sınama metodlarını, zəhərlənmənin əlamətlərini və bu halda ilk yardım etmə qaydalarını; kimyəvi zəhərli işlərdə təhlükəsizlik qaydalarını; dezinfeksiya və dezodorasiya zamanı ekspozisiya aparma müddətini;
 26. DƏYİŞƏK XİDMƏTÇİSİ
 İşin xüsusiyyəti.
@@ -383,7 +388,7 @@ Bilməlidir: işıqlandırıcı cihazların quruluşunu, onların cərəyana qo�
 33. ESKALATOR NÖVBƏTÇİSİ
 İşin xüsusiyyəti.
 2-ci dərəcə
-Metrolarda, mağazada, hava, dəniz və dəmir yolu vağzallarında və başqa ictimai müəssisə və təşkilatlarda eskalatorların işə salınması, işləməsinə nəzarət edilməsi, dayandırılmasını həyata keçirən işlərin görülməsi. Eskalatordan istifadə qaydaları haqqında sərnişinlərə radio ilə məlumat verilməsi və müşahidə olunması. Sərnişinlərə onları maraqlandıran məsələlər barədə məlumat verilməsi. Uşaqlı sərnişinlərə, ahıllara və əlilliyi olan şəxslərə eskalatora minib və düşərkən köməklik göstərilməsi. Bədbəxt hadisə və qəza zamanı eskalatoru saxlayıb, ziyan çəkənə ilk yardımın göstərilməsi. Eskalator xarab olduqda elektrik çilingərinin və yaxud qəza xidmətinin çağırılması.[^4]
+Metrolarda, mağazada, hava, dəniz və dəmir yolu vağzallarında və başqa ictimai müəssisə və təşkilatlarda eskalatorların işə salınması, işləməsinə nəzarət edilməsi, dayandırılmasını həyata keçirən işlərin görülməsi. Eskalatordan istifadə qaydaları haqqında sərnişinlərə radio ilə məlumat verilməsi və müşahidə olunması. Sərnişinlərə onları maraqlandıran məsələlər barədə məlumat verilməsi. Uşaqlı sərnişinlərə, ahıllara və əlilliyi olan şəxslərə eskalatora minib və düşərkən köməklik göstərilməsi. Bədbəxt hadisə və qəza zamanı eskalatoru saxlayıb, ziyan çəkənə ilk yardımın göstərilməsi. Eskalator xarab olduqda elektrik çilingərinin və yaxud qəza xidmətinin çağırılması.[^8]
 Bilməlidir: eskalatorun və onun elektrik və radiotəchizat qurğusunun iş prinsipini və istismarını, tibb məntəqəsinin, təmir heyətinin və qəza xidməti işçilərinin yerini; ilkin tibbi yardımın göstərilməsi qaydalarını; növbənin qəbul və təhvil qaydalarını; metropolitenin sxemini.
 3-cü dərəcə: iş zamanı eskalatorun işində meydana çıxan xırda nasazlıqları aradan qaldırdıqda.
 34. İSTEHSALAT HAMAMLARININ FƏHLƏSİ
@@ -549,7 +554,7 @@ Bilməlidir: elektroqrafik surətçıxaran və çoxaldan maşınların çeşidl�
 61. SOYUNUB GEYİNMƏ OTAĞININ NÖVBƏTÇİSİ
 İşin xüsusiyyəti.
 2-ci dərəcə
-Müştərilərin giriş biletlərini yoxlayır, onlara boş yerləri təklif edir, dəsmal və mələfələrlə təchiz edir. Müştərilərin şəxsi əşyalarının saxlanılmasına nəzarət edir. Lazım gəldikdə müştərilərdən üst paltarı, baş örtüyü, qaloş və s. alıb saxlayır. Geyim və onların təcili təmiri, yuyulması və ütülənməsi üçün onları qəbul edir. Ahıllara və əlilliyi olan şəxslərə geyinib-soyunmaqda köməklik göstərir.[^5]
+Müştərilərin giriş biletlərini yoxlayır, onlara boş yerləri təklif edir, dəsmal və mələfələrlə təchiz edir. Müştərilərin şəxsi əşyalarının saxlanılmasına nəzarət edir. Lazım gəldikdə müştərilərdən üst paltarı, baş örtüyü, qaloş və s. alıb saxlayır. Geyim və onların təcili təmiri, yuyulması və ütülənməsi üçün onları qəbul edir. Ahıllara və əlilliyi olan şəxslərə geyinib-soyunmaqda köməklik göstərir.[^9]
 3-cü dərəcə: növbə zamanı otağın sanitariya-texniki və gigiyena vəziyyətinin saxlanılmasına xidmət etdikdə.
 62. TƏRƏZİÇİ
 İşin xüsusiyyəti.
@@ -573,7 +578,7 @@ Bilməlidir: müxtəlif materiallardan olan xüsusi geyimlərin emalı texnologi
 65. HAMAM XİDMƏTÇİSİ
 İşin xüsusiyyəti.
 1-ci dərəcə
-Müştərilərə xidmət. Giriş biletləri ilə müştərilərin içəri buraxılması, onlara boş yerlərin verilməsi, seansın qurtarma vaxtının yada salınması (seansla xidmət etdikdə). Müştərilərə hamam ləvazimatının verilməsi, daxil olmuş malların satılması, təcili yumaq üçün paltarların və yataq ağlarının qəbul edilməsi, xırda təmiri, ütülənməsi və başqa pullu xidmətlər göstərilməsi. Müştərilərdən qiymətli və başqa əşyaların mühafizəsi üçün alınması və onlarım qorunmasının təmin edilməsi, xəsarət almış, əlilliyi olan şəxslərə və ahıllara yardım edilməsi. Qarderob yerlərinin, kranların, ventillərin, duş qurğularının, boru kəmərlərinin, elektrik kaminlərinin və başqa avadanlığın saz vəziyyətdə saxlanılması və bütün nasazlıqlar haqqında vaxtında müdiriyyətə məlumat verilməsi. Yuyulma inventarlarının lazımi qaydada saxlanılması, soyunma, buğlanma və sabunlama yerlərində təmizliyin təmin edilməsi. Havanın dəyişdirilməsi, buğlanma şöbəsində buxar verilməsi rejiminin təmin edilməsi. Hamama mənsub istifadə olunmuş əşyaların yuyulmaq üçün təhvil verilməsi. Sanitariya və gigiyena qaydalarına nəzarət edilməsi.[^6]
+Müştərilərə xidmət. Giriş biletləri ilə müştərilərin içəri buraxılması, onlara boş yerlərin verilməsi, seansın qurtarma vaxtının yada salınması (seansla xidmət etdikdə). Müştərilərə hamam ləvazimatının verilməsi, daxil olmuş malların satılması, təcili yumaq üçün paltarların və yataq ağlarının qəbul edilməsi, xırda təmiri, ütülənməsi və başqa pullu xidmətlər göstərilməsi. Müştərilərdən qiymətli və başqa əşyaların mühafizəsi üçün alınması və onlarım qorunmasının təmin edilməsi, xəsarət almış, əlilliyi olan şəxslərə və ahıllara yardım edilməsi. Qarderob yerlərinin, kranların, ventillərin, duş qurğularının, boru kəmərlərinin, elektrik kaminlərinin və başqa avadanlığın saz vəziyyətdə saxlanılması və bütün nasazlıqlar haqqında vaxtında müdiriyyətə məlumat verilməsi. Yuyulma inventarlarının lazımi qaydada saxlanılması, soyunma, buğlanma və sabunlama yerlərində təmizliyin təmin edilməsi. Havanın dəyişdirilməsi, buğlanma şöbəsində buxar verilməsi rejiminin təmin edilməsi. Hamama mənsub istifadə olunmuş əşyaların yuyulmaq üçün təhvil verilməsi. Sanitariya və gigiyena qaydalarına nəzarət edilməsi.[^10]
 2-ci dərəcə: avadanlıq və qurğuların xırda təmir işlərini yerinə yetirdikdə.
 Bilməlidir: hamamda xidmətin sanitar norma və qaydasını; avadanlığın quruluşunu və istismarını; təhlükəsizlik texnikası və yanğından mühafizə qaydasını; göstərilən xidmətlərin preyskurant üzrə qiymətlərini və daxili nizam-intizam qaydalarını.
 66. HESABLAYICI MAŞINLARIN OPERATORU
@@ -598,6 +603,13 @@ Bilməlidir: münbitləşmə qovşağı ilə xidmət olunan torpaqların münbit
 4-cü dərəcə
 Kanalların maili səthinə, qoruyucu dambalara, suyun iti axan yerlərinə, bənd və başqa hidrotexniki qurğulara və onların avadanlığına nəzəri baxış, onların yuyulmuş və dağılmış yerlərinin təyin edilməsi. Sudan istifadə edən təsərrüfatlara suyun bölüşdürülməsi və verilməsi. Münbitləşmə suyunun işlədilməsinə nəzarət. Dağıntı yerləri aşkar edildikdə aktların və sxematik şəkillərin tərtib olunması, su intizamını pozanlara qarşı, meşə əkinlərinin korlanması haqqında tərtib olunmuş aktların sahə hidrotexnikinə verilməsi. Münbitləşmə qovşağına və qurğulara texniki baxışda iştirak etmək. Xidmət sahəsində yerləşən hidroqurğuların, eləcə də qəza və ayrıcı darvazaların, su buraxılan dyukerlərin qəza və cari təmiri işində iştirak etmək.
 Bilməlidir: əsas hidrotexniki qurğuların təyinatını və quruluşunu, sulama sistemlərinin texniki istismar qaydasını və kənd təsərrüfatında sudan istifadə qaydalarını; hidrologiyaya aid əsas məlumatları, torpaq hidroqurğuları bərkitmə üsullarını, enişlərin, dambanın və başqa qurğuların cari təmir edilməsində texniki təhlükəsizlik qaydasını.
+70. QAYNAQÇI[^11]
+İşin xüsusiyyəti:
+4-cü dərəcə
+Hasilatın fasiləsiz və keyfiyyətli davam etməsi üçün avadanlıqların fasiləsiz, texniki cəhətdən düzgün istismarının və etibarlı işinin, onların saz vəziyyətdə, tələb olunan səviyyədə saxlanılmasının təmin edilməsində iştirak. Təhlükəsizlik, ətraf mühit, texniki qulluq və keyfiyyət göstəricilərinə riayət edilməklə təmir işlərinin aparılmasının təşkil edilməsi. Hasilat sahəsinin avadanlıqlarına, ehtiyat hissələrinə, sürtgü-yanacaq materiallarına cari və perspektiv tələbatı müəyyən etmək və onların alınması üçün sifarişlərin tərtib edilməsində, yeni avadanlıqların qəbulunda, reklamasiya aktlarının tərtib edilməsində, avadanlıqlara baxış, sınaq və profilaktik təmir işlərinin təşkil edilməsində və hasilatın texniki hazırlığının təmin edilməsində iştirak. Qaynaq işlərinin yerinə yetirilməsi və onların keyfiyyətinin yaxşılaşdırılması zamanı əmək sərfinin azaldılmasını təmin edən qaynağın mütərəqqi metodlarının işlənməsi və hasilata tətbiqinin təşkil edilməsi.
+Bilməlidir: Dəzgahların, kompressorların, aqreqatların, yükqaldırıcı kran və mexanizmlərin, mövcud avadanlıqların markasını, onların təyinatını, konstruksiyasını və istismar qaydalarını. Avadanlıqlara, mexanizmlərə, dəzgahlara, ləvazimatlara, qurğulara, alətlərə baxış keçirmək qaydalarını, onlarda olan nasazlıqların növünü və səbəbini, onları araşdırmağı və onların aradan qaldırılması üsullarını. Elektrik qaynaq avtomat və yarımavtomatların, tutqacın oksigen və qaz balonlarının, reduktor alətinin, qaz qaynağı və kəsən aparatların, qaz generatorların quruluşunu və iş prinsipini. Tutqaclar, reduktor və balonların istifadə qaydalarını. Qaynaq zamanı müdafiənin təmin olunması qaydalarını. Qaynaq birləşmələrinin növlərini və tikişin tipini. Qaynaq olunacaq məmulatların qaynağa hazırlanması qaydalarını. Qaynaq zamanı istifadə olunacaq elektrodların, metalların tərkibini və növünü.
+5-ci dərəcə: qaynaq və qaynaq rejiminin texnologiyasına, material sərfinin normalarına, avadanlıqların istismarının texniki qaydalarına, əməyin mühafizəsi və təhlükəsizlik texnikası qaydalarına riayət olunmasına nəzarətin həyata keçirilməsi.
+6-cı dərəcə: yeni qaynaq avadanlığının tətbiqi, əməyin elmi təşkili texnologiyasının təkmilləşdirilməsi, zay olmanın aradan qaldırılması və işlərin keyfiyyətinin yüksəldilməsi üzrə işlərin aparılması.
 II F Ə S İ L
 BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ
 TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ
@@ -760,7 +772,7 @@ Bilməlidir: qazdoldurucu kalonların quruluşunu; avtomobil qazdoldurucu kompre
 24. BALON SINAQÇISI
 İşin xüsusiyyəti.
 3-cü dərəcə
-Balonların 15 MPa (150 kqs\kv.sm)-dək olan təzyiq altında sınaqdan keçirilməsi. Balonların sınağa hazırlanması: baxmaq, yararlığını müəyyən etmək, qida qalıqlarından içini və üstünü təmizləmək, buxara vermək, yumaq, qurutmaq və çəkmək. Balonların həcminin yoxlanılması. Sınaq prosesində aşkar olunmuş defektlərin aradan götürülməsi. Balonların üzərinə sınağın göstəricilərini: nömrə, tarix, həcm və kütləsinin basılması. Balonların pasport üzrə qeydə alınması. Ventili yoxlayıb balona keçirilməsi. Balonların sıra ilə yığılması. [^7]
+Balonların 15 MPa (150 kqs\kv.sm)-dək olan təzyiq altında sınaqdan keçirilməsi. Balonların sınağa hazırlanması: baxmaq, yararlığını müəyyən etmək, qida qalıqlarından içini və üstünü təmizləmək, buxara vermək, yumaq, qurutmaq və çəkmək. Balonların həcminin yoxlanılması. Sınaq prosesində aşkar olunmuş defektlərin aradan götürülməsi. Balonların üzərinə sınağın göstəricilərini: nömrə, tarix, həcm və kütləsinin basılması. Balonların pasport üzrə qeydə alınması. Ventili yoxlayıb balona keçirilməsi. Balonların sıra ilə yığılması. [^12]
 Bilməlidir: xidmət etdiyi avadanlığın quruluşu və konstruksiyasını; balonların təsnifatını, balonların sınağı üzrə qazanxana nəzarət qaydalarını; texniki şərtlərə müvafiq olaraq balonların sınaq və damğa vurma qaydalarını; sınaq prosesində aşkarlanmış defektlərin aradan qaldırılma metodlarını.
 4-cü dərəcə: balonlar 15-30 MPa (150-300 kqs\kv.sm-dən yuxarı) olan təzyiq altında sınaqdan keçirildikdə.
 5-ci dərəcə: balonlar 30 MPa-dan (300 kqs\kv.sm-dan) yuxarı olan təzyiq altında sınaqdan keçirildikdə.
@@ -1071,7 +1083,7 @@ Bilməlidir: elektrotexnika, radiotexnika haqqında ümumi məlumatı; kollektiv
 79. QƏBULEDİCİ TELEVİZİYA ANTENALARININ RADİO MONTYORU
 İşin xüsusiyyəti.
 3-cü dərəcə
-Kollektiv qəbuledici televiziya antenalarının paylayıcı şəbəkəsinin abonent və magistral kabellərinin çəkilməsi üzrə işlərin aparılması. Kabelin kəsilməsi və onun paylayıcı qutu və televizor ştekerinə lehimlənməsi. Müxtəlif növ televiziya antenalarının fərdi və kollektiv qəbulu üçün qurulması, montajı və təmiri üzrə işlərin aparılmasında iştirak etmək. Fərdi otaq antenalarının qurulması və istiqamətləndirilməsi, televizorun işə salınması və sınaq cədvəli üzrə quraşdırılması, proqramların qəbul edilməsinin yoxlanılması.[^8]
+Kollektiv qəbuledici televiziya antenalarının paylayıcı şəbəkəsinin abonent və magistral kabellərinin çəkilməsi üzrə işlərin aparılması. Kabelin kəsilməsi və onun paylayıcı qutu və televizor ştekerinə lehimlənməsi. Müxtəlif növ televiziya antenalarının fərdi və kollektiv qəbulu üçün qurulması, montajı və təmiri üzrə işlərin aparılmasında iştirak etmək. Fərdi otaq antenalarının qurulması və istiqamətləndirilməsi, televizorun işə salınması və sınaq cədvəli üzrə quraşdırılması, proqramların qəbul edilməsinin yoxlanılması.[^13]
 Bilməlidir: elektrotexnika, radiotexnika və televiziya üzrə elementar məlumatları; xidmət edilən avadanlığın quruluşu, qurulması, təmiri və istismarı qaydalarını və təlimatlarını; magistral televiziya şəbəkəsinin paylaşdırıcı qurğularının montajı və kabellərin çəkilməsinin qayda və üsullarını; televizorların növlərini; onların işə salınması və qurulması qaydalarını; ampermetr və alətlərdən istifadə qaydalarını və təyinatını.
 QƏBULEDİCİ TELEVİZİYA ANTENALARININ RADİO MONTYORU
 İşin xüsusiyyəti.
@@ -1087,7 +1099,7 @@ QƏBULEDİCİ TELEVİZİYA ANTENALARININ RADİO MONTYORU
 İşin xüsusiyyəti.
 6-cı dərəcə
 Sinfazlı çoxelementli antenaların, televiziya və radio proqramlarını kollektiv qəbul edən çoxkanallı antenaların, hündürlüyü 9 m olan dirəkli, ağır şəraitli qəbullar üçün nəzərdə tutulan mürəkkəb antenaların qurulması, montajı və təmiri, hava və yeraltı kabel keçidlərin qurulması üzrə işlərin yerinə yetirilməsi. Tranzistorlu antena gücləndiricilərinin, konventorların təmiri. Radio və televiziya proqramlarının kollektiv qəbulu üzrə yeni quraşdırılmış antena sisteminin təhvili və qəbulu. 200-dən yuxarı televiziya və radio-qəbuledicisi olan radio və televiziya proqramlarının kollektiv qəbuledici sisteminin quraşdırılması, montajı və təmiri üzrə işlərin yerinə yetirilməsi. Televiziya siqnallarının ölçülməsi və bütün nümunəvi sxemlər üzrə televiziya və radio proqramlarının kollektiv qəbulu sisteminin hesablanması.
-Bilməlidir: fərdi və kollektiv metrli və desimetrli diapazon dalğalı kollektiv qəbuledici televiziya antenalarının, radio və televiziya qəbulu üçün olan ümumi antenaların, paylaşdırıcı şəbəkə avadanlığının növünü, konstruksiyasını və texniki xüsusiyyətlərini; televizorların növlərini, onların funksional sxemini; ağ-qara təsvirli televizorların nasazlıqlarının aşkar edilməsi və aradan qaldırılması metodlarını; televiziya və radio proqramlarının kollektiv qəbulu sisteminin ölçülməsi metodlarını; nəzarət-ölçü aparatlarından istifadə qaydasını və onların quruluşunu.[^9]
+Bilməlidir: fərdi və kollektiv metrli və desimetrli diapazon dalğalı kollektiv qəbuledici televiziya antenalarının, radio və televiziya qəbulu üçün olan ümumi antenaların, paylaşdırıcı şəbəkə avadanlığının növünü, konstruksiyasını və texniki xüsusiyyətlərini; televizorların növlərini, onların funksional sxemini; ağ-qara təsvirli televizorların nasazlıqlarının aşkar edilməsi və aradan qaldırılması metodlarını; televiziya və radio proqramlarının kollektiv qəbulu sisteminin ölçülməsi metodlarını; nəzarət-ölçü aparatlarından istifadə qaydasını və onların quruluşunu.[^14]
 Orta ixtisas təhsili tələb olunur.
 DAXİLİYANMA MÜHƏRRİKLƏRİNİN MAŞİNİSTİ
 İşin xüsusiyyəti.
@@ -1588,7 +1600,7 @@ Bilməlidir: xidmət olunan sahələrin istehsalat tapşırığını və iş yer
 3-cü dərəcə
 Müxtəlif istehsalat kooperasiyası olan mürəkkəb çeşidli məmulatlar buraxan sahə və sexə xidmət. İş yerlərinin detallarla, yarımfabrikatlarla, alətlərlə, iş naryadları və texniki sənədlərlə növbə tapşırığında qoyulmuş tələblərə uyğun olaraq təmin edilməsi. Tədarük və yarımfabrikatların sahəyə qəbulu və hazır məhsulun anbara təhvil verilməsi. Növbə-gün istehsalat tapşırıqlarının hazırlanmasında, iştirak etmək, həmçinin yerinə yetirilən işlərin uçotunun aparılması.
 Bilməlidir: xidmət olunan sahənin növbə-gün istehsalat tapşırığını və iş yerlərinin yüklənməsinin qrafikini; detalların emalının texnoloji ardıcıllığını; birləşmə və detalların çeşidini; onların saxlanılması və müəyyən olunmuş sənədlərin tərtibi qaydasını; ilkin ödəniş sənədlərinin tərtib edilməsi qaydasını.
-143. İŞ YERLƏRİNİN TƏMİNATÇISI
+143.İŞ YERLƏRİNİN TƏMİNATÇISI
 İşin xüsusiyyəti.
 4-cü dərəcə
 Geniş çeşiddə və adda məsul və qiymətli detalların, mexanizm, birləşmələrin sahələrdə qəbulu, buraxılması və saxlanılması. İş yerlərinin məsul, qiymətli material, tədarük, yarımfabrikat, həmçinin vəsait, alət və texniki sənədlərlə təmin edilməsi. Uçot və hesabatın aparılması. Başa çatmamış istehsalın qalıqlarının çıxarılması. Detal və mexanizmlərin hərəkəti üzrə cədvəllərin tərtib edilməsi. Detal, mexanizm və birləşmələrin çatışmazlığı aşkar edildikdə aktların yığılması və tərtib edilməsi. Məmulat və birləşmələrin keçidinin qrafik üzrə uçotu.
@@ -1598,7 +1610,7 @@ Bilməlidir: detal və mexanizmlərin çeşidini və indekslərini; istifadə ol
 1-ci dərəcə
 Yağ təmizləyici maşına xidmət. Yağın sentrifuqada təmizlənməsi və süzgəcdə süzülməsi. Yağın bir tutumdan digərinə yağ nasosu və vakuum qurğusunun köməyi ilə ötürülməsi. Süzgəc kağızının süzgəc presində dəyişdirilməsi. Ağardıcı torpağın qurudulması və yağın təmizlənməsi və regenerasiyası üçün sorbentlərin salınması. Yağ qablarının yuyulması və təmizlənməsi. Yağların durulducu ilə təmizlənməsi. Çənlərin və adsorberlərin regenerasiyadan sonra təmizlənməsi. İşlənilmiş yağın regenerasiyası, yağtəmizləyici maşınların sökülməsi, təmizlənməsi və yığılması işinin yüksək ixtisaslı regeneratorçunun rəhbərliyi altında yerinə yetirilməsi.
 Bilməlidir: süzgəc presin sentrifuqasının quruluşu haqqında ümumi məlumatı; yağ nasoslarını; yağ yollarının sxemini; aparat və yağ təsərrüfatı avadanlığının yerləşməsini və təyinatını; avadanlığın idarə edilməsi qaydasını; sürtgü yağlarının növlərini; yolların təmizlənməsi, qurulması və regenerasiyasının təyin edilməsini; geniş yayılmış sadə vəsait və nəzarət-ölçü alətlərinin təyinatını və tətbiqi şərtlərini.
-145. İŞLƏNİLMİŞ YAĞIN REGENERATORÇUSU
+145.İŞLƏNİLMİŞ YAĞIN REGENERATORÇUSU
 İşin xüsusiyyəti.
 2-ci dərəcə
 Ağardıcı torpaq, ammiak, silikagel və oksidlə aktivləşdirilmiş alüminiumla işlənilmiş yağın regenerasiyaşı. Doldurulmuş buks materialının regenerasiyası. Məhsul qalığının yağtəmizləyici maşın və vakuum altında buxarla təmizlənməsi və qurudulması. Yağın təmizlənməsi və regenerasiyası prosesinin gedişinə nəzarət. Yağın təhlili üçün nümunənin seçilməsi. Yağın vəziyyətinin rəngə və iyə görə müəyyənləşdirilməsi. Yağtəmizləyici maşın, sentrifuqa, filtr-preslərin, aparatların və digər xidmət olunan avadanlığın sökülməsi, təmizlənməsi, yığılması və cari təmiri.
@@ -1758,7 +1770,7 @@ Bilməlidir: yükvuranın və akkumulyator batareyalarının quruluşunu, yükl�
 3-cü dərəcə
 Pnevmatik yükləyici-boşaldıcı maşının kameralı qurğularının idarə edilməsi, işə salınması və dayandırılması. Nəzarət-ölçü cihazlarının göstəricilərinə əsasən pnevmatik yükləyici-boşaldıcının kameralı qurğu mexanizmlərinin işində olan defektlərin aşkar edilməsi və aradan qaldırılması. Yükləyici-boşaldıcı mexanizmlərinin planlı-xəbərdarlıqlı təmirində iştirak etmək.
 Bilməlidir: pnevmatik yükləyici-boşaldıcı maşının kameralı qurğusunun quruluşunu; nəzarət-ölçü alət və vəsaitlərinin quruluşunu; təyinatını və tətbiqi şərtlərini; yükləyici-boşaldıcının kameralı qurğusunun təmiri qaydalarını.
-176. YÜKLƏYİCİ-BOŞALDICININ MAŞİNİSTİ
+176.YÜKLƏYİCİ-BOŞALDICININ MAŞİNİSTİ
 İşin xüsusiyyəti.
 4-cü dərəcə
 Hidravlik yükləyici-boşaldıcının güc qurğularının idarə edilməsi, işə salınması və dayandırılması. Pnevmatik və hidravlik yükləyici boşaldıcının və köməkçi mexanizmlərinin işinin nəzarət-ölçü cihazlarının göstəricilərinə əsasən tənzimlənməsi. Dizel-generatorun, turbonasosun, boru kəmərlərinin və digər mexanizmlərin işinə nəzarət. Yükləyici boşaldıcı mexanizmlərinin işindəki nasazlıqların müstəqil olaraq aşkar edilməsi və aradan qaldırılması.
@@ -1771,12 +1783,12 @@ Bilməlidir: üzücü pnevmatik yükləyici-boşaldıcı maşın və köməkçi 
 178. KİMYƏVİ-BAKTERİOLOJİ TƏHLİL ÜZRƏ LABORANT
 İşin xüsusiyyəti.
 2-ci dərəcə
-Nümunələrin sınaqlara və analizlərə hazırlanması. Xammal nümunələrinin, pambığın tərkibində nəmliyin olmasını yoxlamaq üçün laboratoriya sınağının keçirilməsi, uduculuq qabiliyyətinin, kapillyarlığının müəyyənləşdirilməsi. Suyun, qida məhsullarının, xammalın, yarımfabrikatların və hazır məmulatların daha yüksək ixtisaslı laborantın rəhbərliyi altında müxtəlif kimyəvi-bakterioloji analizlərin aparılması. Qamışın rənginə görə yetişməsinin müəyyənləşdirilməsi. Qamışın rütubətliyə və zibillənməyə analizlərin aparılması. [^10]
+Nümunələrin sınaqlara və analizlərə hazırlanması. Xammal nümunələrinin, pambığın tərkibində nəmliyin olmasını yoxlamaq üçün laboratoriya sınağının keçirilməsi, uduculuq qabiliyyətinin, kapillyarlığının müəyyənləşdirilməsi. Suyun, qida məhsullarının, xammalın, yarımfabrikatların və hazır məmulatların daha yüksək ixtisaslı laborantın rəhbərliyi altında müxtəlif kimyəvi-bakterioloji analizlərin aparılması. Qamışın rənginə görə yetişməsinin müəyyənləşdirilməsi. Qamışın rütubətliyə və zibillənməyə analizlərin aparılması. [^15]
 Bilməlidir: nümunələrin seçilmə və sənədləşdirmə qaydasını; analiz edilən materialların, xammalın və yanmfabrikatların əsas xassələrini; laboratoriya avadanlığının təyinatını və onlarla rəftar qaydalarını.
 179. KİMYƏVİ-BAKTERİOLOJİ TƏHLİL ÜZRƏ LABORANT
 İşin xüsusiyyəti.
 3-cü dərəcə
-Suyun, qida məhsullarının, xammalın, yarımfabrikatların və hazır məhsulların təsdiq olunmuş metodikalar üzrə müxtəlif kimyəvi-bakterioloji analizlərinin aparılması. Turşuluğun, yağlı karbonlu maddələrin, duzların sıxlığının və i.a. kapillyarlığın, xlorlu, sulfatturşulu və kalsium duzlarının olmasının, yağlı və muma oxşar maddələrin və s. olmasının müəyyənləşdirilməsi. Nəzarət-uçot qeydlərinin aparılması. [^11]
+Suyun, qida məhsullarının, xammalın, yarımfabrikatların və hazır məhsulların təsdiq olunmuş metodikalar üzrə müxtəlif kimyəvi-bakterioloji analizlərinin aparılması. Turşuluğun, yağlı karbonlu maddələrin, duzların sıxlığının və i.a. kapillyarlığın, xlorlu, sulfatturşulu və kalsium duzlarının olmasının, yağlı və muma oxşar maddələrin və s. olmasının müəyyənləşdirilməsi. Nəzarət-uçot qeydlərinin aparılması. [^16]
 Bilməlidir: gördüyü iş həcmində kimyanın əsaslarını və bakteriologiyanın elementar əsaslarını; kimyəvi-bakterioloji analizlərin aparılmasına qoyulan dövlət standartlarının tələblərini; nümunələrin seçilmə və onların sınağa hazırlanma qaydalarını; sınağın lazım olan həcmini; işlək və titrlənmiş məhlulların hazırlanması, bakterioloji mühitin sterilizə üsullarını; sınaq nəticələrinin qeyd sistemini və onların statistik emalı metodlarını.
 180. KİMYƏVİ TƏHLİL ÜZRƏ LABORANT
 İşin xüsusiyyəti.
@@ -2473,7 +2485,8 @@ Bilməlidir: xidmət olunan avadanlığın quruluşunu; suyun təmizlənməsi pr
 Suyun kimyəvi təmizlənməsi prosesinin aparılması: məhsuldarlığı 300 kub metr/saatdan artıq olan qurğuda (aqreqatda) xlorlaşdırma, duzsuzlaşdırma. Kationit və anionit süzgəclərdə və adsorbsiya kolonlarında olan ion mübadilə metodu ilə suyun dərin duzsuzlaşdırılması prosesinin aparılması. Reqlamentdə nəzərdə tutulmuş texnoloji rejimin parametrlərinə: regenerasiya edən məhlulların qatılığına, temperaturuna, təzyiqə, suyun verilmə sürətinə, nəzarət-ölçü cihazlarının göstəricilərinə və kimyəvi analiz nəticələrinə görə nəzarət. Duzsuzlaşdırılmış suyun elektrik keçiriciliyinin ölçülməsi. Tələb olunan xammal miqdarının və məhlul çıxışının hesablanması. Çəkilmiş koaqulyasiya hissəciklərin sudan çıxarılması və soda-əhənglə suyun yumşaldılması. Daxil olan suyun keyfiyyəti dəyişdikcə suyun kimyəvi təmizlənməsinin bütün rejiminin dəyişdirilməsi. Bütün su hazırlığı sisteminin saz işləməsinin, aparatların vaxtında yuyulub təmizlənməsinin və mexanizmlərin bütün hissələrinin yağlanmasının təmin edilməsi. Avadanlığın təmirə hazırlanması və təmirdən sonra qəbul edilməsi. Suyun kimyəvi təmizlənməsi göstəricilərinin istehsalat jurnalında qeyd edilməsi.
 Bilməlidir: suyun kimyəvi təmizlənməsi prosesinin tənzimlənmə qaydalarını; xidmət edilən avadanlığın kinematik sxemlərini; təhlil və hesablamaların aparılma metodikasını.
 292. SÜZÜCÜ-TÖKÜCÜ (DOLDURUCU)
-İşin xüsusiyyəti. 2-ci dərəcə
+İşin xüsusiyyəti.
+2-ci dərəcə
 Turşu, qələvi, süd, patka, əridici, su qatışıqlarının müxtəlif tutumlara qəbulu. Mayenin rezervuara, baka, çənə, konteynerə, çəlləklərə və digər qablara çəkilməklə, ölçülməklə, etiketlərin yapışdırılması, süzgəcdən keçirilməsi ilə tökülməsi. Məhsulun əl ilə qablara tökülməsi. Doldurulmuş qabların ağzının qapanması, daşınması, sarınması və yağlanması. Süzücü maşının və vəsaitlərin yuyulması və təmizlənməsi. Nasosların, tutum və süzücü şəbəkə kommunikasiyasının cari təmiri və yağlanması.
 Bilməlidir: süzülən-doldurulan məhsulların fiziki və kimyəvi xüsusiyyətlərini; maye məhsullarının qəbulu, ötürülməsi və süzülməsi qaydalarını; taralara və onların qapanmasının keyfiyyətinə qoyulan dövlət standartları tələblərini; məhsulun qablara tökülmə normalarını.
 293. SÜZÜCÜ-TÖKÜCÜ (DOLDURUCU)
@@ -2882,21 +2895,427 @@ Bilməlidir: elektrik peçin iş prinsipini; köhnəlmənin temperatur rejimini;
 5-ci dərəcə
 Dəmir filizi xammalının, yüklərin kisələrdə, paketlərdə daşınması, proqramlaşdırıcı qurğuların köməyi ilə müəyyən olunmuş hündürlükdə yığılması zamanı ştabelformalaşdırıcı maşının idarə olunması. Maşının işə hazır olması, onun proqramlaşdırıcı qurğuların köməyi ilə avtomatik işə keçirilməsi. Maşının işinə, havanın təzyiqinə və yağın səviyyəsinə nəzarət. Hava filtrlərinin yoxlanılması və suyun oradan boşaldılması. Fotorelenin, işinin yoxlanılması, onların sazlanması və linzaların təmizlənməsi. Dəmir filizi xammalının, kisədə və paketdə olan yüklərin maşına vaxtında verilməsinə nəzarət. Maşının işində olan nasazlıqların aşkar edilməsi. Maşının cari təmirinin aparılması.
 Bilməlidir: ştabelformalaşdırıcı maşının quruluşunu, kinematikasını, idarəetmə sxemini, tənzimləmə və yağlama qaydalarını; köməkçi mexanizm və aqreqatların qarşılıqlı əlaqəsini; nəzarət-ölçü cihazlarının quruluşunu; maşının tələb olunan iş rejiminə sazlanması qaydalarını.
+355. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ [^17]
+İşin xüsusiyyəti:
+2-ci dərəcə
+Daha yüksək dərəcəli dəmirçi ilə birlikdə müxtəlif çəkic və preslərdə detalların döyülməsi prosesində iştirak. Sobanın qızdırılması, pəstahın sobaya verilməsi, sobadan çıxarılması və karbonlu qatışıqlı poladdan və əlvan metallardan pəstahların döymək üçün qızdırılması. Qaldırıcı-nəqliyyat avadanlığının döşəmədən idarə olunması, yükləri qaldırıb yerini dəyişdirmək üçün onlara çatı qurma.
+Bilməlidir: istifadə edilən çəkic, kürə, sobaların quruluşu haqqında əsas məlumatları və iş prinsiplərini alət və ləvazimatların təyinatını və tətbiqi şəraitini; metalların kürə və sobalarda qızdırılması üsullarını; döymə üçün emal payı və müsaidələr haqqında əsas məlumatları; qaldırıcı-nəqliyyat avadanlığını idarəetmə qaydalarını və çatı qurma işlərinin qaydalarını.
+356. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ
+İşin xüsusiyyəti:
+3-cü dərəcə
+Müxtəlif markalı poladlardan (çoxlegirlənmiş və odadavamlı poladlardan başqa) və əlvan metalların xəlitələrindən sadə və orta mürəkkəbli detal və pəstahların düşən hissəsinin kütləsi 1,5 tona qədər olan çəkiclərdə və gücü 8 MN-ə qədər olan preslərdə döyülməsi. Detalları əymə, dartma, oturtma və düzəltmə işlərinin yerinə yetirilməsi. Sadə və orta mürəkkəbli dəmirçi alətlərinin hazırlanması. Çəkic altında hava borularının döyülüb yastılandırılması. Alt ştamplarında ştamplama. Sadə detalların dəmirçi qaynağı və üzqaynağı. Qaynar metalın çapılması. Pəstahların çəkic altında yığılması.
+Bilməlidir: xidmət edilən çəkic, pres, qızdırıcı soba, qaldırıcı mexanizmlərin quruluşunu; döymə üsullarını, avadanlıq və tərtibatların işə hazırlanması qaydalarını; emal paylarını və döymələr üçün müsaidələri; metalın döymə xassələrini; karbonlu və legirlənmiş poladların xassələrini, qızma və döymə rejimlərini; qızma temperaturunu təyin etmək üçün olan cihazlardan istifadə etmə qaydalarını.
+İş nümunələri:
+1. Bolt, qayka – döymə;
+2. Resor asqılarının, hərəkət edən nəqliyyat vasitələri arabacıqlarının, yolayıranların daraqlarının detallarını – döymə, düzəltmə;
+3. Kartofqazanların dişləri – döymə;
+4. Sümbələr – döymə;
+5. Diametri 20 mm-ə qədər olan çalovlar – döymə;
+6. Açarlar – ştamplama üçün pəstahların döyülməsi;
+7. Çəkiclər, qələmlər, gürzlər, baltalar – döymə;
+8. Kəsiklər üçün sağanaqlar – döymə;
+9. Cüt çarxların oxları – dartma;
+10. Pillə (ayaqyeri), çoxsıralı avtomat, tutacaqlar (sürahilər), kronşteynlər, dirsəklər – əymə;
+11. Böyük kəskilər və fasonlu kəski tutanlar – döymə;
+12. Təkər topu, oxlar, patron yumrucuqları, noxtalar – döymə;
+13. Düz linglər, yastıağız kəlbətinlər, texniki itiağız kəlbətinlər – ştamplama üçün pəstahların döyülməsi;
+14. Düz və bir neçə əyintisi olan daraqlar – döymə;
+15. Günyələr, üçboğazlı borular, fitinqlər – döymə;
+16. Çəkmə gözlükləri – çəkic və pres altında polad sağanağa presləmə;
+17. Flanşlar, halqalar və diametri 300 mm-ə qədər olan dairələr – sonradan deşik basmaqla döymə;
+18. Diametri 300 mm-ə qədər olan dişli çarx – döymə;
+19. Şpon (işgil), tava, bənd – döymə;
+20. Kütləsi 200 kq-a qədər olan sürgüqolu ekssentrikləri – döymə.
+357. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ
+İşin xüsusiyyəti:
+4-cü dərəcə
+Çoxlegirlənmiş və odadavamlı poladlardan sadə və orta mürəkkəbli detal və pəstahların düşən hissəsinin kütləsi 3 tona qədər olan çəkiclərdə və gücü 15 MN-ə qədər olan preslərdə döyülməsi. Müxtəlif markalı poladlardan (çoxlegirlənmiş və odadavamlı poladlardan başqa) və əlvan metalların xəlitələrindən mürəkkəb və xüsusi mürəkkəb detal və pəstahların düşən hissəsinin kütləsi 1,5 tona qədər olan çəkiclərdə və gücü 8 MN-ə qədər olan preslərdə döyülməsi. Müxtəlif markalı poladlardan (çoxlegirlənmiş və odadavamlı poladlardan başqa) və əlvan metalların xəlitələrindən olan sadə və orta mürəkkəbliyə malik detal və pəstahların düşən hissəsinin kütləsi 1,5 tondan 3 tona qədər olan çəkiclərdə və gücü 8 MN-dən 15 MN-ə qədər olan preslərdə döyülməsi. Pəstahların və detalların dartılması, içdiyirləmə, çapılması və məftil çəkmək üçün boruların uclarının tıxanması işlərinin yerinə yetirilməsi. Çətin əriyən metallardan və onların xəlitələrindən ştabiklərin (mismarların) sərbəst döyülməsi. Qalın divarlı halqaların əlavə edilmiş döyəclərlə və xüsusi içdiyirləyici dəzgahlarda içdiyirlənməsi. Mürəkkəb və orta mürəkkəbli detalların dəmirçi qaynağı və üzqaynağı. Verilmiş müsaidəyə və səthin təmizliyinə riayət etməklə şablonla mürəkkəb çertyojlara və eskizlərə əsasən detalların döyülməsi, keçidlərinin ardıcıllığının müəyyən edilməsi. İriölçülü pəstahların çəkic altında yığılması.
+Bilməlidir: müxtəlif tipli çəkic və preslərin quruluşunu; mürəkkəb və məsuliyyətli döymələrin mürəkkəb döymə üsullarını; döymənin texnoloji prosesinin əsas əməliyyatlarının təyin edilməsi qaydalarını; dəmirçi qızdırıcı sobalarının konstruktiv xüsusiyyətlərini; bütün növ dəmirçi alət və tərtibatların quruluşunu; poladların döymə xassələrini; müxtəlif markalı poladların qızma rejimini; pəstahların sobaya doldurulması və qızdırılması qaydalarını; pəstahın uzunluğunun və döymənin həcminin hesablanmasını.
+İş nümunələri:
+Müxtəlif markalı poladlardan (çoxlegirlənmiş və odadavamlı poladlardan başqa) və əlvan metalların xəlitələrindən mürəkkəb və xüsusi mürəkkəb detal və pəstahların düşən hissəsinin kütləsi 1,5 tona qədər olan çəkiclərdə və gücü 8 MN-ə qədər olan preslərdə döyülməsi:
+1. Daxili diametri 500 mm-ə qədər olan bandajlar – döyməklə içdiyirləmə;
+2. Bufer və şveller tirləri, hərəkət edən nəqliyyat vasitələri arabacıqlarının qurşaqları – düzəltmə (hamarlama);
+3. Diametri 40 mm-ə qədər və uzunluğu 4000 mm-ə qədər olan burlar – döymə və hamarlama;
+4. Kütləsi 500 kq-a qədər olan bir, iki və üçdirsəkli vallar – döymə;
+5. Kütləsi 500 kq-a qədər olan flanslı və flanssız vallar – döymə;
+6. Hərəkət edən nəqliyyat vasitəsinin tormoz ling ötürücüsünün avtomatik qarmaqlama detalları – döymə və düzəltmə;
+7. Əlvan metal xəlitələrindən detallar ştamplamaq üçün pəstahlar – döymə;
+8. Həlqələr və zəncirlər – döymə;
+9. Dəmirçi aləti – döymə;
+10. Xüsusi və köməkçi kəski aləti – döymə;
+11. Diametri 20 mm-dən 48 mm-ə qədər olan çalovlar – döymə;
+12. Yaranın kənarlarını aralamaq üçün cərrah qarmaqları, tibbi ginekoloji qaldırıcılar – ştamplamaq üçün pəstahların döyülməsi;
+13. Üstü açıq yük vaqonlarının örtükləri – döymə, düzəltmə;
+14. Xarici diametri 500 mm-ə qədər və hündürlüyü 250 mm-ə qədər olan halqalar – içdiyirləmə;
+15. Diametri 550 mm-ə qədər olan bucurqad üçün tormoz lenti – döymə;
+16. Deşik basmaqla və basmamaqla bilərziyinin (flansın) xarici diametri 300 mm-ə qədər olan birləşdirici muftalar – döymə;
+17. Vaqon oxları – döymə;
+18. Mürəkkəb konfiqurasiyalı dəstək və linglər – döymə;
+19. Torpaq yumşaldan maşınların dayağı – döymə;
+20. Sərnişin vaqonlarının metal sufle – döymə, düzəltmə;
+21. Sapfa – döymə;
+22. Kütləsi 100 kq-a qədər olan sürgü qolu – döymə;
+23. Diametri 500 mm-ə qədər olan nazikdivarlı dişli çarxlar – döymə.
+Müxtəlif markalı poladlardan (çoxlegirlənmiş və odadavamlı poladlardan başqa) və əlvan metalların xəlitələrindən olan sadə və orta mürəkkəbli detal və pəstahların düşən hissəsinin kütləsi 1,5 tondan 3 tona qədər olan çəkiclərdə və gücü 8 MN-dən 15 MN-ə qədər olan preslərdə, həmçinin çoxlegirlənmiş və odadavamlı poladlardan düşən hissəsinin kütləsi 3 tona qədər və gücü 15 MN-ə qədər olan preslərdə döyülməsi:
+1. Kütləsi 1000 kq-a qədər olan pilləli bilərzikli (flanslı) vallar – döymə;
+2. Diametri 500 mm-ə, uzunluğu 250 mm-ə qədər olan içliklərin vtulkaları (oymaqları) – döymə;
+3. Əlvan metal xəlitələrindən pəstahlar – dartma və çapma;
+4. Dəmirçi aləti – döymə;
+5. Yükqaldırma qabiliyyəti 10 t-a qədər olan kranlar üçün ikiuclu qarmaqlar – döyməklə içdiyirləmə;
+6. Müxtəlif konfiqurasiyalı linglər – ştamplamaq üçün pəstahların döyülməsi;
+7. Çoxlegirlənmiş və odadavamlı poladlar – pəstahlar üçün çapılması;
+8. Uzunluğu 2000 mm-ə qədər olan ikibaşlıqlı dartaqlar – döymə;
+9. Diametri 300 mm-dən 500 mm-ə qədər olan flanslar, halqalar və dairələr – deşik basmaqla döymə;
+10. Diametri 300 mm-dən yüksək 500 mm-ə qədər olan dişli çarxlar – döymə.
+358. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ
+İşin xüsusiyyəti:
+5-ci dərəcə
+Müəyyən sortamentli çoxlegirlənmiş və odadavamlı poladlardan mürəkkəb və xüsusən mürəkkəb detal və pəstahların düşən hissəsinin kütləsi 3 tona qədər olan çəkiclərdə və gücü 15 MN-ə qədər olan preslərdə döyülməsi. Külçələrdən müxtəlif profilli və ölçülü detalların düşən hissəsinin kütləsi 8 t-a qədər olan çəkiclərdə və gücü 30 MN-ə qədər olan preslərdə döyülməsi. Əlvan metal xəlitələrindən, müxtəlif markalı poladlardan, həmçinin çoxlegirlənmiş və odadavamlı poladlardan sadə və orta mürəkkəbli detal və pəstahların düşən hissəsinin kütləsi 3 tondan çox olan çəkiclərdə və gücü 15 MN-ə olan preslərdə döyülməsi. Müxtəlif markalı poladlardan (çoxlegirlənmiş və odadavamlı poladlardan başqa) və əlvan metal xəlitələrindən mürəkkəb və xüsusən mürəkkəb detal və pəstahların düşən hissəsinin kütləsi 1,5 tondan 3 tona qədər olan çəkiclərdə və gücü 8 MN-dən 15 MN-ə qədər olan preslərdə döyülməsi. Müəyyən edilmiş emal payına və müsaidəyə riayət etməklə detalların az sayda qızdırılıb döyülməsi. Yuxarıda göstərilən çəkic və preslərdə, mürəkkəb və xüsusi mürəkkəb detal və pəstahların dartılması, yayılması və çapılması işlərinin yerinə yetirilməsi. Müxtəlif markalı poladlardan müxtəlif həcmli (tutumlu) balonların döyülməsi.
+Bilməlidir: hidravlik, buxar-hidravlik preslərin və müxtəlif tipli buxar-hava çəkiclərinin quruluşunu və iş prinsipini; bütün tiplərdən olan dəmirçi alətinin və tərtibatlarının konstruksiyalarını; külçə, yayma və dəmirçi döymələrinin quruluşunu və qüsurlarını.
+İş nümunələri:
+Müxtəlif markalı poladlardan, o cümlədən çoxlegirlənmiş və odadavamlı poladlardan və əlvan metal xəlitələrindən sadə və orta mürəkkəbli detal və pəstahların düşən hissəsinin kütləsi 3 tondan çox olan çəkiclərdə və gücü 15 MN-dən çox olan preslərdə, həmçinin müxtəlif markalı poladlardan (çoxlegirlənmiş və odadavamlı poladlardan başqa) və əlvan metal xəlitələrindən mürəkkəb və xüsusi mürəkkəb detalların və pəstahların düşən hissəsinin kütləsi 1,5 tondan çox 3 tona qədər olan çəkiclər və gücü 8 MN-dən 15 MN-ə qədər olan preslərdə və çoxlegirlənmiş və odadavamlı poladlardan düşən hissəsinin kütləsi 3 tona qədər olan çəkiclərdə və gücü 15 MN-ə qədər olan preslərdə döyülməsi:
+1. Daxili diametri 500 mm-dən çox 2000 mm-ə qədər olan bandajlar – döyməklə içdiyirləmə;
+2. Diametri 400 mm-ə qədər olan avarlı dayaq valları – döymə;
+3. Kütləsi 500 kq-dan çox olan bir, iki və üçdirsəkli vallar – döymə;
+4. Kütləsi 500 kq-dan çox, 10 tona qədər olan (flanslı) vallar – döymə;
+5. Uzunluğu 800 mm-dən çox olan fiqurlu açarlar – döymə;
+6. Xarici diametri 500 mm-dən və hündürlüyü 250 mm-dən çox olan halqalar – içdiyirləmə;
+7. Kran və qaldırıcılar üçün biruclu qarmaqlar – döymə;
+8. Diametri 550 mm-dən çox 1300 mm-ə qədər olan bucurqad üçün tormoz lenti – döymə;
+9. Flansının xarici diametri 300 mm-dən çox olan birləşdirici muftalar, deşik basmaqla və basmamaqla – döymə;
+10. Poladtökən çalovlar üçün stopor – düzəltmə;
+11. Fiqurlu dartaq, şablon üzrə – döymə;
+12. Preslərin çarxqollu mexanizminin sürtküqolu – döymə;
+13. Diametri 500 mm-dən çox olan nazik divarlı dişli çarxlar – döymə;
+14. Metalkəsən detalların şpindeli – döymə.
+Külçədən müxtəlif profilli və ölçülü detalların düşən hissəsinin kütləsi 8 tona qədər olan çəkiclərdə və gücü 30 MN-ə qədər olan preslərdə döyülməsi:
+1. Bir müstəvi üzərində yerləşən altı dirsəyi olan dirsəkli vallar – döymə;
+2. Kütləsi 1000 kq-dan çox olan pilləli (flanslı) vallar – döymə;
+3. Kütləsi 50 kq-dan çox olan ekssentrik vallar – döymə;
+4. Diametri 500 mm-dən çox, uzunluğu 250 mm-dən çox olan içliklər üçün vtulkalar (oymaqlar) – döymə;
+5. Yükqaldırma qabiliyyəti 10 t-dan çox 20 t-a qədər olan kranlar üçün ikiuclu qarmaqlar – döymə;
+6. Traktorların dirsəkli vallarının pərsəngləri – döymə;
+7. Kütləsi 500 kq-dan çox olan linglər, kronşteynlər – döymə;
+8. Kütləsi 20 t-a qədər olan külçələr – dartma və bölmə, pəstahların çalınması;
+9. Diametri 500 mm-dən olan flanslar, halqa və dairələr – deşik basmaqla – döymə;
+10. Böyük güclü mühərriklərin sürtgü qolları – döymə;
+11. Kütləsi 100 kq-dan çox 500 kq-a qədər olan sürtgü qolları – döymə;
+12. Diametri 500 mm-dən çox olan dişli çarxlar – döymə.
+359. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ
+İşin xüsusiyyəti:
+6-cı dərəcə
+Müxtəlif markalı poladlardan, həmçinin çoxlegirlənmiş və odadavamlı, əlvan metal xəlitələrindən mürəkkəb və xüsusən mürəkkəb detal və pəstahların düşən hissəsinin kütləsi 3 tondan çox olan çəkiclərdə və gücü 15 MN-dən çox olan preslərdə döyülməsi. Külçələrdə müxtəlif profilli və ölçülü detalların düşən hissəsinin kütləsi 8 t-dan çox olan çəkiclərdə və gücü 30 MN-dən çox olan preslərdə döyülməsi. Döymənin keçidlərinin daha əlverişli ardıcıllığının təyin edilməsi. Bütün aqreqat və mexanizmlərin işə hazırlanmasının təmin edilməsi, döymələrin keyfiyyətinə nəzarət.
+Bilməlidir: müxtəlif güclü hidravlik, buxar-hidravlik preslərin və buxar-hava çəkiclərinin konstruktiv xüsusiyyətlərini; dəmirçi istehsalında işlədilən dəmirçi qızdırıcı sobalarının, qaldırıcı mexanizmlərinin quruluşunu; sərbəst döymədə istifadə edilən dəmirçi alətinin və tərtibatlarının hazırlanma üsullarını; preslərin, çəkiclərin, ştampların, döyəclərin sıradan çıxmasının əsas səbəblərini və onların qarşısının alınması üsullarını; poladın mexaniki keyfiyyətlərinə döymənin göstərdiyi mənfi təsirlərin aradan qalıdırılması üsullarını; döymələrin kütləsinin və döymə üçün külçələrin ölçülərinin təyin edilməsi üsullarını.
+İş nümunələri:
+Müxtəlif markalı poladlardan, həmçinin çoxlegirlənmiş və odadavamlı poladlardan, əlvan metal xəlitələrindən mürəkkəb və xüsusi mürəkkəb detal və pəstahların düşən hissəsinin kütləsi 3 tondan çox olan çəkiclərdə və gücü 15 MN-dən çox olan preslərdə döyülməsi:
+1. Daxili diametri 2000 mm-dən çox olan bandajlar – döyməklə içdiyirləmə;
+2. Diametri 400 mm-dən çox avarlı dayaq valları – döymə;
+3. Dirsəkləri müxtəlif müstəvilərdə yeləşən, altı dirsəyi olan dirsəkli vallar – döymə;
+4. Kütləsi 10 tondan çox olan bilərzikli (flanslı) vallar – döymə;
+5. Diametri 1300 mm-dən çox olan bucurqad üçün tormoz lenti – döymə;
+6. Qaldırıcı və dartıcı bucurqadlar üçün linglər – döymə;
+7. Domna sobasının böyük konusunu asmaq üçün asqılar – döymə;
+8. Domna sobasının kiçik konuslarının ştanq boruları – döymə;
+Külçələrdən müxtəlif profilli və ölçülü detalların düşən hissəsinin kütləsi 8 tondan çox olan çəkiclərdə və gücü 30 MN-dən çox olan preslərdə döyülməsi:
+1. Kütləsi 10 tondan çox olan, dirsəkləri müxtəlif müstəvilərdə yerləşən çoxdirsəkli vallar – döymə;
+2. Yükqaldırma qabiliyyəti 20 t-dan çox olan kranların ikiuclu qarmaqları – döymə;
+3. Kütləsi 20 tondan çox olan külçələr – dartma, pəstahların çalınması;
+4. Kütləsi 500 kq-dan çox olan sürtgü qolu – döymə;
+5. Domna sobalarının böyük konusunun ştanqları – döymə.
+360. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI
+İşin xüsusiyyəti:
+2-ci dərəcə
+Kontaktlı və nöqtəli qaynaq maşınlarında karbonlu poladdan sadə məmulat, qovşaq, konstruksiya və alətlərin qaynağı. Sadə və orta mürəkkəbli tökmələrdə hava elektrik-kontakt kəsmə qurğularında artıq hissələrin kəsilməsi. Hissə və məmulatların qaynaqdan əvvəl və sonra təmizlənməsi. Hissə və məmulatların tərtibatlarda yerləşdirilməsi.
+Bilməlidir: istifadə olunan kontakt maşınların iş prinsipini və onlara qulluq etmə qaydalarını; kiplənmə, nöqtəli, relyefli və xətli qaynaq birləşmələrinin növlərini və xüsusiyyətlərini; cizgirəsmlərində qaynaq xətlərinin göstərilmə işarələrini; qaynaq edilən materialların və elektrod materiallarının əsas xüsusiyyətlərini; nəzarət-ölçü cihazlarının təyinatını və tətbiqi şərtlərini; elektrotexnikadan elementar – ən sadə məlumatları; qaynaq zamanı alınan qüsurların səbəblərini və onları aradan qaldırma üsullarını; verilmiş rejimə keçmə qaydalarını; sadə cizgirəsminin oxunmasını.
+İş nümunələri:
+1. Avtosamosvalda qaldırıcı mexanizmin yan çənləri – qaynaq etmə;
+2. Avtomobildə səs boğan, sükan çarxlarının karkası, qızdırıcı qol borusunun kranı – qaynaq etmə;
+3. Örtük – qaynaq etmə;
+4. İzolyasiyanın bərkidilmə detalları – qaynaq etmə;
+5. Mufta-borularla qaynaq etmək üçün hazırlanma;
+6. Benzin və yağ çənləri üçün kəmər – qaynaq etmə;
+7. Altlıq – qaynaq etmə;
+8. Düzbucaqlı 30x30 kv.m-dək en kəsikli kəski – qaynaq etmə;
+9. Armatura üçün tor-pilləkən – qaynaq etmə;
+10. Diametri 30 mm-ə qədər dairəvi materialdan olan zəncir – qaynaq etmə;
+11. Müxtəlif tip saatların siferblatı – ayaqcıqları qaynaq etmə.
+361. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI
+İşin xüsusiyyəti:
+3-cü dərəcə
+Kontaktlı və nöqtəli qaynaq maşınlarda konstruksion və tezkəsilən polad, əlvan metal, onların ərintilərindən, qeyri-metal materiallardan detal, qovşaq, konstruksiya, boru kəmərləri və alətlərin qaynaq edilməsi. Hissələrin, valların, ştokların sürtünmək ilə porşenlərə qaynaq edilməsi.
+Hava elektrik-kontakt kəsmə qurğularında mürəkkəb və çox mürəkkəb tökmələrdəki əlavələrin kəsilməsi.
+Bilməlidir: tətbiq edilən kontaktlı maşınların quruluşunu; qaynaq texnologiyasının əsaslarını, qaynaq edilən detallara qoyulan texniki şərtləri, qaynaq zamanı alınan qüsurların səbəblərini; qaynaq xətlərinin keyfiyyətinə nəzarət üsullarını; qaynaq edilən konstruksiyaların cizgirəsmlərinin oxunmasını.
+İş nümunələri:
+Qaynaq etmə:
+1. Platin-titan anodları;
+2. Vaqon arabalarının və tenderlərin buksa və sütun boltları;
+3. Sərnişin vaqonlarında yan tərəf, tavan, döşəmə, çərçivə;
+4. Sərnişin vaqonlarının sinklənmiş hava boruları, sadə karkas və tor;
+5. Dəstlərin bərkidilmə hissələri;
+6. Avtomaşının radiator örtüyünün qanadları, jalyuz və kapotu;
+7. Qapıların karkas və örtüyü;
+8. Avtomobil mühərrikinin dişli çarxları üçün həlqələr;
+9. Kondensator, reyka, şəbəkə və digər radiohissələr;
+10. Avtomobil akkumulyatoru və transformatorun nəqliyyat kronşteynləri;
+11. Avtosamosvalın kuzovu;
+12. Sortlu və profilli metal;
+13. Gəmi mebeli;
+14. Təmiz materialdan panel;
+15. Avtomobil kabinəsinin qabaq şüşəsinin çərçivəsi;
+16. 30x30 kv.mm-dən yuxarı en kəsiyi olan düzbucaqlı kəskilər;
+17. Su və istilik təchizatı şəbəkəsinin xarici və daxili boru kəmərləri;
+18. Texnoloji boru kəməri (I kateqoriya);
+19. Əl tormozunun yükləri;
+20. Velosiped qovşaqları;
+21. Diametri 30 mm-dən yuxarı olan dairəvi materialdan zəncir;
+22. Taxıl üçün şneklər.
+362. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI
+İşin xüsusiyyəti:
+4-cü dərəcə
+Kontaktlı və nöqtəli maşınlarda konstruksiyaların məsul məmulat və qovşaqların, boru kəməri konstruksiyalarının, müxtəlif poladlardan, əlvan metal, ərinti və qeyri-metal materiallardan tutumların qaynaq edilməsi. Sürtünmə ilə mürəkkəb kəsici alətin qaynaq edilməsi.
+Bilməlidir: müxtəlif kontaktlı maşınların quruluşunu; qaynaq edilən materialların mexaniki və texnoloji xüsusiyyətlərini; qulluq edilən kontaktlı maşının prinsipial və quraşdırma elektrik sxemlərinin oxunmasını.
+İş nümunələri:
+Qaynaq etmə:
+1. Yağ və maye yanacaq üçün xüsusi təyinatlı çən;
+2. Taxıl bunkeri;
+3. Dişlə başlığı, buxarpaylayanın dayaqları, kəfkir, buxarpaylayan və tormoz yükləri;
+4. Xüsusi təyinatlı karkas və tor;
+5. Kompressor gövdəsinin möhkəmlik həlqələri;
+6. Avtomobildə qanad kronşteyni, dayaqla idarə olunan pedal və radiator çərçivəsi;
+7. Mufta - boru uclarına qaynaq etmə;
+8. Gəmi korpusunda uzununa birləşmələr;
+9. Buxar təzyiqi 4,0 Mpa-a (38,7 atm) qədər olan buxar qazanlarının boru elementləri;
+10. Aşağı təzyiqli qaz kəmərinin xarici və daxili boruları;
+11. III və IV kateqoriya (qrup) texnoloji boru kəmərləri və buxar, su boruları (III və IV kateqoriya);
+12. Təyyarənin şassi və qanad qovşaqları;
+13. Elektromexaniki filtr (süzgəc);
+14. Avtosamosvalın hidravlik qızdırıcısının silindri;
+15. Azmaqnitli poladdan lövbər zənciri;
+16. Şpanqout;
+17. Metalkəsən dəzgahların elektrik şkafı.
+363. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI
+İşin xüsusiyyəti:
+5-ci dərəcə
+Kontaktlı və nöqtəli maşınlarda xüsusən mürəkkəb məmulatların qovşaq, konstruksiya, boru kəmərlərinin və müxtəlif markalı polad, əlvan metal, ərinti və qeyri-metal materiallarından tutumların qaynaq edilməsi. Qıfılların borulara sürtünmə ilə qaynaq edilməsi.
+Bilməlidir: müxtəlif tip kontaktlı maşınların konstruksiyasını, kinematik sxemlərini, idarə olunmasının elektrik sxemlərini; buraxıcı – tənzimləyici aparatın quruluşunu; qaynaq rejimini təyin etmə prinsipini, məsul qaynaq xətlərinin nəzarət və sınaq üsullarını.
+İş nümunələri:
+Qaynaq etmə:
+1. Bütöv metaldan sərnişin vaqonunda kuzovun yan tərəfləri və damı;
+2. Şpanqoutun qolları;
+3. Təyyarə qanadlarının konsolları;
+4. Alüminium ərintilərindən olan yapışqanqaynaqlı konstruksiyalar (gövdə hissələri, platforma, şpanqout, panel, göyərtə və əlavə tikililər);
+5. Xüsusi təyinatlı böyük qabaritli panel;
+6. Panton;
+7. Hava radiatoru;
+8. Bütün tipdən olan rels;
+9. Resiver;
+10. Təyyarə: qanad və füzelyaj örtüyü;
+11. Stabilizator;
+12. Avtomobil şassi dayaqları üçün travers;
+13. Orta və yüksək təzyiqli qaz təchizatı şəbəkəsinin xarici boru kəmərləri;
+14. I və II kateqoriyalı texnoloji boru kəmərləri, həmçinin buxar və su boru kəmərləri (I və II kateqoriya);
+15. Armatur fermaları;
+16. Təzyiqli boru üçün silindr;
+17. 4,0 Mpa-dan (38,7 atm) yuxarı təzyiqli buxar qazanlarının boru elementləri.
+Qeyd: Özüyeriyən calaq-qaynaq maşınlarında səhra şəraitində və özünün qidalanma mənbələrindən işləyən maşınlarda görülən işlər I dərəcə yuxarı tarifləşdirilir.
+364. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI
+İşin xüsusiyyəti:
+1-ci dərəcə
+Daha yüksək ixtisaslı elektrik qaynaqçısının rəhbərliyi altında qaynaq tikişin bütün vəziyyətlərində detal, məmulat və konstruksiyaların tutması. Məmulat və qovşaqların qaynaq üçün hazırlanması və qaynaq edildikdən sonra tikişlərin təmizlənməsi. Mühafizə qazında qaynaq prosesində qaynaq tikişin əks tərəfdən mühafizəsinin təmin olunması.
+Bilməlidir: elektrik qaynaq maşın və aparatların quruluşu haqqında əsas məlumatları; əsas tutma üsullarını; tikişin qaynaq üçün hazırlanma formalarını; mühafizə qazlarında qaynaq zamanı tikişin mühafizəsini təmin etmə qaydalarını; balonların quruluşunu, onların rənglərini və onlarla rəftar qaydalarını.
+365. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI
+İşin xüsusiyyəti:
+2-ci dərəcə
+Karbonlu poladlardan sadə detal, qovşaq və konstruksiyaların qaynaq tikişinin aşağı və şaquli vəziyyətdə əl ilə qövsü və plazmalı qaynaq edilməsi, sadə qeyri-məsul detalların lehimlənib calanması. Məmulat və detalların qaynaqdan əvvəl qızdırılması. Detal, məmulat və konstruksiyaların bütün vəziyyətlərdə tutması. Sadə çertyojların oxunması.
+Bilməlidir: işdə tətbiq olunan qövsü qaynaq üçün sabit və dəyişən cərəyanla işləyən elektrik qaynaq maşın və aparatların iş prinsipini; elektrik qaynaq aparatlarına xidmət qaydalarını, qaynaq birləşmə və tikişlərin növlərini; məmulat kənarlarının qaynaq üçün hazırlanmasını; qaynaq tikişlərin çertyojda işarələnməsini; tətbiq olunan elektrodların və qaynaq edilən metal və ərintilərin əsas xassələrini; nəzarət-ölçü cihazların təyinatı və tətbiq şərtlərini; qaynaq zamanı yaranan deformasiyaların səbəblərini və onların qarşısını alma üsullarını; mühafizə qazında qaynaq barədə ümumi məlumatları; mühafizə qazında əriməyən elektrodla qaynaq üçün odluğun quruluşunu.
+İş nümunələri:
+1. Trasformator çəni – avtomatik qaynaq üçün divarları qaynaq etmə;
+2. Asma tir, tam metal vaqon və elektroseksiya vaqonun resoraltı və resorüstü tirləri – gücləndirici bucaqları, istiqamətləndirici və mərkəzləndirici halqaları qaynaq etmə;
+3. Yayma tiri – nişanlar üzrə nöqtələri və tutucu zolaqları qaynaq etmə;
+4. Buxar qazanının boyka və şablotu – lehimləmə;
+5. Platforma və metal vaqonların çərçivə diafraqması – qabırğaları qaynaq etmə;
+6. Jerebeyka – qaynaq etmə;
+7. Yük vaqonunda tormoz sahəsinin karkas və detalları və sərnişin vaqonunda pəncərə karkası – qaynaq etmə;
+8. Kənd təsərrüfatı maşınlarında hasar örtüyü və başqa zəif yüklənmiş qovşağı – qaynaq etmə;
+9. Taxıl biçənin kronşteyni, tormoz idarə mexanizminin valı – qaynaq etmə;
+10. Avtosamosvalın çərçivəaltı kronşteyni – qaynaq etmə;
+11. Resor bənd və altlığı – qaynaq etmə;
+12. Polad qəlib qutusu – qaynaq etmə;
+13. Transformator bakının çərçivəsi – qaynaq etmə;
+14. Çarpayı döşəyinin çərçivəsi, qın və rombşəkilli torlar – qaynaq etmə;
+15. Sadə kəsiklər – tezkəsicini lehimləmə və bərk ərintini əritmə;
+16. Polad və çuqundan xırda tökmələr – emal olunmayan yerlərdəki boşluqları lehimləmə.
+366. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI
+İşin xüsusiyyəti:
+3-cü dərəcə
+Karbonlu poladlardan orta mürəkkəbli detal, qovşaq və konstruksiyaların və konstruksion poladlardan, əlvan metal və ərintilərdən sadə detalların bütün vəziyyətlərdə, tavandan başqa, əl ilə qövsü və plazma ilə qaynaq edilməsi. Azkarbonlu, legirlənmiş, xüsusi poladlardan, çuqun, əlvan metallardan orta mürəkkəbli detalların bütün vəziyyətlərdə əl ilə qövsü oksigenlə kəsilməsi, yonulması. Karbonlu və konstruksion poladlardan olan aşınmış sadə alətlərin, detalların lehimlənməsi.
+Bilməlidir: tətbiq olunan elektrik qaynaq maşınların və qaynaq kameraların quruluşunu; oksigenlə kəsmədən (yonmadan) sonra qaynaq tikişinə və səthinə qoyulan tələbləri; elektrod sürtkülərinin xassələri və əhəmiyyətini; qaynaq tikişlərinə əsas nəzarət növlərini; poladın markalarından asılı olaraq elektrod markalarının seçilmə qaydalarını; qaynaq məmulatlarda daxili gərginliyin və deformasiyaların yaranma səbəblərini və onların aradan qaldırılma tədbirlərini.
+İş nümunələri:
+1. Kəsici və biter barabanı, traktora qoşulan arabacığın qabaq və arxa oxları, kombayn və xederin dişlə və çərçivəsi, taxıl biçənin şnekləri, dırmıq və kələfaçanı – qaynaq etmə;
+2. Dəmiryol vaqonlarının yan tərəfi, keçid meydançası, ayaqaltı, örtüyü – qaynaq etmə;
+3. Reyd siqnal üzgəci və çəlləyi, artsipər və ponton – qaynaq etmə;
+4. Elektrik maşının valı – boyuncuqları lehimləmə;
+5. Yük vaqonlarında kuzovun karkas detalları – qaynaq etmə;
+6. Kulis mexanizmin detalı – deşikləri lehimləmə;
+7. İdarəetmə pultu və lövhəsi üçün karkas – qaynaq etmə;
+8. Dayaq vərdənə – qaynaq etmə;
+9. Kilblok – qaynaq etmə;
+10. Yığma örtüklər, isitmə qazanı – qaynaq etmə;
+11. Yük avtomobilinin tormoz qəlibi, örtüyü, arxa körpünün yarımoxları – qaynaq etmə;
+12. Artqurğusu üçün konstruksiya, detal və qovşaq – qaynaq etmə;
+13. Elektrik partlayış qorxulu aparaturanın korpusu – qaynaq etmə;
+14. Yük qaldırıcı kran – çarxları lehimləmə;
+15. Avtosamosvalın kuzovu – qaynaq etmə;
+16. Parovoz dişləsinin çərçivəsi – lehimləmə;
+17. Teplovozun çərçivələri – konduktor, döşənək təbəqələri, detalları qaynaq etmə;
+18. Fasonlu kəskilər və sadə ştamplar – tezkəsicini və bərk ərintini qaynaq edib lehimləmə;
+19. Kiçik ölçülü dəzgahların özülü – qaynaq etmə;
+20. Dayaq, bunker şəbəkəsi, keçid meydançaları, pilləkən, çəpər məhəccəri, döşənək, qazan örtüyü – qaynaq etmə;
+21. Təbəqə karbonlu poladdan hündürlüyü 30 m-dək olan tüstü və ventilyasiya boruları – qaynaq etmə;
+22. Qazanlarda əlaqələndirici tüstü boruları və buxarqızdırıcıların boruları – qaynaq etmə;
+23. Qızdırılmış borular – burtları lehimləmə;
+24. Su üçün təzyiqsiz boru kəməri (magistraldan başqa) – qaynaq etmə;
+25. Su və istilik təchizatının xarici və daxili şəbəkəsinin boru kəmərləri – stasionar şəraitdə qaynaq etmə;
+26. Dişli çarx – dişləri lehimləmə.
+367. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI
+İşin xüsusiyyəti:
+4-cü dərəcə
+Konstruksion poladlardan, çuqun, əlvan metal və ərintilərdən orta mürəkkəbli aparat detallarının, karbonlu poladlardan mürəkkəb detal, qovşaq, konstruksiya və boru kəmərlərinin bütün vəziyyətlərdə əl ilə qövsü və plazma ilə qaynaq edilməsi. Yüksəkkarbonlu, xüsusi poladlardan, çuqun, əlvan metaldan mürəkkəb məsul detalların əl ilə oksigenlə kəsilməsi (yonulması), çuqundan olan konstruksiyaların qaynaq edilməsi. İsidilmiş balon və boruların, maşın, mexanizm və konstruksiya detallarında qüsurların lehimlənməsi. Mürəkkəb detal, qovşaq və alətlərin lehimlənməsi. Mürəkkəb qaynaq metal konstruksiyaların çertyojlarının oxunması.
+Bilməlidir: müxtəlif elektrik qaynaq aparatlarının quruluşunu; dəyişən və sabit cərəyanla qaynaq və qövsü kəsmənin xüsusiyyətlərini; nəzarət atmosferi olan kameralarda məmulatların qaynaq texnologiyasını; gördüyü işin həcmində elektrotexnikanın əsas qanunlarını; qaynaq tikişləri sınama üsullarını; qaynaq tikişlərdəki qüsurların növlərini və onların qarşısını alma və aradan qaldırma metodlarını; cihazlar üçün qaynaq rejimlərinin seçmə prinsiplərini; elektrodların marka və növlərini; qaynaq edilən metalların mexaniki xassələrini.
+İş nümunələri:
+1. Transformator çəni – qısa boruları əlavə qaynaq etmə, çıxış qutularını, soyutma qutularını, cərəyan dirəklərini və bakın qapaqlarını qaynaq etmə;
+2. Karbonlu poladdan təzyiqsiz işləyən aparat, qab, tutumlar – qaynaq etmə;
+3. Aparıcı dəmir-beton konstruksiyaların armaturu – qaynaq etmə;
+4. Sükan balleri, avar valın kronşteyni – lehimləmə;
+5. Qazan odluqları qarnituru və korpusu – qaynaq etmə;
+6. Çuqundan detallar – qaynaq etmə, isidilməklə və isidilməməklə lehimləmə;
+7. Sənaye sobası və qazanın karkası – qaynaq etmə;
+8. Hidravlik turbinin işlək çarxlarının kameraları – qaynaq etmə və lehimləmə;
+9. Motor karteri – qaynaq etmə;
+10. İşlənmiş qaz kollektoru və boruları – qaynaq etmə;
+11. Hidravlik turbinin tənzimləyici halqaları – qaynaq etmə və lehimləmə;
+12. Taxıl biçənin aparıcı çarxlarının korpusu və körpüsü – qaynaq etmə;
+13. Kompressor korpusu, hava kompressorlarının aşağı və yüksək təzyiqli silindrləri – çatları lehimləmə;
+14. 25000 kVt-dək gücü olan turbinin dayandırıcı klapanlar korpusu – qaynaq etmə;
+15. Diametri 3500 mm-dək olan rotorun korpusu – qaynaq etmə;
+16. Boru kəmərləri üçün bərkidicilər və dayaqlar – qaynaq etmə;
+17. Teplovoz arabacığının kronşteyni və şkvoren bərkidiciləri – qaynaq etmə;
+18. Böyük qalınlığı olan təbəqələr (zireh) – qaynaq etmə;
+19. Dor, qazma və istismar buruqları (vışka) – sex şəraitində qaynaq etmə;
+20. Maili dirək, yarım ox, təyyarə şassisinin dayaqları – qaynaq etmə;
+21. Elektrik maşının özül tavaları – qaynaq etmə;
+22. Toz-qaz hava ötürücüləri, istilik verənləri və elektrik süzgəclərin qovşaqları – qaynaq etmə;
+23. Transportyorun çərçivəsi – qaynaq etmə;
+24. Neft məhsulları üçün 1000 kub m-dən az tutumu olan çənlər- qaynaq etmə;
+25. Rels və yığma çarpazlar – uclarını lehimləmə;
+26. Hava ilə soyudulan turbogeneratorun statoru – qaynaq etmə;
+27. Daşqıranın çatısı – qaynaq etmə;
+28. Elektrik maşının qaynaq-tökmə çatısı və korpusu – qaynaq etmə;
+29. İriqabaritli dəzgahın çuqun çatısı – qaynaq etmə;
+30. Yayma dəzgahın işlək qaldırıcı qurğusunun çatısı – lehimləmə;
+31. Su təchizatı və istilik təchizatının xarici və daxili şəbəkəsinin boru kəmərləri – quraşdırmada qaynaq etmə;
+32. Qaz təchizatı şəbəkəsinin aşağı təzyiqli daxili və xarici boru kəmərləri – stasionar şəraitdə qaynaq etmə;
+33. Texnoloji boru kəməri (V kateqoriya) – qaynaq etmə;
+34. Mürəkkəb frez və ştamplar – tezkəsicini və bərk ərintini qaynaq etmə və lehimləmə;
+35. Faxverk, bənd, fənər, monorels – qaynaq etmə;
+36. Avtomaşın blokunun silindri – boşluqları lehimləmə;
+37. Avtomobil sisternləri – qaynaq etmə.
+368. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI
+İşin xüsusiyyəti:
+5-ci dərəcə
+Müxtəlif poladlardan, əlvan metallardan və ərintilərdən olan mürəkkəb və məsul aparat, qovşaq və boru kəmərlərinin əl ilə qövsü və plazmalı qaynaq edilməsi. Mürəkkəb şəraitdə işləyən məsul mürəkkəb tikinti və texnoloji konstruksiyaların əl ilə qövsü və plazmalı qaynaq edilməsi. Yüksəkkarbonlu, legirlənmiş və xüsusi poladlardan və çuqundan olan xüsusən mürəkkəb və məsul detalların əl ilə qövsü oksigenlə kəsilməsi (yonulması). Blok şəklində icra olunmuş məsul konstruksiyaların bütün vəziyyətlərdə qaynaq edilməsi. Maşın, mexanizm və konstruksiyaların məsul detallarında qüsurların lehimlənməsi. Xüsusən mürəkkəb və məsul detal və qovşaqların lehimlənməsi.
+Bilməlidir: müxtəlif tipli qaynaq maşınların elektrik sxemlərini və konstruksiyasını; qaynaq edilən metalların, müxtəlif markalı elektrodlarla lehimlənmiş metal və yonulmaya məruz qalmış tökmələrin texnoloji xassələrini; nəzarət atmosferi olan kameralarda məsul məmulatların qaynaq texnologiyasını; tikişlərin qoyulmasında texnoloji ardıcıllığın və qaynaq rejimlərinin seçilməsini; məsul qaynaq tikişlərin sınanma və nəzarət üsullarını; xüsusən mürəkkəb qaynaq metal konstruksiyaların çertyojlarının oxunması.
+İş nümunələri:
+1. Karbonlu poladlardan təzyiq altında işləyən və legirlənmiş poladlardan təzyiqsiz işləyən aparat və qablar – qaynaq etmə;
+2. Marten sobasının armaturu – işləyən avadanlığın təmiri zamanı qaynaq etmə;
+3. Aparıcı və məsul dəmir-beton konstruksiyaların armaturu, özül, sütun, arakəsmə və s. – qaynaq etmə;
+4. Nadir güclü transformator çəni– qaldırıcı qarmaqları, domkrat bəndlərini, dinamik yük altında işləyən paslanmayan tavaları əlavə qaynaq etməklə qaynaq;
+5. Lokomotiv və vaqon arabacığın çərçivəsi, onurğa (arxa), bufer, şkvoren tirləri, vaqon kuzovun ferması – qaynaq etmə;
+6. Kran arabacığın tir və traversi, pərsənglər (balansir) – qaynaq etmə;
+7. 30 t-dan az yükqaldırma qabiliyyətinə malik körpü kranların aşırım tirləri – qaynaq etmə;
+8. 4,0 Mpa-a (38,7 atm) qədər olan təzyiqli qazan barabanı – qaynaq etmə;
+9. Təbəqə metaldan olan tikinti və texnoloji konstruksiya blokları (havaqızdırıcılar, skrubber, domna sobasının qapağı, separator, reaktor, domna sobasının qaz yolları və s.) – qaynaq etmə;
+10. Dizelin silindr bloku və su kollektoru – qaynaq etmə;
+11. İri dirsəkli val – qaynaq etmə;
+12. Neft məhsulları üçün 5000 kub m və daha böyük həcmli çənlər və qazholder – stasionar şəraitdə qaynaq etmə;
+13. Qaz və neft məhsulları kəməri – qəfəsədə qaynaq etmə;
+14. Xüsusi mürəkkəb maşın və mexanizmlərin detalları (domna sobasında doldurma aparatı, turbinin avarlı vinti və pərləri, yayma dəzgahının valcıqları və s.) – xüsusi bərk, aşınmaya davamlı və korroziyaya davamlı materiallarla lehimləmə;
+15. Məsul maşın, mexanizmin və konstruksiyaların döymə, ştamplama və tökmə detalları (turbinin avarlı vinti və pərləri, mühərrikin silindr bloku və s.) - qüsurları lehimləmə;
+16. Yüksək təzyiq altında işləyən marten sobaları üçün kessonlar- qaynaq etmə;
+17. Sütun, bunker, çatı və çatıaltı ferma, estakada tirləri və s. – qaynaq etmə;
+18. Radiodor, radioqüllə və EOX dayaq konstruksiyaları – qaynaq etmə;
+19. Pres və gürzlərin başlıq korpusu, travers, özül və digər mürəkkəb qovşaqlar – qaynaq etmə;
+20. Diametri 3500 mm-dən artıq olan rotorun korpusu – qaynaq etmə;
+21. Gücü 25000 kVt-dan çox olan turbinin stopor (tormoz) korpusu – qaynaq etmə;
+22. Qazma və yükləmə maşınları, kömür kombaynları və şaxta elektrovozların korpusları – qaynaq etmə;
+23. Pərlərin və hidravlik turbinlərin qapaq, stator və üzlüyü – qaynaq etmə;
+24. Dor, qazma və istismar buruqları (vışka) – qaynaq etmə;
+25. Qazma buruqları və üçdizelli ötürücülər üçün yüksəklegirlənmiş qazma borularından özüllər – qaynaq etmə;
+26. Yeriyən ekskavator aqreqatı üçün özül tavalar – qaynaq etmə;
+27. Avtomobil və dizelin çərçivə və qovşaqları – qaynaq etmə;
+28. Lokomotivin şkvoren və dizelaltı çərçivələri – qaynaq etmə;
+29. Neft məhsulları üçün 1000-5000 kub m həcmli çənlər – quraşdırmada qaynaq etmə;
+30. Aparıcı yığma dəmir-beton konstruksiyaların armatura elementlərində birləşmələr – qaynaq etmə;
+31. Təzyiqi 4,0 Mpa-a (38,7 atm) qədər olan buxar qazanın boru elementləri – qaynaq etmə;
+32. Qaz təchizatı şəbəkəsinin aşağı təzyiqli xarici və daxili boru kəmərləri – quraşdırmada qaynaq etmə;
+33. Qaz təchizatı şəbəkəsinin orta və yüksək təzyiqli xarici və daxili boru kəmərləri – stasionar şəraitdə qaynaq etmə;
+34. III və IV kateqoriya (qrup) texnoloji, su və buxar boru kəmərləri – qaynaq etmə;
+35. Təyyarə şassisinin motoraltı çərçivə qovşağı və amortizator silindri – qaynaq etmə;
+36. Şin, lent və onlar üçün əlvan metaldan kompensator – qaynaq etmə.
+369. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI
+İşin xüsusiyyəti:
+6-cı dərəcə
+Müxtəlif poladlardan, əlvan metallardan və ərintilərdən olan xüsusən mürəkkəb və məsul aparat, qovşaq, konstruksiya və boru kəmərlərinin əl ilə qövsü və plazmalı qaynaq edilməsi. Dinamik və vibrasiya edən yüklər altında işləyən, xüsusən məsul tikinti və texnoloji konstruksiyaların və xüsusən mürəkkəb konfiqurasiyalı konstruksiyaların əl ilə qövsü və qaz elektrik qaynaq edilməsi. Məhdud qaynaq qabiliyyətinə malik metal və ərintilərdən, həmçinin titandan və titan ərintilərindən olan eksperimental konstruksiyaların qaynaq edilməsi. Blok şəklində icra edilmiş xüsusən məsul konstruksiyaların qaynaq tikişinin bütün vəziyyətlərində qaynaq edilməsi.
+Bilməlidir: xidmət edilən avadanlığın konstruksiyasını; titan ərintilərinin müxtəlif növlərini, onların qaynaq və mexaniki xassələrini, korroziyanın növlərini və onu törədən amilləri; qaynaq edilən məmulatların xüsusi sınama metodlarını və hər birinin təyinatını; nəzarət atmosferi olan kameralarda sistemin boşaldılma sxemini; qaynaq birləşmələrin termiki emalının əsas növlərini; qaynaq tikişlərin metalloqrafiyası üzrə lazımi məlumatları.
+İş nümunələri:
+1. Marten sobasının işlək sahələrinin tirləri, metallurgiya müəssisələrində bunker və boşaltma estakada konstruksiyaları, ağır iş rejimli kran üçün kranaltı tirlər, yeriyən ekskavatorun oxları – qaynaq etmə;
+2. 30 t-dan yuxarı yükqaldırma qabiliyyətinə malik körpü kranların aşırım tirləri – qaynaq etmə;
+3. Təzyiqi 4,0 Mpa-dan (38,7 atm) çox olan qazan barabanları – qaynaq etmə;
+4. Neft məhsulları üçün həcmi 5000 kub m-dən çox olan çənlər və qazholder – quraşdırmada qaynaq etmə;
+5. Magistral qaz-neft məhsulları kəməri – quraşdırmada qaynaq etmə;
+6. Vakuum və kriogen tutum, qalpaq, kürə və boru kəməri – qaynaq etmə;
+7. Sferik və damcıvari tutumlar və örtüklər – qaynaq etmə;
+8. Boru və muftanın qazma açarları – ikiqat tikişlə qaynaq etmə;
+9. Qaz turbokompressorun, buxar turbinin, güclü hava üfürücülərin işlək çarxları – pər və kürəcikləri əlavə qaynaq etmə;
+10. Amonyak sintezi – qaynaq etmə;
+11. Radiodor, teleqüllə və EOX dirəklərinin konstruksiyası – quraşdırmada qaynaq etmə;
+12. Buxar turbinin qutuları – qaynaq etmə və boşluqları lehimləmə;
+13. Hidrogen və hidrogen-su ilə soyudulan iri turbogeneratorun stator korpusu – qaynaq etmə;
+14. Ağır dizelin mühərrikinin və preslərin korpusu – qaynaq etmə;
+15. Gəmi buxar qazanı – dibi əlavə qaynaq etmə, birqat calaq tikişi ilə məsul qovşaqları qaynaq etmə;
+16. Yüngül alüminium – manqan ərintisindən konstruksiyalar – qaynaq etmə;
+17. Qazma baltanın pəncə və şaroşkası, qazma buxarkeçiricilər – qaynaq etmə;
+18. Neft və qaz kəmərləri – yarıqları ləğv etdikdə;
+19. Neft və qaz quyularının və konturlanmış su yeritmə quyularının dövrəsini boru kəməri ilə toxuma – qaynaq etmə;
+20. İkilaylı poladdan və başqa bimetaldan çən və konstruksiya – qaynaq etmə;
+21. Açılmış formada dəmir-beton konstruksiya armaturunun içliyi – vanna üsulu ilə qaynaq etmə;
+22. Metal və dəmir-beton körpülərin aşırım tirləri – qaynaq etmə;
+23. Təzyiqi 4,0 MPa (38,7 atm)-dən yuxarı olan buxar qazanın boru elementləri – qaynaq etmə;
+24. Təzyiqli boru kəməri hidroelektrik stansiya turbinin spiral kamerası və işlək çarxın kamerası – qaynaq etmə;
+25. Qaz təchizatı şəbəkəsinin orta, yüksək təzyiqli xarici boru kəmərləri – quraşdırmada qaynaq etmə;
+26. I və II kateqoriya (qrup) texnoloji, su və buxar boru kəmərləri – qaynaq etmə.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı
+1. 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905030031, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 may 2019-cu il)
 2. 31 oktyabr 2022-ci il tarixli 22050000319 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210310319, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2022-ci il)
 3. 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il)
 4. 28 sentyabr 2023-cü il tarixli 3-17/3-5-28/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309283528, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2023-cü il)
+5. 28 yanvar 2026-ci il tarixli 3-17/3-5-5/2026 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202601287355, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” “18. Qapıçı” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasında “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
-[^2]: 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı ilə “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “19.QARDEROBÇU” peşəsinin “İşin xüsusiyyəti” hissəsinin ikinci abzasında “Əlillərə və qocalara” sözləri “Ahıllara və əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.
-[^3]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” “25. Desinfektor” peşəsinin “İşin xüsusiyyətləri” hissəsinin ikinci abzasında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
-[^4]: 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı ilə “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “33.ESKALATOR NÖVBƏTÇİSİ” peşəsinin “İşin xüsusiyyəti” hissəsinin dördüncü cümləsində “əlil və qocalara” sözləri “ahıllara və əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.
-[^5]: 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı ilə “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “61.SOYUNUB GEYİNMƏ OTAĞININ NÖVBƏTÇİSİ” peşəsinin “İşin xüsusiyyəti” hissəsinin beşinci cümləsində “Qoca və əlillərə” sözləri “Ahıllara və əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.
-[^6]: 31 oktyabr 2022-ci il tarixli 22050000319 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210310319, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2022-ci il) ilə “Fəhlə peşələri və işlərin vahid tarif-ixtisas sorğu kitabçası”nın (hissə 1) “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “65. HAMAM XİDMƏTÇİSİ” peşəsinin “İşin xüsusiyyəti” hissəsinin birinci abzasının dördüncü cümləsində “şikəstlərə və qocalara” sözləri “xəsarət almış, əlilliyi olan şəxslərə və ahıllara” sözləri ilə əvəz edilmişdir.
-[^7]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “24. Balon sınaqçısı” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
-[^8]: 28 sentyabr 2023-cü il tarixli 3-17/3-5-28/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309283528, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2023-cü il) ilə “Fəhlə peşələri və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nın (hissə 1) “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “79. QƏBULEDİCİ TELEVİZİYA ANTENALARININ RADİO MONTYORU” peşəsinin “İşin xüsusiyyəti” hissəsinin dördüncü cümləsində “verilişlərin” sözü “proqramların” sözü ilə əvəz edilmişdir.
-[^9]: 28 sentyabr 2023-cü il tarixli 3-17/3-5-28/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309283528, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2023-cü il) ilə “Fəhlə peşələri və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nın (hissə 1) “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “82. QƏBULEDİCİ TELEVİZİYA ANTENALARININ RADİO MONTYORU” peşəsinin “İşin xüsusiyyəti” hissəsinin birinci cümləsində “verilişlərini” sözü “proqramlarını” sözü ilə, üçüncü, dördüncü və beşinci cümlələrində və “Bilməlidir” hissəsinin birinci abzasında “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
-[^10]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “178. KİMYƏVİ-BAKTERİOLOJİ TƏHLİL ÜZRƏ LABORANT” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasının üçüncü cümləsində “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
-[^11]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “179. KİMYƏVİ-BAKTERİOLOJİ TƏHLİL ÜZRƏ LABORANT” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasının birinci cümləsində “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^1]: 28 yanvar 2026-ci il tarixli 3-17/3-5-5/2026 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202601287355, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2026-cı il) ilə “Bütün sahələr üçün ümumi olan fəhlə peşələrinin adları və dərəcələr diapazonu”nun “I FƏSİL. Bütün sahələr üçün ümumi olan, əməyin ixtisas dərəcələri üzrə tarifləşdirilməyən fəhlə peşələri” cədvəlinin “Səhifə” sütunu ləğv edilmişdir.
+[^2]: 28 yanvar 2026-ci il tarixli 3-17/3-5-5/2026 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202601287355, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2026-cı il) ilə “Bütün sahələr üçün ümumi olan fəhlə peşələrinin adları və dərəcələr diapazonu”nun “I FƏSİL. Bütün sahələr üçün ümumi olan, əməyin ixtisas dərəcələri üzrə tarifləşdirilməyən fəhlə peşələri” cədvəlinə yeni məzmunda 51-ci sətir əlavə edilmişdir.
+[^3]: 28 yanvar 2026-ci il tarixli 3-17/3-5-5/2026 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202601287355, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2026-cı il) ilə “Bütün sahələr üçün ümumi olan fəhlə peşələrinin adları və dərəcələr diapazonu”nun “II FƏSİL. Bütün sahələr üçün ümumi olan, əməyin ixtisas dərəcələri üzrə tarifləşdirilən fəhlə peşələri” cədvəlinin “Səhifə” sütunu ləğv edilmişdir.
+[^4]: 28 yanvar 2026-ci il tarixli 3-17/3-5-5/2026 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202601287355, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2026-cı il) ilə “Bütün sahələr üçün ümumi olan fəhlə peşələrinin adları və dərəcələr diapazonu”nun “II FƏSİL. Bütün sahələr üçün ümumi olan, əməyin ixtisas dərəcələri üzrə tarifləşdirilən fəhlə peşələri” cədvəlinə yeni məzmunda 110-112-ci sətirlər əlavə edilmişdir.
+[^5]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” “18. Qapıçı” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasında “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^6]: 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905030031, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 may 2019-cu il) ilə “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “19.QARDEROBÇU” peşəsinin “İşin xüsusiyyəti” hissəsinin ikinci abzasında “Əlillərə və qocalara” sözləri “Ahıllara və əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.
+[^7]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” “25. Desinfektor” peşəsinin “İşin xüsusiyyətləri” hissəsinin ikinci abzasında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^8]: 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905030031, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 may 2019-cu il) ilə “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “33.ESKALATOR NÖVBƏTÇİSİ” peşəsinin “İşin xüsusiyyəti” hissəsinin dördüncü cümləsində “əlil və qocalara” sözləri “ahıllara və əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.
+[^9]: 3 may 2019-cu il tarixli 190500031 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905030031, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 may 2019-cu il) ilə “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “61.SOYUNUB GEYİNMƏ OTAĞININ NÖVBƏTÇİSİ” peşəsinin “İşin xüsusiyyəti” hissəsinin beşinci cümləsində “Qoca və əlillərə” sözləri “Ahıllara və əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.
+[^10]: 31 oktyabr 2022-ci il tarixli 22050000319 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210310319, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2022-ci il) ilə “Fəhlə peşələri və işlərin vahid tarif-ixtisas sorğu kitabçası”nın (hissə 1) “I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ” üzrə “65. HAMAM XİDMƏTÇİSİ” peşəsinin “İşin xüsusiyyəti” hissəsinin birinci abzasının dördüncü cümləsində “şikəstlərə və qocalara” sözləri “xəsarət almış, əlilliyi olan şəxslərə və ahıllara” sözləri ilə əvəz edilmişdir.
+[^11]: 28 yanvar 2026-ci il tarixli 3-17/3-5-5/2026 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202601287355, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2026-cı il) ilə “Bütün sahələr üçün ümumi olan fəhlə peşələrinin adları və dərəcələr diapazonu”n I FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “69. HİDROTEXNİKİ OBYEKTLƏRƏ BAXAN” hissəsindən sonra yeni məzmunda “70. QAYNAQÇI” hissəsi əlavə edilmişdir.
+[^12]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “24. Balon sınaqçısı” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^13]: 28 sentyabr 2023-cü il tarixli 3-17/3-5-28/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309283528, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2023-cü il) ilə “Fəhlə peşələri və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nın (hissə 1) “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “79. QƏBULEDİCİ TELEVİZİYA ANTENALARININ RADİO MONTYORU” peşəsinin “İşin xüsusiyyəti” hissəsinin dördüncü cümləsində “verilişlərin” sözü “proqramların” sözü ilə əvəz edilmişdir.
+[^14]: 28 sentyabr 2023-cü il tarixli 3-17/3-5-28/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309283528, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2023-cü il) ilə “Fəhlə peşələri və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nın (hissə 1) “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “82. QƏBULEDİCİ TELEVİZİYA ANTENALARININ RADİO MONTYORU” peşəsinin “İşin xüsusiyyəti” hissəsinin birinci cümləsində “verilişlərini” sözü “proqramlarını” sözü ilə, üçüncü, dördüncü və beşinci cümlələrində və “Bilməlidir” hissəsinin birinci abzasında “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
+[^15]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “178. KİMYƏVİ-BAKTERİOLOJİ TƏHLİL ÜZRƏ LABORANT” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasının üçüncü cümləsində “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^16]: 3 may 2023-cü il tarixli 3-17/3-5-16/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305033516, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2023-cü il) ilə “Fəhlə peşələri və işlərinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “II FƏSİL BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “179. KİMYƏVİ-BAKTERİOLOJİ TƏHLİL ÜZRƏ LABORANT” peşəsinin “İşin xüsusiyyətləri” hissəsinin birinci abzasının birinci cümləsində “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^17]: 28 yanvar 2026-ci il tarixli 3-17/3-5-5/2026 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202601287355, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2026-cı il) ilə “Bütün sahələr üçün ümumi olan fəhlə peşələrinin adları və dərəcələr diapazonu”n “II FƏSİL. BÜTÜN SAHƏLƏR ÜÇÜN ÜMUMİ OLAN, ƏMƏYİN İXTİSAS DƏRƏCƏLƏRİ ÜZRƏ TARİFLƏŞDİRİLMƏYƏN FƏHLƏ PEŞƏLƏRİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “354. ŞTABELFORMALAŞDIRICI MAŞININ MAŞİNİSTİ (5-ci dərəcə)” hissəsindən sonra yeni məzmunda “355. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ (2-ci dərəcə)”, “356. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ (3-cü dərəcə)”, 357. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ (4-cü dərəcə)”, “358. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ (5-ci dərəcə)”, “359. ÇƏKİCLƏ İŞLƏYƏN DƏMİRÇİ (6-cı dərəcə)”, “360. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI (2-ci dərəcə)”, “361. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI (3-cü dərəcə)”, “362. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI (4-cü dərəcə)”, “363. KONTAKT QAYNAQ MAŞINININ QAYNAQÇISI (5-ci dərəcə)”, “364. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI (1-ci dərəcə)”, “365. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI (2-ci dərəcə)”, “366. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI (3-cü dərəcə)”, “367. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI (4-cü dərəcə)”, “368. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI (5-ci dərəcə)”, “369. ƏL İLƏ QAYNAQDA ELEKTRİK QAYNAQÇISI (6-cı dərəcə)” hissələri əlavə edilmişdir.
