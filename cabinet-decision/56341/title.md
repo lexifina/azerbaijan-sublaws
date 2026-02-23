@@ -49,7 +49,7 @@ Adı, atasının adı |  | Ölkə
  | O AZN O USD O EUR O TRY O RUB O Digər
  | O AZN O USD O EUR O TRY O RUB O Digər
 5. Valyuta sərvətləri və milli valyutanın mənbəyi və istifadə məqsədi
-Mənbə | O Əməkhaqqı O Pensiya O Müavinət O Miras O Sahibkarlıq fəaliyyəti O Lotereya O Mərc oyunu O Digər (cavab digərdirsə, mənbəyi qeyd edin)
+Mənbə | O Əməkhaqqı O Pensiya O Müavinət O Miras O Sahibkarlıq fəaliyyəti O Lotereya O Mərc oyunu O Kazino oyunları O Digər (cavab digərdirsə, mənbəyi qeyd edin) [^5]
 İstifadə məqsədi | O Əməkhaqqı ödənişi O İnvestisiya O Xeyriyyəçilik O Sahibkarlıq fəaliyyəti O Digər (cavab digərdirsə, məqsədi qeyd edin)
 Valyuta sərvətləri və milli valyutanın istifadəçisi sizsiniz | O Bəli (6-cı cədvəli doldurun) Xeyr, istifadəçi: O Hüquqi şəxs (istifadəçi haqqında məlumatları qeyd edin) O Fiziki şəxs
 Hüquqi şəxs |  | Ünvan (küçə/№)
@@ -64,13 +64,15 @@ Təyinat ölkəsi |  | Gəliş tarixi | gün | ay | il
 7. İmza: | Səlahiyyətli şəxsin imzası və möhürü | Qeydlər: Kimlər Formanı təqdim etməlidir? Gömrük sərhəd buraxılış məntəqələri vasitəsilə ölkə sərhədlərini keçən hər bir fiziki şəxs. Hansı hallarda Forma təqdim edilməlidir? • valyuta sərvətləri və milli valyutanın bəyan edilməsi rejiminin tələbləri çərçivəsində bəyan edilməmiş və ya düzgün bəyan edilməmiş valyuta sərvətləri və milli valyutanın aşkar edilməsi hallarında. Nəyə görə Forma təqdim etməliyəm? • ölkənin iqtisadi və milli təhlükəsizliyini təmin etmək; cinayət yolu ilə əldə edilmiş əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə aparmaq; • ölkənin qanunvericiliyindən irəli gələn tələblərə əməl edən cəmiyyət formalaşdırmaq
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyul 2024-cü il, “Xalq” qəzeti, 26 iyul 2024-cü il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 912)
+2. 23 fevral 2026-cı il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 185)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın 2.2-ci bənd ləğv edilmişdir.
-[^2]: 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın 2.3.1-ci yarımbənd yeni redaksiyada verilmişdir.
+[^1]: 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın 2.2-ci bəndi ləğv edilmişdir.
+[^2]: 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın 2.3.1-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.3.1. fakt üzrə inzibati araşdırmanın və ya cinayət təqibinin aparılması zamanı valyuta sərvətləri və milli valyutanın maddi sübut qismində götürülməsi halları istisna olmaqla onların bəyan edilməməsi və ya düzgün bəyan edilməməsi hallarında;
-[^3]: 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın 3.1-ci bənddə “2.2-ci” sözləri “2.3-cü” sözləri ilə əvəz edilmişdir.
+[^3]: 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın 3.1-ci bəndində “2.2-ci” sözləri “2.3-cü” sözləri ilə əvəz edilmişdir.
 [^4]: 22 iyul 2024-cü il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın 3.1.4-cü yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.1.4. valyuta sərvətləri və milli valyutanı gömrük sərhədindən keçirən şəxsin gömrük işi sahəsində hüquqpozmalarla əlaqədar əvvəllər məsuliyyətə cəlb edilməsinin müəyyən olunması.
+[^5]: 23 fevral 2026-cı il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Valyuta sərvətləri və milli valyutanın transsərhəd daşınması zamanı onların hərəkətinin dayandırılmasına dair Qaydalar”ın əlavəsində - “Valyuta sərvətləri və milli valyutanın mənbəyi və istifadə məqsədi barədə məlumatların təqdim edilməsi forması”nın 5-ci hissəsinə “O Mərc oyunu” sözlərindən sonra “O Kazino oyunları” sözləri əlavə edilmişdir.

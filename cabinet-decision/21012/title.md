@@ -44,7 +44,7 @@ Sosial xidmətlərin göstərilməsi | Q 87
 Yaşayışla təminatsız sosial xidmətlərin göstərilməsi | Q 88
 İncəsənət sahəsində sair fəaliyyətin göstərilməsi və mədəni-kütləvi əyləncəli tədbirlərin həyata keçirilməsi | R 90
 Kitabxana, arxiv, muzeylərin və digər mədəniyyət müəssisələrinin fəaliyyəti | R 91
-Qumar oyunlarının təşkili və mərc çəkmək üzrə fəaliyyət | R 92
+Lotereya, idman mərc və kazino oyunlarının təşkili üzrə fəaliyyət[^1] | R 92
 İstirahət və əyləncələrin təşkili üzrə fəaliyyət | R 932
 Sair fərdi xidmətlərin göstərilməsi | S 96
 3-cü risk dərəcəsi
@@ -72,7 +72,7 @@ Ovçuluq və vəhşi heyvanların yetişdirilməsi və bu sahələrdə xidmətin
 Ət məhsullarının istehsalı (emalı) | C 101
 Dəyirman-ding sənayesi məhsullarının nişasta və nişasta məhsullarının istehsalı | C 106
 Un və un məmulatlarının istehsalı | C 107
-Heyvanlar üçün hazır yem məhsullarının istehsalı[^1] | C 109
+Heyvanlar üçün hazır yem məhsullarının istehsalı[^2] | C 109
 İçki istehsalı | C 11
 Toxuculuq sənayesi | C 13
 İstintaqın aparılması və təhlükəsizliyin təminatı | N 80
@@ -202,6 +202,10 @@ Bakı şəhəri, 5 noyabr 2010-cu il
 № 200
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+23 fevral 2026-cı il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 185)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın cədvəlində “İqtisadi fəaliyyət növü” sütunu üzrə 5-ci risk dərəcəsinin beşinci abzasında “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.
+[^1]: 23 fevral 2026-cı il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İqtisadi fəaliyyət növü” sütunu üzrə 2-ci risk dərəcəsinin iyirmi dördüncü abzası yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Qumar oyunlarının təşkili və mərc çəkmək üzrə fəaliyyət
+[^2]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın cədvəlində “İqtisadi fəaliyyət növü” sütunu üzrə 5-ci risk dərəcəsinin beşinci abzasında “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.
