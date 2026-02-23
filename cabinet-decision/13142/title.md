@@ -7,11 +7,11 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 21 yanvar 2008-ci il
 № 11
-Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 21 yanvar tarixli 11 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 21 yanvar tarixli 11 nömrəli qərarı ilə təsdiq edilmişdir.
 Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi
 QAYDALARI
 1. Ümumi müddəalar
-1.1. Bu Qaydalar “Diplomatik xidmət haqqında” və “Büdcə sistemi haqqında” Azərbaycan Respublikası qanunlarının tələblərinə uyğun olaraq hazırlanmışdır və Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarının (bundan sonra - diplomatik nümayəndəliklər) maliyyə təminatı ilə bağlı məsələləri tənzimləyir. Bu Qaydalar diplomatik nümayəndəliklərdə işlədikləri dövrdə diplomatik xidmət əməkdaşlarına və onlarla birlikdə yaşayan ailə üzvlərinə (ər, arvad, 18 yaşına qədər uşaqlar, 18 yaşından yuxarı əmək qabiliyyəti olmayan uşaqlar) ödənişlərin verilməsini və digər təminatların həyata keçirilməsini müəyyən edir.
+1.1. Bu Qaydalar “Diplomatik xidmət haqqında” və “Büdcə sistemi haqqında” Azərbaycan Respublikası qanunlarının tələblərinə uyğun olaraq hazırlanmışdır və Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarının (bundan sonra – diplomatik nümayəndəliklər) maliyyə təminatı ilə bağlı məsələləri tənzimləyir. Bu Qaydalar diplomatik nümayəndəliklərdə işlədikləri dövrdə diplomatik xidmət əməkdaşlarına və onlarla birlikdə yaşayan ailə üzvlərinə (ər, arvad, 18 yaşına qədər uşaqlar, 18 yaşından yuxarı əmək qabiliyyəti olmayan uşaqlar) ödənişlərin verilməsini və digər təminatların həyata keçirilməsini müəyyən edir.
 1.1-1. Bu Qaydalara uyğun olaraq müəyyən edilən ödənişlər diplomatik xidmət əməkdaşlarına diplomatik nümayəndəlikdə işə təyin olunduqları tarixdən bu Qaydaların 4 nömrəli əlavəsində diplomatik nümayəndəliklər üzrə müəyyən edilmiş valyutada ödənilir. Məzuniyyət, ezamiyyət, əmək qabiliyyətini müvəqqəti itirmə dövrləri, eləcə də qanunvericilikdə işçinin iş yerinin və orta əməkhaqqının saxlandığı digər hallar istisna olmaqla, diplomatik xidmət əməkdaşları diplomatik nümayəndəlikdə təyin olunduqları iş yerində hər hansı səbəbdən öz vəzifələrini 30 təqvim günündən artıq müddətdə icra edə bilmədikdə, onlara dövlət məvacibi yalnız milli valyutada ödənilir.[^1]
 1.2. Bu Qaydalar (6.8-ci bənd istisna olmaqla) diplomatik nümayəndəliklərdə inzibati-texniki xidməti həyata keçirən şəxslərə və onların ailə üzvlərinə şamil olunur.[^2]
 1.3. “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tələbləri gözlənilməklə, diplomatik nümayəndəliklər hər il növbəti ildə onların saxlanılması üçün xərclər smetalarına dair təklifləri və müvafiq təsdiqedici sənədləri Azərbaycan Respublikasının Xarici İşlər Nazirliyinə təqdim edirlər. Bu təkliflər Xarici İşlər Nazirliyində ətraflı təhlil edildikdən sonra Azərbaycan Respublikasının Maliyyə Nazirliyinə göndərilir və həmin təkliflərə diplomatik nümayəndəliklərin növbəti il üçün xərclərinin bölgüsü hazırlanarkən baxılır.
@@ -21,7 +21,7 @@ QAYDALARI
 1.6-1. Diplomatik nümayəndəliklərdə mühasibat uçotu və hesabatı işlərinin aparılması üçün “maliyyə məsələləri üzrə attaşe” vəzifəsi nəzərdə tutulur və diplomatik nümayəndəliyin ştat cədvəlinə əlavə edilir.[^3]
 1.7. Diplomatik nümayəndəliyin saxlanılması xərcləri üzrə maliyyələşmə aparılarkən, onun mövcud vakant ştatları nəzərə alınır və bu vakant ştatların müqabilində xərclərin (əməkhaqqı, kirayə haqqı və s.) maliyyələşdirilməsi azaldılır.
 1.8. Diplomatik nümayəndəliklərin saxlanılması xərcləri üzrə maliyyələşmə onların saxlanılması xərcləri üzrə təsdiq olunmuş rüblük bölgüyə uyğun olaraq növbəti rübə 20 gün qalmış Xarici İşlər Nazirliyi tərəfindən təqdim edilən sifariş əsasında 10 gün ərzində Maliyyə Nazirliyi tərəfindən aparılır.
-1.9. Qanunvericilikdə nəzərdə tutulan müddətdə növbəti il üçün dövlət büdcəsi təsdiq edilmədiyi hallarda, Maliyyə Nazirliyi tərəfindən növbəti ilin yanvar ayında diplomatik nümayəndəliklərin növbəti ildə saxlanılması üçün planlaşdırılan vəsaitin 1/12 hissəsi hə cmində maliyyələşmə aparılır.
+1.9. Qanunvericilikdə nəzərdə tutulan müddətdə növbəti il üçün dövlət büdcəsi təsdiq edilmədiyi hallarda, Maliyyə Nazirliyi tərəfindən növbəti ilin yanvar ayında diplomatik nümayəndəliklərin növbəti ildə saxlanılması üçün planlaşdırılan vəsaitin 1/12 hissəsi həcmində maliyyələşmə aparılır.
 1.10. Diplomatik nümayəndəliklərin maliyyələşməsi dövlət büdcəsindən ayrılmış vəsaitlər dairəsində Xarici İşlər Nazirliyi tərəfindən “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tələbləri gözlənilməklə, mərkəzləşdirilmiş qaydada dövlət xəzinədarlığı vasitəsi ilə həyata keçirilir.
 1.11. Xarici İşlər Nazirliyi diplomatik nümayəndəliklərdə büdcə vəsaitlərindən səmərəli və qənaətlə istifadə edilməsini, maliyyə hesabatlarının diplomatik nümayəndəliklərdən müəyyən olunmuş qaydada və müddətdə alınmasını və Maliyyə Nazirliyinə təqdim edilməsini, diplomatik nümayəndəliklərin maliyyə təminatı ilə bağlı təşkilati, maliyyə və digər məsələlər üzrə təkliflərin hazırlanmasını təmin edir.
 1.12. Diplomatik nümayəndəliklərin maliyyə-təsərrüfat fəaliyyətinin yoxlanılması məqsədi ilə Maliyyə Nazirliyi tərəfindən Xarici İşlər Nazirliyi ilə razılaşdırılmış cədvələ əsasən mütəmadi olaraq yoxlamalar aparılır. Diplomatik nümayəndəlik tərəfindən maliyyə hesabatı vaxtında təqdim olunmadıqda, həmin diplomatik nümayəndəlikdə Maliyyə Nazirliyi və Xarici İşlər Nazirliyi tərəfindən növbədənkənar yoxlama aparıla bilər.
@@ -185,6 +185,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 1.2. | Argentina Respublikası
 1.3. | Avstraliya İttifaqı
 1.4. | Belarus Respublikası
+1.4-1.[^27] | Bəhreyn Krallığı
 1.5. | Birləşmiş Ərəb Əmirlikləri
 1.6. | Braziliya Federativ Respublikası
 1.7. | Cənubi Afrika Respublikası
@@ -248,7 +249,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 2.22. | Polşa Respublikası
 2.23. | Rumıniya
 2.24. | Serbiya Respublikası
-2.24-1.[^27] | Slovakiya Respublikası
+2.24-1.[^28] | Slovakiya Respublikası
 2.25. | Türkiyə Respublikası
 2.26. | Yunanıstan Respublikası
 3. | Böyük Britaniya funt sterlinqi
@@ -271,6 +272,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 8. | Avstriya Respublikası, Vyana şəhəri | 3,199
 9. | Belarus Respublikası, Minsk şəhəri | 3,280
 10. | Belçika Krallığı, Brüssel şəhəri | 3,079
+10-1.[^29] | Bəhreyn Krallığı, Manama şəhəri | 3,462
 11. | Birləşmiş Ərəb Əmirlikləri, Abu-Dabi şəhəri | 3,736
 12. | Birləşmiş Ərəb Əmirlikləri, Dubay şəhəri | 3,736
 13. | Bolqarıstan Respublikası, Sofiya şəhəri | 2,775
@@ -334,7 +336,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 71. | Rumıniya, Buxarest şəhəri | 2,775
 72. | Serbiya Respublikası, Belqrad şəhəri | 3,015
 73. | Səudiyyə Ərəbistanı Krallığı, Ər-Riad şəhəri | 3,410
-73-1. [^28] | Slovakiya Respublikası, Bratislava şəhəri | 2,829
+73-1.[^30] | Slovakiya Respublikası, Bratislava şəhəri | 2,829
 74. | Suriya Ərəb Respublikası, Dəməşq şəhəri | 2,893
 75. | Tailand Krallığı, Banqkok şəhəri | 3,308
 76. | Tacikistan Respublikası, Düşənbə şəhəri | 2,992
@@ -355,7 +357,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 4. | Suriya Ərəb Respublikası
 5. | Ukrayna
 6. | Fələstin Dövləti
-7. [^29] | İsrail Dövləti
+7. [^31] | İsrail Dövləti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 2. 26 dekabr 2012-ci il tarixli 322 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 12, maddə 1385)
@@ -368,6 +370,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 9. 31 yanvar 2023-cü il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 fevral 2023-cü il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 148)
 10. 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, “Azərbaycan” qəzeti, 15 noyabr 2023-cü il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1570)
 11. 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 415)
+12. 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 186)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 yanvar 2023-cü il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na yeni məzmunda 1.1-1-ci bənd əlavə edilmişdir.
@@ -435,6 +438,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Qeydlər: 1. Nəqliyyat vasitələrinin 1 ədədi üçün 100 km yürüşə görə yanacaq sərfi norması həmin nəqliyyat vasitəsinin texniki göstəricilərinə əsasən hər 100 km məsafəyə görə istifadə olunan yanacağın miqdarına uyğun olaraq müəyyən edilir.
     2. İşin xüsusiyyəti ilə əlaqədar olaraq, nəqliyyat vasitələri ilə xidməti ezamiyyətə gedilməsi zəruri olan hallarda nəqliyyat vasitələri üçün müəyyən edilmiş aylıq yürüş həddindən artıq yol qət edildiyi təqdirdə, sərf edilən yanacağın dəyəri təsdiqedici sənədlər əsasında ezamiyyə xərcləri üçün nəzərdə tutulmuş vəsaitlər hesabına nəqliyyat xərci kimi ödənilir.
     3. Zərurət yarandığı təqdirdə, diplomatik nümayəndəliklərin rəhbərlərinin xidməti minik avtomobilləri üçün müəyyən edilən norma 40 faizə qədər artırıla bilər.
-[^27]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 4 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri”nin cədvəlinə yeni məzmunda 2.24-1-ci bənd əlavə edilmişdir.
-[^28]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
-[^29]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
+[^27]: 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 4 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri” cədvəlinə yeni məzmunda 1.4-1-ci bənd əlavə edilmişdir.
+[^28]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 4 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri”nin cədvəlinə yeni məzmunda 2.24-1-ci bənd əlavə edilmişdir.
+[^29]: 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 5 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar” cədvəlinə yeni məzmunda 10-1-ci hissə əlavə edilmişdir.
+[^30]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
+[^31]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
