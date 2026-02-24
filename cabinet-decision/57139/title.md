@@ -80,7 +80,7 @@ QAYDALARI
 4.6.1. “Elektrik qurğularının quraşdırılması Qaydası”na, Qanunun 6.4-cü maddəsinə uyğun olaraq verilən yazılı göstərişlərə, 36.3-cü maddəsində nəzərdə tutulan elektrik qurğularının istismarında təhlükəsizlik texnikası qaydalarına və elektrik qurğularının texniki istismar qaydalarına əməl etmək;
 4.6.2. elektrik enerjisinin təchizatı müqaviləsi ilə müəyyən edilmiş enerji istehlakı rejimlərinə riayət etmək;
 4.6.3. elektrik qurğularını onların texniki pasportlarında göstərilmiş tələblərə uyğun istismar etmək;
-4.6.4. istehlak edilən elektrik enerjisinin dəyərini elektrik enerjisinin təchizatı müqaviləsinin şərtlərinə uyğun olaraq təchizatçıya ödəmək;
+4.6.4. istehlak edilən elektrik enerjisinin dəyərini və sabit tarifi elektrik enerjisinin təchizatı müqaviləsinin şərtlərinə uyğun olaraq təchizatçıya ödəmək;[^2]
 4.6.5. qapalı paylayıcı şəbəkə operatorunun səlahiyyətli nümayəndələrinin bu Qaydaların 3.4.14-cü yarımbəndinə uyğun olaraq sayğacın işlək vəziyyətdə olduğunu müəyyən etmək, habelə bu Qaydaların 3.4.13-cü yarımbəndinə uyğun olaraq sayğacın oxunması məqsədilə tikinti obyektlərinin daxilində quraşdırılmış elektrik sayğacına baxış keçirmək üçün sayğac quraşdırılmış yerə maneəsiz daxil olmalarını təmin etmək;
 4.6.6. pərakəndə satış bazarı qaydalarına riayət etmək.
 4.7. Qapalı paylayıcı şəbəkə istifadəçisinin hüquqları aşağıdakılardır:
@@ -94,6 +94,8 @@ QAYDALARI
 4.8. Təchizatçı ilə elektrik enerjisinin təchizatı müqaviləsini bağlayan qapalı paylayıcı şəbəkə istifadəçisinin elektrik enerjisi ilə təchizatı həmin təchizatçı ilə qapalı paylayıcı şəbəkə operatoru arasında bağlanılmış müqavilə əsasında həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 29 oktyabr 2025-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 993)
+2. 24 fevral 2026-cı il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qapalı paylayıcı şəbəkələrin fəaliyyət Qaydaları”nın 3.1-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^2]: 24 fevral 2026-cı il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qapalı paylayıcı şəbəkələrin fəaliyyət Qaydaları”nın 4.6.4-cü yarımbəndinə “dəyərini” sözündən sonra “və sabit tarifi” sözləri əlavə edilmişdir.

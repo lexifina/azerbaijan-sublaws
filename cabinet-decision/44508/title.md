@@ -87,8 +87,8 @@ Normativin hesablanması:
 Nnəq = Nys * Əehct + Əət
 Burada, Nnəq - nəqliyyat xidmətlərinin illik xərc normativi (manatla), Nys – bütün növ nəqliyyat vasitələri üzrə cəmi illik yanacaq və sürtkü materiallarının alınması xərci, Əehct – aylıq yürüş həddinə uyğun olaraq, yanacaq sərfinin baza xətt normalarına əsasən hesablanmış yanacaq xərcinin 30 faizi məbləğində avtonəqliyyat vasitələrinə ehtiyat hissələrinin alınması və cari təmir xərcləri, Əət – təqdim olunan sənədlər əsasında (əsaslı təmirə dayanmanın səbəbləri haqqında arayış, nöqsan aktı, təmir işlərini aparmalı olan təmir müəssisəsindən müvafiq sənəd və s.) nəqliyyat vasitələrinin cari təmir xərcidir.
 2.1.12. “Elektrik enerjisi haqqının ödənilməsi” xərc normativinin hesablanması
-Bu istiqamət üzrə xərc normativinə sayğacın göstərişinə əsasən istifadə olunan elektrik enerjisinin dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
-Vəsaitin proqnozlaşdırılması sayğac göstəricilərinə uyğun istifadə olunmuş elektrik enerjisi üzrə ortaillik sərfiyyatla bağlı təqdim edilmiş sifariş əsasında həyata keçirilir.
+Bu istiqamət üzrə xərc normativinə sayğacın göstərişinə əsasən istifadə olunan elektrik enerjisinin dəyərinin və sabit tarifin ödənilməsi ilə bağlı xərclər daxildir.
+Vəsaitin proqnozlaşdırılması sayğac göstəricilərinə uyğun istifadə olunmuş elektrik enerjisi üzrə ortaillik sərfiyyatla və sabit tariflə bağlı təqdim edilmiş sifariş əsasında həyata keçirilir.[^8]
 2.1.13. “Qaz haqqının ödənilməsi” xərc normativinin hesablanması
 Bu istiqamət üzrə xərc normativinə istifadə olunan qazın dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
 İstilik sistemi quraşdırılmış qaz cihazlarının texniki göstəricilərinə uyğun təqdim edilmiş sifariş əsasında, sayğac göstəricilərinə uyğun illik qaz sərfiyyatı əsasında vəsaitin proqnozlaşdırılması həyata keçirilir.
@@ -174,6 +174,7 @@ Dövlət ümumi təhsil müəssisəsinin faktiki tələbatına uyğun müvafiq h
 2. 21 noyabr 2022-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 22 noyabr 2022-ci il, “Xalq” qəzeti, 25 noyabr 2022-ci il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1352)
 3. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 4. 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 83)
+5. 24 fevral 2026-cı il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
@@ -183,3 +184,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ümumi təhsil müəssisəsini maliyyələşdirmə Normativləri”nın 2.1.7-ci yarımbəndin altıncı abzasında “Qeyri-ərzaq” sözü “Qeyri-qida” sözü ilə əvəz edilmişdir.
 [^6]: 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ümumi təhsil müəssisəsini maliyyələşdirmə Normativləri”nın 2.1.8-ci yarımbəndin birinci və altıncı abzaslarında “Ərzaq” sözü “Qida” sözü ilə əvəz edilmişdir.
 [^7]: 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ümumi təhsil müəssisəsini maliyyələşdirmə Normativləri”nın 2.1.8-ci yarımbəndin ikinci abzasında, beşinci abzasında (hər dörd halda) və altıncı abzasında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^8]: 24 fevral 2026-cı il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ümumi təhsil müəssisəsini maliyyələşdirmə Normativləri”nin 2.1.12-ci yarımbəndinin ikinci abzasına “dəyərinin” sözündən sonra “və sabit tarifin” sözləri, üçüncü abzasına “sərfiyyatla” sözündən sonra “və sabit tariflə” sözləri əlavə edilmişdir.

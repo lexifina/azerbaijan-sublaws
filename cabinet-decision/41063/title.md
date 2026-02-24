@@ -86,8 +86,8 @@ Normativin hesablanması:
 Nnəq. = Nys. * Əeh.ct. + Əət.
 Burada, Nnəq. - nəqliyyat xidmətlərinin illik xərc normativi (manatla), Nys. – bütün növ nəqliyyat vasitələri üzrə cəmi illik yanacaq və sürtkü materiallarının alınması xərci, Əeh.ct. - aylıq yürüş həddinə uyğun olaraq, yanacaq sərfinin baza xətt normalarına əsasən hesablanmış yanacaq xərcinin 30 faizi məbləğində avtonəqliyyat vasitələrinə ehtiyat hissələrinin alınması və cari təmir xərcləri, Əət. - təqdim olunan sənədlər əsasında (əsaslı təmirə dayanmanın səbəbləri haqqında arayış, nöqsan aktı, təmir işlərini aparmalı olan təmir müəssisəsindən müvafiq sənəd və s.) nəqliyyat vasitələrinin cari təmiri xərcidir.
 2.1.12. “Elektrik enerjisi haqqının ödənilməsi” xərc normativinin hesablanması
-Bu istiqamət üzrə xərc normativinə sayğacın göstərişinə əsasən istifadə olunan elektrik enerjisinin dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
-Vəsaitin proqnozlaşdırılması sayğac göstəricilərinə uyğun istifadə olunmuş elektrik enerjisi üzrə ortaillik sərfiyyatla bağlı təqdim edilmiş sifariş əsasında həyata keçirilir.
+Bu istiqamət üzrə xərc normativinə sayğacın göstərişinə əsasən istifadə olunan elektrik enerjisinin dəyərinin və sabit tarifin ödənilməsi ilə bağlı xərclər daxildir.
+Vəsaitin proqnozlaşdırılması sayğac göstəricilərinə uyğun istifadə olunmuş elektrik enerjisi üzrə ortaillik sərfiyyatla və sabit tariflə bağlı təqdim edilmiş sifariş əsasında həyata keçirilir.[^4]
 2.1.13. “Qaz haqqının ödənilməsi” xərc normativinin hesablanması
 Bu istiqamət üzrə xərc normativinə istifadə olunan qazın dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
 İstilik sistemi quraşdırılmış qaz cihazlarının texniki göstəricilərinə uyğun təqdim edilmiş sifariş əsasında, sayğac göstəricilərinə uyğun illik qaz sərfiyyatı əsasında vəsaitin proqnozlaşdırılması həyata keçirilir.
@@ -171,8 +171,10 @@ Dövlət peşə təhsili müəssisəsinin faktiki tələbatına uyğun müvafiq 
 2.1.39. Dövlət peşə təhsili müəssisələrinin büdcədənkənar vəsaitlərinin xərc smetalarının hazırlanması zamanı bu maliyyələşmə normativlərindən istifadə edilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 83)
+2. 24 fevral 2026-cı il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət peşə təhsili müəssisəsini maliyyələşdirmə normativləri”nın 2.1.7-ci yarımbəndin altıncı abzasında “Qeyri-ərzaq” sözü “Qeyri-qida” sözü ilə əvəz edilmişdir.
 [^2]: 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət peşə təhsili müəssisəsini maliyyələşdirmə normativləri”nın 2.1.8-ci yarımbəndin birinci və altıncı abzaslarında “Ərzaq” sözü “Qida” sözü ilə əvəz edilmişdir.
 [^3]: 12 yanvar 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət peşə təhsili müəssisəsini maliyyələşdirmə normativləri”nın 2.1.8-ci yarımbəndin ikinci abzasında, beşinci abzasında (hər dörd halda) və altıncı abzasında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^4]: 24 fevral 2026-cı il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət peşə təhsili müəssisəsini maliyyələşdirmə normativləri”nin 2.1.12-ci yarımbəndinin ikinci abzasına “dəyərinin” sözündən sonra “və sabit tarifin” sözləri, üçüncü abzasına “sərfiyyatla” sözündən sonra “və sabit tariflə” sözləri əlavə edilmişdir.
