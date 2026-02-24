@@ -2158,6 +2158,8 @@ Qeyd. “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı
 100. 10 dekabr 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Xalq” qəzeti, 18 dekabr 2025-ci il, № 266)
 101. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273)
 102. 2 fevral 2026-cı il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2026-cı il, “Xalq” qəzeti, 10 fevral 2026-cı il, № 25)
+103. 24 fevral 2026-cı il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41)
+104. 24 fevral 2026-cı il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2026-cı il, “Xalq” qəzeti, 13 mart 2026-cı il, № 47)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2023-cü il tarixli 117 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədə “və inzibati” sözləri “, inzibati və proqram” sözləri ilə əvəz edilmişdir.
