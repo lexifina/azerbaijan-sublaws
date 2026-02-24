@@ -79,8 +79,8 @@ Normativin hesablanması:
 Nnəq = Nys + Əehct + Əət
 Burada, Nnəq - nəqliyyat xidmətlərinin illik xərc normativi (manatla), Nys – bütün növ nəqliyyat vasitələri üzrə cəmi illik yanacaq və sürtkü materiallarının alınması xərci, Əehct – aylıq yürüş həddinə uyğun olaraq, yanacaq sərfinin baza xətt normalarına əsasən hesablanmış yanacaq xərcinin 30 faizi məbləğində avtonəqliyyat vasitələrinə ehtiyat hissələrinin alınması və cari təmir xərcləri, Əət – təqdim olunan sənədlər əsasında (əsaslı təmirə dayanmanın səbəbləri haqqında arayış, nöqsan aktı, təmir işlərini aparmalı olan təmir müəssisəsindən müvafiq sənəd və s.) nəqliyyat vasitələrinin cari təmir xərcidir;
 2.1.10. “Elektrik enerjisi haqqının ödənilməsi” xərc normativinin hesablanması
-Bu istiqamət üzrə xərc normativinə sayğacın göstərişinə əsasən istifadə olunan elektrik enerjisinin dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
-Vəsaitin proqnozlaşdırılması sayğac göstəricilərinə uyğun istifadə olunmuş elektrik enerjisi üzrə ortaillik sərfiyyatla bağlı təqdim edilmiş sifariş əsasında həyata keçirilir;
+Bu istiqamət üzrə xərc normativinə sayğacın göstərişinə əsasən istifadə olunan elektrik enerjisinin dəyərinin və sabit tarifin ödənilməsi ilə bağlı xərclər daxildir.
+Vəsaitin proqnozlaşdırılması sayğac göstəricilərinə uyğun istifadə olunmuş elektrik enerjisi üzrə ortaillik sərfiyyatla və sabit tariflə bağlı təqdim edilmiş sifariş əsasında həyata keçirilir;
 2.1.11. “Qaz haqqının ödənilməsi” xərc normativinin hesablanması
 Bu istiqamət üzrə xərc normativinə istifadə olunan qazın dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
 İstilik sistemi quraşdırılmış qaz cihazlarının texniki göstəricilərinə uyğun təqdim edilmiş sifariş əsasında, sayğac göstəricilərinə uyğun illik qaz sərfiyyatı əsasında vəsaitin proqnozlaşdırılması həyata keçirilir;
@@ -143,7 +143,7 @@ Bu istiqamət üzrə xərc normativinə əsas vəsaitlərin əsaslı təmiri il�
 1. 8 sentyabr 2020-ci il tarixli 329 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 sentyabr 2020-ci il, № 182, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1203)
 2. 27 yanvar 2021-ci il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 yanvar 2021-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 1, maddə 100)
 3. 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 404)
-4. 14 yanvar 2026-cı il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2026-cı il, “Xalq” qəzeti, 22 yanvar 2026-cı il, № 12)
+4. 14 yanvar 2026-cı il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2026-cı il, “Xalq” qəzeti, 22 yanvar 2026-cı il, № 12, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 82)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədən “və yerli” sözləri çıxarılmışdır.
