@@ -130,7 +130,7 @@ NİZAMNAMƏSİ
 7.21. Dəyişən heyətdən olan hərbi qulluqçular təhsildə əldə etdikləri yüksək göstəricilərə və hərbi xidməti öhdəliklərin nümunəvi yerinə yetirilməsinə görə “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”ndə və Müdafiə Nazirliyinin normativ hüquqi aktlarında nəzərdə tutulmuş qaydada həvəsləndirilirlər.
 7.22. Hərbi və tədris intizamını pozduqlarına görə dəyişən heyətdən olan hərbi qulluqçulara “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”ndə nəzərdə tutulmuş qaydada intizam tənbehi tədbirləri tətbiq edilir.
 7.23. Kursant aşağıdakı əsaslardan biri olduqda Kollecdən xaric edilir:
-7.23.1. öz arzusu ilə;
+7.23.1. təhsilini davam etdirmək istəmədiyinə görə;[^2]
 7.23.2. səhhətinə görə (hərbi-həkim komissiyasının qərarına əsasən);
 7.23.3. təhsildə müvəffəqiyyətsizliyə görə;
 7.23.4. semestr ərzində tədris planı üzrə nəzərdə tutulmuş məşğələlərin ümumi saat hesabının 30 faizdən çoxunda üzrsüz səbəbdən iştirak etmədiyinə görə;
@@ -140,7 +140,7 @@ NİZAMNAMƏSİ
 7.24. Dəyişən heyət vəzifə öhdəliklərinin yerinə yetirilməsi və təlim-tərbiyə prosesi ilə bağlı olmayan tədbirlərdə Universitet rektorunun razılığı ilə iştirak edə bilər.
 7.25. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, təhsil almaq məqsədilə xarici ölkəyə ezam olunmuş kursant göndərildiyi hərbi təhsil müəssisəsindən xaric olunduğu təqdirdə, onun Kollecdən xaric edilməsi və ya təhsilini Kollecdə davam etdirməsi məsələsinə Pedaqoji Şurada baxılır.
 7.26. Kollecdə təhsilini başa vurmayan şəxslərə onların müraciəti əsasında “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında arayış verilir.
-7.27. Kollecdə orta ixtisas təhsilini başa vuran kursantlara “subbakalavr” peşə ixtisas dərəcəsi, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi - diplom və Universitet tərəfindən döş nişanı, habelə hərbi-uçot ixtisasları üzrə 3-cü məharət dərəcəsi və sertifikat, eləcə də müdafiə nazirinin əmri ilə “gizir (miçman)” hərbi rütbəsi verilir. [^2]
+7.27. Kollecdə orta ixtisas təhsilini başa vuran kursantlara “subbakalavr” peşə ixtisas dərəcəsi, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi - diplom və Universitet tərəfindən döş nişanı, habelə hərbi-uçot ixtisasları üzrə 3-cü məharət dərəcəsi və sertifikat, eləcə də müdafiə nazirinin əmri ilə “gizir (miçman)” hərbi rütbəsi verilir.[^3]
 7.28. Əlavə təhsil üzrə təhsil proqramını mənimsəmiş şəxslərə əlavə təhsilin istiqaməti üzrə “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq sənəd verilir.
 8. Daimi və dəyişən heyətin vəzifələri və hüquqları
 8.1. Daimi heyətdən olan işçilərin vəzifələri aşağıdakılardır:
@@ -323,12 +323,12 @@ NİZAMNAMƏSİ
 7.16. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, xarici ölkələrin hərbi təhsil müəssisələrində Müdafiə Nazirliyinə ayrılmış yerlərdə təhsil almaq məqsədilə Kollecin kursantları həmin ölkəyə Universitetlə razılaşdırmaqla ezam oluna bilərlər.
 7.17. Kollecin dəyişən heyəti Kollecdə təhsil alan kursantlardır.
 7.18. Kursantlar Kollecdə orta ixtisas təhsili və əlavə təhsil alan şəxslərdir.
-7.19. Dəyişən heyətin tərkibinə daxil olan hərbi qulluqçuların pul, əşya, qida məhsulları, tibbi xidmət və yaşayış sahəsi (yataqxana) ilə təminatı dövlət tərəfindən həyata keçirilir.[^3]
+7.19. Dəyişən heyətin tərkibinə daxil olan hərbi qulluqçuların pul, əşya, qida məhsulları, tibbi xidmət və yaşayış sahəsi (yataqxana) ilə təminatı dövlət tərəfindən həyata keçirilir.[^4]
 7.20. Dəyişən heyətin təhsil müddətində hüquq və vəzifələri “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”, “Azərbaycan Respublikası Silahlı Qüvvələrinin Daxili Xidmət Nizamnaməsi”, “Hərbi xidmətkeçmə haqqında Əsasnamə”, “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının Qanunu və hərbi xidmət sahəsində Azərbaycan Respublikasının digər qanunları, “Təhsil haqqında” Azərbaycan Respublikasının Qanunu, Azərbaycan Respublikası Prezidentinin fərmanları və sərəncamları, bu Nizamnamə, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarları və Müdafiə Nazirliyinin normativ hüquqi aktları ilə müəyyən olunur.
 7.21. Dəyişən heyətdən olan hərbi qulluqçular təhsildə əldə etdikləri yüksək göstəricilərə və hərbi xidməti öhdəliklərin nümunəvi yerinə yetirilməsinə görə “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”ndə və Müdafiə Nazirliyinin normativ hüquqi aktlarında nəzərdə tutulmuş qaydada həvəsləndirilirlər.
 7.22. Hərbi və tədris intizamını pozduqlarına görə dəyişən heyətdən olan hərbi qulluqçulara “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”ndə nəzərdə tutulmuş qaydada intizam tənbehi tədbirləri tətbiq edilir.
 7.23. Kursant aşağıdakı əsaslardan biri olduqda Kollecdən xaric edilir:
-7.23.1. öz arzusu ilə;
+7.23.1. təhsilini davam etdirmək istəmədiyinə görə;[^5]
 7.23.2. səhhətinə görə (hərbi-həkim komissiyasının qərarına əsasən);
 7.23.3. təhsildə müvəffəqiyyətsizliyə görə;
 7.23.4. semestr ərzində tədris planı üzrə nəzərdə tutulmuş məşğələlərin ümumi saat hesabının 30 faizdən çoxunda üzrsüz səbəbdən iştirak etmədiyinə görə;
@@ -338,7 +338,7 @@ NİZAMNAMƏSİ
 7.24. Dəyişən heyət vəzifə öhdəliklərinin yerinə yetirilməsi və təlim-tərbiyə prosesi ilə bağlı olmayan tədbirlərdə Universitet rektorunun razılığı ilə iştirak edə bilər.
 7.25. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, təhsil almaq məqsədilə xarici ölkəyə ezam olunmuş kursant göndərildiyi hərbi təhsil müəssisəsindən xaric olunduğu təqdirdə, onun Kollecdən xaric edilməsi və ya təhsilini Kollecdə davam etdirməsi məsələsinə Pedaqoji Şurada baxılır.
 7.26. Kollecdə təhsilini başa vurmayan şəxslərə onların müraciəti əsasında “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında arayış verilir.
-7.27. Kollecdə orta ixtisas təhsilini başa vuran kursantlara “subbakalavr” peşə ixtisas dərəcəsi, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi - diplom və Universitet tərəfindən döş nişanı, habelə hərbi-uçot ixtisasları üzrə 3-cü məharət dərəcəsi və sertifikat, eləcə də müdafiə nazirinin əmri ilə “gizir (miçman)” hərbi rütbəsi verilir. [^4]
+7.27. Kollecdə orta ixtisas təhsilini başa vuran kursantlara “subbakalavr” peşə ixtisas dərəcəsi, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi - diplom və Universitet tərəfindən döş nişanı, habelə hərbi-uçot ixtisasları üzrə 3-cü məharət dərəcəsi və sertifikat, eləcə də müdafiə nazirinin əmri ilə “gizir (miçman)” hərbi rütbəsi verilir. [^6]
 7.28. Əlavə təhsil üzrə təhsil proqramını mənimsəmiş şəxslərə əlavə təhsilin istiqaməti üzrə “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq sənəd verilir.
 8. Daimi və dəyişən heyətin vəzifələri və hüquqları
 8.1. Daimi heyətdən olan işçilərin vəzifələri aşağıdakılardır:
@@ -521,12 +521,12 @@ NİZAMNAMƏSİ
 7.16. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, xarici ölkələrin hərbi təhsil müəssisələrində Müdafiə Nazirliyinə ayrılmış yerlərdə təhsil almaq məqsədilə Kollecin kursantları həmin ölkəyə Universitetlə razılaşdırmaqla ezam oluna bilərlər.
 7.17. Kollecin dəyişən heyəti Kollecdə təhsil alan kursantlardır.
 7.18. Kursantlar Kollecdə orta ixtisas təhsili və əlavə təhsil alan şəxslərdir.
-7.19. Dəyişən heyətin tərkibinə daxil olan hərbi qulluqçuların pul, əşya, qida məhsulları, tibbi xidmət və yaşayış sahəsi (yataqxana) ilə təminatı dövlət tərəfindən həyata keçirilir.[^5]
+7.19. Dəyişən heyətin tərkibinə daxil olan hərbi qulluqçuların pul, əşya, qida məhsulları, tibbi xidmət və yaşayış sahəsi (yataqxana) ilə təminatı dövlət tərəfindən həyata keçirilir.[^7]
 7.20. Dəyişən heyətin təhsil müddətində hüquq və vəzifələri “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”, “Azərbaycan Respublikası Silahlı Qüvvələrinin Daxili Xidmət Nizamnaməsi”, “Hərbi xidmətkeçmə haqqında Əsasnamə”, “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının Qanunu və hərbi xidmət sahəsində Azərbaycan Respublikasının digər qanunları, “Təhsil haqqında” Azərbaycan Respublikasının Qanunu, Azərbaycan Respublikası Prezidentinin fərmanları və sərəncamları, bu Nizamnamə, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarları və Müdafiə Nazirliyinin normativ hüquqi aktları ilə müəyyən olunur.
 7.21. Dəyişən heyətdən olan hərbi qulluqçular təhsildə əldə etdikləri yüksək göstəricilərə və hərbi xidməti öhdəliklərin nümunəvi yerinə yetirilməsinə görə “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”ndə və Müdafiə Nazirliyinin normativ hüquqi aktlarında nəzərdə tutulmuş qaydada həvəsləndirilirlər.
 7.22. Hərbi və tədris intizamını pozduqlarına görə dəyişən heyətdən olan hərbi qulluqçulara “Azərbaycan Respublikası Silahlı Qüvvələrinin İntizam Nizamnaməsi”ndə nəzərdə tutulmuş qaydada intizam tənbehi tədbirləri tətbiq edilir.
 7.23. Kursant aşağıdakı əsaslardan biri olduqda Kollecdən xaric edilir:
-7.23.1. öz arzusu ilə;
+7.23.1. təhsilini davam etdirmək istəmədiyinə görə;[^8]
 7.23.2. səhhətinə görə (hərbi-həkim komissiyasının qərarına əsasən);
 7.23.3. təhsildə müvəffəqiyyətsizliyə görə;
 7.23.4. semestr ərzində tədris planı üzrə nəzərdə tutulmuş məşğələlərin ümumi saat hesabının 30 faizdən çoxunda üzrsüz səbəbdən iştirak etmədiyinə görə;
@@ -536,7 +536,7 @@ NİZAMNAMƏSİ
 7.24. Dəyişən heyət vəzifə öhdəliklərinin yerinə yetirilməsi və təlim-tərbiyə prosesi ilə bağlı olmayan tədbirlərdə Universitet rektorunun razılığı ilə iştirak edə bilər.
 7.25. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, təhsil almaq məqsədilə xarici ölkəyə ezam olunmuş kursant göndərildiyi hərbi təhsil müəssisəsindən xaric olunduğu təqdirdə, onun Kollecdən xaric edilməsi və ya təhsilini Kollecdə davam etdirməsi məsələsinə Pedaqoji Şurada baxılır.
 7.26. Kollecdə təhsilini başa vurmayan şəxslərə onların müraciəti əsasında “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında arayış verilir.
-7.27. Kollecdə orta ixtisas təhsilini başa vuran kursantlara “subbakalavr” peşə ixtisas dərəcəsi, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi - diplom və Universitet tərəfindən döş nişanı, habelə hərbi-uçot ixtisasları üzrə 3-cü məharət dərəcəsi və sertifikat, eləcə də müdafiə nazirinin əmri ilə “gizir (miçman)” hərbi rütbəsi verilir. [^6]
+7.27. Kollecdə orta ixtisas təhsilini başa vuran kursantlara “subbakalavr” peşə ixtisas dərəcəsi, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi - diplom və Universitet tərəfindən döş nişanı, habelə hərbi-uçot ixtisasları üzrə 3-cü məharət dərəcəsi və sertifikat, eləcə də müdafiə nazirinin əmri ilə “gizir (miçman)” hərbi rütbəsi verilir. [^9]
 7.28. Əlavə təhsil üzrə təhsil proqramını mənimsəmiş şəxslərə əlavə təhsilin istiqaməti üzrə “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq sənəd verilir.
 8. Daimi və dəyişən heyətin vəzifələri və hüquqları
 8.1. Daimi heyətdən olan işçilərin vəzifələri aşağıdakılardır:
@@ -607,11 +607,15 @@ NİZAMNAMƏSİ
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 386)
 2. 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 504)
+3. 24 fevral 2026-cı il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 fevral 2026-cı il, “Xalq” qəzeti, 13 mart 2026-cı il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 196)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bakı Hərbi Kollecinin Nizamnaməsi”nin 7.19-cu bəndində “ərzaq” sözü “qida məhsulları” sözləri ilə əvəz edilmişdir.
-[^2]: 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bakı Hərbi Kollecinin Nizamnaməsi”nin 7.27-ci bəndinə “gizir” sözündən sonra “(miçman)” sözü əlavə edilmişdir.
-[^3]: 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Gəncə Hərbi Kollecinin Nizamnaməsi”nin 7.19-cu bəndində “ərzaq” sözü “qida məhsulları” sözləri ilə əvəz edilmişdir.
-[^4]: 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Gəncə Hərbi Kollecinin Nizamnaməsi”nin 7.27-ci bəndinə “gizir” sözündən sonra “(miçman)” sözü əlavə edilmişdir.
-[^5]: 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Naxçıvan Hərbi Kollecinin Nizamnaməsi”nin 7.19-cu bəndində “ərzaq” sözü “qida məhsulları” sözləri ilə əvəz edilmişdir.
-[^6]: 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Naxçıvan Hərbi Kollecinin Nizamnaməsi”nin 7.27-ci bəndinə “gizir” sözündən sonra “(miçman)” sözü əlavə edilmişdir.
+[^2]: 24 fevral 2026-cı il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bakı Hərbi Kollecinin Nizamnaməsi”nin 7.23.1-ci yarımbəndində “öz arzusu ilə” sözləri “təhsilini davam etdirmək istəmədiyinə görə” sözləri ilə əvəz edilmişdir.
+[^3]: 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bakı Hərbi Kollecinin Nizamnaməsi”nin 7.27-ci bəndinə “gizir” sözündən sonra “(miçman)” sözü əlavə edilmişdir.
+[^4]: 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Gəncə Hərbi Kollecinin Nizamnaməsi”nin 7.19-cu bəndində “ərzaq” sözü “qida məhsulları” sözləri ilə əvəz edilmişdir.
+[^5]: 24 fevral 2026-cı il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Gəncə Hərbi Kollecinin Nizamnaməsi”nin 7.23.1-ci yarımbəndində “öz arzusu ilə” sözləri “təhsilini davam etdirmək istəmədiyinə görə” sözləri ilə əvəz edilmişdir.
+[^6]: 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Gəncə Hərbi Kollecinin Nizamnaməsi”nin 7.27-ci bəndinə “gizir” sözündən sonra “(miçman)” sözü əlavə edilmişdir.
+[^7]: 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Naxçıvan Hərbi Kollecinin Nizamnaməsi”nin 7.19-cu bəndində “ərzaq” sözü “qida məhsulları” sözləri ilə əvəz edilmişdir.
+[^8]: 24 fevral 2026-cı il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Naxçıvan Hərbi Kollecinin Nizamnaməsi”nin 7.23.1-ci yarımbəndində “öz arzusu ilə” sözləri “təhsilini davam etdirmək istəmədiyinə görə” sözləri ilə əvəz edilmişdir.
+[^9]: 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Naxçıvan Hərbi Kollecinin Nizamnaməsi”nin 7.27-ci bəndinə “gizir” sözündən sonra “(miçman)” sözü əlavə edilmişdir.
