@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 18 mart tarixli 84 nömrəli Qərarı ilə təsdiq edilmiş “Şəxsin Azərbaycan Respublikasının vətəndaşlığına mənsubiyyətinin müəyyənləşdirilməsi Qaydası”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində, “Azərbaycan Respublikasında səfərbərlik hazırlığı və səfərbərlik haqqında” və “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 14 fevral tarixli 138-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 1 aprel tarixli 358 nömrəli Fərmanının 2-ci hissəsinin icrası ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 18 mart tarixli 84 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 457 (Cild I); 2024, № 7, maddə 925) ilə təsdiq edilmiş “Şəxsin Azərbaycan Respublikasının vətəndaşlığına mənsubiyyətinin müəyyənləşdirilməsi Qaydası”nın 3.8-ci bəndinin ikinci cümləsinə “halda” sözündən sonra “şəxsin hərbi qeydiyyatda olduğu” sözləri, “bölmələri” sözündən sonra “, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti və ya Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 24 fevral 2026-cı il
+№ 56
