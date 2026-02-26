@@ -104,9 +104,15 @@ Bakı şəhəri, 10 yanvar 2020-ci il
 11.1.2. instrumental diaqnostik və laborator müayinələr üçün göndəriş verildiyi tarixdən 14 (on dörd) gündən gec olmayaraq;
 11.1.3. koxlear implant sisteminin və oynaqdaxili endoprotezlərin yerləşdirilməsi və transplantasiya xidmətləri istisna olmaqla, planlı stasionar tibbi yardım üçün sığortaolunana göndəriş verildiyi tarixdən 20 (iyirmi) gündən gec olmayaraq.[^24]
 11.2. Təcili və təxirəsalınmaz hallarda, sığortaolunana tibbi yardım tibbi göstərişə əsasən dərhal göstərilir.
+12. Həbs edilmiş şəxslərə, müəyyən müddətə azadlıqdan məhrum etmə və ömürlük azadlıqdan məhrum etmə növündə cəza çəkən şəxslərə (məntəqə tipli cəzaçəkmə müəssisələri istisna olmaqla) tibbi xidmətlərin göstərilməsi şərtləri[^25]
+12.1. Həbs edilmiş şəxslərə, müəyyən müddətə azadlıqdan məhrum etmə və ömürlük azadlıqdan məhrum etmə növündə cəza çəkən şəxslərə (məntəqə tipli cəzaçəkmə müəssisələri istisna olmaqla) tibbi xidmətlər aşağıdakı şərtlərlə göstərilir:
+12.1.1. müvafiq tibbi xidmətin Azərbaycan Respublikası Ədliyyə Nazirliyinin Tibb Baş İdarəsi tərəfindən göstərilməsi üçün zəruri tibbi avadanlıq və (və ya) müvafiq sahə üzrə işçilərinin olmaması;
+12.1.2. bir büdcə ili ərzində tibbi xidmətlər göstərilən həbs edilmiş şəxslərin, müəyyən müddətə azadlıqdan məhrum etmə və ömürlük azadlıqdan məhrum etmə növündə cəza çəkən şəxslərin (məntəqə tipli cəzaçəkmə müəssisələri istisna olmaqla) 1500 nəfərdən çox olmaması;
+12.1.3. bu Sənədin 12.1.2-ci yarımbəndi nəzərə alınmaqla, bir büdcə ili ərzində icbari tibbi sığorta fondunun vəsaiti hesabına həyata keçirilən sığorta ödənişlərinin 200 000 manatadək olması.
+12.2. Həbs edilmiş şəxslərə, müəyyən müddətə azadlıqdan məhrum etmə və ömürlük azadlıqdan məhrum etmə növündə cəza çəkən şəxslərə (məntəqə tipli cəzaçəkmə müəssisələri istisna olmaqla) tibbi xidmətlərin göstərilməsi zamanı Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən təhlükəsizlik tədbirləri təmin edilir.
  |  | “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə
-XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ[^25]
-SIRA №-si | Xəstəliklərin beynəlxalq təsnifatının 9-cu baxışı (XBT-9)/10-cu baxışı (XBT-10) üzrə prosedur/xəstəlik kodu | Tibbi xidmətin adı | Qeyd | Tibbi xidmətin tarifi*
+XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ[^26]
+Sıra №-si | Xəstəliklərin beynəlxalq təsnifatının 9-cu baxışı (XBT-9)/10-cu baxışı (XBT-10) üzrə prosedur/xəstəlik kodu | Tibbi xidmətin adı | Qeyd | Tibbi xidmətin tarifi*
 1 | 2 | 3 | 4 | 5
 XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ
 1.1. İLKİN TİBBİ-SANİTARİYA YARDIMI XİDMƏTİ ÜZRƏ
@@ -141,7 +147,7 @@ XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİF
 1.1.29. | Tətbiq edilmir | Farinqoskopiya
 1.1.30. | Tətbiq edilmir | Otoskopiya
 HAMİLƏ QADINLARIN DOĞUŞAQƏDƏR (ANTENATAL) AMBULATOR MAMA-GİNEKOLOJİ NƏZARƏT XİDMƏTİ ÜZRƏ
-1.1.31. | Tətbiq edilmir | Hamilə qadınlara müəyyən olunmuş tibbi standartlara əsasən təsdiqlənmiş klinik protokollara uyğun mama-ginekoloji yardımın göstərilməsi[^26]
+1.1.31. | Tətbiq edilmir | Hamilə qadınlara müəyyən olunmuş tibbi standartlara əsasən təsdiqlənmiş klinik protokollara uyğun mama-ginekoloji yardımın göstərilməsi[^27]
 1.1.32. | Tətbiq edilmir | Hamiləlik dövründə baş verə biləcək fəsadların qarşısının alınması, ana və uşaqların sağlamlığının mühafizəsi məqsədilə hamilə qadınlara dispanser nəzarətin aparılması
 1.1.33. | Tətbiq edilmir | Qadınlara hamiləlik dövründə, doğuşdan sonrakı dövrdə zahı qadınların müşahidəsi və tələb olunan hallarda müalicə üçün göndərişlərin verilməsi
 1.1.34. | Tətbiq edilmir | Ailə planlaşdırılması xidmətinin təşkil edilməsi
@@ -699,7 +705,7 @@ HAMİLƏ QADINLARIN DOĞUŞAQƏDƏR (ANTENATAL) AMBULATOR MAMA-GİNEKOLOJİ NƏZ
 2.1.543. | Tətbiq edilmir | BERA Test | *A daxildir | 50
 2.1.544. | Tətbiq edilmir | Arayış almaq məqsədilə 18 yaşa qədər uşaqların sağlamlıq vəziyyətinin cari müayinəsi |  | 25
 2.1.545. | Tətbiq edilmir | Arayış almaq məqsədilə hərbi xidmətə çağrılanların tibbi müayinəsi |  | 40
-2.1.546. | Tətbiq edilmir | İnzibati məqsədlərlə digər müayinələr (övladlığa götürmə və himayədar ailə (himayədar valideyn) olma zamanı tələb olunan müayinə)[^27] |  | 90
+2.1.546. | Tətbiq edilmir | İnzibati məqsədlərlə digər müayinələr (övladlığa götürmə və himayədar ailə (himayədar valideyn) olma zamanı tələb olunan müayinə)[^28] |  | 90
 2.1.547. | Tətbiq edilmir | Xüsusi müəssisələrdə yaşayan şəxslərin sağlamlığının cari ümumi yoxlanışı (məntəqə tipli cəzaçəkmə müəssisələrində yaşayan şəxslərin müayinəsi) |  | 30
 2.1.548. | 18.29. | Xarici qulağın digər zədələnməsinin kəsiyi və ya destruksiyası | *A,*TS, *Dr daxildir | 100
 2.1.549. | 18.4. | Xarici qulağın kəsiyinin tikilməsi | *A,*TS, *Dr daxildir | 100
@@ -789,7 +795,7 @@ HAMİLƏ QADINLARIN DOĞUŞAQƏDƏR (ANTENATAL) AMBULATOR MAMA-GİNEKOLOJİ NƏZ
 2.1.633. | 98.29. | Aşağı ətrafdan kəsik aparılmadan yad cismin çıxarılması, pəncə istisna olmaqla | *A,*TS, *Dr daxildir | 10
 2.1.634. | 95.48. | Eşitməyə köməkçi vasitənin uyğunlaşdırılması – 1 seans (koxlear protezin illik istifadə tamamlandıqdan sonra 4 dəfə nitq prosessorunun tənzimlənməsi xidməti (fitting), konsultasiya daxil) | *TS daxildir | 300
 2.1.635. | 95.49. | Eşitməyə aid digər qeyri-operativ prosedurlar (koxlear protez cihazının xarici komponentləri) koxlear protez cihazı istifadəçisinin hazırda istifadə etdiyi səs (nitq) prosessorunun (minimum 5 (beş) il müddətində istifadə edilmiş olması şərtilə) bir üst modeli ilə əvəzləşdirilməsi (konsultasiya daxil) | *TS daxildir | 15500
-2.1.636.[^28] | Tətbiq edilmir | Eşitməyə aid digər qeyri-operativ prosedurlar (koxlear protez cihazının xarici komponentləri) koxlear protez cihazı istifadəçisinin hazırda istifadə etdiyi səs (nitq) prosessorunun istifadəyə yararsız olduğu təqdirdə eyni model səs (nitq) prosessoru ilə (komplektləşdiricilər xaric) əvəzləşdirilməsi (konsultasiya daxil), (istehsalçı tərəfindən zəmanət şərtlərində nəzərdə tutulmadığı hallarda, minimum 1 (bir) il müddətində istifadə edilmiş olması şərtilə) | *TS daxildir | 5500
+2.1.636.[^29] | Tətbiq edilmir | Eşitməyə aid digər qeyri-operativ prosedurlar (koxlear protez cihazının xarici komponentləri) koxlear protez cihazı istifadəçisinin hazırda istifadə etdiyi səs (nitq) prosessorunun istifadəyə yararsız olduğu təqdirdə eyni model səs (nitq) prosessoru ilə (komplektləşdiricilər xaric) əvəzləşdirilməsi (konsultasiya daxil), (istehsalçı tərəfindən zəmanət şərtlərində nəzərdə tutulmadığı hallarda, minimum 1 (bir) il müddətində istifadə edilmiş olması şərtilə) | *TS daxildir | 5500
 2.2. FİZİOTERAPİYA VƏ REABİLİTASİYA XİDMƏTİ ÜZRƏ
 2.2.1. | Tətbiq edilmir | Nebulayzerlə kompleks inhalyasiyası (1 prosedur) |  | 7
 2.2.2. | Tətbiq edilmir | Qalvanizasiya (20 dəqiqə) |  | 7
@@ -6246,7 +6252,8 @@ SIRA №-si | QEYD | QEYDİN AÇIQLANMASI
 6. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 7. 24 aprel 2025-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 421)
 8. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
-9. 21 yanvar 2026-cı il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 yanvar 2026-cı il, “Xalq” qəzeti, 6 fevral 2026-cı il, № 23)
+9. 21 yanvar 2026-cı il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 yanvar 2026-cı il, “Xalq” qəzeti, 6 fevral 2026-cı il, № 23, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 92)
+10. 25 fevral 2026-cı il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 fevral 2026-cı il, “Xalq” qəzeti, 13 mart 2026-cı il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 197)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə yeni məzmunda 1.2-1-ci bənd əlavə edilmişdir.
@@ -6275,7 +6282,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^22]: 24 aprel 2025-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nin 10.2-ci bəndə “müraciət üçün” sözlərindən sonra “bu tibbi xidmətlər üzrə tarifin” sözləri əlavə edilmişdir və həmin bənddə “manat” sözü “faiz həcmində” sözləri ilə əvəz edilmişdir.
 [^23]: 24 aprel 2025-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nin 11.1-ci bəndə “göstərilən” sözündən sonra “planlı” sözü əlavə edilmişdir.
 [^24]: 4 avqust 2023-cü il tarixli 263 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nin 11.1.3-cü yarımbəndə “yerləşdirilməsi” sözündən sonra “və transplantasiya xidmətləri” sözləri əlavə edilmişdir.
-[^25]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ” üzrə 1.1-ci bənddə “SƏHİYYƏ XİDMƏTİ” sözləri “TİBBİ-SANİTARİYA YARDIMI” sözləri ilə əvəz edilmişdir.
+[^25]: 25 fevral 2026-cı il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə yeni məzmunda 12-ci hissə əlavə edilmişdir.
+[^26]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ” üzrə 1.1-ci bənddə “SƏHİYYƏ XİDMƏTİ” sözləri “TİBBİ-SANİTARİYA YARDIMI” sözləri ilə əvəz edilmişdir.
     12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ” üzrə 1.1.18-ci yarımbənddə “səhiyyə” sözü “tibbi-sanitariya yardımı göstərən tibb” sözləri ilə əvəz edilmişdir.
     28 sentyabr 2021-ci il tarixli 286 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.7.254-cü yarımbəndində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir.
     4 avqust 2023-cü il tarixli 263 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İcbari tibbi sığorta üzrə Xidmətlər Zərfi"nə Əlavə yeni redaksiyada verilmişdir.
@@ -11318,6 +11326,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     12* | *Dr | Ambulator tibbi xidmətin göstərilməsi zamanı istifadə edilən dərman
     ** Təcili və təxirəsalınmaz tibbi xidmət (ambulans) üzrə göstərilən xidmətin ümumi həcmi və sığorta ödənişinin ümumi məbləği "Tibbi sığorta haqqqında" Azərbaycan Respublikasının 15-19-cu maddəsinə uyğun olaraq bağlanılan müqavilənin şərtlərinə əsasən müəyyənləşdirilir.
     * "Özəl tibb fəaliyyəti haqqında"Qanuna uyğun olaraq özəl tibb müəssisələri tərəfindən daha aşağı tariflərin tətbiq edilməsi barədə razılıq əldə edilə bilər.
-[^26]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 1.1.31-ci yarımbəndinin üçüncü sütununda “kliniki” sözü “klinik” sözü ilə əvəz edilmişdir.
-[^27]: 27 mart 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.1.546-cı yarımbəndinin “Tibbi xidmətin adı” sütununa “övladlığa götürmə” sözlərindən sonra “və himayədar ailə (himayədar valideyn) olma” sözləri əlavə edilmişdir.
-[^28]: 21 yanvar 2026-cı il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə – “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.1-ci bəndinə yeni məzmunda 2.1.634–2.1.636-cı yarımbəndlər əlavə edilmişdir.
+[^27]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 1.1.31-ci yarımbəndinin üçüncü sütununda “kliniki” sözü “klinik” sözü ilə əvəz edilmişdir.
+[^28]: 27 mart 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.1.546-cı yarımbəndinin “Tibbi xidmətin adı” sütununa “övladlığa götürmə” sözlərindən sonra “və himayədar ailə (himayədar valideyn) olma” sözləri əlavə edilmişdir.
+[^29]: 21 yanvar 2026-cı il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə – “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.1-ci bəndinə yeni məzmunda 2.1.634–2.1.636-cı yarımbəndlər əlavə edilmişdir.
