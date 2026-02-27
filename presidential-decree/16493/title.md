@@ -46,7 +46,7 @@ III. XİDMƏTİN VƏZİFƏLƏRİ
 8.1.9. Xidmətin qüvvə və vasitələrinin hazırlıq mərhələlərində saxlanılmasının, gündəlik fəaliyyətinin idarə olunmasının və təyinatına görə tətbiq edilməsinin təmin edilməsi barədə;
 8.2. fövqəladə hallar və terror təhlükələri zamanı və ya belə hallar baş verdikdə, strateji əhəmiyyətli neft-qaz hasilatı və emalı müəssisələrinin, terminalların, magistral boru kəmərlərinin, içməli su mənbələrinin, elektrik stansiyalarının, hidrodinamik qurğuların və ölkə iqtisadiyyatı üçün xüsusi əhəmiyyət kəsb edən digər müəssisələrin mühafizəsini müvafiq dövlət orqanları ilə birlikdə təmin etmək;
 8.3. fövqəladə hallar baş verən ərazilərdə (zonalarda) xüsusi riskli xilasetmə işlərinin həyata keçirilməsində, əhalinin, onun əmlakının maddi və mədəni sərvətlərinin evakuasiyasında (təxliyəsində) iştirak etmək, həmçinin aidiyyəti icra hakimiyyəti orqanları ilə birlikdə fövqəladə vəziyyət zonasında qalmış əmlakın mühafizəsini və ictimai asayişi təmin etmək;
-8.4. müvafiq dövlət orqanları ilə birlikdə minalanmış ərazilərin minalardan təmizlənməsində, eyni zamanda mühafizə tədbirlərinin görülməsində iştirak etmək;
+8.4. aidiyyəti dövlət orqanları (qurumları) ilə birlikdə minatəmizləmə fəaliyyətinin həyata keçirilməsində iştirak etmək;[^2]
 8.5. humanitar yardımların daşınması zamanı mühafizə tədbirlərini təmin etmək;
 8.6. ölkə ərazisində hərbi əməliyyatlar nəticəsində baş vermiş irimiqyaslı qəzalar zamanı hadisə baş vermiş ərazilərdə (zonalarda) xüsusi riskli xilasetmə əməliyyatlarının keçirilməsini təmin etmək və müvafiq dövlət orqanları ilə birlikdə mühafizə tədbirlərinin görülməsində iştirak etmək;
 8.7. Xidmətin təlim və məşqlərinin planlaşdırılmasına, onların hazırlanması və həyata keçirilməsinə nəzarət etmək və qüvvələrinin təyinatı üzrə tətbiq edilməsini təmin etmək;
@@ -58,7 +58,7 @@ III. XİDMƏTİN VƏZİFƏLƏRİ
 8.13. fövqəladə halların qarşısının alınmasını və nəticələrinin aradan qaldırılmasını operativ surətdə təşkil etmək məqsədi ilə Azərbaycan Respublikasının bütün ərazisini əhatə edən "Fövqəladə Halların İdarə Olunmasının Coğrafi İnformasiya Sistemi"nin (CİS) yaradılmasında iştirak etmək;
 8.14. Xidmətə məxsus xidməti və döyüş silahlarının dövriyyəsinə nəzarət etmək və döyüş sursatının saxlanması qaydalarına əməl olunmasını təmin etmək;
 8.15. Xidmətin tabeliyində olan hərbi qulluqçuların, xilasedicilərin və fövqəladə halların nəticələrinin aradan qaldırılmasında iştirak edən digər əməkdaşların həyatının icbari sığortalanması ilə bağlı tədbirlər görmək;
-8.16. Xidmətin fəaliyyət sahələri üzrə kadrların peşə və xüsusi hazırlığını və onların əlavə təhsilini təmin etmək; [^2]
+8.16. Xidmətin fəaliyyət sahələri üzrə kadrların peşə və xüsusi hazırlığını və onların əlavə təhsilini təmin etmək; [^3]
 8.17. beynəlxalq təcrübə nəzərə alınmaqla, fövqəladə halların nəticələrinin aradan qaldırılması zamanı xüsusi riskli axtarış və qəza-xilasetmə əməliyyatlarının və mühafizə tədbirlərinin həyata keçirilməsi sahəsində müasir texnika və texnologiyaların tətbiq edilməsi ilə bağlı tədbirlər görmək;
 8.18. Xidmət üçün ayrılan büdcə və digər maliyyə vəsaitlərinin uçotunu aparmaq və onlardan səmərəli istifadə olunmasına nəzarət etmək;
 8.19. Xidmətin fəaliyyəti ilə bağlı dövlət sirrinin və məxfilik rejiminin qorunması üçün qanunvericiliyə uyğun zəruri mühafizə və təhlükəsizlik tədbirləri həyata keçirmək;
@@ -123,7 +123,11 @@ Mülki işçilərin Xidmətdə vəzifəyə təyin və vəzifədən azad edilməs
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 21 dekabr 2009-cu il tarixli 195 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 27 dekabr 2009-cu il, № 289)
 2. 15 fevral 2011-ci il tarixli 381 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 18 fevral 2011-ci il, № 38, “Azərbaycan” qəzeti, 20 fevral 2011-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011-ci il, № 02, maddə 85)
+3. 27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2026-cı il, “Xalq” qəzeti, 28 fevral 2026-cı il, № 39, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 128)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 21 dekabr 2009-cu il tarixli 195 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə «Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Xüsusi Riskli Xilasetmə Xidməti haqqında Əsasnamə»nin 3-cü bəndindən «mərkəzi» sözü çıxarılmışdır.
-[^2]: 15 fevral 2011-ci il tarixli 381 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Xüsusi Riskli Xilasetmə Xidməti haqqında Əsasnamə”nin 8.16-cı bəndində “peşə, kadr və xüsusi hazırlığını, onların təkmilləşdirilməsini və ixtisaslarının artırılmasını” sözləri “kadrların peşə və xüsusi hazırlığını və onların əlavə təhsilini” sözləri ilə, 9.10-cu bəndində “ixtisasının artırılması” sözləri “əlavə təhsili” sözləri ilə əvəz edilmişdir.
+[^2]: 27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Xüsusi Riskli Xilasetmə Xidməti haqqında Əsasnamə”nin 8.4-cü bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    8.4. müvafiq dövlət orqanları ilə birlikdə minalanmış ərazilərin minalardan təmizlənməsində, eyni zamanda mühafizə tədbirlərinin görülməsində iştirak etmək;
+[^3]: 15 fevral 2011-ci il tarixli 381 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Xüsusi Riskli Xilasetmə Xidməti haqqında Əsasnamə”nin 8.16-cı bəndində “peşə, kadr və xüsusi hazırlığını, onların təkmilləşdirilməsini və ixtisaslarının artırılmasını” sözləri “kadrların peşə və xüsusi hazırlığını və onların əlavə təhsilini” sözləri ilə, 9.10-cu bəndində “ixtisasının artırılması” sözləri “əlavə təhsili” sözləri ilə əvəz edilmişdir.

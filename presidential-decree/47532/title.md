@@ -17,9 +17,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5.1. Ağdam Sənaye Parkının ərazisində infrastrukturun (elektrik və istilik enerjisi, qaz, su, kanalizasiya, rabitə, nəqliyyat, yanğından mühafizə, istehsal təyinatlı, inzibati, sosial və digər infrastruktur obyektləri) yaradılması, həmin ərazidə sahibkarlıq fəaliyyətinin təşkili, dəstəklənməsi və səmərəli həyata keçirilməsi üçün digər xidmətlərin göstərilməsi məqsədilə Agentliyə kömək etsin;
 5.2. Ağdam Sənaye Parkında istehsal və emal (təkrar emal) olunan sənaye məhsulları, göstərilən xidmətlər və həyata keçirilən digər fəaliyyət üzrə prioritet istiqamətlərin müəyyənləşdirilməsini təmin etsin;
 5.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
-6. Aidiyyəti dövlət orqanları (qurumları) Ağdam Sənaye Parkının yaradılması və fəaliyyətinin səmərəli həyata keçirilməsi, o cümlədən onun ərazisinin minalardan, partlamamış hərbi sursatdan, tərkibində partlayıcı maddə olan qurğulardan və digər partlayıcı qalıqlardan təmizlənməsi, eləcə də bu Fərmanın 5.1-ci bəndində nəzərdə tutulan infrastrukturun yaradılması ilə bağlı Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə zəruri kömək göstərilməsini fəaliyyət istiqamətlərinə uyğun təmin etsinlər.
+6. Aidiyyəti dövlət orqanları (qurumları) Ağdam Sənaye Parkının yaradılması və fəaliyyətinin səmərəli həyata keçirilməsi, o cümlədən onun ərazisinin minalardan və digər partlayıcı sursatlardan təmizlənməsi, eləcə də bu Fərmanın 5.1-ci bəndində nəzərdə tutulan infrastrukturun yaradılması ilə bağlı Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə zəruri kömək göstərilməsini fəaliyyət istiqamətlərinə uyğun təmin etsinlər. [^1]
 7. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Fərmanın 3-cü hissəsində göstərilən məbləğdə maliyyələşməni təmin etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 28 may 2021-ci il
 № 1347
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2026-cı il, “Xalq” qəzeti, 28 fevral 2026-cı il, № 39, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 128)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissədə “, partlamamış hərbi sursatdan, tərkibində partlayıcı maddə olan qurğulardan və digər partlayıcı qalıqlardan” sözləri “və digər partlayıcı sursatlardan” sözləri ilə əvəz edilmişdir.

@@ -1,4 +1,3 @@
-body lang=AZ-LATIN link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəlikləri haqqında Əsasnamə”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
@@ -47,7 +46,7 @@ Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəlikləri haqqında
 3.1.20. müvafiq ərazi üzrə ictimai təhlükəsizliyin və ictimai qaydanın qorunmasının təmin edilməsinə, mühüm obyektlərin təhlükəsizliyinin təmini üçün tədbirlərin həyata keçirilməsinə nəzarət etmək;
 3.1.21. müvafiq ərazidə hərəkət rejiminin tənzimlənməsi işini təşkil etmək, bu sahədə əlaqələndirməni həyata keçirmək;
 3.1.22. zərurət olduqda, müvafiq əraziyə giriş-çıxışın xüsusi rejimini müəyyənləşdirmək və həmin rejimin tətbiqini müvafiq ərazinin komendantı vasitəsilə təmin etmək;
-3.1.23. müvafiq ərazidə minatəmizləmə və minaların zərərsizləşdirilməsi işlərinin aparılmasına nəzarət etmək;
+3.1.23. müvafiq ərazidə minatəmizləmə fəaliyyəti üzrə işlərin aparılmasına nəzarət etmək; [^1]
 3.1.24. müvafiq ərazidə energetika qurğularının, o cümlədən hidrotexniki qurğuların vəziyyətinin ilkin qiymətləndirilməsinin aparılmasını, yanğınların, təbii fəlakətlərin və texnogen qəzaların nəticələrinin aradan qaldırılmasını və müvafiq mülki müdafiə tədbirlərinin yerinə yetirilməsini təşkil etmək;
 3.1.25. Azərbaycan Respublikası Prezidentinin qəbul etdiyi qərarların dövlət orqanları (qurumları) tərəfindən müvafiq ərazidə həyata keçirilməsi vəziyyətini qiymətləndirmək və bununla bağlı aidiyyəti üzrə məlumat vermək;
 3.1.26. müvafiq ərazidə Azərbaycan Respublikası Prezidentinin həvalə etdiyi digər vəzifələri həyata keçirmək.
@@ -64,3 +63,8 @@ Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəlikləri haqqında
 4.3. Xüsusi nümayəndənin Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən müavini ola bilər. Xüsusi nümayəndənin müavini xüsusi nümayəndənin ona həvalə etdiyi vəzifələri yerinə yetirir və buna görə şəxsən məsuliyyət daşıyır.
 4.4. Xüsusi nümayəndə, onun müavini, xüsusi nümayəndəliyin əməkdaşları Azərbaycan Respublikası Prezidentinin Administrasiyasının əməkdaşlarıdır.
 4.5. Xüsusi nümayəndəliyin əməkdaşlarının işə qəbulunu və işdən azad edilməsini, onlar barəsində həvəsləndirmə və intizam tədbirlərinin tətbiqini Azərbaycan Respublikası Prezidentinin Administrasiyasının rəhbəri həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2026-cı il, “Xalq” qəzeti, 28 fevral 2026-cı il, № 39, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 128)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəlikləri haqqında Əsasnamə”nin 3.1.23-cü yarımbəndində “minatəmizləmə və minaların zərərsizləşdirilməsi işlərinin” sözləri “minatəmizləmə fəaliyyəti üzrə işlərin” sözləri ilə əvəz edilmişdir.

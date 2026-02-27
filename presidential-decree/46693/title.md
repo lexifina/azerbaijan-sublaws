@@ -4,8 +4,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentliyin əsasında publik hüquqi şəxs statuslu Azərbaycan Respublikasının Minatəmizləmə Agentliyi yaradılsın.
 2. Azərbaycan Respublikasının Minatəmizləmə Agentliyi (bundan sonra – Agentlik) Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentliyin hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Agentliyə keçir.
 3. Müəyyən edilsin ki:
-3.1. Agentlik Azərbaycan Respublikasının işğaldan azad olunmuş ərazilərinin, habelə müharibə və hərbi əməliyyatların təsirinə məruz qalmış digər ərazilərin minalardan, partlamamış hərbi sursatdan, tərkibində partlayıcı olan qurğulardan və digər partlayıcı qalıqlardan təmizlənməsi, həmçinin onların müvəqqəti saxlanılması, daşınması, zərərsizləşdirilməsi sahəsində fəaliyyət göstərən, habelə bu sahədə digər zəruri işlərin təşkilini, fəaliyyətin planlaşdırılmasını, əlaqələndirilməsini və idarə edilməsini həyata keçirən publik hüquqi şəxsdir;
-3.2. Agentliyin fəaliyyətinə rəhbərliyi həyata keçirmək üçün 4 (dörd) üzvdən – sədr, onun birinci müavinindən və 2 (iki) müavinindən ibarət İdarə Heyəti yaradılır.[^1]
+3.1. Agentlik Azərbaycan Respublikasının işğaldan azad olunmuş ərazilərinin, habelə müharibə və hərbi əməliyyatların təsirinə məruz qalmış ərazilərin və digər təhlükəli ərazilərin minalardan və digər partlayıcı sursatlardan təmizlənməsi, həmçinin onların müvəqqəti saxlanılması, daşınması, zərərsizləşdirilməsi sahəsində fəaliyyət göstərən, habelə bu sahədə digər zəruri işlərin təşkilini, fəaliyyətin planlaşdırılmasını, əlaqələndirilməsini və idarə edilməsini həyata keçirən publik hüquqi şəxsdir; [^1]
+3.2. Agentliyin fəaliyyətinə rəhbərliyi həyata keçirmək üçün 4 (dörd) üzvdən – sədr, onun birinci müavinindən və 2 (iki) müavinindən ibarət İdarə Heyəti yaradılır. [^2]
 4. Agentliyin təsisçisinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 4.1. Azərbaycan Respublikasının Prezidentinə:
 4.1.1. Agentliyin nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi, onların dəyişdirilməsi;
@@ -39,6 +39,8 @@ Bakı şəhəri, 15 yanvar 2021-ci il
 № 1251
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 dekabr 2022-ci il, “Xalq” qəzeti, 23 dekabr 2022-ci il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1424)
+27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2026-cı il, “Xalq” qəzeti, 28 fevral 2026-cı il, № 39, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 128)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “3 (üç)” sözləri “4 (dörd)” sözləri ilə, “və onun” sözləri “, onun birinci müavinindən və” sözləri ilə əvəz edilmişdir.
+[^1]: 27 fevral 2026-cı il tarixli 609 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndindən “habelə” (birinci halda) və “, zərərsizləşdirilməsi” sözləri çıxarılmışdır və həmin bənddə “digər ərazilərin minalardan, partlamamış hərbi sursatdan, tərkibində partlayıcı olan qurğulardan və digər partlayıcı qalıqlardan” sözləri “ərazilərin və digər təhlükəli ərazilərin minalardan və digər partlayıcı sursatlardan” sözləri ilə əvəz edilmişdir.
+[^2]: 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “3 (üç)” sözləri “4 (dörd)” sözləri ilə, “və onun” sözləri “, onun birinci müavinindən və” sözləri ilə əvəz edilmişdir.
