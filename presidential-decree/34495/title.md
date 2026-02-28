@@ -40,7 +40,7 @@ Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsiz
 3.1.4. digər dövlətlərlə mülki aviasiyanın təhlükəsizliyi sahəsində əməkdaşlıq etmək;
 3.1.5. İdarələrarası Əməliyyat Qərargahına tövsiyələr vermək.
 4. İdarələrarası Əməliyyat Qərargahı
-4.1. Mülki aviasiyanın hava gəmilərinin zəbt edilməsi və qaçırılması cəhdlərinin qarşısının alınması üzrə fəaliyyətə operativ rəhbərliyi həyata keçirmək üçün “Təbil planı”na əsasən Komissiya yanında Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidməti rəisinin sədrliyi və Azərbaycan Respublikası daxili işlər nazirinin, Azərbaycan Respublikası fövqəladə hallar nazirinin, Azərbaycan Respublikası xarici işlər nazirinin Azərbaycan Respublikası müdafiə nazirinin, Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin, Azərbaycan Respublikası səhiyyə nazirinin, Azərbaycan Respublikası Dövlət Gömrük Komitəsi sədrinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti rəisinin, Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin, Azərbaycan Respublikası Xarici Kəşfiyyat Xidməti rəisinin, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti rəisinin və Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi rəisinin müavinlərinin və Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyası direktorunun iştirakı ilə İdarələrarası Əməliyyat Qərargahı (bundan sonra - Qərargah) yaradılır.[^7]
+4.1. Mülki aviasiyanın hava gəmilərinin zəbt edilməsi və qaçırılması cəhdlərinin qarşısının alınması üzrə fəaliyyətə operativ rəhbərliyi həyata keçirmək üçün “Təbil planı”na əsasən Komissiya yanında Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidməti rəisinin sədrliyi və Azərbaycan Respublikası daxili işlər nazirinin, Azərbaycan Respublikası fövqəladə hallar nazirinin, Azərbaycan Respublikası xarici işlər nazirinin Azərbaycan Respublikası müdafiə nazirinin, Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin, Azərbaycan Respublikası səhiyyə nazirinin, Azərbaycan Respublikası Dövlət Gömrük Komitəsi sədrinin, Azərbaycan Respublikası Dövlət Mühafizə Xidməti rəisinin, Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin, Azərbaycan Respublikası Xarici Kəşfiyyat Xidməti rəisinin, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti rəisinin və Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi rəisinin müavinlərinin və Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyası direktorunun iştirakı ilə İdarələrarası Əməliyyat Qərargahı (bundan sonra - Qərargah) yaradılır.[^7]
 4.2. Qərargahın tam tərkibini və onun əsasnaməsini Komissiya təsdiq edir.
 4.3. Qərargahın katibi Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin mülki aviasiyanın fəaliyyətinin əməliyyat təminatını həyata keçirən müvafiq struktur bölməsinin rəisidir.
 4.4. Hava gəmisinin qaçırılması və yaxud mülki aviasiyanın fəaliyyətinə digər qanunsuz müdaxilə aktları zamanı öz funksiyalarını yerinə yetirməsi üçün Qərargaha yer (komanda məntəqəsi) ayrılması və onun müvafiq avadanlıqla təmin edilməsi hava limanının rəhbərliyi tərəfindən həyata keçirilir.
@@ -72,13 +72,13 @@ Azərbaycan Respublikası xarici işlər nazirinin müavini
 Azərbaycan Respublikası müdafiə nazirinin müavini
 Azərbaycan Respublikası səhiyyə nazirinin müavini
 Azərbaycan Respublikası Dövlət Gömrük Komitəsi sədrinin müavini
-Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti rəisinin müavini
+Azərbaycan Respublikası Dövlət Mühafizə Xidməti rəisinin müavini[^10]
 Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini
-Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidməti rəisinin müavini
+Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidməti rəisinin müavini[^11]
 Azərbaycan Respublikası Xarici Kəşfiyyat Xidməti rəisinin müavini
 Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti rəisinin müavini
 Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi rəisinin müavini
-“Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinin birinci vitse-prezidenti.[^10]
+“Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinin birinci vitse-prezidenti.[^12]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 11 yanvar 2017-ci il tarixli 1195 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 1, maddə 42)
 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 avqust 2017-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 8, maddə 1521)
@@ -87,6 +87,7 @@ Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi 
 20 aprel 2023-cü il tarixli 2116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2023-cü il, “Xalq” qəzeti, 21 aprel 2023-cü il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 501)
 11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 mart 2025-ci il, “Xalq” qəzeti, 12 mart 2025-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 224)
 17 iyun 2025-ci il tarixli 414 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 iyun 2025-ci il, “Xalq” qəzeti, 18 iyun 2025-ci il, № 123, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 552)
+23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 iyun 2025-ci il tarixli 414 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə preambulada “təhlükəsizliyi üzrə” sözləri “təhlükəsizliyinə dair” sözləri ilə əvəz edilmişdir.
@@ -99,11 +100,36 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^7]: 11 yanvar 2017-ci il tarixli 1195 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiya haqqında Əsasnamə”nin 4.1-ci bəndinə “Azərbaycan Respublikası Dövlət Gömrük Komitəsi sədrinin,” sözlərindən sonra “Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidməti rəisinin,” sözləri əlavə edilmişdir.
     7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiya haqqında Əsasnamə”nin 4.1-ci bəndində “nəqliyyat nazirinin” sözləri “nəqliyyat, rabitə və yüksək texnologiyalar nazirinin” sözləri ilə əvəz edilmişdir.
     20 aprel 2023-cü il tarixli 2116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1 nömrəli əlavə − “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiya haqqında Əsasnamə”nin 4.1-ci bəndə “Azərbaycan Respublikası daxili işlər nazirinin,” sözlərindən sonra “Azərbaycan Respublikası fövqəladə hallar nazirinin, Azərbaycan Respublikası xarici işlər nazirinin” sözləri və “Azərbaycan Respublikası Xarici Kəşfiyyat Xidməti rəisinin” sözlərindən sonra “, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti rəisinin və Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi rəisinin” sözləri əlavə edilmişdir, həmin bənddə “Xüsusi Dövlət Mühafizə” sözləri “Prezidentinin Təhlükəsizlik” sözləri ilə əvəz edilmişdir.
+    23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiya haqqında Əsasnamə”nin 4.1-ci bəndində “Prezidentinin Təhlükəsizlik” sözləri “Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
 [^8]: 11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiya haqqında Əsasnamə”nin 5.2-ci bəndinin ikinci cümləsində “Nazirliyi yanında” sözləri “Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.
 [^9]: 20 aprel 2023-cü il tarixli 2116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1 nömrəli əlavə − “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiya haqqında Əsasnamə”nin 5.2-ci bəndini ikinci cümlə yeni redaksiyada verilmişdir və yeni məzmunda üçüncü cümlə əlavə edilmişdir.
     5.2-ci bəndini ikinci cümləsinin əvvəlki redaksiyada deyilirdi:
     Katibliyin əsasnaməsini Komissiya təsdiq edir.
-[^10]: 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nin “Komissiyanın üzvləri” hissəsindən “Azərbaycan Respublikasının nəqliyyat naziri” sözləri çıxarılmışdır və həmin hissəyə “rabitə” sözündən əvvəl “nəqliyyat,” sözü əlavə edilmişdir.
+[^10]: 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”ndə “Prezidentinin Təhlükəsizlik” sözləri “Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
+[^11]: 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nin “Komissiyanın üzvləri” hissəsindən “Azərbaycan Respublikasının nəqliyyat naziri” sözləri çıxarılmışdır və həmin hissəyə “rabitə” sözündən əvvəl “nəqliyyat,” sözü əlavə edilmişdir.
+    31 may 2022-ci il tarixli 1698 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nin “Komissiyanın üzvləri” hissəsində “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
+    11 yanvar 2017-ci il tarixli 1195 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin sədri” sözlərindən sonra yeni məzmunda abzas əlavə edilmişdir.
+    19 sentyabr 2018-ci il tarixli 277 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nin “Komissiyanın üzvləri” hissəsindən “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının direktoru” sözləri çıxarılmıdır.
+    20 aprel 2023-cü il tarixli 2116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2 nömrəli əlavə − “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi” yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Komissiyanın sədri
+    Azərbaycan Respublikası Baş nazirinin müvafiq sahəyə cavabdeh olan müavini
+    Komissiyanın üzvləri:
+    Azərbaycan Respublikasının daxili işlər naziri
+    Azərbaycan Respublikasının fövqəladə hallar naziri
+    Azərbaycan Respublikasının xarici işlər naziri
+    Azərbaycan Respublikasının müdafiə naziri
+    Azərbaycan Respublikasının nəqliyyat naziri
+    Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat naziri
+    Azərbaycan Respublikasının səhiyyə naziri
+    Azərbaycan Respublikası Dövlət Gömrük Komitəsinin sədri
+    Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidmətinin rəisi
+    Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin rəisi
+    Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin rəisi
+    Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin rəisi
+    Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının direktoru
+    “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinin prezidenti.
+[^12]: 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nin “Komissiyanın üzvləri” hissəsindən “Azərbaycan Respublikasının nəqliyyat naziri” sözləri çıxarılmışdır və həmin hissəyə “rabitə” sözündən əvvəl “nəqliyyat,” sözü əlavə edilmişdir.
     31 may 2022-ci il tarixli 1698 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nin “Komissiyanın üzvləri” hissəsində “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
     11 yanvar 2017-ci il tarixli 1195 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin sədri” sözlərindən sonra yeni məzmunda abzas əlavə edilmişdir.
     19 sentyabr 2018-ci il tarixli 277 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında Aviasiya Təhlükəsizliyi üzrə Respublika İdarələrarası Komissiyanın tərkibi”nin “Komissiyanın üzvləri” hissəsindən “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının direktoru” sözləri çıxarılmıdır.

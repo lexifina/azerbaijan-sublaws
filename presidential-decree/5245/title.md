@@ -18,42 +18,42 @@ Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin müavini
 Azərbaycan Respublikası ekologiya və təbii sərvətlər nazirinin müavini
 Azərbaycan Respublikası elm və təhsil nazirinin müavini[^2]
 Azərbaycan Respublikası Xarici Kəşfiyyat Xidməti rəisinin müavini
-Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti rəisinin müavini
+Azərbaycan Respublikası Dövlət Mühafizə Xidməti rəisinin müavini[^3]
 Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti rəisinin müavini
 Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi rəisinin müavini
 Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini
-Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti rəisinin müavini[^3]
+Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti rəisinin müavini[^4]
 Azərbaycan Milli Elmlər Akademiyasının vitse-prezidenti
-Azərbaycan Respublikası Dövlət Neft Şirkətinin vitse-prezidenti.[^4]
+Azərbaycan Respublikası Dövlət Neft Şirkətinin vitse-prezidenti.[^5]
 Azərbaycan Respublikasının Prezidenti HEYDƏR ƏLİYEV
 Bakı şəhəri, 9 dekabr 1999-cu il
 № 224
  | Azərbaycan Respublikası Prezidentinin 1999-cu il 9 dekabr tarixli, 224 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında
-Əsasnamə[^5]
+Əsasnamə[^6]
 1. Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya (bundan sonra — İdarələrarası Komissiya) Azərbaycan Respublikası Prezidentinin “Dövlət sirri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1997-ci il 17 yanvar tarixli 539 nömrəli Fərmanı ilə yaradılmışdır.
 2. İdarələrarası Komissiya dövlət sirri haqqında Azərbaycan Respublikası qanunvericiliyinin həyata keçirilməsini təmin edən, dövlət proqramlarının, normativ hüquqi aktlarının və metodik sənədlərinin işlənib hazırlanması və yerinə yetirilməsi naminə dövlət sirrinin mühafizəsi sahəsində dövlət hakimiyyəti orqanlarının fəaliyyətini əlaqələndirən kollegial orqandır.
 3. İdarələrarası Komissiyanın əsas vəzifəsi dövlət sirrinin mühafizəsini Azərbaycan Respublikasının qanunvericiliyi ilə ona həvalə olunmuş funksiyalara müvafiq təşkil və təmin etməkdən ibarətdir.
 4. İdarələrarası Komissiya öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununu, Azərbaycan Respublikasının digər qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
 5. İdarələrarası Komissiya öz vəzifəsini yerinə yetirmək üçün aşağıdakı funksiyaları həyata keçirir:
-dövlət sirri təşkil edən məlumatların qeyri-qanuni yayılması bütövlükdə Azərbaycan Respublikası və ya mərkəzi icra hakimiyyəti orqanı üzrə dövlətin təhlükəsizliyinə ziyan vurulmaqla nəticələndiyi hallarda məlumatların yayılması faktı üzrə materiallara baxır və rəy verir;[^6]
-qanunla müəyyən olunmuş dövlət sirri təşkil edən məlumatlar siyahısına və məlumatların dövlət sirrinə aid edilməsi və məxfiləşdirilməsi prinsipinə uyğun olaraq, habelə dövlət hakimiyyəti orqanlarının təklifləri nəzərə alınmaqla, dövlət sirrinə aid edilən məlumatların siyahısını tərtib edir və təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim edir;[^7]
+dövlət sirri təşkil edən məlumatların qeyri-qanuni yayılması bütövlükdə Azərbaycan Respublikası və ya mərkəzi icra hakimiyyəti orqanı üzrə dövlətin təhlükəsizliyinə ziyan vurulmaqla nəticələndiyi hallarda məlumatların yayılması faktı üzrə materiallara baxır və rəy verir;[^7]
+qanunla müəyyən olunmuş dövlət sirri təşkil edən məlumatlar siyahısına və məlumatların dövlət sirrinə aid edilməsi və məxfiləşdirilməsi prinsipinə uyğun olaraq, habelə dövlət hakimiyyəti orqanlarının təklifləri nəzərə alınmaqla, dövlət sirrinə aid edilən məlumatların siyahısını tərtib edir və təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim edir;[^8]
 “Dövlət sirri haqqında” Azərbaycan Respublikası Qanununun həyata keçirilməsini təmin edən dövlət proqramlarını, normativ hüquqi və metodiki sənədləri işləyib hazırlayır və ya müəyyən edilmiş qaydada təsdiq edilmək üçün müvafiq icra hakimiyyəti orqanlarına təqdim edir;
 Azərbaycan Respublikasında dövlət sirrinin mühafizəsi sisteminin təkmilləşdirilməsi və hüquqi tənzimlənməsi barədə təklifləri Azərbaycan Respublikasının Prezidentinə və Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir;
-fondyaradıcı təşkilat ləğv edildikdə və onun hüquqi varisi olmadıqda, dövlət sirri təşkil edən məlumat daşıyıcılarının məxfiliyinin açılması qaydasına dair qərarı qəbul edir;[^8]
-dövlət hakimiyyəti orqanlarının, müəssisə, idarə, təşkilatların və vətəndaşların dövlət sirrinə aid edilmiş məlumatların məxfiliyinin açılması haqqında sorğularına “Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada baxır;[^9]
-dövlət sirri təşkil edən məlumatların digər dövlətlərə və beynəlxalq təşkilatlara verilməsinin mümkünlüyü haqqında Azərbaycan Respublikası Nazirlər Kabinetinə ekspert rəyi verir;[^10]
-“Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununda müəyyən edilmiş hallarda dövlət sirri təşkil edən məlumat daşıyıcılarını başqa dövlət hakimiyyət orqanı, müəssisə, idarə və ya təşkilatına verilməsi barədə göstəriş verir;[^11]
+fondyaradıcı təşkilat ləğv edildikdə və onun hüquqi varisi olmadıqda, dövlət sirri təşkil edən məlumat daşıyıcılarının məxfiliyinin açılması qaydasına dair qərarı qəbul edir;[^9]
+dövlət hakimiyyəti orqanlarının, müəssisə, idarə, təşkilatların və vətəndaşların dövlət sirrinə aid edilmiş məlumatların məxfiliyinin açılması haqqında sorğularına “Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada baxır;[^10]
+dövlət sirri təşkil edən məlumatların digər dövlətlərə və beynəlxalq təşkilatlara verilməsinin mümkünlüyü haqqında Azərbaycan Respublikası Nazirlər Kabinetinə ekspert rəyi verir;[^11]
+“Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununda müəyyən edilmiş hallarda dövlət sirri təşkil edən məlumat daşıyıcılarını başqa dövlət hakimiyyət orqanı, müəssisə, idarə və ya təşkilatına verilməsi barədə göstəriş verir;[^12]
 hərbi və fövqəladə vəziyyət şəraitində vəzifəli şəxslərin və vətəndaşların dövlət sirri ilə işləməyə buraxılması qaydasının dəyişdirilməsi barədə Azərbaycan Respublikasının Prezidentinə təkliflər verir;
 Azərbaycan Respublikası Prezidentinin göstərişinə əsasən dövlət sirri təşkil edən məlumatların birgə mühafizəsi və istifadəsi haqqında Azərbaycan Respublikasının beynəlxalq müqavilələrinin layihələrinə baxır, müvafiq təkliflər və ekspert rəyləri hazırlayır və bu məsələlərlə bağlı beynəlxalq təşkilatlarla əməkdaşlıq edir;
-dövlət hakimiyyəti orqanlarında, müəssisə, idarə və təşkilatlarda qüvvədə olan məxfiləşdirilməli məlumat siyahılarının dəyişdirilməsinə dair qərarlara (bu qərarlar dövlət sirrinə aid edilən məlumatlar siyahısına dəyişiklik edilməsi ilə bağlı olduqda) razılıq verir, bu qərarları dayandırır və onlara etiraz edir;[^12]
-dövlət sirrini təşkil edən məlumatların məxfilik müddətinin uzadılması məsələsinə dair rəy verir;[^13]
-dövlət sirri təşkil edən məlumatların yayılması nəticəsində Azərbaycan Respublikasının təhlükəsizliyinə vurula biləcək ziyanın kəmiyyət və keyfiyyət göstəricilərinə dair normativ və metodiki sənədlərin layihələrinə rəy bildirir;[^14]
+dövlət hakimiyyəti orqanlarında, müəssisə, idarə və təşkilatlarda qüvvədə olan məxfiləşdirilməli məlumat siyahılarının dəyişdirilməsinə dair qərarlara (bu qərarlar dövlət sirrinə aid edilən məlumatlar siyahısına dəyişiklik edilməsi ilə bağlı olduqda) razılıq verir, bu qərarları dayandırır və onlara etiraz edir;[^13]
+dövlət sirrini təşkil edən məlumatların məxfilik müddətinin uzadılması məsələsinə dair rəy verir;[^14]
+dövlət sirri təşkil edən məlumatların yayılması nəticəsində Azərbaycan Respublikasının təhlükəsizliyinə vurula biləcək ziyanın kəmiyyət və keyfiyyət göstəricilərinə dair normativ və metodiki sənədlərin layihələrinə rəy bildirir;[^15]
 Azərbaycan Respublikası Prezidentinin tapşırığına əsasən “Dövlət sirri haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll edir.
-6. İdarələrarası Komissiyaya sədr başçılıq edir. İdarələrarası Komissiyanın sədri Azərbaycan Respublikasının Prezidenti tərəfindən təyin və azad edilir.[^15]
-İdarələrarası Komissiyanın tərkibini (sədrini və üzvlərini) Azərbaycan Respublikasının Prezidenti təsdiq edir.[^16]
-7. İdarələrarası Komissiyanın fəaliyyətinin təmin edilməsi üçün İdarələrarası Komissiyanın Katibliyi (bundan sonra – Katiblik) yaradılır.[^17]
-Katiblik İdarələrarası Komissiyanın Aparatı funksiyasını həyata keçirən dövlət orqanıdır və onun işçiləri dövlət qulluqçularıdır.[^18]
+6. İdarələrarası Komissiyaya sədr başçılıq edir. İdarələrarası Komissiyanın sədri Azərbaycan Respublikasının Prezidenti tərəfindən təyin və azad edilir.[^16]
+İdarələrarası Komissiyanın tərkibini (sədrini və üzvlərini) Azərbaycan Respublikasının Prezidenti təsdiq edir.[^17]
+7. İdarələrarası Komissiyanın fəaliyyətinin təmin edilməsi üçün İdarələrarası Komissiyanın Katibliyi (bundan sonra – Katiblik) yaradılır.[^18]
+Katiblik İdarələrarası Komissiyanın Aparatı funksiyasını həyata keçirən dövlət orqanıdır və onun işçiləri dövlət qulluqçularıdır.[^19]
 Katibliyin müstəqil balansı, istifadəsində olan dövlət əmlakı, xəzinə və bank hesabları, üzərində Azərbaycan Respublikasının dövlət gerbinin təsviri və öz adı həkk olunmuş möhürü, müvafiq ştampları və blankları vardır.
 Katiblik:
 İdarələrarası Komissiyanın qərarlarının icrasına nəzarət edir;
@@ -63,7 +63,7 @@ dövlət sirrinin mühafizəsi sisteminin təkmilləşdirilməsi məqsədi ilə 
 dövlət sirrinin mühafizəsi sahəsində beynəlxalq təcrübənin öyrənilməsi məqsədi ilə müvafiq təşkilatlarla əməkdaşlıq edir;
 dövlət sirrinin mühafizəsi ilə bağlı məsələlərin həll edilməsi məqsədi ilə idarələrarası işçi və ekspert qruplarının yaradılmasına, habelə ayrı-ayrı təşkilatların, o cümlədən mütəxəssislərin işə cəlb edilməsinə dair təkliflər hazırlayır və baxılmaq üçün İdarələrarası Komissiyaya təqdim edir;
 İdarələrarası Komissiyanın fəaliyyətinin təmin edilməsi ilə bağlı İdarələrarası Komissiyanın ona həvalə etdiyi digər funksiyaları həyata keçirir.
-8. İdarələrarası Komissiyanın sədri:[^19]
+8. İdarələrarası Komissiyanın sədri:[^20]
 İdarələrarası Komissiyanın fəaliyyətini təşkil edir və ona rəhbərlik edir;
 İdarələrarası Komissiyanın iş planını təsdiq edir və onun icrasına nəzarət edir;
 İdarələrarası Komissiyanın iclaslarının gündəliyini müəyyənləşdirir, iclaslar çağırır və iclaslara sədrlik edir;
@@ -82,9 +82,9 @@ qanunlarla, həmçinin Azərbaycan Respublikası Prezidentinin aktları ilə mü
 İdarələrarası Komissiyanın iclaslarında qərarlar açıq səsvermə yolu ilə, iclasda iştirak edən İdarələrarası Komissiya üzvlərinin sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına yol verilmir. Qərar qəbul edilərkən səslər bərabər olduqda, İdarələrarası Komissiya sədrinin səsi həlledici hesab edilir.
 İdarələrarası Komissiyanın hər hansı bir üzvü qəbul edilən qərarla razı olmadıqda, onun xüsusi rəyi iclas protokoluna əlavə edilir.
 10. İdarələrarası Komissiyanın öz səlahiyyətləri daxilində qəbul etdiyi qərarlarının icrası dövlət hakimiyyəti orqanları, müəssisə, idarə və təşkilatlar, vəzifəli şəxslər üçün məcburidir.
-11. İdarələrarası Komissiyanın üzvləri qərar qəbul edilməsində eyni hüquqlara malikdirlər.[^20]
+11. İdarələrarası Komissiyanın üzvləri qərar qəbul edilməsində eyni hüquqlara malikdirlər.[^21]
 İdarələrarası Komissiyanın hər hansı bir üzvü qəbul edilən qərarla razı olmadıqda onun xüsusi rəyi mütləq iclas protokoluna əlavə edilir.
-12. İdarələrarası Komissiyanın üzvləri ictimai əsaslarla fəaliyyət göstərirlər.[^21]
+12. İdarələrarası Komissiyanın üzvləri ictimai əsaslarla fəaliyyət göstərirlər.[^22]
 13. İdarələrarası Komissiyanın və Katibliyinin maddi-texniki təchizatı dövlət büdcəsi vəsaiti hesabına maliyyələşdirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 15 yanvar 2002-ci il tarixli 639 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 1, maddə 22)
@@ -109,6 +109,7 @@ qanunlarla, həmçinin Azərbaycan Respublikası Prezidentinin aktları ilə mü
 20. 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 mart 2024-cü il, “Xalq” qəzeti, 15 mart 2024-cü il, № 58, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 262)
 21. 31 iyul 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 iyul 2024-cü il, “Xalq” qəzeti, 1 avqust 2024-cü il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 827)
 22. 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 aprel 2025-ci il, “Xalq” qəzeti, 8 aprel 2025-ci il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 329)
+23. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 iyul 2004-cü il tarixli 95 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiyanın tərkibindən Namiq Abbasov çıxarılmışdır.
@@ -175,8 +176,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     8 may 2017-ci il tarixli 1368 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsinə “Azərbaycan Respublikasının müdafiə sənayesi naziri” sözlərindən sonra yeni məzmunda yeni abzas əlavə edilmişdir.
     27 dekabr 2023-cü il tarixli 2435 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adından (hər iki halda), preambulasından, 1-ci və 2-ci hissələrindən “Azərbaycan Respublikasının Prezidenti yanında” sözləri çıxarılmışdır.
 [^2]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsinə “Azərbaycan Respublikası ekologiya və təbii sərvətlər nazirinin müavini” abzasından sonra yeni məzmunda yeni abzas əlavə edilmişdir.
-[^3]: 31 iyul 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəyə “Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini” abzasından sonra yeni məzmunda yeni abzas əlavə edilmişdir.
-[^4]: 2 sentyabr 2019-cu il tarixli 828 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsi ilə təsdiq edilmiş Komissiyanın tərkibi yeni redaksiyada verilmişdir.
+[^3]: 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Prezidentinin Təhlükəsizlik” sözləri “Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
+[^4]: 31 iyul 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəyə “Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini” abzasından sonra yeni məzmunda yeni abzas əlavə edilmişdir.
+[^5]: 2 sentyabr 2019-cu il tarixli 828 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsi ilə təsdiq edilmiş Komissiyanın tərkibi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Komissiyanın sədri
     Yaqub Eyyubov | Azərbaycan Respublikası Baş nazirinin birinci müavini.
@@ -223,31 +225,31 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin rəisi
     Azərbaycan Milli Elmlər Akademiyasının prezidenti
     Azərbaycan Respublikası Dövlət Neft Şirkətinin prezidenti
-[^5]: 27 dekabr 2023-cü il tarixli 2435 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin adından və 1-ci hissəsindən “Azərbaycan Respublikasının Prezidenti yanında” sözləri çıxarılmışdır.
-[^6]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin ikinci abzası yeni redaksiyada verilmişdir.
+[^6]: 27 dekabr 2023-cü il tarixli 2435 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin adından və 1-ci hissəsindən “Azərbaycan Respublikasının Prezidenti yanında” sözləri çıxarılmışdır.
+[^7]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin ikinci abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     dövlət sirri təşkil edən məlumatların yayılması nəticəsində Azərbaycan Respublikasının təhlükəsizliyinə vurula bilən zərərin miqdarının müəyyənləşdirilməsi qaydasına və göstərilən məlumatların bu və ya başqa məxfilik dərəcəsinə aid edilməsi qaydalarına dair təkliflərini hazırlayır və təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim edir;
-[^7]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin üçüncü abzasında “dövlət sirrinə aid edilən məlumatların və həmin məlumatlar barəsində sərəncam vermək səlahiyyətinə malik olan dövlət hakimiyyət orqanlarının” sözləri “qanunla müəyyən olunmuş dövlət sirri təşkil edən məlumatlar siyahısına və məlumatların dövlət sirrinə aid edilməsi və məxfiləşdirilməsi prinsipinə uyğun olaraq, habelə dövlət hakimiyyəti orqanlarının təklifləri nəzərə alınmaqla, dövlət sirrinə aid edilən məlumatların” sözləri ilə əvəz edilmişdir.
-[^8]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin altıncı abzasında “qaydası haqqında məsələyə baxır” sözləri “qaydasına dair qərarı qəbul edir” sözləri ilə əvəz edilmişdir.
-[^9]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin yeddinci abzasında “mərkəzi icra” sözləri “dövlət” sözü ilə əvəz edilmişdir.
-[^10]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin səkkizinci abzası yeni redaksiyada verilmişdir.
+[^8]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin üçüncü abzasında “dövlət sirrinə aid edilən məlumatların və həmin məlumatlar barəsində sərəncam vermək səlahiyyətinə malik olan dövlət hakimiyyət orqanlarının” sözləri “qanunla müəyyən olunmuş dövlət sirri təşkil edən məlumatlar siyahısına və məlumatların dövlət sirrinə aid edilməsi və məxfiləşdirilməsi prinsipinə uyğun olaraq, habelə dövlət hakimiyyəti orqanlarının təklifləri nəzərə alınmaqla, dövlət sirrinə aid edilən məlumatların” sözləri ilə əvəz edilmişdir.
+[^9]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin altıncı abzasında “qaydası haqqında məsələyə baxır” sözləri “qaydasına dair qərarı qəbul edir” sözləri ilə əvəz edilmişdir.
+[^10]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin yeddinci abzasında “mərkəzi icra” sözləri “dövlət” sözü ilə əvəz edilmişdir.
+[^11]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin səkkizinci abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     dövlət sirri təşkil edən məlumatların digər dövlətlərə verilməsi haqqında Azərbaycan Respublikası Nazirlər Kabinetinin qərarının verilməsi mümkünlüyü haqqında ekspert rəyi verir;
     12 mart 2007-ci il tarixli 550 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci bəndinin səkkizinci abzasında "dövlətlərə" sözü "dövlətlərə və beynəlxalq təşkilatlara" sözləri ilə əvəz edilmişdir.
-[^11]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin doqquzuncu və onuncu abzasları çıxarılmışdır. Bəndin əvvəlki on birinci - on dördüncü abzasları müvafiq olaraq doqquzuncu - on ikinci abzaslar hesab edilmişdir. Doqquzuncu və onuncu abzasların əvvəlki redaksiyasında deyilirdi:
+[^12]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin doqquzuncu və onuncu abzasları çıxarılmışdır. Bəndin əvvəlki on birinci - on dördüncü abzasları müvafiq olaraq doqquzuncu - on ikinci abzaslar hesab edilmişdir. Doqquzuncu və onuncu abzasların əvvəlki redaksiyasında deyilirdi:
     dövlət sirrini təşkil edən məlumatların yayılması nəticəsində Azərbaycan Respublikasının təhlükəsizliyinə vurula bilən zərərin miqdarının müəyyənləşdirilməsi qaydası barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim edir;
     dövlət sirrini təşkil edən məlumatların məxfilik dərəcəsinə aid edilməsi qaydasını hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim edir;
-[^12]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin on ikinci abzasına “qərarlara” sözündən sonra “(bu qərarlar dövlət sirrinə aid edilən məlumatlar siyahısına dəyişiklik edilməsi ilə bağlı olduqda)” sözləri əlavə edilmişdir.
-[^13]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin on beşinci abzası çıxarılmışdır. Bəndin əvvəlki on altıncı və on yeddinci abzasları müvafiq olaraq on üçüncü və on dördüncü abzaslar hesab edilmişdir. On beşinci abzasın əvvəlki redaksiyasında deyilirdi:
+[^13]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin on ikinci abzasına “qərarlara” sözündən sonra “(bu qərarlar dövlət sirrinə aid edilən məlumatlar siyahısına dəyişiklik edilməsi ilə bağlı olduqda)” sözləri əlavə edilmişdir.
+[^14]: 10 oktyabr 2005-ci il tarixli 301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci bəndinin on beşinci abzası çıxarılmışdır. Bəndin əvvəlki on altıncı və on yeddinci abzasları müvafiq olaraq on üçüncü və on dördüncü abzaslar hesab edilmişdir. On beşinci abzasın əvvəlki redaksiyasında deyilirdi:
     məlumatın mühafizə vasitələrinin sertifikasiyası işlərini əlaqələndirir;
-[^14]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci hissəsinin on dördüncü abzası on beşinci abzas hesab olunmuşdur və yeni məzmunda on dördüncü abzas əlavə edilmişdir.
-[^15]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 6-cı hissəsinin birinci abzasının ikinci cümləsi çıxarılmışdır.
-[^16]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 6-cı hissəsinin ikinci abzasına “tərkibini” sözündən sonra “(sədrini və üzvlərini)” sözləri əlavə edilmişdir.
-[^17]: 5 fevral 2018-ci il tarixli 1811 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 7-ci hissəsi yeni redaksiyada verilmişdir.
+[^15]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 5-ci hissəsinin on dördüncü abzası on beşinci abzas hesab olunmuşdur və yeni məzmunda on dördüncü abzas əlavə edilmişdir.
+[^16]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 6-cı hissəsinin birinci abzasının ikinci cümləsi çıxarılmışdır.
+[^17]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 6-cı hissəsinin ikinci abzasına “tərkibini” sözündən sonra “(sədrini və üzvlərini)” sözləri əlavə edilmişdir.
+[^18]: 5 fevral 2018-ci il tarixli 1811 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 7-ci hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     7. İdarələrarası Komissiyanın fəaliyyətinin təmin edilməsi üçün onun nəzdində işçi qrupu yaradılır.
-[^18]: 5 aprel 2022-ci il tarixli 1642 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 7-ci hissəsinin ikinci abzasına “Katiblik” sözündən sonra “İdarələrarası Komissiyanın Aparatı funksiyasını həyata keçirən” sözləri əlavə edilmişdir.
-[^19]: 5 fevral 2018-ci il tarixli 1811 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 8-ci hissənin beşinci abzasında və 13-cü hissədə ismin müvafiq hallarında “işçi qrupu” sözləri ismin müvafiq hallarında “Katiblik” sözü ilə əvəz edilmişdir.
+[^19]: 5 aprel 2022-ci il tarixli 1642 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 7-ci hissəsinin ikinci abzasına “Katiblik” sözündən sonra “İdarələrarası Komissiyanın Aparatı funksiyasını həyata keçirən” sözləri əlavə edilmişdir.
+[^20]: 5 fevral 2018-ci il tarixli 1811 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 8-ci hissənin beşinci abzasında və 13-cü hissədə ismin müvafiq hallarında “işçi qrupu” sözləri ismin müvafiq hallarında “Katiblik” sözü ilə əvəz edilmişdir.
     7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 8-ci və 9-cu hissələri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8. İdarələrarası Komissiyanın sədri:
@@ -257,5 +259,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Azərbaycan Respublikası Prezidentinin razılığı ilə Katibliyin rəhbərini vəzifəyə təyin və vəzifədən azad edir, işçi qrupu rəhbərinin təqdimatı əsasında işçi qrupunun işçilərini qəbul və azad edir.
     9. İdarələrarası Komissiyanın iclasları İdarələrarası Komissiyanın sədri tərəfindən təsdiq olunmuş plan əsasında keçirilir. Zəruri hallarda İdarələrarası Komissiya sədrinin təşəbbüsünə əsasən növbədənkənar iclaslar keçirilə bilər.
     İdarələrarası Komissiyanın iclaslarında Komissiya üzvlərinin iştirakı vacibdir. Onlar öz səlahiyyətlərini başqa vəzifəli şəxslərə verə bilməzlər. İdarələrarası Komissiyanın üzvünün iclasda iştirak etməsi mümkün olmadıqda müzakirə edilən məsələlər barədə onun fikri yazılı surətdə təqdim olunur.
-[^20]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 11-ci hissəsi ləğv edilmişdir.
-[^21]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 12-ci hissəsində “əsaslar əsasında” sözləri “əsaslarla” sözü ilə əvəz edilmişdir.
+[^21]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 11-ci hissəsi ləğv edilmişdir.
+[^22]: 7 aprel 2025-ci il tarixli 362 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya haqqında Əsasnamə”nin 12-ci hissəsində “əsaslar əsasında” sözləri “əsaslarla” sözü ilə əvəz edilmişdir.

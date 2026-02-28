@@ -1,7 +1,7 @@
 “Hərbi xidmətkeçmə haqqında” Əsasnamənin təsdiq edilməsi barədə” və “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 10 dekabr tarixli 84-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Hərbi xidmətkeçmə haqqında” Əsasnamənin təsdiq edilməsi barədə” və “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 10 dekabr tarixli 84-VIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
-1. Müəyyən edilsin ki:
+1. Müəyyən edilsin ki: [^1]
 1.1. Azərbaycan Respublikasının 1997-ci il 3 oktyabr tarixli 377-IQ nömrəli Qanunu ilə təsdiq edilmiş “Hərbi xidmətkeçmə haqqında” Əsasnamənin 12-ci maddəsinin birinci hissəsinin “a” bəndinin dördüncü abzasının ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti həyata keçirirlər;
 1.2. “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikası Qanununun 42-1.1-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -14,3 +14,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 yanvar 2025-ci il
 № 295
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə ləğv edilmişdir.

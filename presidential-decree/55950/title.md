@@ -1,7 +1,7 @@
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 5 dekabr tarixli 1033-VIQD nömrəli Qanununun tətbiqi və bundan irəli gələn bir sıra məsələlərin tənzimlənməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 5 dekabr tarixli 1033-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
-1. Müəyyən edilsin ki:
+1. Müəyyən edilsin ki: [^1]
 1.1. Azərbaycan Respublikası Vergi Məcəlləsinin 13.2.82-ci maddəsinin ikinci və üçüncü cümlələrində, 15.1.15-4-cü, 16.1.11-13-cü (hər iki halda) maddələrində, 85.6.2-ci maddəsinin ikinci cümləsində, 85.11-ci maddəsinin birinci və dördüncü cümlələrində, 102.1.14.33-cü, 111.4-cü, 119.2-ci, 164.1.19-cu, 164.1.19-1-ci, 164.1.25-ci, 164.1.31-ci, 164.1.51-ci, 164.1.62-ci maddələrində və 175.13-cü maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 1.2. həmin Məcəllənin 164.1.51-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
 1.3. həmin Məcəllənin 13.2.82-ci maddəsinin ikinci cümləsində, 15.1.15-4-cü, 16.1.11-13-cü (birinci halda) maddələrində, 85.6.2-ci maddəsinin ikinci cümləsində, 102.1.14.33-cü, 111.4-cü, 119.2-ci, 164.1.25-ci və 164.1.31-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
@@ -49,3 +49,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 28 dekabr 2023-cü il
 № 2439
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə ləğv edilmişdir.

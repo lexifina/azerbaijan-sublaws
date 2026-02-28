@@ -1,7 +1,7 @@
 “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində və “Məhkəmələr və hakimlər haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 16 may tarixli 199-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində və “Məhkəmələr və hakimlər haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 16 may tarixli 199-VIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
-1. Müəyyən edilsin ki:
+1. Müəyyən edilsin ki: [^1]
 1.1. Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 214.4-1-ci maddəsində hər iki halda nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Müdafiə Nazirliyi həyata keçirir;
 1.2. Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin 54.2-ci maddəsinin birinci cümləsində və 54.2-1-ci (hər iki halda) maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 1.3. həmin Məcəllənin 54.2-ci maddəsinin birinci cümləsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi və Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti nəzərdə tutulur;
@@ -30,3 +30,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 25 iyun 2025-ci il
 № 423
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə ləğv edilmişdir.

@@ -1,7 +1,7 @@
 “Kəşfiyyat və əks-kəşfiyyat fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 10 dekabr tarixli 85-VIIQD nömrəli Qanununun tətbiqi və “Kəşfiyyat və əks-kəşfiyyat fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 3 avqust tarixli 104 nömrəli Fərmanında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Kəşfiyyat və əks-kəşfiyyat fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 10 dekabr tarixli 85-VIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
-1. Müəyyən edilsin ki:
+1. Müəyyən edilsin ki: [^1]
 1.1. “Kəşfiyyat və əks-kəşfiyyat fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun 18.6-cı maddəsinin birinci cümləsində ikinci halda nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 1.2. həmin Qanunun 18.6-cı maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
 1.3. həmin Qanunun 14.11-ci maddəsində və 18.6-cı maddəsinin birinci cümləsində birinci halda nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti və Azərbaycan Respublikasının Dövlət Sərhəd Xidməti həyata keçirirlər.
@@ -17,3 +17,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 28 yanvar 2025-ci il
 № 312
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə ləğv edilmişdir.

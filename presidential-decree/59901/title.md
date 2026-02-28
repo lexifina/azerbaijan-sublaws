@@ -1,8 +1,7 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Hərbi xidmətkeçmə haqqında” Əsasnamənin təsdiq edilməsi barədə” və “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 16 may tarixli 197-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Hərbi xidmətkeçmə haqqında” Əsasnamənin təsdiq edilməsi barədə” və “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 16 may tarixli 197-VIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
-1. Müəyyən edilsin ki:
+1. Müəyyən edilsin ki: [^1]
 1.1. Azərbaycan Respublikasının 1997-ci il 3 oktyabr tarixli 377-IQ nömrəli Qanunu ilə təsdiq edilmiş “Hərbi xidmətkeçmə haqqında” Əsasnamənin 13-cü maddəsinin ikinci hissəsinin birinci cümləsində ikinci halda nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 1.2. həmin Qanunun 13-cü maddəsinin ikinci hissəsinin birinci cümləsində birinci halda “müvafiq icra hakimiyyəti orqanı” dedikdə Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti, Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti və Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi nəzərdə tutulur;
 1.3. “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikası Qanununun 39.2-ci maddəsinin birinci cümləsində hər iki halda nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
@@ -23,3 +22,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 iyun 2025-ci il
 № 411
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə ləğv edilmişdir.

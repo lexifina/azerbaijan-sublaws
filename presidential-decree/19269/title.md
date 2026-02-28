@@ -32,7 +32,7 @@ I. Ümumi müddəalar
 6.4. Azərbaycan Respublikasının Müdafiə Nazirliyi;
 6.5. Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti;
 6.5-1. Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti;[^5]
-6.5-2. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti; [^6]
+6.5-2. Azərbaycan Respublikasının Dövlət Mühafizə Xidməti; [^6]
 6.5-3. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti;
 6.5-4. Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi;
 6.6. Azərbaycan Respublikasının Daxili İşlər Nazirliyi;
@@ -104,6 +104,7 @@ V. Sistemin istifadəçiləri
 13. 3 mart 2023-cü il tarixli 2049 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2023-cü il, “Xalq” qəzeti, 5 mart 2023-cü il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 344)
 14. 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 aprel 2024-cü il, “Xalq” qəzeti, 1 may 2024-cü il, № 88, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 397)
 15. 29 iyun 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyun 2024-cü il, “Xalq” qəzeti, 30 iyun 2024-cü il, № 134, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 682)
+16. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 may 2017-ci il tarixli 1401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilmişdir.
@@ -112,6 +113,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 14 iyul 2010-cu il tarixli 302 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Tələbə-məzun” dövlət elektron məlumat sistemi haqqında Əsasnamə”yə yeni məzmunda 6.3-1-ci bənd əlavə edilmişdir.
 [^5]: 18 dekabr 2017-ci il tarixli 1738 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Tələbə-məzun” dövlət elektron məlumat sistemi haqqında Əsasnamə”nin 6.5-ci yarımbəndində “Milli Təhlükəsizlik Nazirliyi” sözləri “Dövlət Təhlükəsizliyi Xidməti” sözləri ilə əvəz edilmişdir və yeni məzmunda 6.5-1-ci yarımbənd əlavə edilmişdir.
 [^6]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Tələbə-məzun” dövlət elektron məlumat sistemi haqqında Əsasnamə”yə yeni məzmunda 6.5-2 ‒ 6.5-4-cü bəndlər əlavə edilmişdir.
+    23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Tələbə-məzun” dövlət elektron məlumat sistemi haqqında Əsasnamə”nin 6.5-2-ci bəndində “Respublikası Prezidentinin Təhlükəsizlik” sözləri “Respublikasının Dövlət Mühafizə” sözləri ilə əvəz edilmişdir.
 [^7]: 3 mart 2023-cü il tarixli 2049 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Tələbə-məzun” dövlət elektron məlumat sistemi haqqında Əsasnamə”nin 6.8-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^8]: 14 may 2014-cü il tarixli 164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Tələbə-məzun” Dövlət elektron məlumat sistemi haqqında Əsasnamə”nin 6.10-cu bəndində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
     16 avqust 2016-cı il tarixli 1023 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.10-cu bənddən “və Sənaye” sözləri çıxarılmışdır.
