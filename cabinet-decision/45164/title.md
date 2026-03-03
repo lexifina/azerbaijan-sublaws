@@ -14,14 +14,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.1. 6.5.2-ci yarımbənddə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 3.2. 8.2-ci bənddə “hesabatına” sözü “hesabatlarına” sözü ilə və “maliyyə-təsərrüfat fəaliyyəti barədə ümumi hesabat, balans və digər zəruri sənədləri” sözləri “illik maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını” sözləri ilə əvəz edilsin;
 3.3. 8.4-cü bəndə “dərc etdirməyə və” sözlərindən sonra “ya” sözü əlavə edilsin.
-4. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 3 dekabr tarixli 382 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 12, maddə 1660; 2016, № 3, maddə 585; 2019, № 4, maddə 756, № 5, maddə 948) ilə təsdiq edilmiş 1 nömrəli əlavə - “Milli Nüvə Tədqiqatları Mərkəzi” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 3 dekabr tarixli 382 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 12, maddə 1660; 2016, № 3, maddə 585; 2019, № 4, maddə 756, № 5, maddə 948) ilə təsdiq edilmiş 1 nömrəli əlavə - “Milli Nüvə Tədqiqatları Mərkəzi” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:[^3]
 4.1. 6.4.8-ci yarımbənddə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 4.2. 8.4-cü bəndin dördüncü cümləsinə “mətbu orqanda” sözlərindən əvvəl “internet səhifəsində və ya” sözləri əlavə edilsin.
 5. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 14 may tarixli 190 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 5, maddə 671; 2016, № 2 (II kitab), maddə 391, № 3, maddə 586; 2017, № 10, maddə 1875; 2018, № 6, maddə 1347, № 7 (II kitab), maddə 1658; 2019, № 4, maddə 756) ilə təsdiq edilmiş 1 nömrəli əlavə - “Azərişıq” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.5.2-ci yarımbəndində “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin.
 6. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 18 dekabr tarixli 391 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1588; 2017, № 9, maddə 1760, № 10, maddə 1932; 2019, № 4, maddə 756) ilə təsdiq edilmiş 1 nömrəli əlavə - “Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin tabeliyində “Şahdağ Turizm Mərkəzi” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 6.1. 6.5.5-ci yarımbənddə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 6.2. 8.5-ci bənddə “hesabatını” sözü “hesabatlarını” sözü ilə əvəz edilsin və həmin bəndə “mətbu orqanda” sözlərindən əvvəl “internet səhifəsində və ya” sözləri əlavə edilsin.
-7. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 187 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 947; 2019, № 4, maddə 756, № 5, maddə 965; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 16 dekabr tarixli 476 nömrəli Qərarı) ilə təsdiq edilmiş 1 nömrəli əlavə - “AzerGold” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin: [^3]
+7. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 187 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 947; 2019, № 4, maddə 756, № 5, maddə 965; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 16 dekabr tarixli 476 nömrəli Qərarı) ilə təsdiq edilmiş 1 nömrəli əlavə - “AzerGold” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin: [^4]
 7.1. 6.6.1-ci və 7.5.1-ci yarımbəndlərdə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 7.2. 9.4-cü bəndin dördüncü cümləsində “və” sözü “və ya” sözləri ilə əvəz edilsin.
 8. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 4 oktyabr tarixli 375 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 10, maddə 1694; 2019, № 4, maddə 756) ilə təsdiq edilmiş 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
@@ -33,7 +33,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 19 may 2020-ci il
 № 182
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 aprel 2023-cü il tarixli 108 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 14 aprel 2023-cü il, “Xalq” qəzeti, 19 aprel 2023-cü il, № 81)
+2. 14 aprel 2023-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 14 aprel 2023-cü il, “Xalq” qəzeti, 19 aprel 2023-cü il, № 81)
+3. 4 may 2023-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2023-cü il, “Xalq” qəzeti, 6 may 2023-cü il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 714)
+4. 2 mart 2026-cı il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2026-cı il, “Xalq” qəzeti, 19 mart 2026-cı il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 263)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 aprel 2023-cü il tarixli 108 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
 [^2]: 2 mart 2026-cı il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
-[^3]: 14 aprel 2023-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd əğv edilmişdir.
+[^3]: 4 may 2023-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
+[^4]: 14 aprel 2023-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd əğv edilmişdir.
