@@ -10,7 +10,7 @@ Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının İqtisa
 “1-1. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 2.2. 2-ci hissənin birinci abzasından “, Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə” sözləri çıxarılsın;
 2.3. həmin Qərarla təsdiq edilmiş “Dövlət büdcəsindən maliyyə yardımı və ya investisiyayönümlü təxsisat alan, habelə dövlət zəmanəti ilə alınmış borc da daxil olmaqla, dövlət büdcəsi qarşısında öhdəliyi olan hüquqi şəxslərin xarici və ya daxili borclanmasını tənzimləyən Qaydalar”ın “Qeyd” hissəsi ləğv edilsin.
-3. “Hərbi Ovçuluq İttifaqı” Məhdud Məsuliyyətli Cəmiyyətinin Nizamnaməsinin və strukturunun təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 fevral tarixli 44 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 2, maddə 199; 2016, № 3, maddə 582; 2017, № 9, maddə 1757; 2019, № 3, maddə 562, № 4, maddə 756, № 5, maddə 952; 2020, № 5, maddə 653) aşağıdakı dəyişikliklər edilsin:
+3. “Hərbi Ovçuluq İttifaqı” Məhdud Məsuliyyətli Cəmiyyətinin Nizamnaməsinin və strukturunun təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 fevral tarixli 44 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 2, maddə 199; 2016, № 3, maddə 582; 2017, № 9, maddə 1757; 2019, № 3, maddə 562, № 4, maddə 756, № 5, maddə 952; 2020, № 5, maddə 653) aşağıdakı dəyişikliklər edilsin: [^1]
 3.1. aşağıdakı məzmunda 3-cü hissə əlavə edilsin:
 “3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 3.2. həmin Qərarla təsdiq edilmiş 1 nömrəli əlavə - “Hərbi Ovçuluq İttifaqı” Məhdud Məsuliyyətli Cəmiyyətinin Nizamnaməsi” üzrə:
@@ -27,3 +27,8 @@ Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının İqtisa
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 26 fevral 2022-ci il
 № 62
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 mart 2026-cı il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2026-cı il, “Xalq” qəzeti, 19 mart 2026-cı il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 263)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 mart 2026-cı il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

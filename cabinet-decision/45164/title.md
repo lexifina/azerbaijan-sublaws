@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.1. 6.5.2-ci yarımbənddə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 1.2. 8.3-cü bəndə “mətbu orqanda” sözlərindən əvvəl “internet səhifəsində və ya” sözləri əlavə edilsin;
 1.3. 8.5-ci bənddə “hesabatına” sözü “hesabatlarına” sözü ilə və “maliyyə-təsərrüfat fəaliyyəti barədə ümumi hesabat, balans” sözləri “illik maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını” sözləri ilə əvəz edilsin.
-2. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 fevral tarixli 44 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 2, maddə 199; 2016, № 3, maddə 582; 2017, № 9, maddə 1757; 2019, № 3, maddə 562, № 4, maddə 756, № 5, maddə 952) ilə təsdiq edilmiş 1 nömrəli əlavə - “Hərbi Ovçuluq İttifaqı” Məhdud Məsuliyyətli Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 fevral tarixli 44 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 2, maddə 199; 2016, № 3, maddə 582; 2017, № 9, maddə 1757; 2019, № 3, maddə 562, № 4, maddə 756, № 5, maddə 952) ilə təsdiq edilmiş 1 nömrəli əlavə - “Hərbi Ovçuluq İttifaqı” Məhdud Məsuliyyətli Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin: [^2]
 2.1. 4.9-cu yarımbənddə “mühasibat balansları, mənfəət və zərər hesabları” sözləri “maliyyə hesabatları” sözləri ilə əvəz edilsin;
 2.2. 5.3-cü bənddə “hesabatını” sözü “hesabatlarını” sözü ilə əvəz edilsin və həmin bəndə “mətbu orqanda” sözlərindən əvvəl “internet səhifəsində və ya” sözləri əlavə edilsin;
 2.3. 5.4-cü bənddə “hesabatına” sözü “hesabatlarına” sözü ilə və “maliyyə-təsərrüfat fəaliyyəti barədə ümumi hesabatı, maliyyə hesabatlarını (mühasibat balansı, mənfəət və zərər hesabları, kapitalda dəyişikliklər haqqında hesabat, pul vəsaitlərinin hərəkəti haqqında hesabat, uçot siyasəti və izahlı qeydlər)” sözləri “illik maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını” sözləri ilə əvəz edilsin;
@@ -21,7 +21,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 6. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 18 dekabr tarixli 391 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1588; 2017, № 9, maddə 1760, № 10, maddə 1932; 2019, № 4, maddə 756) ilə təsdiq edilmiş 1 nömrəli əlavə - “Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin tabeliyində “Şahdağ Turizm Mərkəzi” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 6.1. 6.5.5-ci yarımbənddə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 6.2. 8.5-ci bənddə “hesabatını” sözü “hesabatlarını” sözü ilə əvəz edilsin və həmin bəndə “mətbu orqanda” sözlərindən əvvəl “internet səhifəsində və ya” sözləri əlavə edilsin.
-7. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 187 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 947; 2019, № 4, maddə 756, № 5, maddə 965; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 16 dekabr tarixli 476 nömrəli Qərarı) ilə təsdiq edilmiş 1 nömrəli əlavə - “AzerGold” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin: [^2]
+7. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 187 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 947; 2019, № 4, maddə 756, № 5, maddə 965; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 16 dekabr tarixli 476 nömrəli Qərarı) ilə təsdiq edilmiş 1 nömrəli əlavə - “AzerGold” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin: [^3]
 7.1. 6.6.1-ci və 7.5.1-ci yarımbəndlərdə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 7.2. 9.4-cü bəndin dördüncü cümləsində “və” sözü “və ya” sözləri ilə əvəz edilsin.
 8. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 4 oktyabr tarixli 375 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 10, maddə 1694; 2019, № 4, maddə 756) ilə təsdiq edilmiş 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
@@ -35,4 +35,5 @@ Bakı şəhəri, 19 may 2020-ci il
 № 182
 
 [^1]: 14 aprel 2023-cü il tarixli 108 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
-[^2]: 14 aprel 2023-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd əğv edilmişdir.
+[^2]: 2 mart 2026-cı il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
+[^3]: 14 aprel 2023-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd əğv edilmişdir.
