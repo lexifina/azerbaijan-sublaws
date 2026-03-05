@@ -28,23 +28,23 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kre
 2.0. Agentliyin fəaliyyət istiqamətləri aşağıdakılardır:
 2.0.1. aqrar inkişaf layihələrinin kreditləşdirilməsini və idarə edilməsini həyata keçirmək;
 2.0.2. aqrar sahədə dövlət dəstəyi tədbirlərinin həyata keçirilməsində iştirak;
-2.0.3. aqrar sahədə innovativ metodları və qabaqcıl təcrübəni təşviq etmək, sahibkarlıq təşəbbüslərinin dəstəklənməsi üçün müvəkkil banklar, bank olmayan kredit təşkilatları və lizinq təşkilatları (bundan sonra – müvəkkil kredit təşkilatları) vasitəsilə kreditlər və həmin kreditlərə təminat vermək;[^10]
+2.0.3. aqrar sahədə innovativ metodları və qabaqcıl təcrübəni təşviq etmək, sahibkarlıq təşəbbüslərinin dəstəklənməsi üçün müvəkkil banklar, bank olmayan kredit təşkilatları və lizinq təşkilatları (bundan sonra – müvəkkil təşkilatlar) vasitəsilə kreditlər və həmin kreditlərə təminat vermək;[^10]
 2.0.4. aqrar sahədə dövlət-özəl tərəfdaşlığı çərçivəsində proqramların hazırlanmasını və həyata keçirilməsini təmin etmək.[^11]
 2.0.5. kənd təsərrüfatı məhsullarının istehsalı ilə əlaqədar subsidiyaların verilməsini, habelə bu sahədə fəaliyyətin təşkilini və əlaqələndirilməsini həyata keçirir.[^12]
 3. Agentliyin vəzifələri[^13]
 3.0. Bu Əsasnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq Agentliyin vəzifələri aşağıdakılardır:
-3.0.1. aqrar sahədə sahibkarlıq fəaliyyəti ilə məşğul olan fiziki və hüquqi şəxslərə, ailə-kəndli təsərrüfatlarına müvəkkil kredit təşkilatları vasitəsilə güzəştli kreditlərin ayrılmasını təmin etmək və həmin vəsaitdən təyinatı üzrə istifadəyə nəzarət etmək;
-3.0.1-1. aqrar sahədə sahibkarlıq fəaliyyəti ilə məşğul olan fiziki və hüquqi şəxslərin, ailə-kəndli təsərrüfatlarının müvəkkil kredit təşkilatları vasitəsilə aldıqları mikrokreditlər üzrə risklərə qismən təminat verilməsini təmin etmək;[^14]
-3.0.2. kənd təsərrüfatı istehsal vasitələrinə (kənd təsərrüfatı texnikası, texnoloji avadanlıq, suvarma sistemləri dəsti və avadanlığı, damazlıq heyvanlar) dövlət büdcəsi hesabına tətbiq edilən güzəştlərin müvəkkil kredit təşkilatları vasitəsilə verilməsini həyata keçirmək, həmin vəsaitin təyinatı üzrə istifadəsinə nəzarət etmək;
+3.0.1. aqrar sahədə sahibkarlıq fəaliyyəti ilə məşğul olan fiziki və hüquqi şəxslərə, ailə-kəndli təsərrüfatlarına müvəkkil təşkilatlar vasitəsilə güzəştli kreditlərin ayrılmasını təmin etmək və həmin vəsaitdən təyinatı üzrə istifadəyə nəzarət etmək; [^14]
+3.0.1-1. aqrar sahədə sahibkarlıq fəaliyyəti ilə məşğul olan fiziki və hüquqi şəxslərin, ailə-kəndli təsərrüfatlarının müvəkkil təşkilatlar vasitəsilə aldıqları mikrokreditlər üzrə risklərə qismən təminat verilməsini təmin etmək;[^15]
+3.0.2. kənd təsərrüfatı istehsal vasitələrinə (kənd təsərrüfatı texnikası, texnoloji avadanlıq, suvarma sistemləri dəsti və avadanlığı, damazlıq heyvanlar) dövlət büdcəsi hesabına tətbiq edilən güzəştlərin müvəkkil təşkilatlar vasitəsilə verilməsini həyata keçirmək, həmin vəsaitin təyinatı üzrə istifadəsinə nəzarət etmək;
 3.0.3. kreditlərin və güzəştlərin verilməsi ilə bağlı xidmətlərin elektron qaydada həyata keçirilməsini və qeydiyyatını təmin edən elektron reyestri formalaşdırmaq;
 3.0.4. aqrar sahədə regionlar üzrə kredit vəsaitlərinə olan tələbatı öyrənmək və regionların aqrar inkişaf imkanlarını qiymətləndirmək;
 3.0.5. aqrar sahədə bağlanılan beynəlxalq müqavilələrə uyğun olaraq, kənd təsərrüfatı sahələrinin dəstəklənməsi və inkişafı ilə bağlı müvafiq tədbirlər görmək;
 3.0.6. kənd təsərrüfatı sahəsində innovativ layihələrin maliyyələşdirilməsi məqsədilə müsabiqələr keçirmək, müsabiqəyə təqdim edilən layihələrin ekspertizasını aparmaq və onları qiymətləndirmək, habelə layihələrin icrasına nəzarət etmək;
-3.0.6-1. subsidiya mexanizminin səmərəli fəaliyyətinin təmin edilməsi məqsədilə monitorinqlər aparmaq, subsidiyalarla bağlı göstərilən xidmətlərin kənd təsərrüfatı məhsullarının istehsalına təsirinə dair qiymətləndirmələrin aparılmasını təmin etmək;[^15]
+3.0.6-1. subsidiya mexanizminin səmərəli fəaliyyətinin təmin edilməsi məqsədilə monitorinqlər aparmaq, subsidiyalarla bağlı göstərilən xidmətlərin kənd təsərrüfatı məhsullarının istehsalına təsirinə dair qiymətləndirmələrin aparılmasını təmin etmək;[^16]
 3.0.7. kənd təsərrüfatı sahəsində Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrin həyata keçirilməsində iştirak etmək, müvafiq beynəlxalq təşkilatlar və maliyyə qurumları ilə əməkdaşlıq etmək və təcrübə mübadiləsi aparmaq;
 3.0.8. Nazirlik ilə beynəlxalq təşkilatlar və maliyyə qurumları arasında bağlanılan sazişlərə uyğun olaraq, kənd təsərrüfatı sahəsində layihələrin icrasını təmin etmək;
 3.0.9. aqrar sahəyə aid maarifləndirici layihələrin, treninqlərin, seminarların və elmi-praktik konfransların keçirilməsini təşkil etmək və ya bu tədbirlərin həyata keçirilməsində iştirak etmək;
-3.0.10. kreditlərin və güzəştlərin alınması ilə bağlı müvəkkil kredit təşkilatlarının müraciətlərinə baxmaq, təklif edilən layihələrin ekspertizasını (qiymətləndirilməsini) keçirmək, müraciətlərin təmin olunması və ya onlardan imtina edilməsi barədə qərar qəbul etmək;
+3.0.10. kreditlərin və güzəştlərin alınması ilə bağlı müvəkkil təşkilatların müraciətlərinə baxmaq, təklif edilən layihələrin ekspertizasını (qiymətləndirilməsini) keçirmək, müraciətlərin təmin olunması və ya onlardan imtina edilməsi barədə qərar qəbul etmək; [^17]
 3.0.11. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, siyahısı qanunla müəyyən edilmiş açıqlanmalı olan informasiyanın həmin saytda yerləşdirilməsini və daim yenilənməsini təmin etmək;
 3.0.12. Agentliyə ayrılan dövlət vəsaitindən, kreditlərdən, qrantlardan və digər maliyyə vəsaitindən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
 3.0.13. Agentliyə daxil olan ərizə, şikayət və təkliflərə baxmaq, qanunla müəyyən edilmiş qaydada tədbirlər görmək;
@@ -62,26 +62,26 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kre
 4.0.7. müvafiq beynəlxalq təşkilatlarla, xarici dövlətlərin aidiyyəti dövlət orqanları (qurumları) ilə əməkdaşlıq etmək, xarici dövlətlərin müvafiq təcrübəsini öyrənmək;
 4.0.8. aqrar sahəyə aid maarifləndirici bülletenlər və digər nəşrlər buraxmaq, elektron xidmətlər təşkil etmək;
 4.0.9. Agentliyin idarə etdiyi layihələrlə bağlı elmi tədqiqat və təcrübə-sınaq işlərinin görülməsi və xidmətlər göstərilməsi üçün işçi qruplar, komissiyalar yaratmaq, müqavilə əsasında elmi tədqiqat və təhsil müəssisələrini, şirkətləri, müstəqil ekspertləri və mütəxəssisləri cəlb etmək;
-4.0.10. Agentliyin fəaliyyəti barədə məlumatları mediada dərc etdirmək; [^16]
+4.0.10. Agentliyin fəaliyyəti barədə məlumatları mediada dərc etdirmək; [^18]
 4.0.11. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
-5. Agentliyin fəaliyyətinin təşkili[^17]
+5. Agentliyin fəaliyyətinin təşkili[^19]
 5.1. Agentliyə Azərbaycan Respublikasının kənd təsərrüfatı naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən sədr rəhbərlik edir.
 5.2. Agentliyin sədri Agentliyə həvalə olunmuş vəzifələrin yerinə yetirilməsinə görə şəxsən məsuliyyət daşıyır.
-5.3. Agentlik sədrinin Azərbaycan Respublikasının kənd təsərrüfatı naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən üç müavini vardır.[^18]
+5.3. Agentlik sədrinin Azərbaycan Respublikasının kənd təsərrüfatı naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən üç müavini vardır.[^20]
 5.4. Agentlik sədrinin müavinləri vəzifə bölgüsünə uyğun olaraq fəaliyyət göstərir və onlara həvalə edilmiş vəzifələrin yerinə yetirilməsinə görə şəxsən məsuliyyət daşıyırlar.
 5.5. Agentliyin sədri:
 5.5.1. Agentliyin fəaliyyətini təşkil edir və ona rəhbərlik edir;
 5.5.2. dövlət orqanları, yerli özünüidarəetmə orqanları, hüquqi və fiziki şəxslər ilə münasibətlərdə Agentliyi təmsil edir;
 5.5.3. müəyyən edilmiş əməyin ödənilməsi fondu və işçilərin say həddi daxilində Agentliyin aparatının strukturunu, ştat cədvəlini və xərclər smetasını, habelə struktur bölmələrinin əsasnamələrini təsdiq olunmaq üçün Nazirliyə təqdim edir;
 5.5.4. müavinləri arasında vəzifə bölgüsü aparır, onların, habelə Agentliyin digər vəzifəli şəxslərinin ştat, kadr, maliyyə və digər məsələlər üzrə səlahiyyətlərini müəyyənləşdirir və qarşılıqlı fəaliyyətini təmin edir;
-5.5.5. Agentlik sədrinin müavinləri və Agentliyin struktur bölmə rəhbərləri istisna olmaqla, Agentliyin digər işçilərini Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edir, işçilərlə əmək müqavilələri bağlayır və onların fəaliyyətinə rəhbərlik edir, qanunda nəzərdə tutulmuş qaydada həvəsləndirmə və intizam tədbirləri tətbiq edir, işçilərin ixtisasının artırılması və onların peşə hazırlığının təmin edilməsi üçün müvafiq tədbirlər görür;[^19]
+5.5.5. Agentlik sədrinin müavinləri və Agentliyin struktur bölmə rəhbərləri istisna olmaqla, Agentliyin digər işçilərini Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edir, işçilərlə əmək müqavilələri bağlayır və onların fəaliyyətinə rəhbərlik edir, qanunda nəzərdə tutulmuş qaydada həvəsləndirmə və intizam tədbirləri tətbiq edir, işçilərin ixtisasının artırılması və onların peşə hazırlığının təmin edilməsi üçün müvafiq tədbirlər görür;[^21]
 5.5.6. Agentliyin işçiləri üçün icrası məcburi olan əmr və göstərişlər verir;
 5.5.7. Agentliyin strukturunun və fəaliyyətinin təkmilləşdirilməsi ilə bağlı təkliflərini, o cümlədən normativ hüquqi aktların layihələrini hazırlayıb Nazirliyə təqdim edir;
 5.5.8. Nazirliyin iş planında və kollegiyasının qərarlarında, Azərbaycan Respublikasının kənd təsərrüfatı nazirinin əmr, sərəncam, qərar və göstərişlərində nəzərdə tutulmuş aidiyyəti tədbirlərin yerinə yetirilməsini təmin edir;
 5.5.9. Agentlikdə vətəndaşların qəbulunu və müraciətlərinə baxılmasını təmin edir;
 5.5.10. Agentliyə dövlət büdcəsindən ayrılan və qanunla qadağan edilməyən digər mənbələrdən daxil olan vəsaitin xərclənməsinə dair hesabatları rübdə bir dəfə Nazirliyə təqdim edir;
 5.5.11. Agentliyin fəaliyyəti barədə Nazirliyə mütəmadi olaraq hesabat verir;
-5.5.12. dövlət büdcəsindən ayrılan vəsaitin, büdcədənkənar xüsusi vəsaitin təyinatı üzrə xərclənməsini təmin edir, vəsait həddi nəzərə alınmaqla, Agentlik işçilərinin vəzifə maaşlarına müəyyən edilmiş əlavələrin, maddi yardım və mükafatların verilməsini təmin edir.[^20]
+5.5.12. dövlət büdcəsindən ayrılan vəsaitin, büdcədənkənar xüsusi vəsaitin təyinatı üzrə xərclənməsini təmin edir, vəsait həddi nəzərə alınmaqla, Agentlik işçilərinin vəzifə maaşlarına müəyyən edilmiş əlavələrin, maddi yardım və mükafatların verilməsini təmin edir.[^22]
  | Azərbaycan Respublikası Prezidentinin 2015-ci il 23 iyul tarixli 571 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidməti haqqında
 ƏSASNAMƏ
@@ -97,7 +97,7 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sor
 2.0. Dövlət Xidmətinin fəaliyyət istiqamətləri aşağıdakılardır:
 2.0.1. kənd təsərrüfatı bitkilərinin yeni sortlarının ekspertizasını keçirir, sınaq və qeydiyyatını aparır, mühafizəsini, habelə istifadə olunan sortun müəllifinin və patent sahibinin hüquqlarının qorunmasını təmin edir;
 2.0.2. toxumluq əkinlərin aprobasiyasını təşkil edir;
-2.0.3. “Toxumçuluq haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada toxumların sertifikatlaşdırılmasını təmin edir;[^21]
+2.0.3. “Toxumçuluq haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada toxumların sertifikatlaşdırılmasını təmin edir;[^23]
 2.0.4. müvafiq beynəlxalq təşkilatlarla, xarici dövlətlərin aidiyyəti dövlət orqanları (qurumları) ilə əməkdaşlıq edir, xarici dövlətlərin müvafiq təcrübəsini öyrənir.
 3. Dövlət Xidmətinin vəzifələri
 3.0. Dövlət Xidməti bu Əsasnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq aşağıdakı vəzifələri yerinə yetirir:
@@ -132,7 +132,7 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sor
 4.0.3. toxum və əkin materiallarının istehsalı üçün əlverişli əraziləri və əkinlərin toxuma yararlılığını müəyyən etmək;
 4.0.4 mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq, toxumçuluqla məşğul olan müəssisələrdən, təşkilatlardan, torpaq mülkiyyətçilərindən və istifadəçilərindən toxum və əkin materiallarının yararlılıq vəziyyəti haqqında məlumatlar almaq;
 4.0.5. dövlət, yerli və sığorta toxum fondlarının yaradılması üçün Nazirliyə təkliflər vermək;
-4.0.6. bitki sortlarının sınağı və qeydiyyatı sahəsində göstərilən xidmətlər üzrə tariflər barədə Nazirliyə təkliflər vermək;[^22]
+4.0.6. bitki sortlarının sınağı və qeydiyyatı sahəsində göstərilən xidmətlər üzrə tariflər barədə Nazirliyə təkliflər vermək;[^24]
 4.0.7. sort-sınaq məntəqələri, toxumçuluq üzrə müəssisə, təşkilat və laboratoriyaların yaradılması üçün Nazirliyə təkliflər vermək;
 4.0.8. “Seleksiya nailiyyətləri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş hallarda patentin etibarsız hesab edilməsi və ya ləğvi barədə Nazirlik qarşısında məsələ qaldırmaq;
 4.0.9. bitki sortlarının sınağı, qeydiyyatı, mühafizəsi və toxumun sertifikatlaşdırılması sahəsində xarici ölkələrin təcrübəsini öyrənmək;
@@ -162,12 +162,12 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sor
 5.5.12. Dövlət Xidmətinin xərclər smetasına uyğun olaraq ona ayrılmış vəsaitin təyinatı üzrə xərclənməsini təmin edir;
 5.5.13. bitki sortlarının regionlar üzrə səmərəliliyinin, yeni bitki sortları üçün sifarişlərin təhlili, sort-sınaq sahələrində və digər bitki sortları üzrə müşahidələrin aparılması və təkliflərin hazırlanması məqsədi ilə işçi qrupları və ya ekspert komissiyası yaradır.
  | Azərbaycan Respublikası Prezidentinin 2015-ci il 23 iyul tarixli 571 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti haqqında[^23]
+Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti haqqında[^25]
 ƏSASNAMƏ
 1. Ümumi müddəalar
-1.1. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti (bundan sonra - Xidmət) siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən nəqliyyat vasitələrinin və mexanizmlərin (bundan sonra – kənd təsərrüfatı texnikası) dövlət qeydiyyatını aparan, onların texniki vəziyyətinə və istismarına dövlət nəzarətini həyata keçirən icra hakimiyyəti orqanıdır. [^24]
+1.1. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti (bundan sonra - Xidmət) siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən nəqliyyat vasitələrinin və mexanizmlərin (bundan sonra – kənd təsərrüfatı texnikası) dövlət qeydiyyatını aparan, onların texniki vəziyyətinə və istismarına dövlət nəzarətini həyata keçirən icra hakimiyyəti orqanıdır. [^26]
 1.2. Xidmət öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi haqqında Əsasnaməni, bu Əsasnaməni və Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin (bundan sonra - Nazirlik) hüquqi aktlarını rəhbər tutur.
-1.3. Xidmət bu Əsasnamədə nəzərdə tutulan vəzifə və hüquqlarını Azərbaycan Respublikasının ərazisində bilavasitə və tabeliyindəki regional bölmələri vasitəsilə həyata keçirir. [^25]
+1.3. Xidmət bu Əsasnamədə nəzərdə tutulan vəzifə və hüquqlarını Azərbaycan Respublikasının ərazisində bilavasitə və tabeliyindəki regional bölmələri vasitəsilə həyata keçirir. [^27]
 1.4. Dövlət Xidməti öz vəzifə və hüquqlarını həyata keçirərkən Azərbaycan Respublikasının digər icra hakimiyyəti və yerli özünüidarəetmə orqanları, qeyri-hökumət təşkilatları ilə, hüquqi və fiziki şəxslərlə əlaqəli fəaliyyət göstərir.
 1.5. Dövlət Xidmətinin müstəqil balansı, istifadəsində olan dövlət əmlakı, xəzinə və bank hesabları, üzərində Azərbaycan Respublikası Dövlət gerbinin təsviri, Nazirliyin və öz adı həkk olunmuş möhürü, müvafiq ştampları və blankları vardır.
 1.6. Xidmətin saxlanılması xərcləri və fəaliyyəti Azərbaycan Respublikasının dövlət büdcəsi, habelə qanunla və bu Əsasnamə ilə nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.
@@ -188,13 +188,13 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Döv
 3.0.6. dövlət qeydiyyatına alınan dövlət texniki baxışından keçirilməmiş kənd təsərrüfatı texnikasını texniki baxışdan keçirir;
 3.0.7. texniki vəziyyəti qanunun və ya dövlət standartlarının tələblərinə uyğun gəlməyən, dövlət qeydiyyatına alınmayan, qanunla müəyyən edilmiş hallarda dövlət texniki baxışından keçməyən kənd təsərrüfatı texnikasının istismarını qadağan edir;
 3.0.8. dövlət qeydiyyatına alınmış kənd təsərrüfatı texnikasının istismarı qaydalarının pozulmasının qarşısını almaq üçün tədbirlər görür və pozuntuların aradan qaldırılmasını hüquqi və fiziki şəxslərdən tələb edir;
-3.0.9. kənd təsərrüfatı texnikasının ipoteka müqaviləsinin dövlət qeydiyyatına alınmasını və daşınar əmlakın rəsmi reyestrindən çıxarışın verilməsini təmin edir;[^26]
+3.0.9. kənd təsərrüfatı texnikasının ipoteka müqaviləsinin dövlət qeydiyyatına alınmasını və daşınar əmlakın rəsmi reyestrindən çıxarışın verilməsini təmin edir;[^28]
 3.0.10. traktor və digər mexaniki nəqliyyat vasitələrini idarə etmək üçün nəzəri və təcrübi imtahanları keçirir, sürücülük vəsiqəsini verir və dəyişdirir;
 3.0.11. dövlət qeydiyyatına alınmış kənd təsərrüfatı texnikasının dövlət qeydiyyat nişanlarının seriyalarına görə yerlərdə mərkəzləşdirilmiş qaydada elektron məlumat bazasının yaradılmasını və aparılmasını təmin edir;
 3.0.12. rayonlarda (şəhərlərdə) özəl aqroservislərin yaradılması və onların fəaliyyətinin genişləndirilməsi məqsədi ilə maarifləndirmə işi aparır;
 3.0.13. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, siyahısı qanunla müəyyən edilmiş açıqlanmalı olan informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daim yenilənməsini təmin edir;
 3.0.14. Xidmətə daxil olan ərizə, şikayət və təkliflərə baxır;
-3.0.15. regional bölmələrin fəaliyyətinə nəzarəti həyata keçirir; [^27]
+3.0.15. regional bölmələrin fəaliyyətinə nəzarəti həyata keçirir; [^29]
 3.0.16. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirir.
 4. Xidmətin hüquqları
 4.0. Xidmət bu Əsasnamə ilə müəyyən edilmiş vəzifələrini yerinə yetirmək üçün aşağıdakı hüquqlara malikdir:
@@ -212,7 +212,7 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Döv
 5.4.1. Xidmətin fəaliyyətini təşkil edir və ona rəhbərlik edir;
 5.4.2. dövlət orqanları, yerli özünüidarəetmə orqanları, hüquqi və fiziki şəxslər ilə münasibətlərdə Xidməti təmsil edir;
 5.4.3. müəyyən edilmiş əməyin ödənilməsi fondu və işçilərin say həddi daxilində Xidmətin aparatının strukturunu, ştat cədvəlini və xərclər smetasını, habelə struktur bölmələrinin əsasnamələrini təsdiq edilmək üçün Nazirliyə təqdim edir;
-5.4.4. Xidmətin rəis müavini, aparatının struktur bölmələrinin və tabeliyində olan regional bölmələrin rəhbərləri istisna olmaqla, Xidmətin digər işçilərini vəzifəyə təyin və vəzifədən azad edir, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görür;[^28]
+5.4.4. Xidmətin rəis müavini, aparatının struktur bölmələrinin və tabeliyində olan regional bölmələrin rəhbərləri istisna olmaqla, Xidmətin digər işçilərini vəzifəyə təyin və vəzifədən azad edir, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görür;[^30]
 5.4.5. Xidmətin işçiləri üçün icrası məcburi olan əmr və göstərişlər verir;
 5.4.6. Xidmətin strukturunun və fəaliyyətinin təkmilləşdirilməsi ilə bağlı təkliflərini, o cümlədən normativ hüquqi aktların layihələrini hazırlayıb Nazirliyə təqdim edir;
 5.4.7. Nazirliyin iş planında və kollegiyasının qərarlarında, Azərbaycan Respublikası kənd təsərrüfatı nazirinin əmr, sərəncam, qərar və göstərişlərində nəzərdə tutulmuş aidiyyəti tədbirlərin yerinə yetirilməsini təmin edir;
@@ -232,6 +232,7 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Döv
 7. 1 may 2020-ci il tarixli 1009 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 2 may 2020-ci il, № 85, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 534)
 8. 25 fevral 2022-ci il tarixli 1606 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 26 fevral 2022-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 117)
 9. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+10. 5 mart 2026-cı il tarixli 612 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 mart 2026-cı il, “Xalq” qəzeti, 6 mart 2026-cı il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 216)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 may 2019-cu il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında “Nazirliyinin strukturuna daxil olan bəzi qurumların əsasnamələrinin” sözləri “Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamənin” sözləri ilə əvəz edilmişdir.
@@ -246,6 +247,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     1 may 2020-ci il tarixli 1009 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 1.1-ci bəndə “həyata keçirilməsi,” sözlərindən sonra “kənd təsərrüfatı məhsullarının istehsalı ilə əlaqədar subsidiyaların verilməsi,” sözləri əlavə edilmişdir.
 [^9]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 1.5-ci bəndində “dövlət büdcəsi, habelə qanunla və bu Əsasnamə ilə nəzərdə tutulan” sözləri “dövlət büdcəsinin vəsaiti, büdcədənkənar vəsaitlər, kreditlər və qrantlar, ianələr, qanunvericilikdə müəyyən edilən” sözləri ilə əvəz edilmişdir.
 [^10]: 8 aprel 2020-ci il tarixli 984 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 2.0.3-cü yarımbəndə “kreditlər” sözündən sonra “və həmin kreditlərə təminat” sözləri əlavə edilmişdir.
+    5 mart 2026-cı il tarixli 612 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 2.0.3-cü yarımbəndində ikinci halda “kredit təşkilatları” sözləri “təşkilatlar” sözü ilə əvəz edilmişdir.
 [^11]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 2.0.1−2.0.4-cü yarımbəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.0.1. aqrar sahənin kreditləşdirilməsi üzrə dövlət siyasətinin həyata keçirilməsində iştirak edir;
@@ -282,25 +284,27 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4.0.7. Dövlət Xidmətinin idarə etdiyi layihələrlə bağlı elmi tədqiqat və təcrübə-sınaq işlərinin görülməsi və informasiya-məsləhət xidmətlərinin göstərilməsi üçün işçi qrupları və komissiyalar yaratmaq, müqavilə əsasında elmi tədqiqat və təhsil müəssisələrini, şirkətləri, müstəqil ekspertləri və mütəxəssisləri cəlb etmək;
     4.0.8. Dövlət Xidmətinin fəaliyyəti barədə məlumatları kütləvi informasiya vasitələrində dərc etdirmək;
     4.0.9. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
-[^14]: 8 aprel 2020-ci il tarixli 984 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.1-1-ci yarımbənd əlavə edilmişdir.
-[^15]: 1 may 2020-ci il tarixli 1009 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin yeni məzmunda 3.0.6-1-ci yarımbənd əlavə edilmişdir.
-[^16]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 4.0.10-cu yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
-[^17]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 5-ci hissəsində ismin müvafiq hallarında “rəis” sözü ismin müvafiq hallarında “sədr” sözü ilə əvəz edilmişdir.
-[^18]: 1 may 2020-ci il tarixli 1009 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 5.3-cü bənddə “iki” sözü “üç” sözü ilə əvəz edilmişdir.
-[^19]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 5.5.4-cü və 5.5.5-ci yarımbəndləri yeni redaksiyada verilmişdir.
+[^14]: 5 mart 2026-cı il tarixli 612 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 3.0.1-ci, 3.0.1-1-ci və 3.0.2-ci yarımbəndlərində “kredit təşkilatları” sözləri “təşkilatlar” sözü ilə əvəz edilmişdir.
+[^15]: 8 aprel 2020-ci il tarixli 984 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.1-1-ci yarımbənd əlavə edilmişdir.
+[^16]: 1 may 2020-ci il tarixli 1009 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin yeni məzmunda 3.0.6-1-ci yarımbənd əlavə edilmişdir.
+[^17]: 5 mart 2026-cı il tarixli 612 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 3.0.10-cu yarımbəndində “kredit təşkilatlarının” sözləri “təşkilatların” sözü ilə əvəz edilmişdir.
+[^18]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 4.0.10-cu yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^19]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 5-ci hissəsində ismin müvafiq hallarında “rəis” sözü ismin müvafiq hallarında “sədr” sözü ilə əvəz edilmişdir.
+[^20]: 1 may 2020-ci il tarixli 1009 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 5.3-cü bənddə “iki” sözü “üç” sözü ilə əvəz edilmişdir.
+[^21]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 5.5.4-cü və 5.5.5-ci yarımbəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5.5.4. Dövlət Xidməti rəisinin müavinləri arasında vəzifə bölgüsünü müəyyən edir və həmin vəzifələrin həyata keçirilməsinə nəzarət edir;
     5.5.5. Dövlət Xidmətinin rəis müavinləri və aparatının struktur bölmələrinin rəhbərləri istisna olmaqla, Dövlət Xidmətinin digər işçilərini vəzifəyə təyin və vəzifədən azad edir, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görür;
     25 fevral 2022-ci il tarixli 1606 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamə”nin 5.5.5-ci yarımbəndində “Azərbaycan Respublikası kənd təsərrüfatı nazirinin vəzifəyə təyin etdiyi” sözləri “Agentliyin” sözü ilə əvəz edilmişdir və həmin yarımbəndə “digər işçilərini” sözlərindən sonra “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
-[^20]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 5.5.12-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^22]: 19 dekabr 2018-ci il tarixli 412 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti haqqında Əsasnamə”nin 5.5.12-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5.5.12. Dövlət Xidmətinin xərclər smetasına uyğun olaraq ona ayrılmış vəsaitin təyinatı üzrə xərclənməsini təmin edir.
-[^21]: 22 sentyabr 2017-ci il tarixli 1604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidməti haqqında Əsasnamə”dən 2.0.3-cü və 3.0.12-ci yarımbəndlər ləğv edilmişdir.
-[^22]: 22 sentyabr 2017-ci il tarixli 1604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidməti haqqında Əsasnamə”nin 4.0.6-cı yarımbəndində “, qeydiyyatı və toxumun sertifikatlaşdırılması” sözləri “və qeydiyyatı” sözləri ilə əvəz edilmişdir.
-[^23]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin adında “Baş Dövlət Texniki Nəzarət Müfəttişliyi” sözləri “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti” sözləri ilə əvəz edilmişdir.
-[^24]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 1.1-ci bəndində “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin strukturuna daxil olan Baş Dövlət Texniki Nəzarət Müfəttişliyi” sözləri “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti” sözləri ilə əvəz edilmişdir.
+[^23]: 22 sentyabr 2017-ci il tarixli 1604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidməti haqqında Əsasnamə”dən 2.0.3-cü və 3.0.12-ci yarımbəndlər ləğv edilmişdir.
+[^24]: 22 sentyabr 2017-ci il tarixli 1604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidməti haqqında Əsasnamə”nin 4.0.6-cı yarımbəndində “, qeydiyyatı və toxumun sertifikatlaşdırılması” sözləri “və qeydiyyatı” sözləri ilə əvəz edilmişdir.
+[^25]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin adında “Baş Dövlət Texniki Nəzarət Müfəttişliyi” sözləri “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti” sözləri ilə əvəz edilmişdir.
+[^26]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 1.1-ci bəndində “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin strukturuna daxil olan Baş Dövlət Texniki Nəzarət Müfəttişliyi” sözləri “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidməti” sözləri ilə əvəz edilmişdir.
     4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin mətn üzrə ismin müvafiq hallarında “Dövlət Müfəttişliyi” sözləri ismin müvafiq hallarında “Xidmət” sözü ilə əvəz edilmişdir.
-[^25]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 1.3-cü bəndində “rayon (şəhər) dövlət texniki nəzarət müfəttişlikləri” sözləri “regional bölmələri” sözləri ilə əvəz edilmişdir.
-[^26]: 16 yanvar 2018-ci il tarixli 1786 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 3.0.9-cu yarımbəndində “qeydiyyata” sözü “dövlət qeydiyyatına” sözləri ilə əvəz edilmişdir.
-[^27]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 3.0.15-ci yarımbəndində “rayon (şəhər) texniki nəzarət müfəttişliklərinin” sözləri “regional bölmələrin” sözləri ilə əvəz edilmişdir.
-[^28]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 5.4.4-cü yarımbəndində “rayon (şəhər) dövlət texniki nəzarət müfəttişliklərinin” sözləri “regional bölmələrin” sözləri ilə əvəz edilmişdir.
+[^27]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 1.3-cü bəndində “rayon (şəhər) dövlət texniki nəzarət müfəttişlikləri” sözləri “regional bölmələri” sözləri ilə əvəz edilmişdir.
+[^28]: 16 yanvar 2018-ci il tarixli 1786 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 3.0.9-cu yarımbəndində “qeydiyyata” sözü “dövlət qeydiyyatına” sözləri ilə əvəz edilmişdir.
+[^29]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 3.0.15-ci yarımbəndində “rayon (şəhər) texniki nəzarət müfəttişliklərinin” sözləri “regional bölmələrin” sözləri ilə əvəz edilmişdir.
+[^30]: 4 aprel 2018-ci il tarixli 1905 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Baş Dövlət Texniki Nəzarət Müfəttişliyi haqqında Əsasnamə”nin 5.4.4-cü yarımbəndində “rayon (şəhər) dövlət texniki nəzarət müfəttişliklərinin” sözləri “regional bölmələrin” sözləri ilə əvəz edilmişdir.
