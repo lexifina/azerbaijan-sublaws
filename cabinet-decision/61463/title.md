@@ -1,0 +1,9 @@
+“Azərbaycan Respublikasında dövlət büdcəsindən maliyyələşən idarə, müəssisə və təşkilatlarda nəqliyyat vasitələrindən istifadə qaydalarının təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Maliyyə Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2025-cı il 30 dekabr tarixli 572 nömrəli Fərmanının 4.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 7, maddə 747 (Cild I); 2024, № 1, maddə 101, № 3, maddə 310, № 4, maddə 449, № 5 (II kitab), maddələr 572, 607, № 7, maddələr 895, 915, № 12 (II kitab), maddə 1428; 2025, № 9, maddə 879, № 10, maddələr 972, 996) ilə təsdiq edilmiş 2 nömrəli əlavə - “Azərbaycan Respublikasının mərkəzi icra hakimiyyəti və məhkəmə orqanlarının aparatları (hərbi qurumlar, dövlət təhlükəsizliyi, xarici kəşfiyyat xidmətləri, hüquq mühafizə və prokurorluq orqanları, rayon (şəhər) məhkəmələri istisna olmaqla), mərkəzi icra hakimiyyəti orqanlarının yerli bölmələri, onların yanında, tabeliyində olan orqanlar, mərkəzi icra hakimiyyəti orqanlarının yanında yaradılan dövlət agentliklərinin, dövlət xidmətlərinin aparatları və onların yerli bölmələri üçün xidməti minik avtomobillərinin say həddi (limiti)”nin cədvəlinə aşağıdakı məzmunda 39-1-ci hissə əlavə edilsin:
+39-1. | Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Müəssisələrinin Monitorinqi Agentliyi | 4 | 4 | - | -
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 6 mart 2026-cı il
+№ 70
