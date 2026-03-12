@@ -24,7 +24,7 @@ QAYDASI
 2. Attestasiyanın keçirilməsi qaydası
 2.1. Attestasiya kollegial, obyektiv surətdə və zəruri hallarda müvafiq sahə üzrə müstəqil mütəxəssislərin cəlb edilməsi ilə keçirilir.
 2.2. Fövqəladə hallar orqanları əməkdaşlarının attestasiyasının keçirilməsi məqsədi ilə Azərbaycan Respublikasının fövqəladə hallar naziri və ya onun müvafiq səlahiyyət verdiyi vəzifəli şəxslər tərəfindən attestasiya komissiyası yaradılır. Attestasiya komissiyası kollegial orqandır, azı 5 (beş) nəfərdən ibarət olmaqla, bütün hallarda tərkibi tək sayda yaradılır.
-2.3. Korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat vermiş əməkdaş attestasiyadan keçirildikdə, “Korrupsiyaya qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun 11-2.4-cü maddəsinin tələblərinə əsasən, Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin korrupsiya ilə bağlı məlumatların verilməsi üçün müəyyən edilən struktur bölməsinin nümayəndəsi attestasiya komissiyasının iclasında iştirak etməlidir.
+2.3. Korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat vermiş əməkdaş attestasiyadan keçirildikdə “Korrupsiyaya qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun 11-1.3-cü maddəsinin tələblərinə əsasən səlahiyyətli struktur bölmə (şəxs) attestasiyada birbaşa və ya dolayı yolla iştirak etməməlidir.[^1]
 2.4. Attestasiyanın keçirilməsinin müddətləri, cədvəli və bu Qaydanın 2.7-ci bəndində göstərilən sualların hazırlanmasında istifadə olunan hüquqi aktların və digər məlumat mənbələrinin siyahısı attestasiya komissiyasının sədri tərəfindən təsdiq edilir və attestasiyanın başlanılmasına ən geci 1 (bir) ay qalmış attestasiyadan keçən əməkdaşların nəzərinə çatdırılır.
 2.5. Attestasiyadan keçməli olan hər bir əməkdaşa attestasiyanın başlanılmasına ən azı 2 (iki) həftə qalmış onun bilavasitə rəhbəri tərəfindən hazırlanmış xidməti xasiyyətnamə verilir. Həmin əməkdaş ona verilən xasiyyətnamə ilə tanış olmalıdır.
 2.6. Xasiyyətnamədə əməkdaşın xidməti fəaliyyətinə qiymət verilir, fərdi xüsusiyyətləri, güclü və zəif cəhətləri, keçən dövr ərzindəki işinin nəticələri göstərilir. Sonrakı attestasiyalarda komissiyaya əvvəlki attestasiyanın attestasiya vərəqəsi də təqdim edilir.
@@ -97,3 +97,10 @@ Attestasiya vərəqəsi ilə tanış olmuşdur | _______________________________
  | (attestasiyadan keçən şəxsin imzası)
 14. | Attestasiyanın nəticələrinə görə rəhbərliyin qərarı və onun qəbul olunduğu tarix __________________________________________________________________________
  | __________________________________________________________________________
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 mart 2026-cı il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 mart 2026-cı il, “Azərbaycan” qəzeti, 14 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 279)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 mart 2026-cı il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fövqəladə hallar orqanları əməkdaşlarının attestasiyası Qaydası”nın 2.3-cü bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.3. Korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat vermiş əməkdaş attestasiyadan keçirildikdə, “Korrupsiyaya qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun 11-2.4-cü maddəsinin tələblərinə əsasən, Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin korrupsiya ilə bağlı məlumatların verilməsi üçün müəyyən edilən struktur bölməsinin nümayəndəsi attestasiya komissiyasının iclasında iştirak etməlidir.

@@ -9,11 +9,11 @@ Bakı şəhəri, 14 dekabr 2017-ci il
 Azərbaycan Respublikasının daxili işlər orqanları əməkdaşlarının attestasiyasının keçirilməsi
 Q A Y D A S I
 1. Ümumi müddəalar
-1.1. Bu Qayda Azərbaycan Respublikasının 2001-ci il 29 iyun tarixli 168-IIQ nömrəli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnamə”nin 45-ci maddəsinə əsasən hazırlanmışdır və daxili işlər orqanları əməkdaşlarının (bundan sonra - əməkdaşlar) attestasiya-sının keçirilməsi qaydalarını müəyyən edir.
+1.1. Bu Qayda Azərbaycan Respublikasının 2001-ci il 29 iyun tarixli 168-IIQ nömrəli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnamə”nin 45-ci maddəsinə əsasən hazırlanmışdır və daxili işlər orqanları əməkdaşlarının (bundan sonra – əməkdaşlar) attestasiyasının keçirilməsi qaydalarını müəyyən edir.
 1.2. Attestasiya əməkdaşların işgüzar, mənəvi və şəxsi keyfiyyətlərini tam və obyektiv qiymətləndirmək, xidmətə və tutduğu vəzifəyə uyğunluq dərəcəsini müəyyən etmək məqsədi ilə keçirilir.
 1.3. Bu Qaydanın 1.4-cü bəndində göstərilən şəxslər istisna olmaqla, hər bir əməkdaşın attestasiyası 5 (beş) ildə bir dəfədən çox olmayaraq keçirilir.
 1.4. Aşağıdakı əməkdaşların attestasiyası keçirilmir:
-1.4.1. vətənin müdafiəsi, azadlığı və ərazi bütövlüyü uğrunda hərbi əməliyyatlarda xəsarət (yaralanma, travma, kontuziya) almış və əlilliyi müəyyən edilmiş əməkdaşlar; [^1]
+1.4.1. vətənin müdafiəsi, azadlığı və ərazi bütövlüyü uğrunda hərbi əməliyyatlarda xəsarət (yaralanma, travma, kontuziya) almış və əlilliyi müəyyən edilmiş əməkdaşlar;[^1]
 1.4.2. Azərbaycanın müstəqilliyinin və ərazi bütövlüyünün müdafiəsi zamanı göstərdiyi şücaətlərə görə dövlət təltiflərinə və fəxri adlarına layiq görülmüş əməkdaşlar;
 1.4.3. hamilə qadınlar;
 1.4.4. uşağının üç yaşınadək sosial məzuniyyətdə olan və həmin məzuniyyət bitdikdən sonra bir ildən az müddətdə müvafiq vəzifədə çalışan qadınlar (uşağını təkbaşına böyüdən kişilər);
@@ -55,7 +55,7 @@ Q A Y D A S I
 3.12. Attestasiyadan keçməli olan əməkdaş komissiyanın iclasına gəlmədikdə, onun attestasiya olunması qrafik üzrə nəzərdə tutulan növbəti attestasiyaya saxlanılır. Üzrlü səbəb olmadan attestasiya komissiyasının iclasında iştirak etməyən əməkdaş barəsində intizam tənbehi tədbirləri tətbiq edilə bilər.
 3.13. Əməkdaş attestasiya olunarkən, fəaliyyətinin qiymətləndirilməsinin nəticələri nəzərə alınmaqla, onun peşə və fiziki hazırlığına, tabeçilikdə olan əməkdaşlarla davranışına, onlara rəhbərlik və idarəetmə qabiliyyətinə, işi təşkil etmək bacarığına, mənəvi və şəxsi keyfiyyətlərinə, sağlamlıq vəziyyətinə qiymət verilməli, onun nöqsanlarına və mənfi keyfiyyətlərinə xüsusi diqqət yetirilməlidir.
 3.14. Attestasiya komissiyasının üzvləri tərəfindən əməkdaşa yalnız tutduğu vəzifə ilə əlaqədar normativ hüquqi aktlara, ixtisasına, qulluq funksiyalarına, icra etdiyi işlərə və onların nəticələrinə aid suallar verilə bilər. Əməkdaşa onun xidməti fəaliyyətinə bilavasitə aid olmayan sualların verilməsi, eləcə də onun siyasi baxışlarına və etiqadına görə qiymətləndirilməsi yolverilməzdir.
-3.15. Korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat vermiş əməkdaş attestasiyadan keçirildikdə, “Korrupsiyaya qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun 11-2.4-cü maddəsinin tələbləri nəzərə alınır.
+3.15. Korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat vermiş əməkdaş attestasiyadan keçirildikdə “Korrupsiyaya qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun 11-1.3-cü maddəsinin tələblərinə əsasən səlahiyyətli struktur bölmə (şəxs) attestasiyada birbaşa və ya dolayı yolla iştirak etməməlidir.[^2]
 4. Attestasiya komissiyasının qəbul etdiyi qərarlar və onların icrası
 4.1. Əməkdaşın attestasiyasının nəticələri əsasında attestasiya komissiyası aşağıdakı qərarlardan birini qəbul edir:
 4.1.1. tutduğu vəzifəyə uyğun gəlir;
@@ -208,6 +208,10 @@ ______________________________________
 HESABAT / Ştat üzrə şəxsi heyətin ümumi sayı Attestasiya planına müvafiq olaraq attestasiyadan keçməli olan əməkdaşların sayı İl ərzində attestasiyadan keçmiş əməkdaşların sayı Attestasiya olunanlar barədə qəbul edilmiş qərarlar Qeyd / tutduğu vəzifəyə uyğun gəlir işini yaxşılaşdırsa və komissiyanın tövsiyələrini yerinə yetirsə, 1 (bir) ildən sonra təkrar attestasiyadan keçmək şərtilə tutduğu vəzifəyə uyğun gəlir tutduğu vəzifəyə uyğun gəlmir daxili işlər orqanlarında xidmətə tam yararsızdır / 1 2 3 4 5 6 7 8 / sıravi və kiçik rəis heyəti orta və böyük rəis heyəti sıravi və kiçik rəis heyəti orta və böyük rəis heyəti sıravi və kiçik rəis heyəti orta və böyük rəis heyəti sıravi və kiçik rəis heyəti orta və böyük rəis heyəti sıravi və kiçik rəis heyəti orta və böyük rəis heyəti sıravi və kiçik rəis heyəti orta və böyük rəis heyəti sıravi və kiçik rəis heyəti orta və böyük rəis heyəti / / / / Tərtib etdi _______________________________ (vəzifəsi, rütbəsi, soyadı, adı, imzası)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 noyabr 2020-ci il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 noyabr 2020-ci il, № 249, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1403)
+2. 11 mart 2026-cı il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 mart 2026-cı il, “Azərbaycan” qəzeti, 14 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 279)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 noyabr 2020-ci il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının daxili işlər orqanları əməkdaşlarının attestasiyasının keçirilməsi Qaydası”nın 1.4.1-ci yarımbəndində “əlil olmuş” sözləri “əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
+[^2]: 11 mart 2026-cı il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının daxili işlər orqanları əməkdaşlarının attestasiyasının keçirilməsi Qaydası”nın 3.15-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.15. Korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat vermiş əməkdaş attestasiyadan keçirildikdə, “Korrupsiyaya qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun 11-2.4-cü maddəsinin tələbləri nəzərə alınır.
