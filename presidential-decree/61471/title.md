@@ -1,0 +1,20 @@
+“Azərbaycan Respublikası Hökuməti ilə Birləşmiş Ərəb Əmirlikləri Hökuməti arasında hökumət təcrübələrinin mübadiləsi üzrə əməkdaşlığa dair Anlaşma Memorandumu”nun təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
+1. 2026-cı il fevralın 4-də Dubay şəhərində imzalanmış “Azərbaycan Respublikası Hökuməti ilə Birləşmiş Ərəb Əmirlikləri Hökuməti arasında hökumət təcrübələrinin mübadiləsi üzrə əməkdaşlığa dair Anlaşma Memorandumu” təsdiq edilsin.
+2. Bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumu qüvvəyə mindikdən sonra Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi onun müddəalarının həyata keçirilməsini təmin etsin.
+3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi Anlaşma Memorandumunun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Birləşmiş Ərəb Əmirlikləri Hökumətinə bildiriş göndərsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 12 mart 2026-cı il
+№ 618
+Azərbaycan Respublikası Hökuməti ilə Birləşmiş Ərəb Əmirlikləri Hökuməti arasında hökumət təcrübələrinin mübadiləsi üzrə əməkdaşlığa dair
+ANLAŞMA MEMORANDUMU
+Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi tərəfindən təmsil olunan Azərbaycan Respublikası Hökuməti və Birləşmiş Ərəb Əmirliklərinin Kabinet İşləri Nazirliyi tərəfindən təmsil olunan Birləşmiş Ərəb Əmirlikləri Hökuməti (bundan sonra “Tərəflər” adlandırılacaq),
+Tərəflər arasında sıx ikitərəfli əlaqələrə və mövcud əməkdaşlığa əsaslanaraq,
+nazirliklərdə və dövlət qurumlarında hökumət xidmətlərinin inkişafının, hökumət imkanlarının və fəaliyyət qiymətləndirmə sistemlərinin təşviqinin vacibliyini qəbul edərək,
+bütün sahələrdə davamlı inkişafa nail olmaq məqsədilə əlverişli mühitin yaradılması üçün şəffaf, səmərəli və vətəndaşyönümlü dövlət xidmətlərinin göstərilməsinin əhəmiyyətini vurğulayaraq,
+iki dost ölkə arasında müvafiq sahələrdə əməkdaşlığı genişləndirmək və inkişaf etdirmək üçün iki ölkənin birgə əməkdaşlığı təşviq etmək və korporativ çərçivə yaratmaq istəyini nəzərə alaraq,
+BƏƏ Kabinet İşləri Nazirliyinin BƏƏ federal qurumlarının BƏƏ hökumət strategiyasının həyata keçirilməsinin əlaqələndirilməsi, hazırlanması və izlənilməsində, strateji və əməliyyat planlarının nəzərdən keçirilməsində, nazirliklər və federal qurumlar tərəfindən təklif olunan siyasətlərin nəzərdən keçirilməsində, nazirliklərdə və federal qurumlarda institusional fəaliyyətin qiymətləndirilməsi sisteminin idarə edilməsi və inkişafında, hökumət sektorunun səmərəliliyinin, effektivliyinin və fəaliyyətinin inkişafı ilə bağlı siyasətlərin təklif edilməsində, müştəri xidmətlərinin mükəmməlliyinin artırılması üçün aparıcı səylərin göstərilməsində, BƏƏ hökumət nazirliklərinin və federal qurumlarının liderlik bacarıqlarının inkişaf etdirilməsi və BƏƏ hökumətinin rəqabət qabiliyyətinin artırılması üçün səylərin əlaqələndirilməsindəki rolunu və diqqətini qəbul edərək,
+Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin dövlət xidmətlərinin göstərilməsi sahəsində tamamilə yeni konsepsiya və Azərbaycan Respublikasının dünya miqyasında tanınan brendi olan və “Dövlət xidmətlərinin göstərilməsinin təkmilləşdirilməsi” kateqoriyasında Birləşmiş Millətlər Təşkilatının Dövlət Xidmətləri Mükafatının qalibi, həmçinin dövlət sektorunda rəqəmsal transformasiyanın təşviqinə görə BMT-nin xüsusi mükafatına layiq görülən “ASAN xidmət” mərkəzlərinin vahid idarəetməsini, bu mərkəzlərdə fəaliyyət göstərən dövlət qurumlarının əməkdaşlarının fəaliyyətinin əlaqələndirilməsini, nəzarət və qiymətləndirmənin aparılmasını, dövlət xidmətləri sahəsində innovasiyaların tətbiqini və bu sahədə idarəetmə sisteminin təkmilləşdirilməsini həyata keçirən mərkəzi icra hakimiyyəti orqanı kimi fəaliyyətlərini vurğulayaraq,
+Tərəflər aşağıdakılar barədə razılığa gəldilər:
