@@ -1,4 +1,3 @@
-body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 Elektron Hökumət İnformasiya Sisteminin fəaliyyətinin təmin edilməsi və mərkəzi, yerli icra hakimiyyəti orqanlarının, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin, dövlət adından yaradılan publik hüquqi şəxslərin və digər büdcə təşkilatlarının elektron xidmətlər göstərməsinin təşkili sahəsində bəzi tədbirlər haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
@@ -69,7 +68,7 @@ Elektron Hökumət İnformasiya Sistemi haqqında
 2.3. EHİS fəaliyyətinin etibarlılığını və təhlükəsizliyini, operativ və keyfiyyətli xidmətlər göstərilməsini, habelə məlumat mübadiləsini təmin edən dayanıqlı, mühafizəli, yüksəkötürücülü fiber-optik əsas və digər ehtiyat telekommunikasiya qurğularına və kanallarına malikdir.
 2.4. Qurulma topologiyasına uyğun olaraq EHİS-in telekommunikasiya qurğuları və kanalları iki səviyyədə təşkil edilir:
 2.4.1. EHİS-in fəaliyyətinin təşkili üçün müvafiq qurumdaxili telekommunikasiya qurğuları və kanalları – Nazirliyin struktur bölmələri tərəfindən;
-2.4.2. EHİS-in digər dövlət informasiya ehtiyatları və sistemləri ilə qarşılıqlı fəaliyyətinin təşkili üçün istifadə edilən telekommunikasiya qurğuları və kanalları –Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti (bundan sonra – XRİTDX) tərəfindən.
+2.4.2. EHİS-in digər dövlət informasiya ehtiyatları və sistemləri ilə qarşılıqlı fəaliyyətinin təşkili üçün istifadə edilən telekommunikasiya qurğuları və kanalları – Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti (bundan sonra – XRİTDX) tərəfindən.
 2.5. EHİS-də formalaşdırılan, EHİS-ə daxil edilən və ötürülən məlumatlar EHİS-in informasiya ehtiyatında saxlanılır.
 2.6. İdarəetmə paneli EHİS-in informasiya ehtiyatının formalaşdırılmasını və idarə edilməsini, o cümlədən həmin informasiya ehtiyatından istifadəni təmin edir.
 2.7. Fəaliyyətinin dayanıqlılığının və təhlükəsizliyinin təmin edilməsi məqsədilə EHİS, o cümlədən EHİS-də toplanılan məlumatların ehtiyat nüsxələri “Hökumət buludu”nda saxlanılır.
@@ -105,7 +104,7 @@ Elektron Hökumət İnformasiya Sistemi haqqında
 4.1. Kommunal sahədə xidmətlər göstərən qurumlar fəaliyyətlərinin təmin edilməsi məqsədilə aşağıdakı məlumatları (sənədləri) real vaxt rejimində EHİS vasitəsilə “Vahid Kommunal Xidmətlər” altsistemindən əldə edirlər:
 4.1.1. fiziki şəxslərin şəxsiyyətini təsdiq edən sənədlər üzrə məlumatları;
 4.1.2. fiziki şəxslərin məcburi köçkün statusuna malik olması barədə məlumatları;
-4.1.3. hüquqi şəxslərin dövlət reyestrinə daxil edilən məlumatları (kommersiya hüquqi şəxslərin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı payları barədə məlumatlar istisna olmaqla);
+4.1.3. hüquqi şəxslərin dövlət reyestrinə daxil edilən məlumatları (kommersiya hüquqi şəxslərin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı payları, habelə benefisiar mülkiyyətçiləri barədə məlumatlar istisna olmaqla);[^2]
 4.1.4. hüquqi və fiziki şəxslərin daşınmaz əmlakı (torpaq sahələri, tikili və qurğular) barədə məlumatları;
 4.1.5. kommunal xidmətlərə dair hesablanmış borclardan verilmiş şikayətlər barədə məlumatları (şikayətlər üzrə iş materiallarını (ərizələri).
 4.2. “Vahid Kommunal Xidmətlər” altsisteminin fəaliyyətinin təmin edilməsi məqsədilə kommunal sahədə xidmətlər göstərən qurumlar EHİS vasitəsilə aşağıdakı məlumatları (sənədləri) real vaxt rejimində altsistemə göndərirlər:
@@ -124,7 +123,7 @@ Elektron Hökumət İnformasiya Sistemi haqqında
 4.3.7. bələdiyyələrin son bir il üzrə gəlirləri (yerli büdcə üzrə), hüquqi şəxslərin vergi orqanları tərəfindən qəbul olunmuş sonuncu mənfəət vergisi və ya sadələşdirilmiş vergi bəyannamələri barədə məlumatları;
 4.3.8. bələdiyyələrin, hüquqi və fiziki şəxslərin daşınmaz əmlakları, habelə rəsmi reyestrlərdə qeydiyyata alınmış daşınar əmlakları barədə məlumatları;
 4.3.9. qurumların ünvanları barədə məlumatları;
-4.3.10. hüquqi şəxslərin dövlət reyestrinə daxil edilən məlumatları (kommersiya hüquqi şəxslərin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı payları barədə məlumatlar istisna olmaqla);
+4.3.10. hüquqi şəxslərin dövlət reyestrinə daxil edilən məlumatları (kommersiya hüquqi şəxslərin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı payları, habelə benefisiar mülkiyyətçiləri barədə məlumatlar istisna olmaqla);
 4.3.11. hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslərin VÖEN-ini;
 4.3.12. hüquqi və fiziki şəxslər tərəfindən alınmış lisenziyalar və icazələr barədə məlumatları;
 4.3.13. qurumların və fiziki şəxslərin notariuslar vasitəsilə verdikləri etibarnamələr üzrə məlumatları;
@@ -229,7 +228,9 @@ Elektron Hökumət İnformasiya Sistemi haqqında
 9.1.6. EHİS-dən istifadə ilə bağlı hüquqlarının pozulmasından inzibati qaydada və (və ya) məhkəməyə şikayət etmək;
 9.1.7. normativ hüquqi aktlarla müəyyən edilmiş digər hüquqları həyata keçirmək.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5)
+1. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
+2. 13 mart 2026-cı il tarixli 620 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2026-cı il, “Xalq” qəzeti, 14 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 224)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron Hökumət İnformasiya Sistemi haqqında Əsasnamə”nin 3.9-cu və 4.7-ci bəndlərindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
+[^2]: 13 mart 2026-cı il tarixli 620 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron Hökumət İnformasiya Sistemi haqqında Əsasnamə”nin 4.1.3-cü və 4.3.10-cu yarımbəndlərinə “payları” sözündən sonra “, habelə benefisiar mülkiyyətçiləri” sözləri əlavə edilmişdir.
