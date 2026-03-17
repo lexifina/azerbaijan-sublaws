@@ -28,10 +28,14 @@ e) Azərbaycan Respublikasının qanunvericiliyinə zidd olmayan başqa daxilolm
 7. Sosial təminat və maddi həvəsləndirmə fonduna yönəldilən vəsaitin məbləği Fondun vəsaitlərinin 10 faizindən çox olmamalıdır.
 8. Fondun istifadə olunması haqqında ilin yekunlarına görə hesabat xüsusi mühafizə olunan təbiət ərazilərinin idarə edilməsi və mühafizəsi üçün yaradılan müvafiq idarələr tərəfindən hazırlanır və Maliyyə Nazirliyinə təqdim olunması məqsədilə Ekologiya və Təbii Sərvətlər Nazirliyinə təqdim edilir.
 9. Fondun vəsaitlərindən səmərəli istifadə olunmasına Ekologiya və Təbii Sərvətlər Nazirliyi və müvafiq səlahiyyətli orqanlar nəzarət edirlər.
-10. Fondun il ərzində istifadə olunmamış vəsaiti növbəti ilin hesabına keçirilir və Fondda saxlanılaraq ləğv edilməsinə yol verilmir.
+10. Fondun hesabında ilin sonuna qalan istifadə olunmamış vəsait vahid xəzinə hesabının sərbəst qalığına köçürülür.[^2]
 11. Bu Qayda ilə nəzərdə tutulan Fond ləğv edildikdə, onun vəsaiti Ətraf mühitin mühafizəsi üzrə dövlət fonduna keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 may 2025-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 503)
+2. 17 mart 2026-cı il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 mart 2026-cı il, “Azərbaycan” qəzeti, 18 mart 2026-cı il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 284)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 may 2025-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi mühafizə olunan təbiət ərazilərinin idarə edilməsi və mühafizəsi üçün yaradılan müvafiq idarələrin xüsusi fondlarının və vəsaitlərinin yaradılması və onlardan istifadə Qaydası”nın 3-cü hissəsinin “d” bəndi “e” bəndi hesab edilmişdir və yeni məzmunda “d” bəndi əlavə edilmişdir.
+[^2]: 17 mart 2026-cı il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi mühafizə olunan təbiət ərazilərinin idarə edilməsi və mühafizəsi üçün yaradılan müvafiq idarələrin xüsusi fondlarının və vəsaitlərinin yaradılması və onlardan istifadə Qaydası”nın 10-cu hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    10. Fondun il ərzində istifadə olunmamış vəsaiti növbəti ilin hesabına keçirilir və Fondda saxlanılaraq ləğv edilməsinə yol verilmir.

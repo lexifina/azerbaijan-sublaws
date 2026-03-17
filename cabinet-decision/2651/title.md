@@ -41,13 +41,13 @@ Bakı şəhəri, 22 fevral 2001-ci il
 8. Ümumdövlət və regional əhəmiyyətli ətraf mühitin mühafizəsi tədbirlərinin keçirilməsinin maliyyələşdirilməsi, vəsaitin əvəzsiz formada ayrılması ilə həyata keçirilir.
 9. Fonddan istifadə olunması haqqında ilin yekunlarına görə hesabat Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən hazırlanıb Maliyyə Nazirliyinə təqdim olunur.
 10. Fondda olan vəsaitlərdən səmərəli istifadə olunmasına Ekologiya və Təbii Sərvətlər Nazirliyi və Maliyyə Nazirliyi nəzarət edir.
-11. İl ərzində istifadə olunmamış Fond vəsaiti növbəti ilin hesabına keçirilir və Fondda saxlanılaraq ləğv edilməsinə yol verilmir.
+11. Fondun hesabında ilin sonuna qalan istifadə olunmamış vəsait vahid xəzinə hesabının sərbəst qalığına köçürülür.[^9]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 22 fevral tarixli 41 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Ekoloji auditor fəaliyyətinin apaılması
 QAYDALARI
 1. Ekoloji auditor fəaliyyəti ilə məşğul olmaq hüququ
-1.1. Ekoloji auditor – ekoloji auditor fəaliyyəti göstərən hüquqi və ya fiziki şəxsdir.[^9]
-1.2. Ekoloji auditor fəaliyyəti ilə məşğul olmaq hüququnu almaq üçün xüsusi razılıq (lisenziya) Azərbaycan Respublikası Prezidentinin Fərmanı ilə müəyyənləşdirilmiş icra hakimiyyəti orqanı tərəfindən verilir.[^10]
+1.1. Ekoloji auditor – ekoloji auditor fəaliyyəti göstərən hüquqi və ya fiziki şəxsdir.[^10]
+1.2. Ekoloji auditor fəaliyyəti ilə məşğul olmaq hüququnu almaq üçün xüsusi razılıq (lisenziya) Azərbaycan Respublikası Prezidentinin Fərmanı ilə müəyyənləşdirilmiş icra hakimiyyəti orqanı tərəfindən verilir.[^11]
 1.3. Xarici auditorlar və auditor təşkilatları ekoloji auditin aparılmasına və məsləhətlərin verilməsinə cəlb edilə bilərlər.
 2. Ekoloji auditin obyektləri
 Ekoloji auditin obyektləri ətraf mühitin təbiət istifadəçiləri tərəfindən istifadə olunan bütün komponentləri (atmosfer havası, su obyektləri, bitki örtüyü, heyvanat aləmi və torpaq örtüyü), ətraf mühitə zərərli təsir edən müəssisələr və fərdi fəaliyyət nəticəsində ətraf mühitə vurulan zərərli təsir sahələridir.
@@ -59,7 +59,7 @@ Ekoloji auditorun vəzifələri aşağıdakılardır:
 4.2. auditor yoxlamalarını və zəruri məsləhət xidmətlərini mövcud qanunvericilik üzrə keyfiyyətli həyata keçirmək;
 4.3. yoxlanılan təsərrüfat subyektində şəxsi əmlak mənafeyi, qarşılıqlı iqtisadi və işgüzar maraqları, əlaqələri müəyyənləşdikdə, müəssisə rəhbərliyindən hər hansı bir şəxslə birbaşa qohumluq əlaqəsi olduqda, bundan əvvəl orada öz peşə fəaliyyəti ilə bağlı xidmətlər göstərdikdə auditin aparılmasında iştirakın qeyri-mümkünlüyü barədə dərhal sifarişçiyə (səlahiyyətli dövlət orqanına) xəbər vermək;
 4.4. mülkiyyət formasından asılı olmayaraq təbiətdən istifadəçilərin təbii resurslardan istifadə və onun bərpası ilə bağlı maliyyə-təsərrüfat fəaliyyətinin auditini aparmaq;
-4.5. ekoloji auditin aparılması zamanı aşkar edilmiş bütün pozuntular, mühasibat uçotunun aparılması və hesabatların tərtibi, ekoloji tələblərə əməl olunmaması ilə bağlı nöqsanlar haqqında sifarişçinin rəhbərliyinə rəsmi məlumat vermək; [^11]
+4.5. ekoloji auditin aparılması zamanı aşkar edilmiş bütün pozuntular, mühasibat uçotunun aparılması və hesabatların tərtibi, ekoloji tələblərə əməl olunmaması ilə bağlı nöqsanlar haqqında sifarişçinin rəhbərliyinə rəsmi məlumat vermək; [^12]
 4.6. təbiətdən istifadəçilərin tələbi ilə aparılan ekoloji audit zamanı əldə edilən məlumatları (məhkəmə orqanlarının tələb etdiyi hallar istisna olmaqla) məxfi saxlamaq;
 4.7. yoxlama zamanı alınmış və ya tərtib edilmiş sənədlərin qorunub saxlanılmasını təmin etmək;
 4.8. təbiətdən istifadəçilərin tələbi ilə onlara audit aparılmasına dair qanunvericiliyin tələbləri, tərəflərin hüquq və vəzifələri, habelə auditorun rəyində olan irad və nəticələri əsaslandıran normativ aktlar barəsində ətraflı məlumatlar vermək.
@@ -86,7 +86,7 @@ Ekoloji auditorun hüquqları aşağıdakılardır:
 8. Ekoloji auditorun məsuliyyəti
 Ekoloji auditor qanunvericiliklə müəyyən olunmuş qaydada məsuliyyət daşıyır.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 22 fevral tarixli 41 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikasında dövlət ekoloji ekspertizasının maliyyələşdirilməsi[^12]
+Azərbaycan Respublikasında dövlət ekoloji ekspertizasının maliyyələşdirilməsi[^13]
 QAYDASI
 I. Ümumi müddəalar
 1.1. Bu Qayda “Ətraf mühitin mühafizəsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 4 avqust tarixli, 173 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə hazırlanmışdır.
@@ -96,7 +96,7 @@ I. Ümumi müddəalar
 1.5. Dövlət ekoloji ekspertizası haqqının ödənilməsi ilə əlaqədar daxil olan vəsaitdən istifadə sahəsində planlaşdırma, uçot və hesabat Ekologiya və Təbii Sərvətlər Nazirliyinin təsdiq etdiyi Əsasnaməyə uyğun olaraq aparılır.
 II. Dövlət ekoloji ekspertizasının ödənilməsi qaydası
 2.1. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi orqanlarının baxmalı olduqları layihələrin, sənədlərin və materialların dövlət ekoloji ekspertizasının haqqını onların tərtibinin sifarişçisi işlərin mərhələ-mərhələ aparılmasına əsasən aşağıdakı qaydada ödəyir:
-sifarişçi (təşəbbüsçü) sənədləri və ya materialları dövlət ekoloji ekspertizasına təqdim etdikdə, ekoloji ekspertiza orqanlarına layihəqabağı mərhələnin icrası üçün minimum əməkhaqqı məbləğində, layihə və ƏMTQ mərhələsinin icrası üçün aşağıda göstərilən qaydada hesablanmış haqqın Ekologiya və Təbii Sərvətlər Nazirliyinin xüsusi hesabına köçürülməsi barədə bildiriş verməlidir.[^13]
+sifarişçi (təşəbbüsçü) sənədləri və ya materialları dövlət ekoloji ekspertizasına təqdim etdikdə, ekoloji ekspertiza orqanlarına layihəqabağı mərhələnin icrası üçün minimum əməkhaqqı məbləğində, layihə və ƏMTQ mərhələsinin icrası üçün aşağıda göstərilən qaydada hesablanmış haqqın Ekologiya və Təbii Sərvətlər Nazirliyinin xüsusi hesabına köçürülməsi barədə bildiriş verməlidir.[^14]
 sənədlər (materiallar) dövlət ekoloji ekspertizasına o halda qəbul olunmuş sayılır ki, ekspertiza işlərinin dəyəri ödənilmiş olsun və vəsaitin köçürülməsi barədə maliyyə sənədlərinin surətləri Ekologiya və Təbii Sərvətlər Nazirliyi orqanlarına təqdim edilsin.
 2.2. Dövlət ekoloji ekspertizasının ödəniş məbləğinin düzgün ödənilməsinə və ödənilməsi müddətinə nəzarəti Ekologiya və Təbii Sərvətlər Nazirliyi həyata keçirir.
 III. Dövlət ekoloji ekspertizasının aparılması dəyərinin müəyyənləşdirilməsi
@@ -106,7 +106,7 @@ Burada H - daimi hesablama kəmiyyəti olmaqla, obyektlər üçün sənədlərin
 2 (iki) min manata qədər olduqda, bütün məbləğin 5 (beş) faizi;
 2 (iki) min manatdan 20 (iyirmi) min manata qədər olduqda, 1-ci bəndin şərti + hər növbəti 2 (iki) min manat üçün əlavə 20 (iyirmi) manat;
 20 (iyirmi) min manatdan 200 (iki yüz) min manata qədər olduqda, 1-ci bəndin şərti + 2-ci bəndin şərti + hər növbəti 20 (iyirmi) min manat üçün əlavə 60 (altmış) manat;
-200 (iki yüz) min manatdan 2 (iki) milyon manata qədər olduqda, 1-ci bəndin şərti + 2-ci bəndin şərti + 3-cü bəndin şərti + hər növbəti 200 (iki yüz) min manat üçün əlavə 150 (yüz əlli) manat.[^14]
+200 (iki yüz) min manatdan 2 (iki) milyon manata qədər olduqda, 1-ci bəndin şərti + 2-ci bəndin şərti + 3-cü bəndin şərti + hər növbəti 200 (iki yüz) min manat üçün əlavə 150 (yüz əlli) manat.[^15]
 Ə1 - sənədlərin növü və mərhələliyi üçün düzəliş əmsalı 1 nömrəli cədvəl üzrə, ekspertizanın kateqoriyası əsas götürülməklə müəyyənləşdirilir. Həmin kateqoriya layihələşdirmənin müxtəlif mərhələlərində ekspertizanın təşkilinin mürəkkəbliyindən asılı olaraq müəyyənləşdirilir.
  | 1 nömrəli cədvəl
 Ekspertizanın kateqoriyası, layihələşdirmənin mərhələsi və sənədlərin növü | Sənədlərin təqdim edilməsi zamanı Ə1 əmsalı
@@ -138,7 +138,7 @@ Qeyd:
 1. Azərbaycan Respublikasının bir sıra büdcə təşkilatları bu məqsədlə vəsait məhdudluğunu əsaslandırdıqda, ekoloji ekspertiza haqqını ödəmək üçün 0,1-0,3 əmsalı istifadə edilə bilər.
 2. Təsərrüfat fəaliyyətinin ekoloji cəhətdən təhlükəli növlərinin siyahısına daxil olan iri sənaye obyektlərinin və komplekslərinin yenidənqurulma və müasirləşdirilməsinə aid layihə və ƏMTQ sənədləri üçün 2,5 Ə1 əmsalı istifadə edilə bilər.
 3. Sifarişçi tərəfindən öz gücü ilə hazırlanmış (smeta dəyəri müəyyən olunmamış) sənədlərin ekoloji ekspertizası haqqının ödənilməsi məbləği, onların mürəkkəbliyindən asılı olaraq, 20 (iyirmi) – 100 (yüz) manata qədər təyin oluna bilər.
-4. Obyektlərin yerləşdirilməsi üçün sənədlərin ekspertiza haqqının ödənilməsi məbləği minimum əməkhaqqı məbləğinə bərabərdir.[^15]
+4. Obyektlərin yerləşdirilməsi üçün sənədlərin ekspertiza haqqının ödənilməsi məbləği minimum əməkhaqqı məbləğinə bərabərdir.[^16]
 IV. Dövlət ekoloji ekspertizasının vəsaitindən istifadə qaydaları
 Ekologiya və Təbii Sərvətlər Nazirliyinin Ekoloji Ekspertiza İdarəsi tərəfindən ekspertiza işlərinin yerinə yetirilməsinə görə sifarişçi tərəfindən ödənilən vəsaitlər Komitənin büdcədənkənar vəsaitləri hesabına daxil olur və aşağıdakı məqsədlər üçün istifadə edilir:
 a) ştatdankənar ekspertlərin və məsləhətçilərin əməyinin ödənilməsinə və stimullaşdırılmasına;
@@ -165,6 +165,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 14. 11 yanvar 2023-cü il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 12 yanvar 2023-cü il, “Xalq” qəzeti, 13 yanvar 2023-cü il, № 7, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 126)
 15. 8 may 2025-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 503)
 16. 04 iyul 2025-ci il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 07 iyul 2025-ci il, “Xalq” qəzeti, 26 iyul 2025-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 701)
+17. 17 mart 2026-cı il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 mart 2026-cı il, “Azərbaycan” qəzeti, 18 mart 2026-cı il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 284)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 31 mart 2017-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin mühafizəsi üzrə dövlət fondu haqqında Əsasnamə”nin 2-ci hissəyə “aradan qaldırılması” sözlərindən sonra “və kompensasiya verilməsi” sözləri, “habelə” sözündən sonra “yaşıllıqları mühafizə tədbirlərinin və” sözləri əlavə edilmişdir.
@@ -194,16 +195,19 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     8 oktyabr 2020-ci il tarixli 383 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin mühafizəsi üzrə dövlət fondu haqqında Əsasnamə”nin 6-cı hissəsində “Ətraf mühitin mühafizəsi üzrə dövlət fondunun” sözləri “Fondun” sözü ilə əvəz edilmişdir.
 [^7]: 29 sentyabr 2011-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Ətraf mühitin mühafizəsi üzrə dövlət fondu haqqında Əsasnamə”yə 7-1-ci hissə əlavə edilmişdir.
 [^8]: 8 oktyabr 2020-ci il tarixli 383 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin mühafizəsi üzrə dövlət fondu haqqında Əsasnamə”yə yeni məzmunda 7-2-ci hissə əlavə edilmişdir.
-[^9]: 7 noyabr 2002-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə "xüsusi razılığa (lisenziyaya) əsasən ekoloji auditor fəaliyyəti göstərmək hüququna malik olan" sözləri "ekoloji auditor fəaliyyəti göstərən" sözləri ilə əvəz edilmişdir.
-[^10]: 7 noyabr 2002-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2-ci bənd çıxarılmışdır.
-[^11]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji auditor fəaliyyətinin aparılması Qaydaları”nın 4.5-ci bəndində “maliyyə-mühasibat” sözü “mühasibat” sözü ilə əvəz edilmişdir.
-[^12]: 11 yanvar 2023-cü il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında dövlət ekoloji ekspertizasının maliyyələşdirilməsi Qaydası” ləğv edilmişdir.
-[^13]: 11 sentyabr 2008-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə II bölmənin 2.1-ci bəndinin ikinci abzasında «Azərbaycan Respublikasında aylıq əmək haqqının vergi tutulmayan məbləğinin 1 (bir) misli (100 min manat)» sözləri «minimum əməkhaqqı» sözləri ilə əvəz edilmişdir.
-[^14]: 11 sentyabr 2008-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə III bölmənin ikinci hissəsi yeni redaksiyada verilmişdir.
+[^9]: 17 mart 2026-cı il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin mühafizəsi üzrə dövlət fondu haqqında Əsasnamə”nin 11-ci hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    11. İl ərzində istifadə olunmamış Fond vəsaiti növbəti ilin hesabına keçirilir və Fondda saxlanılaraq ləğv edilməsinə yol verilmir.
+[^10]: 7 noyabr 2002-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə "xüsusi razılığa (lisenziyaya) əsasən ekoloji auditor fəaliyyəti göstərmək hüququna malik olan" sözləri "ekoloji auditor fəaliyyəti göstərən" sözləri ilə əvəz edilmişdir.
+[^11]: 7 noyabr 2002-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2-ci bənd çıxarılmışdır.
+[^12]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji auditor fəaliyyətinin aparılması Qaydaları”nın 4.5-ci bəndində “maliyyə-mühasibat” sözü “mühasibat” sözü ilə əvəz edilmişdir.
+[^13]: 11 yanvar 2023-cü il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında dövlət ekoloji ekspertizasının maliyyələşdirilməsi Qaydası” ləğv edilmişdir.
+[^14]: 11 sentyabr 2008-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə II bölmənin 2.1-ci bəndinin ikinci abzasında «Azərbaycan Respublikasında aylıq əmək haqqının vergi tutulmayan məbləğinin 1 (bir) misli (100 min manat)» sözləri «minimum əməkhaqqı» sözləri ilə əvəz edilmişdir.
+[^15]: 11 sentyabr 2008-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə III bölmənin ikinci hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Burada H - daimi hesablama kəmiyyəti olmaqla, obyektlər üçün sənədlərin hazırlanmasından və ya layihənin ümumi smeta dəyərindən asılıdır və aşağıdakı kimi təyin edilir:
     10 (on) milyon manata qədər olduqda, bütün məbləğin 5 (beş) faizi;
     10 (on) milyon manatdan 100 (yüz) milyon manata qədər olduqda, 1-ci bəndin şərti + hər növbəti 10 (on) milyon manat üçün əlavə 100 (yüz) min manat;
     100 (yüz) milyon manatdan 1 (bir) milyard manata qədər olduqda, 1-ci bəndin şərti + 2-ci bəndin şərti + hər növləri 100 (yüz) milyon manat üçün əlavə 300 (üç yüz) min manat;
     1 (bir) milyard manatdan 10 (on) milyard manata qədər olduqda, 1-ci bəndin şərti + 2-ci bəndin şərti + 3-cü bəndin şərti + hər növbəti 1 (bir) milyard manat üçün əlavə 750 (yeddi yüz əlli) min manat.
-[^15]: 11 sentyabr 2008-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə III bölmənin qeyd hissəsinin 3-cü bəndində «100 000 (yüz min) – 500 000 (beş yüz min)» rəqəmləri «20 (iyirmi) – 100 (yüz)» rəqəmləri ilə, 4-cü bəndində «Azərbaycan Respublikasında aylıq əmək haqqının vergi tutulmayan məbləğinin 1 (bir) mislinə (100 min manat)» sözləri «minimum əməkhaqqı məbləğinə» sözləri ilə əvəz edilmişdir.
+[^16]: 11 sentyabr 2008-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə III bölmənin qeyd hissəsinin 3-cü bəndində «100 000 (yüz min) – 500 000 (beş yüz min)» rəqəmləri «20 (iyirmi) – 100 (yüz)» rəqəmləri ilə, 4-cü bəndində «Azərbaycan Respublikasında aylıq əmək haqqının vergi tutulmayan məbləğinin 1 (bir) mislinə (100 min manat)» sözləri «minimum əməkhaqqı məbləğinə» sözləri ilə əvəz edilmişdir.
