@@ -13,7 +13,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.2.3. 2.1.2.13-cü abzasda “Xüsusi Tibb Xidməti rəisinin” sözləri “Prezidentinin Protokol Xidməti və Azərbaycan Respublikası Xüsusi Tibb Xidməti rəislərinin” sözləri ilə əvəz edilsin;
 2.2.4. 2.1.3.2-ci və 2.1.4.4-cü abzaslara “İdarəsində” sözündən sonra “, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində” sözləri əlavə edilsin;
 2.3. 2.3.1-ci yarımbəndin 3-cü abzasına “İdarəsində” sözündən sonra “, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində” sözləri əlavə edilsin.
-3. Azərbaycan Respublikası Prezidentinin 2008-ci il 20 iyun tarixli 776 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 6, maddə 494 (Cild I) ilə təsdiq edilmiş “Hakimiyyət səlahiyyəti verilən dövlət qulluqçularının siyahısı”nın 2-ci hissəsinə hər iki halda “İdarəsində” sözündən sonra “, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində” sözləri əlavə edilsin.
+3. Azərbaycan Respublikası Prezidentinin 2008-ci il 20 iyun tarixli 776 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 6, maddə 494 (Cild I) ilə təsdiq edilmiş “Hakimiyyət səlahiyyəti verilən dövlət qulluqçularının siyahısı”nın 2-ci hissəsinə hər iki halda “İdarəsində” sözündən sonra “, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində” sözləri əlavə edilsin. [^1]
 4. “Azərbaycan Respublikasına gələn əcnəbilərə və vətəndaşlığı olmayan şəxslərə vizaların rəsmiləşdirilməsi ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Prezidentinin 2010-cu il 13 sentyabr tarixli 326 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 9, maddə 774 (Cild I) 2.2-ci bəndində “Respublikasının Xüsusi Tibb Xidməti rəisinin” sözləri “Respublikası Prezidentinin Protokol Xidməti və Azərbaycan Respublikasının Xüsusi Tibb Xidməti rəislərinin” sözləri ilə əvəz edilsin.
 5. Azərbaycan Respublikası Prezidentinin 2011-ci il 3 mart tarixli 391 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 3, maddə 172 (Cild I); 2024, № 4, maddələr 374, 397) ilə təsdiq edilmiş “Xidməti pasport almaq hüququ olan vəzifəli şəxslərin siyahısı”nın 4.1-ci bəndinə “İdarəsinin” sözündən sonra “, Azərbaycan Respublikası Prezidentinin Protokol Xidmətinin” sözləri əlavə edilsin.
 6. Azərbaycan Respublikası Prezidentinin 2016-cı il 20 oktyabr tarixli 1082 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 10, maddə 1641 (Cild I); 2024, № 7, maddə 811, № 8, maddə 937) ilə təsdiq edilmiş “ASAN Viza” sistemi haqqında Əsasnamə”nin 7-1.0.2-ci yarımbəndində “Respublikasının Xüsusi Tibb Xidməti rəisinin” sözləri “Respublikası Prezidentinin Protokol Xidməti və Azərbaycan Respublikasının Xüsusi Tibb Xidməti rəislərinin” sözləri ilə əvəz edilsin.
@@ -30,3 +30,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 17 sentyabr 2025-ci il
 № 495
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2026-cı il, “Azərbaycan” qəzeti, 20 mart 2026-cı il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 228)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.

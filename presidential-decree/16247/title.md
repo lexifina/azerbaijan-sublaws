@@ -7,7 +7,7 @@ Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin Azər
 2.2. həmin Fərmanla təsdiq edilmiş "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidməti haqqında Əsasnamə"nin adında və 1-ci bəndində "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilsin;
 2.3. həmin Fərmanla təsdiq edilmiş "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin strukturu"nun adında "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilsin;
 2.4. həmin fərmanla təsdiq edilmiş "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin tabeliyində olan təşkilatların siyahısı"nın adında "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilsin.
-3. Azərbaycan Respublikası Prezidentinin 2008-ci il 20 iyun tarixli 776 nömrəli fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 494) ilə təsdiq edilmiş "Hakimiyyət səlahiyyəti verilən dövlət qulluqçularının siyahısı"nın 3-cü, 3.1-ci və 3.2-ci bəndlərində "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilsin.
+3. Azərbaycan Respublikası Prezidentinin 2008-ci il 20 iyun tarixli 776 nömrəli fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 494) ilə təsdiq edilmiş "Hakimiyyət səlahiyyəti verilən dövlət qulluqçularının siyahısı"nın 3-cü, 3.1-ci və 3.2-ci bəndlərində "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilsin. [^1]
 4. Azərbaycan Respublikası Prezidentinin 2008-ci il 10 mart tarixli 2715 nömrəli sərəncamı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №3, maddə 208) ilə təsdiq edilmiş "Xarici ölkələrə ezamiyyə xərclərinin 1 günlük normalarına əlavələr və həmin əlavələrin tətbiq olunduğu rəhbər işçilərin siyahısı"nın "Rəhbər işçinin vəzifəsi" sütununun 2-ci və 3-cü (hər iki halda) bəndlərində "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilsin.
 5. "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətində inzibati vəzifə tutan dövlət qulluqçusuna ixtisas dərəcəsinin verilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2008-ci il 23 iyun tarixli 2892 nömrəli sərəncamının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 561) adında və mətnində "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilsin.
 6. Bu fərman dərc edildiyi gündən qüvvəyə minir.
@@ -15,3 +15,8 @@ Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin Azər
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 fevral 2009-cu il
 № 53
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2026-cı il, “Azərbaycan” qəzeti, 20 mart 2026-cı il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 228)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.

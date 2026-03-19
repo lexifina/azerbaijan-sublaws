@@ -59,7 +59,7 @@ f) 14-cü bənd aşağıdakı redaksiyada verilsin:
 VII. "İcra hakimiyyəti orqanlarında dövlət qulluqçuları barəsində tətbiq olunmuş intizam tənbehi tədbirlərindən şikayət verilməsi qaydası haqqında Əsasnamənin təsdiq edilməsi barədə" Azərbaycan Respublikası prezidentinin 2001-ci il 3 sentyabr tarixli 571 nömrəli fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 9, maddə 586) aşağıdakı dəyişikliklər edilsin:
 1. Fərmanın adında və 1-ci bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilsin;
 2. həmin fərmanla təsdiq edilmiş Qaydaların adında və 1-ci bəndində "icra hakimiyyəti" sözləri "dövlət" sözü ilə əvəz edilsin.
-VIII. "İcra hakimiyyəti orqanlarında dövlət qulluqçusuna vəzifədə qulluq stajına görə əlavə haqqın məbləğlərinin müəyyənləşdirilməsi Qaydalarının təsdiq edilməsi barədə" Azərbaycan Respublikası prezidentinin 2002-ci il 28 yanvar tarixli 665 nömrəli fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il № 1, maddə 48) aşağıdakı dəyişikliklər edilsin:
+VIII. "İcra hakimiyyəti orqanlarında dövlət qulluqçusuna vəzifədə qulluq stajına görə əlavə haqqın məbləğlərinin müəyyənləşdirilməsi Qaydalarının təsdiq edilməsi barədə" Azərbaycan Respublikası prezidentinin 2002-ci il 28 yanvar tarixli 665 nömrəli fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il № 1, maddə 48) aşağıdakı dəyişikliklər edilsin: [^3]
 1. Fərmanın adında və 1-ci bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilsin;
 2. həmin fərmanla təsdiq edilmiş Qaydaların adında və 1-ci bəndində "icra hakimiyyəti" sözləri "dövlət" sözü ilə, 9-cu bəndində "işlədiyi dövr nəzərə alınır" sözləri "habelə 1991-ci il oktyabrın 18-dək dövlət, sovet və partiya orqanlarında iş müddəti də daxil edilir" sözləri ilə əvəz edilsin, 13-cü bənd çıxarılsın.
 IX. "Dövlət qulluqçusu üçün hakimiyyət səlahiyyətinin icrasına görə əlavə haqqın təyin edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası prezidentinin 2002-ci il 5 iyul tarixli 728 nömrəli fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 7, maddə 396) 1-ci bəndi çıxarılsın.
@@ -74,7 +74,9 @@ Bakı şəhəri, 4 avqust 2003-cü il № 912
 1. 28 dekabr 2005-ci il tarixli 342 nömrəli Azərbaycan Respublikasının Fərmanı (“Azərbaycan” qəzeti, 29 dekabr 2005-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 12, maddə 1111)
 2. 24 iyun 2009-cu il tarixli 108 nömrəli Azərbaycan Respublikasının Fərmanı (“Azərbaycan” qəzeti 25 iyun 2009-cu il, № 136, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 6, maddə 420)
 3. 27 avqust 2009-cu il tarixli 152 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 29 avqust 2009-cu il, № 191, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 8, maddə 628)
+4. 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2026-cı il, “Azərbaycan” qəzeti, 20 mart 2026-cı il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 228)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 avqust 2009-cu il tarixli 152 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə I hissə ləğv edilmişdir.
 [^2]: 24 iyun 2009-cu il tarixli 108 nömrəli Azərbaycan Respublikasının Fərmanı ilə III hissə ləğv edilmişdir.
+[^3]: 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə VIII hissə ləğv edilmişdir.

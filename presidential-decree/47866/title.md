@@ -33,7 +33,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3.22-3. həmin Qanunun 28.12-ci maddəsinin ikinci hissəsində (birinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Bakı Şəhər İcra Hakimiyyəti həyata keçirir;
 3.22-4. həmin Qanunun 28.12-ci maddəsinin ikinci hissəsində (ikinci halda) və 29.3-cü maddəsinin birinci və ikinci hissələrinin birinci cümləsində (ikinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları, onlara bərabər tutulan orqanlar (Azərbaycan Respublikasının Prezidenti yanında Ali Attestasiya Komissiyası) həyata keçirirlər;”;
 6.6. 3.23-cü bəndə “28.12-ci maddəsinin” sözlərindən sonra “birinci hissəsinin” sözləri və “birinci cümlələrində” sözlərindən sonra “(birinci halda)” sözləri əlavə edilsin.
-7. “Dövlət orqanlarında dövlət qulluqçusuna dövlət qulluğunda qulluq stajına görə əlavə haqqın məbləğlərinin müəyyənləşdirilməsi Qaydalarının təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 28 yanvar tarixli 665 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 1, maddə 48; 2003, № 8, maddə 441; 2004, № 8, maddə 613; 2005, № 3, maddə 172; 2009, № 6, maddə 419; 2021, № 3, maddə 223) aşağıdakı dəyişikliklər edilsin:
+7. “Dövlət orqanlarında dövlət qulluqçusuna dövlət qulluğunda qulluq stajına görə əlavə haqqın məbləğlərinin müəyyənləşdirilməsi Qaydalarının təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 28 yanvar tarixli 665 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 1, maddə 48; 2003, № 8, maddə 441; 2004, № 8, maddə 613; 2005, № 3, maddə 172; 2009, № 6, maddə 419; 2021, № 3, maddə 223) aşağıdakı dəyişikliklər edilsin: [^1]
 7.1. adında və 1-ci hissədə “əlavə haqqın məbləğlərinin müəyyənləşdirilməsi Qaydaları” sözləri “aylıq əlavə haqqın məbləğinin müəyyənləşdirilməsi və ödənilməsi Qaydası” sözləri ilə əvəz edilsin;
 7.2. həmin Fərmanla təsdiq edilmiş “Dövlət orqanlarında dövlət qulluqçusuna dövlət qulluğunda qulluq stajına görə əlavə haqqın məbləğlərinin müəyyənləşdirilməsi Qaydaları” üzrə:
 7.2.1. adında “əlavə haqqın məbləğlərinin müəyyənləşdirilməsi Qaydaları” sözləri “aylıq əlavə haqqın məbləğinin müəyyənləşdirilməsi və ödənilməsi Qaydası” sözləri ilə əvəz edilsin;
@@ -62,3 +62,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 iyul 2021-ci il
 № 1398
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2026-cı il, “Azərbaycan” qəzeti, 20 mart 2026-cı il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 228)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci bənd ləğv edilmişdir.

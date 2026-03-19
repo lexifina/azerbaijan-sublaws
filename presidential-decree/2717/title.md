@@ -37,30 +37,31 @@ QAYDALARI
 9. Dövlət qulluğunun kiçik referentindən dövlət qulluğunun baş müşavirinədək ixtisas dərəcələri dövlət qulluqçusunun şəxsi ərizəsi əsasında verilir. Ərizəyə ixtisas dərəcəsi xahiş edilən ixtisas dərəcəsindən aşağı olmayan iki dövlət qulluqçusunun zəmanətləri, habelə iddiaçıların təhsilini təsdiq edən sənədlər və onun xidməti vərəqəsi əlavə edilir.[^11]
 10. Dövlət qulluqçusuna bu Qaydaların 5.2-ci bəndində nəzərdə tutulan ixtisas dərəcəsinin verilməsi dövlət orqanının rəhbərinin əmri ilə rəsmiləşdirilir və bu barədə dövlət qulluqçusunun əmək kitabçasında, şəxsi işində və xidməti vəsiqəsində müvafiq qeydlər edilir.[^12]
 11. 3-cü dərəcə dövlət müşaviri və ondan yuxarı olan ixtisas dərəcələri Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndinə uyğun olaraq verilir. Bu ixtisas dərəcələrini alan dövlət qulluqçusuna müvafiq hüquqi akt və vəsiqə verilir. [^13]
-12. İxtisas dərəcələrinin verildiyi gündən başlayaraq dövlət qulluqçusuna hər ay aşağıdakı məbləğdə (manatla) vəzifə maaşına ixtisas dərəcələrinə görə əlavə haqq ödənilir:[^14]
-1. | Həqiqi dövlət müşaviri | 200
-2. | 1-ci dərəcə dövlət müşaviri | 180
-3. | 2-ci dərəcə dövlət müşaviri | 160
-4. | 3-cü dərəcə dövlət müşaviri | 145
-5. | Dövlət qulluğunun baş müşaviri | 130
-6. | Dövlət qulluğunun müşaviri | 115
-7. | Dövlət qulluğunun kiçik müşaviri | 100
-8. | 1-ci dərəcə dövlət qulluqçusu | 80
-9. | 2-ci dərəcə dövlət qulluqçusu | 65
-10. | 3-cü dərəcə dövlət qulluqçusu | 55
-11. | Kiçik dövlət qulluqçusu | 45
-12. | Dövlət qulluğunun baş referenti | 40
-13. | Dövlət qulluğunun böyük referenti | 35
-14. | Dövlət qulluğunun 1-ci dərəcə referenti | 30
-15. | Dövlət qulluğunun 2-ci dərəcə referenti | 25
-16. | Dövlət qulluğunun 3-cü dərəcə referenti | 20
-17. | Dövlət qulluğunun kiçik referenti | 15.
-13. Dövlət qulluqçusuna ixtisas dərəcəsinə görə əlavə haqqın ödənişi onun qulluq keçdiyi dövlət orqanı üçün dövlət büdcəsində nəzərdə tutulmuş əmək ödənişi fondu hesabına həyata keçirilir. Bu məqsədlə hər il növbəti il üçün dövlət büdcəsinin layihəsi hazırlanarkən, bu orqanlarda dövlət qulluqçuları üçün müəyyən olunmuş aylıq vəzifə maaşının 2 misli həcmində əlavə vəsaitlər nəzərdə tutulur.[^15]
-13-1. Dövlət qulluqçusunun Azərbaycan Respublikası vətəndaşlığına xitam verildikdə dövlət qulluqçusu ona verilmiş ixtisas dərəcəsindən məhrum edilir.[^16]
-14. Bu Qaydaların 13-1-ci hissəsində nəzərdə tutulan hal istisna olmaqla, dövlət qulluğuna xitam verildiyi digər hallarda dövlət qulluqçusu ona verilmiş ixtisas dərəcəsini saxlayır.[^17]
-15. Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 25.2-ci maddəsinə əsasən intizam tənbehi qaydasında dövlət qulluqçusunun ixtisas dərəcəsi (bu Qaydaların 11-ci hissəsinə uyğun olaraq verilmiş ixtisas dərəcələri istisna olmaqla) bir pillə aşağı salına bilər. İntizam tənbehinin tətbiqi qaydasında dövlət qulluqçusunun ixtisas dərəcəsi təqvim ili ərzində yalnız bir dəfə aşağı salına bilər. Bu qaydada aşağı salınmış ixtisas dərəcəsində qulluq müddəti həmin intizam tənbehinin verilməsi haqqında əmrin imzalandığı gündən hesablanır.[^18]
-15-1. İxtisas dərəcəsinin verilməsi, aşağı salınması və ixtisas dərəcəsindən məhrumetmə tətbiq olunarkən dövlət qulluqçusunun şəxsi işində və Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda əmək kitabçasında müvafiq qeydlər edilir.[^19]
-16. Dövlət qulluqçularına bu Qaydaların 5.2-ci bəndində nəzərdə tutulan ixtisas dərəcələrinin verilməsi ilə əlaqədar mübahisələrə, ilk növbədə, ixtisas dərəcəsini verən müvafiq dövlət orqanında, həmin orqanın və ya dövlət qulluqçusunun, habelə dövlət qulluğuna xitam verilmiş şəxsin müraciəti əsasında Azərbaycan Respublikasının Dövlət Qulluğunu İdarəetmə Şurasında və ya bilavasitə məhkəmədə baxılır.[^20]
+[^14] 12. İxtisas dərəcələrinin verildiyi gündən başlayaraq dövlət qulluqçusuna hər ay aşağıdakı məbləğdə vəzifə maaşına ixtisas dərəcəsinə görə əlavə haqq ödənilir:[^15]
+Sıra №-si | İxtisas dərəcəsi | Məbləğ (manatla)
+1. | Həqiqi dövlət müşaviri | 600
+2. | 1-ci dərəcə dövlət müşaviri | 550
+3. | 2-ci dərəcə dövlət müşaviri | 500
+4. | 3-cü dərəcə dövlət müşaviri | 450
+5. | Dövlət qulluğunun baş müşaviri | 400
+6. | Dövlət qulluğunun müşaviri | 350
+7. | Dövlət qulluğunun kiçik müşaviri | 300
+8. | 1-ci dərəcə dövlət qulluqçusu | 275
+9. | 2-ci dərəcə dövlət qulluqçusu | 250
+10. | 3-cü dərəcə dövlət qulluqçusu | 225
+11. | Kiçik dövlət qulluqçusu | 200
+12. | Dövlət qulluğunun baş referenti | 175
+13. | Dövlət qulluğunun böyük referenti | 150
+14. | Dövlət qulluğunun 1-ci dərəcə referenti | 125
+15. | Dövlət qulluğunun 2-ci dərəcə referenti | 100
+16. | Dövlət qulluğunun 3-cü dərəcə referenti | 75
+17. | Dövlət qulluğunun kiçik referenti | 50
+13. Dövlət qulluqçusuna ixtisas dərəcəsinə görə əlavə haqqın ödənişi onun qulluq keçdiyi dövlət orqanı üçün dövlət büdcəsində nəzərdə tutulmuş əmək ödənişi fondu hesabına həyata keçirilir. Bu məqsədlə hər il növbəti il üçün dövlət büdcəsinin layihəsi hazırlanarkən, bu orqanlarda dövlət qulluqçuları üçün müəyyən olunmuş baza aylıq vəzifə maaşının (birinci ödəniş pilləsi) ali kateqoriya dövlət orqanları üzrə – 0,6 misli, 1-ci kateqoriya dövlət orqanları üzrə – 0,8 misli, 2-ci kateqoriya dövlət orqanları üzrə – 0,9 misli, 3-cü kateqoriya dövlət orqanları üzrə – 1,2 misli, 4-cü kateqoriya dövlət orqanları üzrə – 1,7 misli və 5-ci kateqoriya dövlət orqanları üzrə – 2 misli həcmində əlavə vəsaitlər nəzərdə tutulur.[^16]
+13-1. Dövlət qulluqçusunun Azərbaycan Respublikası vətəndaşlığına xitam verildikdə dövlət qulluqçusu ona verilmiş ixtisas dərəcəsindən məhrum edilir.[^17]
+14. Bu Qaydaların 13-1-ci hissəsində nəzərdə tutulan hal istisna olmaqla, dövlət qulluğuna xitam verildiyi digər hallarda dövlət qulluqçusu ona verilmiş ixtisas dərəcəsini saxlayır.[^18]
+15. “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 25.2-ci maddəsinə əsasən intizam tənbehi qaydasında dövlət qulluqçusunun ixtisas dərəcəsi (bu Qaydaların 11-ci hissəsinə uyğun olaraq verilmiş ixtisas dərəcələri istisna olmaqla) bir pillə aşağı salına bilər. İntizam tənbehinin tətbiqi qaydasında dövlət qulluqçusunun ixtisas dərəcəsi təqvim ili ərzində yalnız bir dəfə aşağı salına bilər. Bu qaydada aşağı salınmış ixtisas dərəcəsində qulluq müddəti həmin intizam tənbehinin verilməsi haqqında əmrin imzalandığı gündən hesablanır.[^19]
+15-1. İxtisas dərəcəsinin verilməsi, aşağı salınması və ixtisas dərəcəsindən məhrumetmə tətbiq olunarkən dövlət qulluqçusunun şəxsi işində və Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda əmək kitabçasında müvafiq qeydlər edilir.[^20]
+16. Dövlət qulluqçularına bu Qaydaların 5.2-ci bəndində nəzərdə tutulan ixtisas dərəcələrinin verilməsi ilə əlaqədar mübahisələrə, ilk növbədə, ixtisas dərəcəsini verən müvafiq dövlət orqanında, həmin orqanın və ya dövlət qulluqçusunun, habelə dövlət qulluğuna xitam verilmiş şəxsin müraciəti əsasında Azərbaycan Respublikasının Dövlət Qulluğunu İdarəetmə Şurasında və ya bilavasitə məhkəmədə baxılır.[^21]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 8, maddə 441)
 2. 16 noyabr 2005-ci il tarixli 314 nömrəli Azərbaycan Respublikası Prezidentinin Fərman (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 11, maddə 1009)
@@ -74,6 +75,7 @@ QAYDALARI
 10. 1 fevral 2022-ci il tarixli 2014 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2023-cü il, “Azərbaycan” qəzeti, 2 fevral 2023-cü il, № 23, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 222)
 11. 10 aprel 2023-cü il tarixli 2095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 aprel 2023-cü il, “Azərbaycan” qəzeti, 11 aprel 2023-cü il, № 74, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 480)
 12. 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2024-cü il, “Azərbaycan” qəzeti, 13 avqust 2024-cü il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 943)
+13. 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2026-cı il, “Azərbaycan” qəzeti, 20 mart 2026-cı il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 228)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın adında və 1-ci bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilmişdir.
@@ -146,10 +148,31 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     15. Dövlət qulluğunun 2-ci dərəcə referenti | 14
     16. Dövlət qulluğunun 3-cü dərəcə referenti | 12
     Dövlət qulluğunun kiçik referenti | 10
-[^15]: 24 iyun 2009-cu il tarixli 107 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 13-cü bəndin birinci cümləsində “işlədiyi” sözü “qulluq keçdiyi” sözləri ilə əvəz edilmişdir.
+[^15]: 19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 12-ci hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    12. İxtisas dərəcələrinin verildiyi gündən başlayaraq dövlət qulluqçusuna hər ay aşağıdakı məbləğdə (manatla) vəzifə maaşına ixtisas dərəcələrinə görə əlavə haqq ödənilir:
+    1. | Həqiqi dövlət müşaviri | 200
+    2. | 1-ci dərəcə dövlət müşaviri | 180
+    3. | 2-ci dərəcə dövlət müşaviri | 160
+    4. | 3-cü dərəcə dövlət müşaviri | 145
+    5. | Dövlət qulluğunun baş müşaviri | 130
+    6. | Dövlət qulluğunun müşaviri | 115
+    7. | Dövlət qulluğunun kiçik müşaviri | 100
+    8. | 1-ci dərəcə dövlət qulluqçusu | 80
+    9. | 2-ci dərəcə dövlət qulluqçusu | 65
+    10. | 3-cü dərəcə dövlət qulluqçusu | 55
+    11. | Kiçik dövlət qulluqçusu | 45
+    12. | Dövlət qulluğunun baş referenti | 40
+    13. | Dövlət qulluğunun böyük referenti | 35
+    14. | Dövlət qulluğunun 1-ci dərəcə referenti | 30
+    15. | Dövlət qulluğunun 2-ci dərəcə referenti | 25
+    16. | Dövlət qulluğunun 3-cü dərəcə referenti | 20
+    17. | Dövlət qulluğunun kiçik referenti | 15.
+[^16]: 24 iyun 2009-cu il tarixli 107 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 13-cü bəndin birinci cümləsində “işlədiyi” sözü “qulluq keçdiyi” sözləri ilə əvəz edilmişdir.
     10 mart 2021-ci il tarixli 1297 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 13-cü hissəsinin ikinci cümləsində “əmək haqqı fondunun (vəzifə maaşına əlavələr istisna olunmaqla)” sözləri “vəzifə maaşının” sözləri ilə əvəz edilmişdir.
-[^16]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 13-1-ci hissə əlavə edilmişdir.
-[^17]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 14-cü bəndi yeni redaksiyada verilmişdir.
+    19 mart 2026-cı il tarixli 624 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 13-cü hissədə “aylıq vəzifə maaşının 2 misli” sözləri “baza aylıq vəzifə maaşının (birinci ödəniş pilləsi) ali kateqoriya dövlət orqanları üzrə – 0,6 misli, 1-ci kateqoriya dövlət orqanları üzrə – 0,8 misli, 2-ci kateqoriya dövlət orqanları üzrə – 0,9 misli, 3-cü kateqoriya dövlət orqanları üzrə – 1,2 misli, 4-cü kateqoriya dövlət orqanları üzrə – 1,7 misli və 5-ci kateqoriya dövlət orqanları üzrə – 2 misli” sözləri ilə əvəz edilmişdir.
+[^17]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 13-1-ci hissə əlavə edilmişdir.
+[^18]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 14-cü bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     14. Başqa hakimiyyət qolunda dövlət qulluğunu keçən dövlət qulluqçuları icra hakimiyyəti orqanlarına dövlət qulluğuna keçdikdə onlara əvvəllər verilmiş müvafiq ixtisas dərəcəsi saxlanılır. Dövlət qulluqçusu digər dövlət orqanına və ya digər inzibati vəzifəyə keçirilərkən ona əvvəllər verilmiş ixtisas dərəcəsi saxlanılır. İstefada olan dövlət qulluqçusuna ona verilmiş ixtisas dərəcəsini saxlayır.
     24 iyun 2009-cu il tarixli 107 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 14-cü bənddən “ixtisas dərəcəsindən məhrum edilməsi və” sözləri çıxarılsın, “işdən azad edilməsi” sözləri “dövlət qulluğuna xitam verilməsi” sözləri ilə əvəz edilmişdir.
@@ -157,11 +180,11 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 14-cü hissə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     14. Dövlət qulluqçusunun ixtisas dərəcəsindən məhrum edilməsi və Azərbaycan Respublikası vətəndaşlığına xitam verilməsi ilə əlaqədar dövlət qulluğuna xitam verilməsi halları istisna olmaqla, dövlət qulluğuna xitam verildiyi bütün hallarda dövlət qulluqçusu ona verilmiş ixtisas dərəcəsini saxlayır.
-[^18]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 15-ci hissə yeni redaksiyada verilmişdir.
+[^19]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 15-ci hissə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     15. Dövlət qulluqçusunun ixtisas dərəcəsinin aşağı salınması və ixtisas dərəcəsindən məhrum edilməsi qanunvericiliklə nəzərdə tutulmuş hallarda həyata keçirilir.
-[^19]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 15-1-ci hissə əlavə edilmişdir.
+[^20]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 15-1-ci hissə əlavə edilmişdir.
     12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 15-1-ci hissəsində “əmək kitabçasında və şəxsi işində” sözləri “şəxsi işində və Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda əmək kitabçasında” sözləri ilə əvəz edilmişdir.
-[^20]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 16-cı bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilmişdir.
+[^21]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 16-cı bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilmişdir.
     26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı hissəyə “Dövlət qulluqçularına” sözlərindən sonra “bu Qaydaların 5.2-ci bəndində nəzərdə tutulan” sözləri əlavə edilmişdir və həmin hissədən “ilk növbədə” sözləri çıxarılmışdır.
     1 fevral 2022-ci il tarixli 2014 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 16-cı hissəsinə “və ya dövlət qulluqçusunun” sözlərindən sonra “, habelə dövlət qulluğuna xitam verilmiş şəxsin” sözləri əlavə edilmişdir.
