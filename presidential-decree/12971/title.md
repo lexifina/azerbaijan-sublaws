@@ -1,8 +1,8 @@
-"Daşınar əmlakın rəsmi reyestrləri, onların tərtib edilməsi və aparılması Qaydaları"nın təsdiq edilməsi barədə
+“Daşınar əmlakın rəsmi reyestrləri, onların tərtib edilməsi və aparılması Qaydaları”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Daşınar əmlakın rəsmi reyestrlərinin tərtib edilməsinin və aparılmasının vahid hüquqi bazasını formalaşdırmaq məqsədilə qərara alıram:
-1. "Daşınar əmlakın rəsmi reyestrləri, onların tərtib edilməsi və aparılması Qaydaları" (Əlavə 1) təsdiq edilsin (əlavə olunur).
-2. "Daşınar əmlakın rəsmi reyestrlərində qeydiyyata alınan əmlak növlərinin və onların qeydiyyatını aparan inzibati orqanların Siyahısı" (Əlavə 2) təsdiq edilsin (əlavə olunur).[^1]
+1. “Daşınar əmlakın rəsmi reyestrləri, onların tərtib edilməsi və aparılması Qaydaları” (Əlavə 1) təsdiq edilsin (əlavə olunur).
+2. “Daşınar əmlakın rəsmi reyestrlərində qeydiyyata alınan əmlak növlərinin və onların qeydiyyatını aparan inzibati orqanların Siyahısı” (Əlavə 2) təsdiq edilsin (əlavə olunur).[^1]
 3. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
 4. Bu Fərman dərc olunduğu gündən qüvvəyə minir.
 İlham ƏLİYEV,
@@ -83,7 +83,7 @@ SİYAHISI[^13]
 Sıra №-si | Qeydiyyata alınan əmlak növləri | Daşınar əmlakın rəsmi reyestrlərini aparan inzibati orqanların adları[^14]
 1 | 2 | 3
 1. | Xidməti və mülki silah | Azərbaycan Respublikasının Daxili İşlər Nazirliyi
-2. | Hüquqi və fiziki şəxslərə məxsus olan (Azərbaycan Respublikası Silahlı Qüvvələrindən və digər birləşmələrdən başqa) və mühərrikinin işçi həcmi 50 kubsantimetr və daha çox, yaxud konstruktiv maksimal surəti saatda 50 kilometrdən artıq olan bütün tipli, markalı, modelli mexaniki nəqliyyat vasitələri, onların qoşquları və yarımqoşquları[^15] | Azərbaycan Respublikasının Daxili İşlər Nazirliyi
+2. | Hüquqi və fiziki şəxslərə məxsus olan (Azərbaycan Respublikası Silahlı Qüvvələrindən və digər birləşmələrdən başqa) və mühərrikinin işçi həcmi 50 kubsantimetr və daha çox, yaxud konstruktiv maksimal surəti saatda 50 kilometrdən artıq olan bütün tipli, markalı, modelli mexaniki nəqliyyat vasitələri, onların qoşquları və yarımqoşquları, habelə mopedlər[^15] | Azərbaycan Respublikasının Daxili İşlər Nazirliyi
 3. | Tramvaylar və trolleybuslar | Şəhər və rayon (şəhər rayonları istisna olmaqla) icra hakimiyyəti orqanları
 4. | Traktorlar, həmçinin meşə və kənd təsərrüfatında istifadə edilən, siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən mexaniki nəqliyyat vasitələri[^16] | Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi
 5. | Texnoloji nəqliyyat vasitələri, habelə “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 27-ci maddəsinin II hissəsinin 1-ci və 3-cü bəndlərində göstərilən nəqliyyat vasitələri istisna olmaqla, siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən digər mexaniki nəqliyyat vasitələri [^17] | Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi
@@ -123,7 +123,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 19. 15 fevral 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 fevral 2024-cü il, “Xalq” qəzeti, 16 fevral 2024-cü il, № 35, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 155)
 20. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
 21. 17 iyun 2025-ci il tarixli 414 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 iyun 2025-ci il, “Xalq” qəzeti, 18 iyun 2025-ci il, № 123, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 552)
-22. 26 dekabr 2025-ci il tarixli 559 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273) (Bu Fərman 26.03.2026-cı ildə qüvvəyə minir.)
+22. 26 dekabr 2025-ci il tarixli 559 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1150)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 10 avqust 2016-cı il tarixli 1015 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “icra hakimiyyəti orqanlarının” sözləri “inzibati orqanların” sözləri ilə əvəz edilmişdir.
@@ -142,6 +142,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^13]: 10 avqust 2016-cı il tarixli 1015 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında “icra hakimiyyəti orqanlarının” sözləri “inzibati orqanların” sözləri ilə əvəz edilmişdir.
 [^14]: 10 avqust 2016-cı il tarixli 1015 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Daşınar əmlakın rəsmi reyestrlərini aparan icra hakimiyyəti orqanlarının adları” sütununun adında “icra hakimiyyəti orqanlarının” sözləri “inzibati orqanların” sözləri ilə əvəz edilmişdir.
 [^15]: 1 fevral 2023-cü il tarixli 2019 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Daşınar əmlakın rəsmi reyestrlərində qeydiyyata alınan əmlak növlərinin və onların qeydiyyatını aparan inzibati orqanların Siyahısı”nın 2-ci hissəsinə “və daha çox,” sözlərindən sonra “yaxud” sözü əlavə edilmişdir.
+    26 dekabr 2025-ci il tarixli 559 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Daşınar əmlakın rəsmi reyestrlərində qeydiyyata alınan əmlak növlərinin və onların qeydiyyatını aparan inzibati orqanların Siyahısı”nın “Qeydiyyata alınan əmlak növləri” sütununun 2-ci hissəsinə “yarımqoşquları” sözündən sonra “, habelə mopedlər” sözləri əlavə edilmişdir.
 [^16]: 16 mart 2016-cı il tarixli 836 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə “Daşınar əmlakın rəsmi reyestrlərində qeydiyyata alınan əmlak növlərinin və onların qeydiyyatını aparan icra hakimiyyəti orqanlarının Siyahısı”nın “Qeydiyyata alınan əmlak növləri” sütununda 4-cü hissəsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Hüquqi və fiziki şəxslərin ümumi istifadəsində olan küçə-yol şəbəkəsində istismar üçün nəzərdə tutulmayan tırtıllı mexaniki nəqliyyat vasitələri (traktorlar), kənd təsərrüfatında istifadə olunan digər mexaniki nəqliyyat vasitələri
