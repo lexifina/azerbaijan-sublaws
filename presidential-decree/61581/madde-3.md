@@ -1,0 +1,5 @@
+Maddə 3
+Satınalma və uyğunluq
+3.1. Bütün satınalma prosesləri ICESCO tərəfindən daxili satınalma siyasətinə və tətbiq olunan qanunlara uyğun olaraq şəffaflıq, rəqabətqabiliyyətlilik və dürüstlük təmin edilməklə, açıq tender yolu ilə həyata keçirilir. Təkliflərin qiymətləndirilməsi və qalibin seçilməsi Azərbaycan Tərəfi ilə razılaşdırılır. Əgər vəsaitlərin istifadəsi ilə bağlı fəaliyyət rəsmi icazə tələb edirsə, ICESCO lazımi rəsmi icazələrin alınmasını təmin edir.
+3.2. Layihənin qismən və ya tam həyata keçirilməsi üçün ICESCO öz daxili qaydalarına, satınalma prosedurlarına və uyğunluq standartlarına uyğun olaraq və Azərbaycan Tərəfi ilə razılaşdırmaqla ixtisaslı yerli və ya beynəlxalq podratçıları və təchizatçıları cəlb edə, onlarla müqavilə bağlaya bilər. ICESCO tətbiq olunan öz daxili qaydalarına və qanunlarına uyğun olaraq, bu cür podratçıların və təchizatçıların seçilməsindən, müqavilə bağlanmasından, inzibati və texniki nəzarətindən məsul olur.
+3.3. Layihə çərçivəsində cəlb olunan podratçılar və təchizatçılar öz adından fəaliyyət göstərirlər və ICESCO-nun agentləri, nümayəndələri və ya işçiləri hesab edilmirlər.
