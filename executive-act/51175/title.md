@@ -10,8 +10,13 @@ qərara alır:
 105-1 | Kritik informasiya infrastrukturunun təhlükəsizliyinin təmin edilməsi qaydasının pozulması | 371-1
 230-3 | Kritik informasiya infrastrukturunun təhlükəsizliyinin təmin edilməsi sahəsində səlahiyyətli orqanın (vəzifəli şəxsin) tələblərinin yerinə yetirilməməsi və ya ona maneçilik törədilməsi | 602-3
 1.2. həmin qərarla təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin iyirminci abzasında “230-2-ci” sözləri “230-3-cü” sözləri ilə əvəz edilsin.
-2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının C sütunu üzrə 20-ci sətrində (hər iki halda) “602-2” rəqəmləri “602-3” rəqəmləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının C sütunu üzrə 20-ci sətrində (hər iki halda) “602-2” rəqəmləri “602-3” rəqəmləri ilə əvəz edilsin.[^1]
 3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 4. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə edilsin.
 Sədr | Tahir Budaqov
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il) ilə 2-ci bənd ləğv edilmişdir.

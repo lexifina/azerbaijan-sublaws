@@ -14,8 +14,13 @@ qərara alır:
 1.1.2. 123-cü sətir (hər iki halda) aşağıdakı redaksiyada verilsin:
 123 | Lotereyaların və idman mərc oyunlarının təşkili və ya keçirilməsi qaydalarının pozulması | 401
 1.2. Həmin qərarla təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin üçüncü abzasında “10-41-ci” sözləri “10 - 41-1-ci” sözləri ilə, on ikinci abzasında “99-103-1-cü” sözləri “99-103-2-ci” sözləri ilə əvəz edilsin.
-2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının cədvəllərinin C sütununun 2-ci sətrində “164-205” rəqəmləri (hər iki halda) “164 – 205-1” rəqəmləri ilə, 12-ci sətrində “359-370-1” rəqəmləri (hər iki halda) “359 – 370-2” rəqəmləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının cədvəllərinin C sütununun 2-ci sətrində “164-205” rəqəmləri (hər iki halda) “164 – 205-1” rəqəmləri ilə, 12-ci sətrində “359-370-1” rəqəmləri (hər iki halda) “359 – 370-2” rəqəmləri ilə əvəz edilsin. [^1]
 3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 4. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
 Sədr | Tahir Budaqov
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il) ilə 2-ci bənd ləğv edilmişdir.

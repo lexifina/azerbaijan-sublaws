@@ -9,9 +9,14 @@ qərara alır:
 1.1. 4-cü sətirdə ikinci halda “və” sözü “və ya” sözləri ilə əvəz edilsin və “riayət olunmaması” sözlərindən sonra “, o cümlədən müntəzəm şəhərlərarası (rayonlararası) və beynəlxalq marşrutlar üzrə daşımalar zamanı başlanğıc, aralıq və son təyinat məntəqəsinin avtovağzaldan (avtostansiyadan) kənarda olması” sözləri əlavə edilsin;
 1.2. 9-cu sətrə “yüklərin” sözündən sonra “elektron” sözü əlavə edilsin;
 1.3. 9-1-ci, 9-2-ci və 9-8-ci sətirlərdən “və ölkədaxili (şəhərlərarası və rayonlararası)” sözləri çıxarılsın.
-2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 9-cu sətrində (hər iki halda) “326-1” rəqəmləri “326-2” rəqəmləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 9-cu sətrində (hər iki halda) “326-1” rəqəmləri “326-2” rəqəmləri ilə əvəz edilsin.[^1]
 3. Bu Qərar 2024-cü il yanvarın 1-dən qüvvəyə minir.
 4. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 5. Aparatın Xidmət statistikası və Sosial statistika şöbələrinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsinlər.
 6. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə edilsin.
 Sədr Tahir Budaqov
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il) ilə 2-ci bənd ləğv edilmişdir.

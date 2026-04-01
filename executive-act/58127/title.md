@@ -8,7 +8,7 @@ qərara alır:
 1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 9-cu sətrində (hər iki halda) “Siyasi, sosial və əmək hüquqları” sözləri “İnsan və vətəndaşın hüquq və azadlıqları” sözləri ilə əvəz edilsin, 34-cü sətrindən sonra (hər iki halda) aşağıdakı məzmunda 34-1-ci və 34-2-ci sətirlər əlavə edilsin:
 34-1 | On altı yaşına çatmayan şəxs barəsində evliliyə dair sövdələşməyə daxil olma | 189-1
 34-2 | Bu Məcəllənin 189-3.1-ci maddəsində nəzərdə tutulmuş xətanın inzibati tənbeh almış şəxs tərəfindən inzibati tənbeh vermə haqqında qərar qüvvəyə mindiyi gündən bir il ərzində təkrar törədilməsi | 189-3.2
-2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 2-ci sətrində (hər iki halda) “Siyasi, sosial və əmək hüquqları” sözləri “İnsan və vətəndaşın hüquq və azadlıqları” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 2-ci sətrində (hər iki halda) “Siyasi, sosial və əmək hüquqları” sözləri “İnsan və vətəndaşın hüquq və azadlıqları” sözləri ilə əvəz edilsin.[^1]
 3. “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsı və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2017-ci il 11 oktyabr tarixli 23/09 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
 3.1. həmin qərarla təsdiq edilmiş “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 92-ci sətrində “176-1” rəqəmləri “176-2” rəqəmləri ilə, 99-cu sətrində “Qadını nikaha” sözləri “Nikaha və ya erkən evliliyə” sözləri ilə əvəz edilsin və həmin sətirdən sonra aşağıdakı məzmunda 99-1-ci sətir əlavə edilsin:
 99-1 | On altı yaşına çatmayan şəxsin erkən evliliyinin təşkili | 176-2
@@ -19,3 +19,8 @@ qərara alır:
 7. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
 8. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
 Sədrin səlahiyyətlərini müvəqqəti icra edən, sədrin birinci müavini | Vahab Məmmədov
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il) ilə 2-ci bənd ləğv edilmişdir.

@@ -9,7 +9,7 @@ Maddə 352-1. Ödənişli avtomagistrallardan istifadə qaydalarının pozulmas�
 2.1.4. hər iki halda aşağıdakı məzmunda 230-4-cü sətir əlavə edilsin:
 230-4 | Kosmik fəaliyyət haqqında qanunvericiliyin pozulması | 602-4
 2.2. həmin qərarla təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin iyirminci abzasında “230-3-cü” sözləri “230-4-cü” sözləri ilə əvəz edilsin.
-3. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının (hər iki halda) 20-ci sətrində “602-3” rəqəmləri “602-4” rəqəmləri ilə əvəz edilsin.
+3. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 21/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının (hər iki halda) 20-ci sətrində “602-3” rəqəmləri “602-4” rəqəmləri ilə əvəz edilsin.[^1]
 4. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2017-ci il 11 oktyabr tarixli 23/09 nömrəli qərarı ilə təsdiq edilmiş “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 132-ci sətrində “yeyinti” sözü “qida” sözü ilə əvəz edilsin və aşağıdakı məzmunda 132-1-ci sətir əlavə edilsin:
 132-1 | Təhlükəli qida məhsullarının istehsalı, satışı və ya satış məqsədilə saxlanması | 200-3
 5. “Prokurorun işi haqqında” 1-P №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2020-ci il 29 oktyabr tarixli 26/09 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
@@ -20,3 +20,8 @@ Maddə 352-1. Ödənişli avtomagistrallardan istifadə qaydalarının pozulmas�
 8. Aparatın Xidmət statistikası və Sosial statistika şöbələrinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsinlər.
 9. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
 Sədr Tahir Budaqov
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 3/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il) ilə 3-cü bənd ləğv edilmişdir.
