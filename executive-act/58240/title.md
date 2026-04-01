@@ -16,8 +16,13 @@ qərara alır:
 322.0.6. müntəzəm şəhərdaxili marşrutlarda daşıma prosesi ilə bilavasitə əlaqəsi olmadıqda audio cihazlardan istifadə edilməsi | 5-4
 1.4. 142-ci sətirdə “svetoforlar” sözü “svetoforların Azərbaycan Respublikası Daxili İşlər Nazirliyinin” sözləri ilə, “Azərbaycan Respublikası Daxili İşlər Nazirliyinin, Bakı şəhərinin inzibati ərazisində isə Bakı Nəqliyyat Agentliyinin” sözləri “Azərbaycan Yerüstü Nəqliyyat Agentliyi qismində Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (Azərbaycan Respublikası Daxili İşlər Nazirliyinin rəyi nəzərə alınmaqla)” sözləri ilə əvəz edilsin;
 1.5. 174-cü sətrə “təhlükəsizliyi” sözündən sonra “sahəsində nəzarəti həyata keçirən Azərbaycan Respublikası Daxili İşlər Nazirliyinin, habelə Bakı şəhərinin inzibati ərazisində Azərbaycan Yerüstü Nəqliyyat Agentliyi qismində Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin,” sözləri əlavə edilsin və həmin sətirdə “Daxili İşlər Nazirliyinin, Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin və ya Bakı Nəqliyyat Agentliyinin” sözləri “Azərbaycan Yerüstü Nəqliyyat Agentliyi qismində Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri ilə əvəz edilsin.
-2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 23/09 nömrəli qərarı ilə təsdiq edilmiş “İnzibati məhkəmələrdə inzibati mübahisələrə baxılması haqqında” 2-5 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 35-ci və 55-ci sütunları ləğv edilsin.
+2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 23/09 nömrəli qərarı ilə təsdiq edilmiş “İnzibati məhkəmələrdə inzibati mübahisələrə baxılması haqqında” 2-5 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 35-ci və 55-ci sütunları ləğv edilsin. [^1]
 3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 4. Aparatın Xidmət statistikası və Sosial statistika şöbələrinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsinlər.
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
 Sədrin səlahiyyətlərini müvəqqəti icra edən, sədrin birinci müavini | Vahab Məmmədov
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 5/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2026-cı il tarixli 5/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602230509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2026-cı il) ilə 2-ci hissə ləğv edilmişdir.
