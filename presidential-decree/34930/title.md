@@ -1,4 +1,3 @@
-ody lang=AZ-LATIN link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin 42.2-ci maddəsinə əsasən qərara alıram:
@@ -165,6 +164,8 @@ SİYAHISI
 69. 30 sentyabr 2025-ci il tarixli 498 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 sentyabr 2025-ci il, “Xalq” qəzeti, 1 oktyabr 2025-ci il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 820)
 70. 28 yanvar 2026-cı tarixli 593 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 yanvar 2026-cı il, “Azərbaycan” qəzeti, 29 yanvar 2026-cı il, № 17)
 71. 11 fevral 2026-cı il tarixli 598 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 fevral 2026-cı il, “Xalq” qəzeti, 12 fevral 2026-cı il, № 27)
+72. 13 mart 2026-cı il tarixli 619 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2026-cı il, “Azərbaycan” qəzeti, 14 mart 2026-cı il, № 41)
+73. 16 mart 2026-cı il tarixli 622 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 mart 2026-cı il, “Azərbaycan” qəzeti, 17 mart 2026-cı il, № 49)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 avqust 2020-ci il tarixli 1138 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nın 1.11-ci bəndinə hər iki halda “orqanların” sözündən sonra “və Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin” sözləri əlavə edilmişdir.
