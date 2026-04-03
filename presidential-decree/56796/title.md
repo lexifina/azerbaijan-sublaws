@@ -1,7 +1,7 @@
 “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun icrası ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında və sərəncamlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
-1. Azərbaycan Respublikası Prezidentinin 1997-ci il 21 aprel tarixli 575 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 9, maddə 480 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının ştatdankənar (fəxri) konsulu haqqında” Əsasnamənin 12.2-ci bəndində “ərzaqlar” sözü “qidalar” sözü ilə əvəz edilsin.
+1. Azərbaycan Respublikası Prezidentinin 1997-ci il 21 aprel tarixli 575 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 9, maddə 480 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının ştatdankənar (fəxri) konsulu haqqında” Əsasnamənin 12.2-ci bəndində “ərzaqlar” sözü “qidalar” sözü ilə əvəz edilsin. [^1]
 2. Azərbaycan Respublikası Prezidentinin 2000-ci il 10 avqust tarixli 383 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 8 (III kitab), maddə 606 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasında Dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı”nın 2.3.6-cı yarımbəndində “Yeyinti sənaye” sözləri “Qida sənayesi” sözləri ilə əvəz edilsin.
 3. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 fevral tarixli 187 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 2, maddə 63 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi haqqında Əsasnamə”nin 3.26-cı bəndində “ərzaq və qeyri-ərzaq” sözləri “qida və qeyri-qida” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Prezidentinin 2005-ci il 20 aprel tarixli 226 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 4, maddə 301 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi haqqında Əsasnamə”nin 11.33-cü bəndində “ərzaq” sözü “qida” sözü ilə əvəz edilsin.
@@ -27,3 +27,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 aprel 2024-cü il
 № 46
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 aprel 2026-cı il tarixli 638 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2026-cı il, “Xalq” qəzeti, 4 aprel 2026-cı il, № 56, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 302)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 aprel 2026-cı il tarixli 638 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
