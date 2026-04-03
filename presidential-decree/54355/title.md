@@ -16,11 +16,16 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.0.33-26. dövlət baytarlıq nəzarətinə cəlb edilən məhsulların istehsalı, tədarükü, saxlanması, emalı və satışı, habelə daşınması ilə bağlı dövlət baytarlıq nəzarəti obyektlərinin yerləşdirilməsinə, tikintisinə, bərpasına və istismara verilməsinə rəy vermək;”.
 5. “Baytarlıq haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 23 fevral tarixli 1010-VQD nömrəli Qanununun tətbiqi və “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 22 noyabr tarixli 316 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 16 aprel tarixli 1921 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 4, maddə 672) 1.5-ci bəndi ləğv edilsin.
 6. Azərbaycan Respublikasının Nazirlər Kabineti:
-6.1. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun 26.2-ci maddəsinə uyğun olaraq, heyvanlar üçün bioloji preparatlar istehsalı obyektlərinin baytarlıq qanunvericiliyinin tələblərinə uyğunluğunun uçotunu aparmaq üçün onların qeydiyyatı qaydasını üç ay müddətində təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+6.1. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun 26.2-ci maddəsinə uyğun olaraq, heyvanlar üçün bioloji preparatlar istehsalı obyektlərinin baytarlıq qanunvericiliyinin tələblərinə uyğunluğunun uçotunu aparmaq üçün onların qeydiyyatı qaydasını üç ay müddətində təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;[^2]
 6.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 iyun 2023-cü il
 № 2173
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 may 2025-ci il tarixli 390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 may 2025-ci il, “Azərbaycan” qəzeti, 10 may 2025-ci il, № 95, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 452)
+2. 3 aprel 2026-cı il tarixli 638 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2026-cı il, “Xalq” qəzeti, 4 aprel 2026-cı il, № 56, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 302)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 aprel 2026-cı il tarixli 638 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
+[^2]: 9 may 2025-ci il tarixli 390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.1-ci bənd ləğv edilmişdir.
