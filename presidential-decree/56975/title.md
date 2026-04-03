@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 “Media haqqında” Azərbaycan Respublikasının 2021-ci il 30 dekabr tarixli 471-VIQ nömrəli Qanununun icrası ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında və sərəncamlarında dəyişiklik edilməsi və “Azərbaycan Respublikası Dövlət Teleradio Verilişləri Şirkəti haqqında Əsasnamənin təsdiq edilməsi barəsində” Azərbaycan Respublikası Prezidentinin 1991-ci il 25 aprel tarixli 207 nömrəli Fərmanının ləğv edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Media haqqında” Azərbaycan Respublikasının 2021-ci il 30 dekabr tarixli 471-VIQ nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
@@ -165,6 +164,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 30 may 2024-cü il
 № 77
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2025-ci il, “Xalq” qəzeti, 6 may 2025-ci il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 445)
+2. 3 aprel 2026-cı il tarixli 638 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2026-cı il, “Xalq” qəzeti, 4 aprel 2026-cı il, № 56, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 302)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 15-ci bənd ləğv edilmişdir.
 [^2]: 3 aprel 2026-cı il tarixli 638 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 23-cü bənd ləğv edilmişdir.
