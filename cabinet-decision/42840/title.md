@@ -69,7 +69,7 @@ NİZAMNAMƏSİ
 4.1. Cəmiyyətin nizamnamə kapitalı bu Nizamnaməyə uyğun olaraq Cəmiyyətin mülkiyyətinə verilmiş və qanunla müəyyən edilmiş qaydada qiymətləndirilmiş aktivlərin balans dəyərindən təşkil olunur.
 4.2. Cəmiyyətin əmlakı əsas fondlardan, dövriyyə vəsaitlərindən, digər maddi və qeyri-maddi aktivlərdən ibarətdir. Cəmiyyətin əmlakı onun müstəqil balansında əks olunur. Cəmiyyət öz əmlakı üzərində “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanının tələbləri nəzərə alınmaqla sahiblik, istifadə və sərəncam vermək hüquqlarını həyata keçirir.
 4.3. Cəmiyyətin əmlakının dəyəri onun balansında göstərilir.
-4.4. Cəmiyyətin nizamnamə kapitalı 6000000 (altı milyon) manatdır və onun səhmlərinin nominal dəyərindən təşkil olunur. Nizamnamə kapitalı nominal dəyəri 1 (bir) manat olan 6000000 (altı milyon) ədəd adi səhmdən ibarətdir.
+4.4. Cəmiyyətin nizamnamə kapitalı 1000000 (bir milyon) manatdır və onun səhmlərinin nominal dəyərindən təşkil olunur. Nizamnamə kapitalı nominal dəyəri 1 (bir) manat olan 1000000 (bir milyon) ədəd adi səhmdən ibarətdir.[^11]
 4.5. Cəmiyyətin əmlakı aşağıda göstərilən mənbələr hesabına təşkil olunur:
 4.5.1. nizamnamə kapitalına daxil olan əmlak;
 4.5.2. maliyyə-təsərrüfat fəaliyyətinin həyata keçirilməsindən daxil olan gəlirlər;
@@ -98,7 +98,7 @@ NİZAMNAMƏSİ
 6.4.7. Cəmiyyətin fəaliyyətinə dair daxili qaydaları və idarəetmə prosedurlarını, o cümlədən Cəmiyyətə işə qəbul qaydalarını təsdiq etmək;
 6.4.8. Cəmiyyətin kənar auditorunu təyin etmək və audit hesabatını qəbul etmək;
 6.4.9. Cəmiyyətin idarə, filial və nümayəndəliklərinin, habelə törəmə cəmiyyətlərinin maliyyə-təsərrüfat fəaliyyətinin auditinin keçirilməsi ilə bağlı qərar qəbul etmək;
-6.4.10. Cəmiyyətin daxili audit xidmətinin fəaliyyətinə nəzarət etmək və onun fəaliyyətinə dair hesabatlar almaq, Nazirliklə razılaşdırmaqla daxili audit xidmətinin əməkdaşlarını vəzifəyə təyin və vəzifədən azad etmək, daxili audit xidmətinin, eləcə də kənar auditorun yoxlamalarının nəticələrinə baxmaq və bu yoxlamaların yekunları ilə əlaqədar tədbirlər görmək;[^11]
+6.4.10. Cəmiyyətin daxili audit xidmətinin fəaliyyətinə nəzarət etmək və onun fəaliyyətinə dair hesabatlar almaq, Nazirliklə razılaşdırmaqla daxili audit xidmətinin əməkdaşlarını vəzifəyə təyin və vəzifədən azad etmək, daxili audit xidmətinin, eləcə də kənar auditorun yoxlamalarının nəticələrinə baxmaq və bu yoxlamaların yekunları ilə əlaqədar tədbirlər görmək;[^12]
 6.4.11. Cəmiyyətin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin 5 faiz və daha çox hissəsini təşkil edən əqdin (kənar auditorun rəyi əlavə olunmaqla) bağlanılması haqqında qərar qəbul edilməsi barədə Nazirliyə təkliflər vermək;
 6.4.12. aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin 5 faizədək hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul etmək;
 6.4.13. Cəmiyyətin Nizamnaməsində, o cümlədən nizamnamə kapitalının miqdarında dəyişiklik edilməsi ilə bağlı Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər vermək;
@@ -120,8 +120,8 @@ NİZAMNAMƏSİ
 6.9.2. bu Nizamnamə ilə müəyyən edilmiş vəzifələri yerinə yetirmək üçün İdarə Heyətinə təkliflər verir və sənədlər təqdim edir;
 6.9.3. Cəmiyyətin işçilərinə vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 6.9.4. Cəmiyyətin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan əmrlər, sərəncamlar və göstərişlər verir;
-6.9.5. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla Cəmiyyətin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;[^12]
-6.9.6. Cəmiyyətin fəaliyyətinə dair hesabatları (illik və yarımillik) və maliyyə hesabatlarını hazırlayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə İdarə Heyətinə təqdim edir;[^13]
+6.9.5. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla Cəmiyyətin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;[^13]
+6.9.6. Cəmiyyətin fəaliyyətinə dair hesabatları (illik və yarımillik) və maliyyə hesabatlarını hazırlayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə İdarə Heyətinə təqdim edir;[^14]
 6.9.7. etibarnamələr verir, banklarda hesablaşma hesabı və digər hesablar açır, hesabları və tədiyə tapşırıqlarını imzalayır;
 6.9.8. bu Nizamnamənin 6.4.11-ci və 6.4.12-ci yarımbəndlərinin tələbləri nəzərə alınmaqla əqdlər (o cümlədən xarici şirkətlərlə) bağlayır və onların yerinə yetirilməsini təmin edir;
 6.9.9. Cəmiyyətin, onun idarə, filial və nümayəndəliklərinin, habelə törəmə cəmiyyətlərinin istifadəsi üçün ayrılmış dövlət torpaqlarından təyinatı üzrə istifadə edilməsini təmin edir;
@@ -188,6 +188,7 @@ NİZAMNAMƏSİ
 3. 27 may 2022-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 574)
 4. 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 mart 2024-cü il, “Xalq” qəzeti, 31 mart 2024-cü il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 356)
 5. 16 oktyabr 2024-cü il tarixli 455 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2024-cü il, “Azərbaycan” qəzeti, 18 oktyabr 2024-cü il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1167)
+6. 6 aprel 2026-cı il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 aprel 2026-cı il, “Xalq” qəzeti, 18 aprel 2026-cı il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 357)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
@@ -211,8 +212,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.1.17. kənd təsərrüfatı və ərzaq məhsullarının alınmasına dair elanın şərtlərinə uyğun gələn təklif həmin məhsullara tələbatdan az olduqda, tələbatın təklifdən artıq olan hissəsinin müvafiq qiymətlər çərçivəsində digər şəxslərdən alınması, bu mümkün olmadıqda isə idxal edilməsini, o cümlədən büdcə təşkilatlarının ərzaq məhsullarına ehtiyacının ödənilməsi məqsədilə ərzaq məhsullarının idxal edilməsini həyata keçirir;
 [^9]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.18-ci yarımbənd ləğv edilmişdir.
 [^10]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.2.5-ci bənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     3.2.5. Cəmiyyətin elektron portalında yerləşdirilən istehsalçıların fəaliyyətinin monitorinqi məqsədilə və ya yerində monitorinq zamanı onlardan istehsal imkanları barədə yazılı və şifahi məlumatlar almaq;
-[^11]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.4.10-cu yarımbəndinə “hesabatlar almaq,” sözlərindən sonra “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
-[^12]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.5-ci yarımbəndinə “vəzifəyə təyin” sözlərindən əvvəl “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
-[^13]: 27 may 2022-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.6-cı yarımbəndində “mühasibat balansını” sözləri “maliyyə hesabatlarını” sözləri ilə əvəz edilmişdir.
+[^11]: 6 aprel 2026-cı il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 4.4-cü bəndində hər iki halda “6000000 (altı milyon)” sözləri “1000000 (bir milyon)” sözləri ilə əvəz edilmişdir.
+[^12]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.4.10-cu yarımbəndinə “hesabatlar almaq,” sözlərindən sonra “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
+[^13]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.5-ci yarımbəndinə “vəzifəyə təyin” sözlərindən əvvəl “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
+[^14]: 27 may 2022-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.6-cı yarımbəndində “mühasibat balansını” sözləri “maliyyə hesabatlarını” sözləri ilə əvəz edilmişdir.
