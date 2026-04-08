@@ -75,7 +75,7 @@ NİZAMNAMƏSİ
 4.1. TƏBİB öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. TƏBİB-in idarəetmə orqanları Müşahidə Şurası (bundan sonra – Şura) və İcraçı direktordur.
 4.3. Şura TƏBİB-ə ümumi rəhbərliyi və nəzarəti həyata keçirir.
-4.4. Şura sədr də daxil olmaqla 5 (beş) üzvdən ibarətdir. Şuranın tərkibinə Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi İcbari Tibbi Sığorta üzrə Dövlət Agentliyi İdarə Heyətinin sədri (sədr olmaqla), Azərbaycan Respublikası səhiyyə nazirinin müavini, Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müavini, İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini, Səhiyyə İşçiləri Həmkarlar İttifaqının sədri daxildir.
+4.4. Şura sədr də daxil olmaqla 5 (beş) üzvdən ibarətdir. Şuranın tərkibinə Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi Azərbaycan Respublikası Prezidentinin sosial-iqtisadi məsələlər üzrə köməkçisi (sədr olmaqla), Azərbaycan Respublikası maliyyə nazirinin müavini, Azərbaycan Respublikası səhiyyə nazirinin müavini, Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müavini və Səhiyyə İşçiləri Həmkarlar İttifaqının sədri daxildir.[^1]
 4.5. Şura ictimai (ödənişsiz) əsaslarla fəaliyyət göstərir.
 4.6. Şura qərar qəbul etməkdə müstəqildir.
 4.7. Şuranın vəzifələri aşağıdakılardır:
@@ -165,3 +165,10 @@ NİZAMNAMƏSİ
 7.4. TƏBİB öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. TƏBİB-in ləğvi və yenidən təşkili
 TƏBİB-in ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 aprel 2026-cı il tarixli 641 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2026-cı il, “Xalq” qəzeti, 9 aprel 2026-cı il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 305)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 aprel 2026-cı il tarixli 641 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin Nizamnaməsi”nin 4.4-cü bəndinin ikinci cümləsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Şuranın tərkibinə Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi İcbari Tibbi Sığorta üzrə Dövlət Agentliyi İdarə Heyətinin sədri (sədr olmaqla), Azərbaycan Respublikası səhiyyə nazirinin müavini, Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müavini, İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini, Səhiyyə İşçiləri Həmkarlar İttifaqının sədri daxildir.
