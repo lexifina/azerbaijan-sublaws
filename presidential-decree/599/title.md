@@ -48,6 +48,7 @@ Bakı şəhəri, 6 mart 2000-ci il
 19. 30 iyul 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyul 2024-cü il, “Azərbaycan” qəzeti, 31 iyul 2024-cü il, № 160, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 823)
 20. 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 938)
 21. 19 noyabr 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 noyabr 2024-cü il, “Xalq” qəzeti, 20 noyabr 2024-cü il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1202)
+22. 8 aprel 2026-cı il tarixli 640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2026-cı il, “Xalq” qəzeti, 9 aprel 2026-cı il, № 59)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 mart 2008-ci il tarixli 725 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 1-ci bəndinin ikinci abzasında "və ictimai ehtiyacların" sözləri "ehtiyaclarının" sözü ilə əvəz edilmişdir.
@@ -74,6 +75,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     10 mart 2008-ci il tarixli 725 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 1-ci bəndinin səkkizinci abzasında "və ictimai ehtiyaclar" sözləri "ehtiyacları" sözü ilə əvəz edilmişdir.
     28 dekabr 2022-ci il tarixli 1922 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinin səkkizinci (hər altı halda), onuncu, on birinci, on yeddinci və on doqquzuncu abzaslarda “bəndində” sözü “hissəsində” sözü ilə əvəz edilmişdir.
     14 aprel 2023-cü il tarixli 2102 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinin səkkizinci abzasdan “16-cı maddəsinin 1-ci hissəsində,” sözləri çıxarılmışdır.
+    8 aprel 2026-cı il tarixli 640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinin səkkizinci abzasından “12-ci maddəsinin 4-cü hissəsində,” sözləri çıxarılmışdır.
 [^8]: 2 avqust 2006-cı il tarixli 434 nömrəli Azərbaycan Respublika Prezidentinin Fərmanı ilə 1-ci bəndinin doqquzuncu abzasında “75-ci maddəsinin 1-ci, 2-ci, 4-cü və 5-ci bəndlərində” sözləri “75-ci maddəsində (torpaq sahəsindən əvəzsiz istifadə hüququna xitam verilməsi hissəsində)” sözləri ilə əvəz edilmişdir.
     13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinin doqquzuncu abzasında “və 2-ci bəndlərində” sözləri “bəndində” sözü ilə əvəz edilmişdir.
     28 dekabr 2022-ci il tarixli 1922 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinin doqquzuncu abzasda “bəndlərində” və hər iki halda “bəndində” sözü müvafiq olaraq “hissələrində” və “hissəsində” sözləri ilə əvəz edilmişdir.
