@@ -204,6 +204,7 @@ Agentliyin yenidən təşkilini və ləğvini Azərbaycan Respublikasının Prez
 7. 30 sentyabr 2025-ci il tarixli 498 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 sentyabr 2025-ci il, “Xalq” qəzeti, 1 oktyabr 2025-ci il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 820)
 8. 14 noyabr 2025-ci il tarixli 526 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 noyabr 2025-ci il, “Xalq” qəzeti, 15 noyabr 2025-ci il, № 243, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1024)
 9. 28 noyabr 2025-ci il tarixli 539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1037)
+10. 14 aprel 2026-cı il tarixli 642 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 aprel 2026-cı il, “Azərbaycan” qəzeti, 15 aprel 2026-cı il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 306)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2389 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
@@ -229,6 +230,7 @@ FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^13]: 30 sentyabr 2025-ci il tarixli 498 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nin 3.1.25-4-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.1.25-4. Bakı şəhərinin inzibati ərazisində nəqliyyat qovşaqlarının (nəqliyyat mübadilə mərkəzlərinin), Agentliyin yeni avtomobil duracaqlarının (qarajlarının), həmçinin mühafizə olunan duracaqlarının yaradılması (layihələndirilməsi, tikilməsi) ilə bağlı tədbirlər görmək və vəziyyətinə nəzarəti həyata keçirmək, habelə öz balansında olan avtomobil duracaqlarını (qarajlarını) və mühafizə olunan duracaqlarını idarə etmək;
+    14 aprel 2026-cı il tarixli 642 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nin 3.1.25-4-cü yarımbəndindən “, habelə Bakı şəhərinin inzibati ərazisində mühafizə olunan duracaqların” və “mühafizə olunan duracaqları və” sözləri çıxarılmışdır.
 [^14]: 15 avqust 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.1.25-1–3.1.25-11-ci yarımbəndlər əlavə edilmişdir.
 [^15]: 15 avqust 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nin 3.1.28-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
