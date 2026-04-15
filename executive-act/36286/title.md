@@ -144,6 +144,16 @@ Sıra №-si | Dərman vasitəsinin adı (Azərbaycanca / İngiliscə ) | Beynə
 129. | Kalideko / Kalydeco | Ivacaftor | Vertex Pharmaceuticals
 130. | Orencia / Orencia | Abatacept | Bristol-Myers Squibb
 131 | Livmarli / Livmarli | Maralixibat | Mirum Pharmaceuticals International
+132. | Vokszoqo / Voxzogo | Vosoritide | BioMarin International / BioMarin Pharmaceutical[^16]
+133. | Norditropin FleksPro / Norditropin FleksPro | Somatropin | Novo Nordisk
+134. | Azadin /Azadin | Azacitidine | Koçak Farma
+135. | Dakarbaz / Dakarbaz | Dacarbazine | Koçak Farma
+136. | Daunosin / Daunosin | Daunorubicin hydrochloride | Koçak Farma
+137. | Darabin / Darabin | Fludarabine phosphate | Koçak Farma
+138. | Calcium Folinate Koçak / Calcium Folinate Koçak | Calcium folinate pentahydrate | Koçak Farma
+139. | Merpurin / Merpurin | Mercaptopurine | Koçak Farma
+140. | Methotrexate Koçak / Methotrexate Koçak | Methotrexate | Koçak Farma
+141. | Korabin / Korabin | Cytarabine | Koçak Farma
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 avqust 2018-ci il tarixli 49 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201808290049, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2018-ci il)
 2. 7 mart 2019-cu il tarixli 27 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903070027, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 mart 2019-cu il)
@@ -157,6 +167,7 @@ Sıra №-si | Dərman vasitəsinin adı (Azərbaycanca / İngiliscə ) | Beynə
 10. 16 iyul 2025-ci il tarixli 6 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507160006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 iyul 2025-ci il)
 11. 2 dekabr 2025-ci il tarixli 7 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202512020007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 dekabr 2025-ci il)
 12. 2 mart 2026-cı il tarixli 3 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202603020003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 mart 2026-cı il)
+13. 8 aprel 2026-cı il tarixli 5 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202604080005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 aprel 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 noyabr 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202411040016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 noyabr 2024-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”nda “Dərman vasitəsinin marketinq və qeydiyyat sahibi” sütununun adında “qeydiyyat” sözü “dövlət qeydiyyatı haqqında vəsiqənin” sözləri ilə əvəz edilmişdir.
@@ -174,3 +185,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^13]: 16 iyul 2025-ci il tarixli 6 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507160006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 iyul 2025-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 124-cü hissə əlavə edilmişdir.
 [^14]: 2 dekabr 2025-ci il tarixli 7 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202512020007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 dekabr 2025-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 125-127-ci hissələr əlavə edilmişdir.
 [^15]: 2 mart 2026-cı il tarixli 3 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202603020003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 mart 2026-cı il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 128-131-ci hissələr əlavə edilmişdir.
+[^16]: 8 aprel 2026-cı il tarixli 5 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202604080005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 aprel 2026-cı il) ilə“Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 132-141-ci hissələr əlavə edilmişdir.
