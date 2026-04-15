@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına və 2005-ci il 1 iyun tarixli 835 nömrəli Sərəncamına dəyişikliklər və əlavələr edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 “Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2006-cı il 20 oktyabr tarixli 168-IIIQD nömrəli Qanununun icrası məqsədi ilə qərara alıram:
-1. “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 24 avqust tarixli 761 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 8, maddə 511; 2002-ci il, № 8, maddə 487; 2007-ci il, № 5, maddə 459) 2-ci bəndinin ikinci abzasından “Azərbaycan Respublikasının Nazirlər Kabineti yanında Övladlığa Götürmə Məsələləri Komissiyası,” sözləri çıxarılsın.
+1. “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 24 avqust tarixli 761 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 8, maddə 511; 2002-ci il, № 8, maddə 487; 2007-ci il, № 5, maddə 459) 2-ci bəndinin ikinci abzasından “Azərbaycan Respublikasının Nazirlər Kabineti yanında Övladlığa Götürmə Məsələləri Komissiyası,” sözləri çıxarılsın.[^1]
 2. Azərbaycan Respublikası Prezidentinin 1999-cu il 16 iyun tarixli 138 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 6, maddə 345, № 9, maddə 542; 2001-ci il, № 7, maddə 456, № 9, maddə 593, № 10, maddə 640; 2002-ci il, № 7, maddə 412, № 8, maddə 480; 2003-cü il, № 6, maddə 290, № 10, maddə 585; 2004-cü il, № 1, maddə 19, № 7, maddə 537; 2005-ci il, № 2, maddə 69, № 7, maddə 597; 2006-cı il, № 2, maddə 84, № 9, maddələr 734, 743, № 11, maddə 940, № 12, maddə 1049; 2007-ci il, № 2, maddə 97) ilə təsdiq edilmiş “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin 34-cü maddəsinin 4-cü bəndində “övladlığa götürmək” sözləri “öz səlahiyyətləri daxilində övladlığa götürmə” sözləri ilə əvəz edilsin.
 3. “Azərbaycan Respublikasının Ailə Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 6 mart tarixli 297 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 3, I kitab, maddə 164; 2002-ci il, № 7, maddə 412, № 8, maddə 478, № 12, maddə 716; 2003-cü il, № 6, maddə 290; 2004-cü il, № 7, maddə 526; 2006-cı il, № 12, maddə 1034; 2007-ci il, № 3, maddə 226) 2-ci bəndinin dördüncü abzasında “17.1-17.4” rəqəmləri “17.1, 17.2, 17.4” rəqəmləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 391 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 323, № 12, maddə 1034) ilə təsdiq edilmiş “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”nin 9.41-ci bəndi çıxarılsın.
@@ -15,6 +15,12 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 5.4. 9.8-9.22-ci bəndlər müvafiq olaraq 9.9-9.23-cü bəndlər hesab edilsin.
 6. “Azərbaycan Respublikası Prezidentinin 1998-ci il 29 dekabr tarixli 52 nömrəli və 2004-cü il 17 sentyabr tarixli 394 nömrəli sərəncamlarında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 1 iyun tarixli 835 nömrəli Sərəncamının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 6, maddə 494) adında “1998-ci il 29 dekabr tarixli 52 nömrəli və 2004-cü il 17 sentyabr tarixli 394 nömrəli sərəncamlarında” sözləri “2004-cü il 17 sentyabr tarixli 394 nömrəli Sərəncamında” sözləri ilə əvəz edilsin və 1-ci bənd çıxarılsın.
 7. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
-İlham Əliyev, Azərbaycan Respublikasının Prezidenti
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 noyabr 2007-ci il
 № 657
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 aprel 2026-cı il tarixli 644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 aprel 2026-cı il, “Azərbaycan” qəzeti, 16 aprel 2026-cı il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 308)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 aprel 2026-cı il tarixli 644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.

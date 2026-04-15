@@ -29,7 +29,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3.3. 2.1-1-ci bənddə “Yaşayış yeri və olduğu yer üzrə qeydiyyat haqqında” Azərbaycan Respublikası Qanununun” sözləri “həmin Qanunun” sözləri ilə əvəz edilsin”;
 3.4. aşağıdakı məzmunda 2.6-cı bənd əlavə edilsin:
 “2.6. həmin Qanunun 5-ci maddəsinin yeddinci hissəsində “orqanın (qurumun) informasiya sistemi” dedikdə himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi, digər hallarda isə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin “Rəqəmsal İcra Hakimiyyəti” portalı nəzərdə tutulur;”.
-4. “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 24 avqust tarixli 761 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 8, maddə 511 (Cild I); 2024, № 12 (II kitab), maddə 1368; 2025, № 2, maddə 125) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+4. “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 24 avqust tarixli 761 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 8, maddə 511 (Cild I); 2024, № 12 (II kitab), maddə 1368; 2025, № 2, maddə 125) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:[^1]
 4.1. ikinci–altıncı abzaslar müvafiq olaraq üçüncü–yeddinci abzaslar hesab olunsun və aşağıdakı məzmunda ikinci abzas əlavə edilsin:
 “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsinin üçüncü hissəsində və dördüncü hissəsinin birinci və ikinci cümlələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;”;
 4.2. üçüncü abzasda “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun” sözləri “həmin Qanunun” sözləri ilə əvəz edilsin;
@@ -69,3 +69,8 @@ həmin Qanunun 10-cu maddəsinin üçüncü hissəsində və dördüncü hissəs
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 iyun 2025-ci il
 № 404
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 aprel 2026-cı il tarixli 644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 aprel 2026-cı il, “Azərbaycan” qəzeti, 16 aprel 2026-cı il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 308)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 aprel 2026-cı il tarixli 644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.
