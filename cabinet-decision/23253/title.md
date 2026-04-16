@@ -366,7 +366,7 @@ TƏSNİFATI
 5808.01 | Sosial pedaqogika
 59 | Siyasi elmlər
 5901.01 | Beynəlxalq münasibətlər
-5902.17[^3] | Davamlı inkişafın idarə edilməsi
+5902.17 | Davamlı inkişaf[^3]
 5904.01 | Siyasi institutlar və sistemlər
 5908.01 | Siyasi nəzəriyyə
 5909.01 | Dövlət idarəçiliyi
@@ -447,11 +447,13 @@ TƏSNİFATI
 4. 11 sentyabr 2018-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 sentyabr 2018-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1910)
 5. 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 may 2019-cu il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 951)
 6. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+7. 16 aprel 2026-cı il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2026-cı il, “Xalq” qəzeti, 23 aprel 2026-cı il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 369)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “31. Aqrar elmlər” bölməsində “Yem” sözü “Yem məhsulları” sözləri ilə, “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.
 [^2]: 25 iyul 2016-cı il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “53 İqtisad elmləri” bölməsində “Elm sahələri və ixtisaslar” sütununa “Ekonometriya” sözündən sonra “; iqtisadi statistika” sözləri əlavə edilmişdir.
 [^3]: 21 avqust 2015-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “59 Siyasi elmlər” bölməsinə “5901.01 Beynəlxalq münasibətlər” ixtisasından sonra “5902.17 Davamlı inkişafın idarə edilməsi” ixtisası əlavə edilmişdir.
+    16 aprel 2026-cı il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “59. Siyasi elmlər” bölməsinin “Elm sahələri və ixtisaslar” sütununda “Davamlı inkişafın idarə edilməsi” sözləri “Davamlı inkişaf” sözləri ilə əvəz edilmişdir.
 [^4]: 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “61. Psixologiya” bölməsində “Tibbi” sözü “Klinik (tibbi)” sözləri ilə əvəz edilmişdir.
 [^5]: 11 sentyabr 2018-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “63 Sosiologiya” bölməsinə “6313.01 Sosial struktur, sosial institutlar və proseslər” ixtisasından sonra “6314.01 Sosial iş” ixtisası əlavə edilmişdir.
 [^6]: 09 iyun 2014-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “72 Fəlsəfə” bölməsindən sonra yeni məzmunda “73 Milli təhlükəsizlik və hərbi elmlər” bölməsi əlavə edilmişdir.
