@@ -145,6 +145,7 @@ Sıra №-si | İxtisasların şifri | İxtisasların adı
 6.43. | 6006043 | Şərabçılıq
 6.44. | 6006044 | Uçuş mühəndisliyi
 6.45. | 6006045 | Yanğın təhlükəsizliyi mühəndisliyi
+6.46. | 6006046 | Daşınmaz əmlakın idarə olunması[^1]
 7. Kənd təsərrüfatı ixtisasları qrupu
 7.1. | 6007001 | Aqronomluq
 7.2. | 6007002 | Bağçılıq və tərəvəzçilik
@@ -194,7 +195,7 @@ Sıra №-si | İxtisasların şifri | İxtisasların adı
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 2 dekabr tarixli 503 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
 Ali təhsilin magistratura səviyyəsi üzrə ixtisasların
 TƏSNİFATI
-Sıra №-si | İxtisasların şifri | İxtisasların adı[^1]
+Sıra №-si | İxtisasların şifri | İxtisasların adı[^2]
 1. Təhsil ixtisasları qrupu
 1.1. | 7001001 | Pedaqogika
 2. Humanitar və sosial ixtisaslar qrupu
@@ -327,17 +328,17 @@ Sıra №-si | İxtisasların şifri | İxtisasların adı[^1]
 9.5. | 7009005 | Qidalanma və diyetologiya
 9.6. | 7009006 | Tibb bacısı (qardaşı) işi
 10. Xüsusi təyinatlı ixtisaslar qrupu
-10.1. | 7010001 | Dövlət təhlükəsizliyi və idarəetmə [^2]
-10.2. | 7010002 | Hərbi və dövlət müdafiəsini idarəetmə[^3]
+10.1. | 7010001 | Dövlət təhlükəsizliyi və idarəetmə [^3]
+10.2. | 7010002 | Hərbi və dövlət müdafiəsini idarəetmə[^4]
 10.3. | 7010003 | Xüsusi rabitə vasitələri mühəndisliyi
 10.4. | 7010004 | İctimai təhlükəsizlik və idarəetmə
-10.5. | 7010005 | Sərhəd təhlükəsizliyi və idarəetmə[^4]
+10.5. | 7010005 | Sərhəd təhlükəsizliyi və idarəetmə[^5]
 10.6. | 7010006 | Silah sistemləri mühəndisliyi
 10.7. | 7010007 | Sistemlər mühəndisliyi
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 2 dekabr tarixli 503 nömrəli Qərarı ilə təsdiq edilmişdir. 4 nömrəli əlavə
 Ali təhsilin rezidentura səviyyəsi üzrə ixtisasların
 TƏSNİFATI
-Sıra №-si | İxtisasların şifri | İxtisasların adı [^5]
+Sıra №-si | İxtisasların şifri | İxtisasların adı [^6]
 1. | 7100001 | Ağız, üz və çənə cərrahiyyəsi
 2. | 7100002 | Ailə təbabəti
 3. | 7100003 | Anesteziologiya-reanimatologiya
@@ -382,9 +383,13 @@ Sıra №-si | İxtisasların şifri | İxtisasların adı [^5]
 42. | 7100042 | Ümumi cərrahiyyə
 43. | 7100043 | Ürək-damar cərrahiyyəsi
 44. | 7100044 | Yoluxucu xəstəliklər və klinik mikrobiologiya
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 aprel 2026-cı il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 aprel 2026-cı il, “Xalq” qəzeti, 23 aprel 2026-cı il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 373)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: Hər bir ixtisas üzrə ixtisaslaşmalar (sahələr, fənlər, dillər, dil və ədəbiyyat, regionlar, ölkələr, nəqliyyat növləri) ixtisasın təhsil proqramı ilə müəyyən olunur.
-[^2]: Bu ixtisasa aldıqları ixtisasdan asılı olmayaraq ali təhsilli hərbi qulluqçular və hərbi vəzifəlilər Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin Heydər Əliyev adına Akademiyasının qəbul prosedurlarına uyğun olaraq magistraturaya qəbul oluna bilərlər.
-[^3]: Bu ixtisasa aldıqları ixtisasdan asılı olmayaraq, Azərbaycan Ordusunda və qanunvericilikdə nəzərdə tutulmuş başqa silahlı birləşmələrdə xidmət edən ali təhsilli zabitlər Milli Müdafiə Universitetinin qəbul şərtlərinə uyğun olaraq magistraturaya qəbul oluna bilərlər.
-[^4]: Bu ixtisasa aldıqları ixtisasdan asılı olmayaraq, Azərbaycan Respublikasının Dövlət Sərhəd Xidmətində xidmət edən ali təhsilli zabitlər Dövlət Sərhəd Xidmətinin Akademiyasının qəbul şərtlərinə uyğun olaraq magistraturaya qəbul oluna bilərlər.
-[^5]: Hər bir ixtisasın ixtisaslaşmaları sahələr üzrə ixtisasın təhsil proqramı ilə müəyyən olunur.
+[^1]: 17 aprel 2026-cı il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Ali təhsilin bakalavriat səviyyəsi üzrə ixtisasların Təsnifatı”na yeni məzmunda 6.46-cı bənd əlavə edilmişdir.
+[^2]: Hər bir ixtisas üzrə ixtisaslaşmalar (sahələr, fənlər, dillər, dil və ədəbiyyat, regionlar, ölkələr, nəqliyyat növləri) ixtisasın təhsil proqramı ilə müəyyən olunur.
+[^3]: Bu ixtisasa aldıqları ixtisasdan asılı olmayaraq ali təhsilli hərbi qulluqçular və hərbi vəzifəlilər Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin Heydər Əliyev adına Akademiyasının qəbul prosedurlarına uyğun olaraq magistraturaya qəbul oluna bilərlər.
+[^4]: Bu ixtisasa aldıqları ixtisasdan asılı olmayaraq, Azərbaycan Ordusunda və qanunvericilikdə nəzərdə tutulmuş başqa silahlı birləşmələrdə xidmət edən ali təhsilli zabitlər Milli Müdafiə Universitetinin qəbul şərtlərinə uyğun olaraq magistraturaya qəbul oluna bilərlər.
+[^5]: Bu ixtisasa aldıqları ixtisasdan asılı olmayaraq, Azərbaycan Respublikasının Dövlət Sərhəd Xidmətində xidmət edən ali təhsilli zabitlər Dövlət Sərhəd Xidmətinin Akademiyasının qəbul şərtlərinə uyğun olaraq magistraturaya qəbul oluna bilərlər.
+[^6]: Hər bir ixtisasın ixtisaslaşmaları sahələr üzrə ixtisasın təhsil proqramı ilə müəyyən olunur.
