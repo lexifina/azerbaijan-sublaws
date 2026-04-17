@@ -31,7 +31,14 @@ QAYDASI
 3.2. Bu Qaydanın 3.1.1-ci və 3.1.2-ci yarımbəndlərində qeyd olunan istiqamət üzrə köçürmələr Qanunun 14-8-ci maddəsi ilə müəyyən edilən sənədlər əsasında və müddətlər nəzərə alınmaqla həyata keçirilir.
 3.3. Fonda daxil olan aylıq vəsaitin 3 (üç) faiz həcmində hissəsi bu Qaydanın 3.1.3-cü yarımbəndi ilə müəyyən edilmiş istiqamət üzrə hər növbəti ayın 10-dək operatorun cari hesabına köçürülür.
 3.4. Bu Qaydanın 3.3-cü bəndinə uyğun olaraq operatorun cari hesabına köçürülmüş vəsait onun gəlirlərinə aid edilməklə nəqliyyat vasitələrinin utilizasiyası üzrə tədbirlərin stimullaşdırılması və təşviqi, operatorun göstərdiyi xidmətlərin elektronlaşdırılması və qanunla qadağan edilməyən digər istiqamətlərdə istifadə olunur.
-3.5. Fond hesabında ilin sonuna qalan vəsait növbəti ilə keçirilərək bu Qaydanın 3.1-ci bəndində qeyd edilən istiqamətlər üzrə istifadə olunur.
+3.5. Fondun hesabında ilin sonuna qalan istifadə olunmamış vəsait vahid xəzinə hesabının sərbəst qalığına köçürülür.[^1]
 4. Nəzarətin həyata keçirilməsi
 4.1. Fondun vəsaitindən səmərəli istifadə olunmasına Azərbaycan Respublikasının Maliyyə Nazirliyi nəzarət edir.
 4.2. Fondun vəsaitindən istifadə olunması haqqında illik hesabat operator tərəfindən növbəti ilin yanvar ayının 31-dək Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 aprel 2026-cı il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 aprel 2026-cı il, “Xalq” qəzeti, 24 aprel 2026-cı il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 371)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 aprel 2026-cı il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinin utilizasiyası fondunun vəsaitinin formalaşdırılması və istifadə Qaydası”nın 3.5-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.5. Fond hesabında ilin sonuna qalan vəsait növbəti ilə keçirilərək bu Qaydanın 3.1-ci bəndində qeyd edilən istiqamətlər üzrə istifadə olunur.
