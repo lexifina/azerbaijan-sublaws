@@ -7,9 +7,9 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Heydər ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 oktyabr 2003-cü il № 975
-[^2]Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 975 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 975 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR[^2]
 Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi[^3]
-Qaydaları
+QAYDALARI
 1. Ümumi müddəalar
 1.1. Bu Qaydalar “Yerin təki haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 13-cü maddəsinin ikinci hissəsinin birinci cümləsinə uyğun olaraq hazırlanmışdır və yer təkinin istifadəyə verilməsi üzrə hərracın keçirilməsi mexanizmini müəyyən edir.
 1.2. Yer təkinin istifadəyə verilməsi üzrə hərraclar Azərbaycan Respublikasının Mülki Məcəlləsinə, Qanuna və bu Qaydalara uyğun olaraq, Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin (bundan sonra – Nazirlik) tabeliyində Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyi (bundan sonra – Agentlik) tərəfindən təşkil edilir, auksion və ya müsabiqə formasında keçirilir.
@@ -177,7 +177,7 @@ Layihədə neqativ geoloji proseslərin aktivləşməsinin mümkünlüyü nəzə
 9. 7 may 2022-ci il tarixli 1675 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 may 2022-ci il, № 95, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 443)
 10. 3 avqust 2022-ci il tarixli 1792 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 852)
 11. 18 iyul 2023-cü il tarixli 2230 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 955)
-12. 20 aprel 2026-cı il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2026-cı il, “Xalq” qəzeti, 21 aprel 2026-cı il, № 61)
+12. 20 aprel 2026-cı il tarixli 649 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2026-cı il, “Xalq” qəzeti, 21 aprel 2026-cı il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 313)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 iyul 2023-cü il tarixli 2230 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “müsabiqə və hərracların keçirilməsi qaydaları və şərtləri haqqında Əsasnamə” sözləri “hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları” sözləri ilə əvəz edilmişdir.
@@ -265,10 +265,10 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7.6. Müsabiqə (hərrac) baş tutmamış hesab edildikdə yeni tərkibli ekspert komissiyası bir ay müddətində təkrar müsabiqə (hərrac) keçirir. Bu halda əvvəllər elan edilmiş müsabiqə (hərrac) şərtləri və onun iştirakçıların tərkibi dəyişdirilmir və müsabiqənin (hərracın) iştirakçılarından əlavə haqq alınmır.
     VIII. Müsabİqə və hərracın keçİrİlmə mexanİzmİ
     Yerin təkinin istifadəyə verilməsi üzrə müsabiqə və hərracların keçirilmə mexanizmi "Tender haqqında" Azərbaycan Respublikası Qanununa və "Kiçik dövlət müəssisələrinin (obyektlərinin) özəlləşdirilməsi və səhmlər satışı üzrə pullu auksionların (hərracların) keçirilməsi haqqında" Əsasnaməyə uyğun olaraq həyata keçirilir.
-[^4]: 20 aprel 2026-cı il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”na yeni məzmunda 2.4-cü bənd əlavə edilmişdir.
-[^5]: 20 aprel 2026-cı il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”nın 4.3.7-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 4.3.8-ci yarımbənd əlavə edilmişdir.
-[^6]: 20 aprel 2026-cı il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”na yeni məzmunda 8.2-1-ci bənd əlavə edilmişdir.
-[^7]: 20 aprel 2026-cı il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”nın 8.3-cü və 8.4-cü bəndlər yeni redaksiyada verilmişdir.
+[^4]: 20 aprel 2026-cı il tarixli 649 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”na yeni məzmunda 2.4-cü bənd əlavə edilmişdir.
+[^5]: 20 aprel 2026-cı il tarixli 649 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”nın 4.3.7-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 4.3.8-ci yarımbənd əlavə edilmişdir.
+[^6]: 20 aprel 2026-cı il tarixli 649 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”na yeni məzmunda 8.2-1-ci bənd əlavə edilmişdir.
+[^7]: 20 aprel 2026-cı il tarixli 649 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Yer təkinin istifadəyə verilməsi üzrə hərracların (auksion və müsabiqələrin) keçirilməsi Qaydaları”nın 8.3-cü və 8.4-cü bəndləri yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8.3. Auksion qalibi auksionun nəticələri haqqında yekun protokolu imzalamaqdan imtina etdikdə və (və ya) 10 (on) iş günü ərzində ödəniş etmədikdə, auksionun nəticəsi ləğv olunur. Yekun protokolu imzalamaqdan imtina edən və (və ya) 10 (on) iş günü ərzində ödənişi etməyən auksion qalibinin behi qaytarılmır və həmin iştirakçı yer təkinin istifadəyə verilməsi üzrə keçiriləcək növbəti 2 (iki) hərracda iştirak hüququnu itirir. Bu müddəa bu Qaydaların 8.4-cü bəndinə uyğun olaraq, qalib hesab edilən iştirakçıya şamil olunmur.
     8.4. Bu Qaydaların 8.3-cü bəndində göstərilən hal yarandıqda, daha yuxarı təklif vermiş növbəti iştirakçı auksion qalibi hesab edilir. Həmin şəxs auksionun nəticələri haqqında yekun protokolu imzalamaqdan imtina etdikdə və (və ya) 10 (on) iş günü ərzində ödəniş etmədikdə, auksionun nəticəsi ləğv edilir.
