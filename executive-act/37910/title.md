@@ -17,7 +17,7 @@ Birgə sənaye parkının fəaliyyətinin təşkili və idarə olunması
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Sənaye parkları haqqında Nümunəvi Əsasnamə”nin təsdiqi barədə” Azərbaycan Respublikası Prezidentinin 2013-cü il 24 aprel tarixli 865 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və birgə sənaye parkının fəaliyyətinin təşkili və idarə edilməsi məsələlərini tənzimləyir.
-1.2. “Sənaye parkları haqqında Nümunəvi Əsasnamə”də (bundan sonra - Əsasnamə) göstərilmiş “Sənaye parkının yaradılması məqsədləri”, “İdarəedici təşkilatın funksiyaları”, “Operatorun funksiyaları”, “Operatorun gəlirləri”, “Sənaye parkının rezidentinin fəaliyyəti”, “Sənaye parkında stimullaşdırıcı tədbirlər”, “Sənaye parkının torpaq sahələrindən istifadə”, “Sənaye parkında texniki tənzimləmənin xüsusiyyətləri”, “Sənaye parkında şəhərsalma və tikinti fəaliyyəti”, “Sənaye parkının ləğv edilməsi” bölmələri üzrə müddəalar birgə sənaye parklarına da şamil edilir.
+1.2. Sənaye parkları haqqında Nümunəvi Əsasnamə”də (bundan sonra – Əsasnamə) göstərilmiş “Sənaye parkının yaradılması məqsədləri”, “İdarəedici təşkilatın vəzifələri və hüquqları”, “İdarəedici təşkilatın gəlirləri”, “Sənaye parkının rezidentinin fəaliyyəti”, “Sənaye parkında stimullaşdırıcı tədbirlər”, “Sənaye parkının torpaq sahələrindən və tikililərindən istifadə”, “Sənaye parkında texniki tənzimləmənin xüsusiyyətləri”, “Sənaye parkında şəhərsalma və tikinti fəaliyyəti”, “Sənaye parkının ləğv edilməsi” bölmələri üzrə müddəalar birgə sənaye parklarına da şamil edilir.[^1]
 1.3. Bu Qayda dövlət, bələdiyyə və xüsusi mülkiyyətçinin, o cümlədən dövlət və bələdiyyənin, dövlət və xüsusi mülkiyyətçinin iştirakı ilə yaradılan birgə sənaye parklarına şamil edilir.
 1.4. Bu Qaydada istifadə olunan anlayışlar “Sənaye parkları haqqında Nümunəvi Əsasnamə”nin təsdiqi barədə” Azərbaycan Respublikası Prezidentinin 2013-cü il 24 aprel tarixli 865 nömrəli Fərmanı və Əsasnamə (1.3.2-ci yarımbənd istisna olmaqla) ilə müəyyən edilir.
 1.5. Birgə sənaye parkları ixtisaslaşmış və qarışıq profilli ola bilər.
@@ -54,9 +54,9 @@ QAYDASI
 3.3. İdarəedici təşkilat birgə sənaye parkının yaradılması haqqında qərarla müəyyən edilir.
 3.4. Əsasnamənin 5-ci hissəsi ilə müəyyən olunmuş funksiyaların yerinə yetirilməsində tərəflərin bərabərhüquqlu iştirakını təmin etmək üçün kollegial orqan olan birgə komissiya (bundan sonra – birgə komissiya) yaradılır.
 3.5. Birgə sənaye parkının daha səmərəli idarə olunmasını təmin etmək üçün birgə komissiyanın qərarı ilə müsabiqə əsasında operator cəlb edilə bilər.
-3.6. İdarəedici təşkilat və operator birgə sənaye parkının fəaliyyətinə görə cavabdehdirlər. Operatorun əsas fəaliyyəti birgə sənaye parkın idarə olunmasına dair idarəetmə sazişi çərçivəsində həvalə olunmuş funksiyaları icra etməkdən ibarətdir.
+3.6. İdarəedici təşkilat birgə sənaye parkının fəaliyyətinə görə cavabdehdir. Operatorun əsas fəaliyyəti birgə sənaye parkın idarə olunmasına dair idarəetmə sazişi çərçivəsində həvalə olunmuş funksiyaları icra etməkdən ibarətdir.[^2]
 3.7. Operator birgə sənaye parkını onunla idarəedici təşkilat arasında bağlanılan idarəetmə sazişi əsasında idarə edir. İdarəetmə sazişində Əsasnamənin 4.5-ci bəndində müəyyən edilmiş məlumatlar nəzərdə tutulur.
-3.8. İdarəedici təşkilat və operator birgə sənaye parkının rezidenti kimi fəaliyyət göstərə bilməzlər.
+3.8. İdarəedici təşkilat və operator birgə sənaye parkının rezidenti və ya qeyri-rezidenti kimi fəaliyyət göstərə bilməzlər.[^3]
 3.9. Birgə sənaye parkının fəaliyyətinin təşkili məqsədi ilə Əsasnamənin 4.6-cı bəndində nəzərdə tutulmuş tədbirlər həyata keçirilir.
 3.10. Birgə sənaye park üçün nəzərdə tutulmuş dövlət, bələdiyyə və xüsusi mülkiyyətdə olan torpaq sahələri, binalar və qeyri-yaşayış sahələri icarəyə vermək hüququ ilə idarəedici təşkilatın istifadəsinə verilir. Birgə sənaye parkına verilən infrastruktur obyektlərindən yalnız onun fəaliyyət məqsədləri üçün istifadə edilir.
 4. Birgə komissiyanın fəaliyyətinin təşkili
@@ -71,3 +71,12 @@ QAYDASI
 4.9. Birgə komissiyanın iclasları komissiya sədrinin və katibinin imzaladığı protokolla rəsmiləşdirilir.
 5. Birgə sənaye parkının maliyyələşdirilməsi və gəlirin bölüşdürülməsi
 Birgə sənaye parkının fəaliyyətinin təşkili və idarə olunması xərclərinin, həmçinin gəlirlərin bölüşdürülməsi bu Qaydanın 3.2-ci bəndinə əsasən yaradılacaq idarəedici təşkilatın təsis müqaviləsi ilə iştirak paylarına uyğun olaraq müəyyən edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 aprel 2026-cı il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202604030003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 aprel 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 aprel 2026-cı il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202604030003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 aprel 2026-cı il) ilə “Birgə sənaye parkının fəaliyyətinin təşkili və idarə olunması Qaydası”nın 1.2-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1.2. “Sənaye parkları haqqında Nümunəvi Əsasnamə”də (bundan sonra - Əsasnamə) göstərilmiş “Sənaye parkının yaradılması məqsədləri”, “İdarəedici təşkilatın funksiyaları”, “Operatorun funksiyaları”, “Operatorun gəlirləri”, “Sənaye parkının rezidentinin fəaliyyəti”, “Sənaye parkında stimullaşdırıcı tədbirlər”, “Sənaye parkının torpaq sahələrindən istifadə”, “Sənaye parkında texniki tənzimləmənin xüsusiyyətləri”, “Sənaye parkında şəhərsalma və tikinti fəaliyyəti”, “Sənaye parkının ləğv edilməsi” bölmələri üzrə müddəalar birgə sənaye parklarına da şamil edilir.
+[^2]: 3 aprel 2026-cı il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202604030003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 aprel 2026-cı il) ilə “Birgə sənaye parkının fəaliyyətinin təşkili və idarə olunması Qaydası”nın 3.6-cı bəndində “və operator birgə sənaye parkının fəaliyyətinə görə cavabdehdirlər” sözləri “birgə sənaye parkının fəaliyyətinə görə cavabdehdir” sözləri ilə əvəz edilmişdir.
+[^3]: 3 aprel 2026-cı il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202604030003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 aprel 2026-cı il) ilə “Birgə sənaye parkının fəaliyyətinin təşkili və idarə olunması Qaydası”nın 3.8-ci bəndində “rezidenti” sözündən sonra “və ya qeyri-rezidenti” sözləri əlavə edilmişdir.
