@@ -324,12 +324,12 @@ SİYAHISI
 12-7/ | Qarabağ Dirçəliş Fondu
 12-8/ | Məcburi Köçkünlərin Sosial İnkişaf Fondu
 12-9/ | Aqrar Sığorta Fondu[^18]
-13. Səhmdar cəmiyyətləri
-13-1/ | “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti[^19]
+13. Səhmdar cəmiyyətləri, məhdud məsuliyyətli cəmiyyətlər və istehsalat birlikləri[^19]
+13-1/ | “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti[^20]
 13-2/ | “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyəti
 13-3/ | “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti
-13-4/[^20] | “Azərbaycan Meliorasiya və Su Təsərrüfatı” Açıq Səhmdar Cəmiyyəti
-13-5/ | “Azərbaycan Sənaye Korporasiyası” Açıq Səhmdar Cəmiyyəti[^21]
+13-4/[^21] | “Azərbaycan Meliorasiya və Su Təsərrüfatı” Açıq Səhmdar Cəmiyyəti
+13-5/ | “Azərbaycan Sənaye Korporasiyası” Açıq Səhmdar Cəmiyyəti[^22]
 13-6/ | “Azərbaycan Televiziya və Radio Verilişləri” Qapalı Səhmdar Cəmiyyəti
 13-7/ | “Aqrarkredit” Qapalı Səhmdar Cəmiyyəti Bank olmayan Kredit Təşkilatı
 13-8/ | “Azəraqrartikinti” Səhmdar Cəmiyyəti
@@ -341,52 +341,55 @@ SİYAHISI
 13-14/ | “Azərkəndtikinti” Səhmdar Cəmiyyəti
 13-15/ | “Azərsənayetikinti” Səhmdar Cəmiyyəti
 13-16/ | “Azərsu” Açıq Səhmdar Cəmiyyəti
-13-17/ | “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti[^22]
+13-17/ | “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti[^23]
 13-18/ | “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti
 13-19/ | “Bakı Metropoliteni” Qapalı Səhmdar Cəmiyyəti
-13-20/[^23] | Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyəti
+13-20/[^24] | Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyəti
 13-21/ | “Gəncə Avtomobil Zavodu” İstehsalat Birliyi
+13-22/ | “Тəmiz Şəhər” Açıq Səhmdar Cəmiyyəti
+13-23/ | “Azəralüminium” Məhdud Məsuliyyətli Cəmiyyəti
+13-24/ | “Azərpambıq Aqrar Sənaye Kompleksi” Məhdud Məsuliyyətli Cəmiyyəti[^25]
 14. Holdinq və şirkətlər
 14-1/ | Azərbaycan İnvestisiya Holdinqi
 14-2/ | Azərbaycan Respublikasının Dövlət Neft Şirkəti
-14-3/ | “Azərsığorta” Dövlət Sığorta Kommersiya Şirkəti[^24]
+14-3/ | “Azərsığorta” Dövlət Sığorta Kommersiya Şirkəti[^26]
 14-4/ | “MİR” Dövlətlərarası Teleradio Şirkətinin Milli nümayəndəliyi
-14-5/ | “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxs[^25]
+14-5/ | “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxs[^27]
 15. İqtisadi zonalar
 15-1/ | “Araz Vadisi İqtisadi Zonası” Sənaye Parkı
-15-1/ | Ələt azad iqtisadi zonasının səlahiyyətli qurumu[^26]
+15-1/ | Ələt azad iqtisadi zonasının səlahiyyətli qurumu[^28]
 16. Konfederasiyalar
 16-1/ | Azərbaycan Həmkarlar İttifaqları Konfederasiyası
 16-2/ | Azərbaycan Respublikası Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası
-17. Xidmətlər[^27]
-17-1/ | Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^28]
-17-2/ | Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^29]
-17-3/ | Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^30]
-17-4/ | Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^31]
-17-5/ | Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^32]
+17. Xidmətlər[^29]
+17-1/ | Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^30]
+17-2/ | Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^31]
+17-3/ | Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^32]
+17-4/ | Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^33]
+17-5/ | Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^34]
  | 18. Birliklər
-18-1/ | Tibbi Ərazi Bölmələrini İdarəetmə Birliyi[^33]
- | 19. Komissiyalar[^34]
+18-1/ | Tibbi Ərazi Bölmələrini İdarəetmə Birliyi[^35]
+ | 19. Komissiyalar[^36]
 19-1/ | Azərbaycan Respublikasının Radiotezliklər üzrə Dövlət Komissiyası
 19-2/ | Beynəlxalq Humanitar Yardım üzrə Dövlət Komissiyası
 19-3/ | Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası
 19-4/ | İnformasiya Təhlükəsizliyi üzrə Koordinasiya Komissiyası
 Qeydlər:
-1. Yeni yaradılmış və ya yenidən təşkil edilmiş Azərbaycan Respublikasının dövlət orqanlarına, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərə və dövlət adından yaradılan publik hüquqi şəxslərə və komissiyalara (bundan sonra– dövlət orqanı (qurumu) bu Qərara uyğun yeni indeks verilir. [^35]
+1. Yeni yaradılmış və ya yenidən təşkil edilmiş Azərbaycan Respublikasının dövlət orqanlarına, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərə və dövlət adından yaradılan publik hüquqi şəxslərə və komissiyalara (bundan sonra– dövlət orqanı (qurumu) bu Qərara uyğun yeni indeks verilir. [^37]
 2. Dövlət orqanı (qurumu) ləğv edildikdə, onun bu Qərarla müəyyən edilmiş indeksi istifadəsiz saxlanılır.
 3. Bu Siyahı ilə müəyyən edilmiş indekslər dövlət orqanlarının (qurumlarının) daxili icraatında olan sənədlərə şamil edilmir (məsələn: məhkəmə, hüquq mühafizə, gömrük və s. orqanlarda baxılan işlər).
 4. Dövlət orqanlarının (qurumlarının) tabeliyindəki (strukturundakı) qurumların indeksi müvafiq dövlət orqanının (qurumunun) özü tərəfindən müəyyən edilir və onun əsas indeksindən sonra yazılır.
 ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ
-1. Xidməti sənədlər[^36]
+1. Xidməti sənədlər[^38]
 1.1. Dövlət orqanları (qurumları) üzrə:
 Daxil olan sənəd: 1-1/1-15/2022
 Göndərilən sənəd: 1-1/2-15/2022
-Daxili sənəd: 1-1/3-2-15/2022[^37]
+Daxili sənəd: 1-1/3-2-15/2022[^39]
 Qeydlər: Qeydiyyat nümunələrindəki rəqəm və işarələr ardıcıl olaraq aşağıdakıları bildirir:
 1. 1-1/ - müvafiq dövlət orqanının (qurumunun) indeksi.
 2. 1-15/ - 1 - daxil olan sənəd, 15 - sənədin ümumi sıra (qeydiyyat) nömrəsi;
 2-15/ - 2 - göndərilən (dövlət orqanında (qurumunda) hazırlanaraq göndərilən) sənəd, 15 - sənədin ümumi çıxış (qeydiyyat) nömrəsi.
-3-2-15/ - 3 - daxili sənəd (3-1 - əmr, 3-2 - arayış, 3-3 - akt və s.), 15 - sənədin ümumi sıra (qeydiyyat) nömrəsi.[^38]
+3-2-15/ - 3 - daxili sənəd (3-1 - əmr, 3-2 - arayış, 3-3 - akt və s.), 15 - sənədin ümumi sıra (qeydiyyat) nömrəsi.[^40]
 3. 2022 - sənədin qeydiyyat ili.
 1.2. Dövlət orqanının tabeliyindəki qurumlar və ya struktur bölmələri üzrə:
 3-18-1/2-25/2022
@@ -400,9 +403,9 @@ Göndərilən müraciət: 1-1-9/2-A-12/2-25/2022
 Qeydlər: Qeydiyyat nümunələrindəki rəqəm, hərf və işarələr ardıcıl olaraq aşağıdakıları bildirir:
 Daxil olan müraciət:
 1. 1-1/ - müvafiq dövlət orqanının (qurumunun) indeksi.
-2. 1- A-12/2-25 - 1 - daxil olan müraciət, A - müraciət edən şəxsin soyadının baş hərfi, 12 - daxil olmuş müraciətin ümumi sıra (qeydiyyat) nömrəsi, 2 - vətəndaş eyni məsələ ilə əlaqədar təkrar müraciət etdikdə, əvvəlki müraciətin qeydiyyat nömrəsindən sonra 2 rəqəmindən başlayaraq təkrar müraciətlərin sayı, 25 - müraciətin bu Qərara əlavə olunan mövzular üzrə indeksi.[^39]
+2. 1- A-12/2-25 - 1 - daxil olan müraciət, A - müraciət edən şəxsin soyadının baş hərfi, 12 - daxil olmuş müraciətin ümumi sıra (qeydiyyat) nömrəsi, 2 - vətəndaş eyni məsələ ilə əlaqədar təkrar müraciət etdikdə, əvvəlki müraciətin qeydiyyat nömrəsindən sonra 2 rəqəmindən başlayaraq təkrar müraciətlərin sayı, 25 - müraciətin bu Qərara əlavə olunan mövzular üzrə indeksi.[^41]
 3. 2022 - müraciətin qeydiyyat ili.
-4. Daxil olan müraciət bu Siyahının “Azərbaycan Respublikasının dövlət orqanlarına (qurumlarına) daxil olan vətəndaş müraciətlərinin əhatə etdiyi mövzuların indeksləri”ndə nəzərdə tutulmuş mövzulardan bir neçəsini əhatə etdikdə, qeydiyyat nömrəsində müraciətdəki birinci mövzunun indeksi göstərilir.[^40]
+4. Daxil olan müraciət bu Siyahının “Azərbaycan Respublikasının dövlət orqanlarına (qurumlarına) daxil olan vətəndaş müraciətlərinin əhatə etdiyi mövzuların indeksləri”ndə nəzərdə tutulmuş mövzulardan bir neçəsini əhatə etdikdə, qeydiyyat nömrəsində müraciətdəki birinci mövzunun indeksi göstərilir.[^42]
 Göndərilən müraciət:
 1. 1-1-9/ - 1-1 - müvafiq dövlət orqanının (qurumunun) indeksi, 9 - dövlət orqanı tərəfindən tabeliyindəki quruma və ya struktur bölməsinə (əgər belə qurum və ya struktur bölməsi vardırsa və sənəd onlar tərəfindən göndərilirsə) verilən indeks.
 2. 2-A-12/2-25 - 2 - göndərilən (dövlət orqanında (qurumunda) hazırlanaraq göndərilən) müraciət, A - müraciət edən şəxsin soyadının baş hərfi, 12 - daxil olmuş müraciətin ümumi sıra (qeydiyyat) nömrəsi, 2 - vətəndaş eyni məsələ ilə əlaqədar təkrar müraciət etdikdə, əvvəlki müraciətin qeydiyyat nömrəsindən sonra 2 rəqəmindən başlayaraq təkrar müraciətlərin sayı, 25 - müraciətin bu Qərara əlavə olunan mövzular üzrə indeksi;
@@ -470,7 +473,8 @@ Sıra №-si | Vətəndaş müraciətlərinin əhatə etdiyi mövzular | Mövzun
 14. 17 mart 2025-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2025-ci il, “Xalq” qəzeti, 20 mart 2025-ci il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 294)
 15. 08 iyul 2025-ci il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2025-ci il, “Xalq” qəzeti, 13 iyul 2025-ci il, № 142, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 707)
 16. 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 sentyabr 2025-ci il, “Xalq” qəzeti, 11 sentyabr 2025-ci il, № 193, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 854)
-17. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273)
+17. 25 dekabr 2025-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2025-ci il, “Azərbaycan” qəzeti, 27 dekabr 2025-ci il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1257)
+18. 24 aprel 2026-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 aprel 2026-cı il, “Xalq” qəzeti, 29 aprel 2026-cı il, № 73)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 oktyabr 2023-cü il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “və dövlət adından yaradılan publik hüquqi şəxslər” sözləri “, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar” sözləri ilə əvəz edilmişdir.
@@ -491,27 +495,31 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^16]: 3 aprel 2024-cü il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”na 9-cu hissəyə yeni məzmunda onuncu abzas əlavə edilmişdir.
 [^17]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”nda 12-ci hissənin beşinci abzasında “Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondu” sözləri “Azərbaycan Elm Fondu” sözləri ilə əvəz edilmişdir.
 [^18]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”nda 12-ci hissəyə yeni məzmunda onuncu abzas əlavə edilmişdir.
-[^19]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin ikinci–dördüncü abzasları ləğv edilmişdir.
-[^20]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin dördüncü və on altıncı abzasları ləğv edilmişdir.
-[^21]: 17 mart 2025-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin beşinci abzası ləğv edilmişdir.
-[^22]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin on səkkizinci–iyirminci abzasları ləğv edilmişdir.
-[^23]: 11 dekabr 2024-cü il tarixli 522 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissənin on doqquzuncu abzası ləğv edilmişdir.
-[^24]: 27 avqust 2024-cü il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nda 14-cü hissənin dördüncü abzası ləğv edilmişdir.
-[^25]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 14-cü hissəsinə yeni məzmunda altıncı abzas əlavə edilmişdir.
-[^26]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”nda 15-ci hissənin üçüncü abzasında “15-2/” rəqəmləri “15-1/” rəqəmləri ilə əvəz edilmişdir və ikinci abzası ləğv edilmişdir.
-[^27]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”na yeni məzmunda 17-ci hissə əlavə edilmişdir.
-[^28]: 9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinin ikinci abzasda “Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı” sözləri “Cəbrayıl, Qubadlı və Zəngilan rayonlarında” sözləri ilə əvəz edilmişdir.
-[^29]: 9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsi üçüncü abzasında “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
-[^30]: 18 noyabr 2023-cü il tarixli 418 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinə yeni məzmunda dördüncü abzas əlavə edilmişdir.
+[^19]: 24 aprel 2026-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nda 13-cü hissənin adı yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    13. Səhmdar cəmiyyətləri
+[^20]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin ikinci–dördüncü abzasları ləğv edilmişdir.
+[^21]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin dördüncü və on altıncı abzasları ləğv edilmişdir.
+[^22]: 17 mart 2025-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin beşinci abzası ləğv edilmişdir.
+[^23]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinin on səkkizinci–iyirminci abzasları ləğv edilmişdir.
+[^24]: 11 dekabr 2024-cü il tarixli 522 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissənin on doqquzuncu abzası ləğv edilmişdir.
+[^25]: 24 aprel 2026-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 13-cü hissəsinə yeni məzmunda iyirmi üçüncü-iyirmi beşinci abzaslar əlavə edilmişdir.
+[^26]: 27 avqust 2024-cü il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nda 14-cü hissənin dördüncü abzası ləğv edilmişdir.
+[^27]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 14-cü hissəsinə yeni məzmunda altıncı abzas əlavə edilmişdir.
+[^28]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”nda 15-ci hissənin üçüncü abzasında “15-2/” rəqəmləri “15-1/” rəqəmləri ilə əvəz edilmişdir və ikinci abzası ləğv edilmişdir.
+[^29]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”na yeni məzmunda 17-ci hissə əlavə edilmişdir.
+[^30]: 9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinin ikinci abzasda “Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı” sözləri “Cəbrayıl, Qubadlı və Zəngilan rayonlarında” sözləri ilə əvəz edilmişdir.
+[^31]: 9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsi üçüncü abzasında “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
+[^32]: 18 noyabr 2023-cü il tarixli 418 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinə yeni məzmunda dördüncü abzas əlavə edilmişdir.
     9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsi ördüncü abzasda “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
-[^31]: 23 iyul 2024-cü il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinə yeni məzmunda beşinci abzas əlavə edilmişdir.
-[^32]: 17 dekabr 2024-cü il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinə yeni məzmunda altıncı abzas əlavə edilmişdir.
-[^33]: 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”na aşağıdakı məzmunda 18-ci hissə əlavə edilmişdir.
-[^34]: 4 oktyabr 2023-cü il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”na yeni məzmunda 19-cu hissə əlavə edilmişdir.
-[^35]: 4 oktyabr 2023-cü il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın “Qeydlər”in 1-ci abzasında “dövlət orqanına (qurumuna)” sözləri “Azərbaycan Respublikasının dövlət orqanlarına, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərə və dövlət adından yaradılan publik hüquqi şəxslərə və komissiyalara (bundan sonra– dövlət orqanı (qurumu)” sözləri ilə əvəz edilmişdir.
-[^36]: [*] Daxil olan xidməti sənədlər dərkənara əsasən icraya eyni nömrə ilə göndərilir.
+[^33]: 23 iyul 2024-cü il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinə yeni məzmunda beşinci abzas əlavə edilmişdir.
+[^34]: 17 dekabr 2024-cü il tarixli 523 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər və komissiyalar üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın 17-ci hissəsinə yeni məzmunda altıncı abzas əlavə edilmişdir.
+[^35]: 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”na aşağıdakı məzmunda 18-ci hissə əlavə edilmişdir.
+[^36]: 4 oktyabr 2023-cü il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”na yeni məzmunda 19-cu hissə əlavə edilmişdir.
+[^37]: 4 oktyabr 2023-cü il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər üçün müəyyən edilmiş vahid indekslərin Siyahısı”nın “Qeydlər”in 1-ci abzasında “dövlət orqanına (qurumuna)” sözləri “Azərbaycan Respublikasının dövlət orqanlarına, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərə və dövlət adından yaradılan publik hüquqi şəxslərə və komissiyalara (bundan sonra– dövlət orqanı (qurumu)” sözləri ilə əvəz edilmişdir.
+[^38]: [*] Daxil olan xidməti sənədlər dərkənara əsasən icraya eyni nömrə ilə göndərilir.
     Məsələn: 1-1/1-15/2022
-[^37]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə 1.1-ci bəndin dördüncü abzası ləğv edilmişdir.
-[^38]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə “Qeydlər”in “2-15/ - 2 - göndərilən (dövlət orqanında (qurumunda) hazırlanaraq göndərilən) sənəd, 15 - sənədin ümumi çıxış (qeydiyyat) nömrəsi” abzasının sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və “3-2-15/ - 3 - daxili sənəd (3-1 - əmr, 3-2 - arayış, 3-3 - akt və s.), 15 - sənədin ümumi sıra (qeydiyyat) nömrəsi.” abzası ləğv edilmişdir.
-[^39]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə 2-ci hissənin “Qeydlər”ində hər iki halda “12 - müraciət edən şəxsin soyadının baş hərfi üzrə” sözləri “12 - daxil olmuş müraciətin” sözləri ilə əvəz edilmişdir.
-[^40]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə 2-ci hissənin “Qeydlər”ində birinci halda “3. 2022 - müraciətin qeydiyyat ili.” abzasından sonra yeni məzmunda yeni abzas əlavə edilmişdir.
+[^39]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə 1.1-ci bəndin dördüncü abzası ləğv edilmişdir.
+[^40]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə “Qeydlər”in “2-15/ - 2 - göndərilən (dövlət orqanında (qurumunda) hazırlanaraq göndərilən) sənəd, 15 - sənədin ümumi çıxış (qeydiyyat) nömrəsi” abzasının sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və “3-2-15/ - 3 - daxili sənəd (3-1 - əmr, 3-2 - arayış, 3-3 - akt və s.), 15 - sənədin ümumi sıra (qeydiyyat) nömrəsi.” abzası ləğv edilmişdir.
+[^41]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə 2-ci hissənin “Qeydlər”ində hər iki halda “12 - müraciət edən şəxsin soyadının baş hərfi üzrə” sözləri “12 - daxil olmuş müraciətin” sözləri ilə əvəz edilmişdir.
+[^42]: 30 dekabr 2022-ci il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ELEKTRON SƏNƏDLƏRİN QEYDIYYATININ NÜMUNƏLƏRİ” üzrə 2-ci hissənin “Qeydlər”ində birinci halda “3. 2022 - müraciətin qeydiyyat ili.” abzasından sonra yeni məzmunda yeni abzas əlavə edilmişdir.
