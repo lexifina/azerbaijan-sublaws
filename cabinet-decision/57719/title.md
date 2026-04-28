@@ -7,8 +7,9 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 1 avqust 2024-cü il
 № 372
- |  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 1 avqust tarixli 372 nömrəli Qərarı ilə təsdiq edilmişdir.
-Təbii inhisar subyektlərinin SİYAHISI
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 1 avqust tarixli 372 nömrəli Qərarı ilə təsdiq edilmişdir.
+Təbii inhisar subyektlərinin
+SİYAHISI
 Sıra №si | Müəssisənin (təşkilatın) adı | Təbii inhisara aid edilən fəaliyyət sahələri | Fəaliyyət göstərdiyi ərazi | VÖEN-i
 1 | 2 | 3 | 4 | 5
 1. | SOCAR-ın “NEFT KƏMƏRLƏRİ” İDARƏSİ | neft və neft məhsullarının magistral boru kəmərləri ilə nəqli (Azərbaycan Respublikasının ərazisindən tranzit nəqli və Azərbaycan Respublikasının hüdudlarından kənara ixracı istisna olmaqla) və paylanması | ölkə ərazisi (Naxçıvan Muxtar Respublikası istisna olmaqla)[^1] | 9900014191
@@ -24,7 +25,7 @@ Sıra №si | Müəssisənin (təşkilatın) adı | Təbii inhisara aid edilən 
 11. | “AZƏRBAYCAN AVTOMOBİL YOLLARI DÖVLƏT AGENTLİYİ” PUBLİK HÜQUQİ ŞƏXS | magistral və ümumi əhəmiyyətli avtomobil yollarının, yol qurğu və tikililərinin saxlanması və istismarı | ölkə ərazisi (Naxçıvan Muxtar Respublikası istisna olmaqla) | 9900013141
 12. | “NAXÇIVAN AVTOMOBİL YOLLARI DÖVLƏT AGENTLİYİ” PUBLİK HÜQUQİ ŞƏXS | magistral və ümumi əhəmiyyətli avtomobil yollarının, yol qurğu və tikililərinin saxlanması və istismarı | Naxçıvan Muxtar Respublikası | 0200005611
 13. | “AZƏRBAYCAN HAVA YOLLARI” QAPALI SƏHMDAR CƏMİYYƏTİ | aeroport xidmətləri, aeroportların uçuş zolaqları və qurğularının istismarı, hava gəmilərinə aviasiya xidmətləri, hava gəmilərinə aeronaviqasiya xidmətləri | ölkə ərazisi | 9900000831
-14. | “ASG BUSİNESS AVİATİON” MƏHDUD MƏSULİYYƏTLİ CƏMİYYƏTİ | aeroport xidmətləri, hava gəmilərinə aviasiya xidmətləri | ölkə ərazisi (Naxçıvan Muxtar Respublikası istisna olmaqla) | 1401135911
+14.[^3] | “ASG BUSİNESS AVİATİON” MƏHDUD MƏSULİYYƏTLİ CƏMİYYƏTİ | aeroport xidmətləri, hava gəmilərinə aviasiya xidmətləri | ölkə ərazisi (Naxçıvan Muxtar Respublikası istisna olmaqla) | 1401135911
 15. | “ASG HELİCOPTER SERVİCES” MƏHDUD MƏSULİYYƏTLİ CƏMİYYƏTİ | aeroport xidmətləri, aeroportların uçuş zolaqları və qurğularının istismarı, hava gəmilərinə aviasiya xidmətləri | ölkə ərazisi (Naxçıvan Muxtar Respublikası istisna olmaqla) | 1200355191
 16. | “BAKI METROPOLİTENİ” QAPALI SƏHMDAR CƏMİYYƏTİ | metro nəqliyyatında yolların, tunellərin və stansiyaların istismarı, hərəkəti, idarəetmə və hərəkət təhlükəsizliyi üzrə fəaliyyət | Bakı şəhəri | 1402871431
 17. | AZƏRBAYCAN RESPUBLİKASININ RƏQƏMSAL İNKİŞAF VƏ NƏQLİYYAT NAZİRLİYİNİN TABELİYİNDƏ “DÖVLƏT DƏNİZ VƏ LİMAN AGENTLİYİ” PUBLİK HÜQUQİ ŞƏXS | dəniz üzgüçülüyünün təhlükəsizliyi üzrə fəaliyyət | ölkə ərazisi | 1703188621
@@ -43,14 +44,16 @@ Sıra №si | Müəssisənin (təşkilatın) adı | Təbii inhisara aid edilən 
 31. | “NAXÇIVANPO ÇT” PUBLİK HÜQUQİ ŞƏXSİ | universal poçt rabitəsi xidmətləri | Naxçıvan Muxtar Respublikası | 0200708681
 32. | RADİO TELEVİZİYA YAYIMI VƏ PEYK RABİTƏSİ İSTEHSALAT BİRLİYİ | qəbuledici-verici radio və televiziya stansiyalarının, yüksəktezlikli qurğularının istismarı və nəzarət fəaliyyəti | ölkə ərazisi | 9900037841
 33. | DÖVLƏT RADİOTEZLİKLƏR İDARƏSİ | yüksəktezlikli qurğuların istismarı və nəzarəti üzrə fəaliyyət | ölkə ərazisi | 9900038911
-34. [^3] | AZƏRBAYCAN DÖVLƏT SU EHTİYATLARI AGENTLİYİNİN TABELİYİNDƏ “İRİ ŞƏHƏRLƏRİN BİRLƏŞMİŞ SU TƏCHİZATI XİDMƏTİ” PUBLİK HÜQUQİ ŞƏXS | baş sutəmizləyici qurğular, magistral borular, su kəməri şəbəkəsi və onların üzərindəki təzyiq və tənzimləyici qurğuların istismarı; kanalizasiya təsərrüfatında aerasiya, mexaniki təmizləmə stansiyaları, nasosxanalar, baş və yağış kollektorları və kanalizasiya xətlərinin istismarı | Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərləri | 9900001751
+34. [^4] | AZƏRBAYCAN DÖVLƏT SU EHTİYATLARI AGENTLİYİNİN TABELİYİNDƏ “İRİ ŞƏHƏRLƏRİN BİRLƏŞMİŞ SU TƏCHİZATI XİDMƏTİ” PUBLİK HÜQUQİ ŞƏXS | baş sutəmizləyici qurğular, magistral borular, su kəməri şəbəkəsi və onların üzərindəki təzyiq və tənzimləyici qurğuların istismarı; kanalizasiya təsərrüfatında aerasiya, mexaniki təmizləmə stansiyaları, nasosxanalar, baş və yağış kollektorları və kanalizasiya xətlərinin istismarı | Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərləri | 9900001751
 35. | AZƏRBAYCAN DÖVLƏT SU EHTİYATLARI AGENTLİYİNİN TABELİYİNDƏ “REGİONAL SU MELİORASİYA XİDMƏTİ” PUBLİK HÜQUQİ ŞƏXS | baş sutəmizləyici qurğular, magistral borular, su kəməri şəbəkəsi və onların üzərindəki təzyiq və tənzimləyici qurğuların istismarı; kanalizasiya təsərrüfatında aerasiya, mexaniki təmizləmə stansiyaları, nasosxanalar, baş və yağış kollektorları və kanalizasiya xətlərinin istismarı meliorasiya və irriqasiya sahələrinə aid olan su anbarları, kanallar, kollektorlar, boru kəmərləri və bəndlərin istismarı | ölkə ərazisi (Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərləri istisna olmaqla) ölkə ərazisi | 1700121811
 36. | “AZƏRİSTİLİK-TƏCHİZAT” AÇIQ SƏHMDAR CƏMİYYƏTİ | istilik enerjisinin ötürülməsi, paylanması və istilik təchizatı xidmətləri (bələdiyyə və (və ya) xüsusi mülkiyyətə aid mənbələr hesabına istehsal olunan enerji istisna olmaqla) | ölkə ərazisi (Naxçıvan Muxtar Respublikası istisna olmaqla) | 1700531291
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2025-ci il, “Xalq” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 398)
-2. 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Azərbaycan” qəzeti, 3 dekabr 2025-ci il, № 255)
+2. 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Azərbaycan” qəzeti, 3 dekabr 2025-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1209)
+3. 28 aprel 2026-cı il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 aprel 2026-cı il, “Xalq” qəzeti, 29 aprel 2026-cı il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 385)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii inhisar subyektlərinin Siyahısı”nın 1-ci, 2-ci və 4-cü hissələrinin “Fəaliyyət göstərdiyi ərazi” sütunundan “(Naxçıvan Muxtar Respublikası istisna olmaqla)” sözləri çıxarılmışdır.
 [^2]: 1 dekabr 2025-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii inhisar subyektlərinin Siyahısı”nın 5-ci və 6-cı hissələri ləğv edilmişdir.
-[^3]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii inhisar subyektlərinin Siyahısı”nın 34-cü və 35-ci hissələrinin “Fəaliyyət göstərdiyi ərazi” sütununa “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
+[^3]: 28 aprel 2026-cı il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii inhisar subyektlərinin Siyahısı”nın 14-cü və 15-ci hissələri ləğv edilmişdir.
+[^4]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii inhisar subyektlərinin Siyahısı”nın 34-cü və 35-ci hissələrinin “Fəaliyyət göstərdiyi ərazi” sütununa “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
