@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.4. həmin Qanunun 9.4-cü maddəsində, 18.4-cü maddəsinin ikinci cümləsində, 18.5-ci, 20.2-ci və 20.3-cü maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
 1.5. həmin Qanunun 1.1.6-cı maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Maliyyə Monitorinqi Xidməti nəzərdə tutulur;
 1.6. həmin Qanunun 9.5-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Xarici İşlər Nazirliyi nəzərdə tutulur;
-1.7. həmin Qanunun 14.5-ci maddəsinin birinci cümləsində “orqanlar (qurumlar)” dedikdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Mədəniyyət Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi, Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti və Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi nəzərdə tutulur;
+1.7. həmin Qanunun 14.5-ci maddəsinin birinci cümləsində “orqanlar (qurumlar)” dedikdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Mədəniyyət Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi, Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti və Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi nəzərdə tutulur;[^1]
 1.8. həmin Qanunun 16.1.2-ci maddəsində “orqan (qurum)” dedikdə Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;
 1.9. həmin Qanunun 16.1.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ədliyyə Nazirliyi nəzərdə tutulur;
 1.10. həmin Qanunun 16.1.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi nəzərdə tutulur;
@@ -43,3 +43,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 yanvar 2023-cü il
 № 2007
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 aprel 2026-cı il tarixli 657 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2026-cı il, “Xalq” qəzeti, 30 aprel 2026-cı il, № 74, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 321)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 aprel 2026-cı il tarixli 657 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.7-ci bəndinə “Müdafiəsi Nazirliyi” sözlərindən sonra “, Azərbaycan Respublikasının Səhiyyə Nazirliyi” sözləri əlavə edilmişdir.
