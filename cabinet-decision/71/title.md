@@ -1,16 +1,16 @@
-İcra məmurlarının fəaliyyətinə nəzarət Qaydasının təsdiq edilməsi barədə[^1]
+Dövlət icra məmurlarının fəaliyyətinə nəzarət Qaydasının təsdiq edilməsi barədə[^1]
 Azərbaycan Respublİkası Nazİrlər KabİnetİNİN QƏRARI
-“İcra məmurları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 5 yanvar tarixli, 246 nömrəli Fərmanının 1-ci bəndinin 4-cü abzasının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:[^2]
-1. “İcra məmurlarının fəaliyyətinə nəzarət Qaydası” təsdiq edilsin (əlavə olunur).
+“Dövlət icra məmurları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 5 yanvar tarixli, 246 nömrəli Fərmanının 1-ci bəndinin 4-cü abzasının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:[^2]
+1. “Dövlət icra məmurlarının fəaliyyətinə nəzarət Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 1 may 2000-ci il
 № 80
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 1 may tarixli 80 nömrəli qərarı ilə təsdİq edİlmİşdİr
-İcra məmurlarının fəaliyyətinə nəzarət
+Dövlət icra məmurlarının fəaliyyətinə nəzarət
 Qaydası[^3]
 I. Ümumi müddəalar
-1. Bu Qayda “İcra məmurları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə Azərbaycan Respublikası Prezidentinin 2000-ci il 5 yanvar tarixli, 246 nömrəli Fərmanına əsasən hazırlanmışdır və icra məmurlarının fəaliyyətinə nəzarət qaydasını müəyyən edir.[^4]
+1. Bu Qayda “Dövlət icra məmurları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə Azərbaycan Respublikası Prezidentinin 2000-ci il 5 yanvar tarixli, 246 nömrəli Fərmanına əsasən hazırlanmışdır və dövlət icra məmurlarının (bundan sonra – icra məmurları) fəaliyyətinə nəzarət qaydasını müəyyən edir.[^4]
 2. Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin, Naxçıvan Muxtar Respublikası Ali Məhkəməsinin və Azərbaycan Respublikası İqtisad Məhkəməsinin icra məmurları istisna olmaqla icra məmurlarının fəaliyyətinə nəzarət Azərbaycan Respublikası Ədliyyə Nazirliyinin İcra xidməti, Probasiya xidməti və Naxçıvan Muxtar Respublikasının Ədliyyə Nazirliyi tərəfindən həyata keçirilir.[^5]
 3. İcra məmurlarının fəaliyyəti ilə əlaqədar Ədliyyə Nazirliyinə və Naxçıvan Muxtar Respublikasının Ədliyyə Nazirliyinə daxil olmuş şikayət və ərizələr, şikayətlərin daxilolma səbəbləri, ümumi statistik məlumatlar, məhkəmələrin məhkəmə qərarlarının icrası ilə bağlı məlumatları və s. təhlil edilir və yoxlama aparan şəxs tərəfindən yoxlamanın planı hazırlanır. Bu plan ədliyyə naziri tərəfindən təsdiq edilir.[^6]
 II. İcra və probasiya nəzarəti ilə əlaqədar icra məmurlarının fəaliyyətinin yoxlanılması[^7]
@@ -35,14 +35,18 @@ IV. Yoxlamanın nəticələri ilə bağlı tədbirlər
 7. 10 aprel 2017-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 aprel 2017-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 4, maddə 625)
 8. 2 oktyabr 2018-ci il tarixli 425 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 oktyabr 2018-ci il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 10, maddə 2140)
 9. 21 sentyabr 2024-cü il tarixli 437 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2024-cü il, “Xalq” qəzeti, 28 sentyabr 2024-cü il, № 212, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1100)
-10. 9 dekabr 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Xalq” qəzeti, 16 dekabr 2025-ci il, № 264)
-11. 19 mart 2026-cı il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 mart 2026-cı il, “Xalq” qəzeti, 7 aprel 2026-cı il, № 57)
+10. 9 dekabr 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 dekabr 2025-ci il, “Xalq” qəzeti, 16 dekabr 2025-ci il, № 264, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1231)
+11. 19 mart 2026-cı il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 mart 2026-cı il, “Xalq” qəzeti, 7 aprel 2026-cı il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 289)
+12. 29 aprel 2026-cı il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2026-cı il, “Xalq” qəzeti, 8 may 2026-cı il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 387)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 noyabr 2010-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və 1-ci bənddə "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının" sözləri "İcra məmurlarının" sözləri ilə əvəz edilmişdir.
+    29 aprel 2026-cı il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında, preambulasında və 1-ci hissəsində “İcra” sözü “Dövlət icra” sözləri ilə əvəz edilmişdir.
 [^2]: 12 noyabr 2010-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə preambulada "Məhkəmə nəzarətçiləri və məhkəmə icraçıları" sözləri "İcra məmurları" sözləri ilə əvəz edilmişdir.
 [^3]: 12 noyabr 2010-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin qərarla təsdiq edilmiş adında "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının" sözləri "İcra məmurlarının" sözləri ilə əvəz edilmişdir.
+    29 aprel 2026-cı il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcra məmurlarının fəaliyyətinə nəzarət Qaydası”nın adında və I bölmənin 1-ci hissəsində “İcra” sözü “Dövlət icra” sözləri ilə əvəz edilmişdir.
 [^4]: 12 noyabr 2010-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə I bölmənin 1-ci bəndində "Məhkəmə nəzarətçiləri və məhkəmə icraçıları" sözləri "icra məmurları" sözləri ilə əvəz edilmişdir.
+    29 aprel 2026-cı il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcra məmurlarının fəaliyyətinə nəzarət Qaydası”nın I bölməsinin 1-ci hissəsində “icra məmurlarının” sözləri “dövlət icra məmurlarının (bundan sonra – icra məmurları)” sözləri ilə əvəz edilmişdir.
 [^5]: 15 mart 2006-cı il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə I bölməsinin 2-ci bəndindən “və Azərbaycan Respublikası İqtisad Məhkəməsinin” sözləri çıxarılmışdır.
     14 oktyabr 2006-cı il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının fəaliyyətinə nəzarət Qaydası"nın 2-ci bəndində "məhkəmə nəzarətçiləri və məhkəmə icraçıları idarəsi" sözləri "Məhkəmə icraçıları baş idarəsi" sözləri ilə əvəz edilmişdir.
     12 noyabr 2010-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə I bölmənin 2-ci bəndində "məhkəmə nəzarətçiləri" sözləri "icra məmurları" sözləri ilə, "Məhkəmə icraçıları baş idarəsi" sözləri "İcra baş idarəsi" sözləri ilə əvəz edilmişdir, "Ali Məhkəməsinin" sözlərindən sonra ", Naxçıvan Muxtar Respublikası Ali Məhkəməsinin" sözləri əlavə edilmişdir.
