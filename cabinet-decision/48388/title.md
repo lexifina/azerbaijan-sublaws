@@ -4,7 +4,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1. “Elektron icra” informasiya sistemi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq, “Elektron icra” informasiya sisteminin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin.[^1]
 3. Azərbaycan Respublikasının Ədliyyə Nazirliyinə, Azərbaycan Respublikasının Daxili İşlər Nazirliyinə, Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə, Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinə, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinə, Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə, Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə, Azərbaycan Respublikasının Müdafiə Nazirliyinə, Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinə, Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətinə, Azərbaycan Respublikasının Dövlət Sərhəd Xidmətinə tapşırılsın və Azərbaycan Respublikasının Mərkəzi Bankına, Milli Depozit Mərkəzinə, İcbari Sığorta Bürosuna tövsiyə edilsin ki, bu Qərarla təsdiq edilmiş “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3-cü bəndində nəzərdə tutulmuş məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsini təmin etmək məqsədilə altı ay müddətində zəruri tədbirlər görsünlər və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versinlər.
-4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^2]
 Əli ƏSƏDOV,
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 12 oktyabr 2021-ci il
@@ -20,7 +20,7 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 1.5. İnformasiya sisteminin saxlanması, fəaliyyəti və inkişaf etdirilməsi üçün zəruri xərclər dövlət büdcəsindən ayrılan vəsait, icra xidməti icra məmurlarının xüsusi fondu, habelə normativ hüquqi aktlarda nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.
 2. Əsas anlayışlar
 2.1. Bu Əsasnamədə istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
-2.1.1. istifadəçi – normativ hüquqi aktlarla müəyyən edilmiş qaydada müvafiq informasiya ehtiyatından informasiya əldəetmə və ya informasiyadan istifadə hüququ verilmiş dövlət və yerli özünüidarəetmə orqanları, hüquqi və fiziki şəxslər;
+2.1.1. istifadəçi – normativ hüquqi aktlarla müəyyən edilmiş qaydada müvafiq informasiya ehtiyatından informasiya əldəetmə və ya informasiyadan istifadə hüququ verilmiş dövlət orqanları (qurumları) və bələdiyyələr, hüquqi və fiziki şəxslər; [^3]
 2.1.2. iştirakçı – icra qurumlarının rəhbərləri, icra məmurları və icra qurumlarının əməkdaşları;
 2.1.3. sahib – normativ hüquqi aktlarla müəyyən edilmiş qaydada informasiya sistemi üzərində sahiblik və istifadə hüququnu həyata keçirən, habelə sistemin aparılmasını təmin edən Azərbaycan Respublikasının Ədliyyə Nazirliyi;
 2.1.4. operator – sahibin normativ hüquqi aktlarla müəyyən edilən həcmdə və şərtlərlə informasiya sisteminin fəaliyyətinin həyata keçirilməsi üzrə hüquq və vəzifələrini həvalə etdiyi struktur bölmə;
@@ -56,6 +56,7 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 6. İnformasiya sisteminin funksiyaları
 6.1. İnformasiya sistemi vasitəsilə aşağıdakılar təmin edilir:
 6.1.1. icra sənədlərinin “Elektron məhkəmə”, “Elektron notariat” və ya digər müvafiq informasiya sistemləri vasitəsilə qəbul edilməsi;
+6.1.1-1. informasiya ehtiyatları və sistemləri mövcud olmayan dövlət orqanları (qurumları) və bələdiyyələr üçün informasiya sistemində yaradılmış elektron kabinetlərdə həmin dövlət orqanları (qurumları) və bələdiyyələr tərəfindən yerləşdirilmiş icra sənədlərinin qəbul edilməsi;[^4]
 6.1.2. icra sənədlərinin uçotunun elektron formada aparılması və sənədlərə avtomatlaşdırılmış qaydada vahid nömrə verilməsi;
 6.1.3. icra sənədlərinin icra məmurları arasında bölgüsünün, icraata verilməsinin və qəbul edilməsinin həyata keçirilməsi;
 6.1.4. icra hərəkətlərinin və onlarla bağlı digər tədbirlərin elektron qaydada həyata keçirilməsi;
@@ -66,10 +67,12 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 6.1.9. icra hərəkətləri üzrə statistik hesabatların avtomatlaşdırılmış qaydada hazırlanması və elektron formada göndərilməsi;
 6.1.10. icra hərəkətləri üzrə elektron məlumat bazasında axtarışların aparılması;
 6.1.11. icra hərəkətlərinə dair məlumatların avtomatlaşdırılmış rejimdə və ya sorğular əsasında digər informasiya sistemlərinə və ehtiyatlarına ötürülməsi;
+6.1.11-1. “İcra haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş hallarda icra hərəkətlərinə dair bildirişin borclunun adına qeydə alınmış mobil telefon nömrəsinə (nömrələrinə) SMS-lə göndərilməsi;[^5]
 6.1.12. sahib, istifadəçilər və iştirakçılar arasında məlumat və sənəd dövriyyəsinin şəxsi elektron kabinet vasitəsilə həyata keçirilməsi;
 6.1.13. arxivləşdirilmiş icra sənədlərinin elektron bazasının yaradılması;
 6.1.14. informasiya sisteminin istifadəçiləri və iştirakçıları üçün şəxsi elektron kabinetin yaradılması;
-6.1.15. bu Əsasnamənin 11-ci hissəsində nəzərdə tutulmuş digər informasiya sistemləri ilə məlumat mübadiləsinin həyata keçirilməsi.
+6.1.15. bu Əsasnamənin 11-ci hissəsində nəzərdə tutulmuş digər informasiya sistemləri ilə məlumat mübadiləsinin həyata keçirilməsi;
+6.1.16. icra sənədləri üzrə tələbin borclunun bank və digər kredit təşkilatlarında, elektron pul təşkilatlarında olan pul vəsaitlərinə icra sənədinin icrası üçün lazım olan miqdarda və həcmdə yönəldilməsi barədə icra məmurunun qərarının ötürülməsi, habelə bu qərarın bank və digər kredit təşkilatları, elektron pul təşkilatları tərəfindən qəbulu və icrasının nəticəsi barədə məlumatın ötürülməsi.[^6]
 7. İnformasiya sistemi iştirakçısının hüquqları və vəzifələri
 7.1. İnformasiya sisteminin iştirakçısının aşağıdakı hüquqları vardır:
 7.1.1. informasiya sisteminin işinin təkmilləşdirilməsi ilə bağlı təkliflər vermək;
@@ -144,30 +147,30 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 10.1.21. dövlət informasiya ehtiyatının və sisteminin dayanıqlı və fasiləsiz fəaliyyətini təmin edir, informasiya ehtiyatının və sisteminin komponentlərinin və proqram təminatının təyinatı üzrə istismarını, texniki xidmətini, təmirini və yenilənməsini təmin edir, sahibin tələbinə əsasən sistemin fəaliyyətini təşkil edir, dəyişiklik, təkmilləşdirmələr və profilaktik işlər aparır;
 10.1.22. sahibin müraciəti əsasında informasiya sistemində digər texniki işlər həyata keçirir.
 11. İnformasiya sistemi ilə əlaqəli fəaliyyət göstərən digər informasiya ehtiyatları və sistemləri
-11.1. Məlumat-axtarış işinin operativliyini və səmərəliliyini artırmaq məqsədilə informasiya sistemi Azərbaycan Respublikası Vergi Məcəlləsinin, “Dövlət sirri haqqında”, “Fərdi məlumatlar haqqında”, “Banklar haqqında” və “Kommersiya sirri haqqında” Azərbaycan Respublikası qanunlarının tələbləri nəzərə alınmaqla, digər dövlət informasiya sistemləri ilə əlaqəli fəaliyyət göstərir.
+11.1. Məlumat-axtarış işinin operativliyini və səmərəliliyini artırmaq məqsədilə informasiya sistemi Azərbaycan Respublikası Vergi Məcəlləsinin, “Dövlət sirri haqqında”, “Fərdi məlumatlar haqqında”, “Banklar haqqında”, “Ödəniş xidmətləri və ödəniş sistemləri haqqında” və “Kommersiya sirri haqqında” Azərbaycan Respublikası qanunlarının tələbləri nəzərə alınmaqla, digər dövlət informasiya sistemləri ilə əlaqəli fəaliyyət göstərir. [^7]
 11.2. Sistemə informasiya ehtiyatları və sistemlərinin inteqrasiyası və məlumat mübadiləsinin təşkili Elektron Hökumət İnformasiya Sistemi vasitəsilə Qaydalara uyğun olaraq həyata keçirilir.
 11.3. İcra sənədləri üzrə icraatın aparılması zamanı icra məmurunun sorğusu əsasında əldə olunan məlumatlar aşağıdakılardır:
 11.3.1. borclu şəxslərin nəqliyyat vasitəsinin qeydiyyat şəhadətnaməsinə dair məlumatlar;
 11.3.2. borclu şəxslərin nəqliyyat vasitəsi üzərində qadağa və məhdudiyyətlərə dair məlumatlar;
 11.3.3. borclu şəxslərin sürücülük vəsiqələrinə dair məlumatlar;
-11.3.4. borclu şəxslərin axtarışına dair məlumatlar;
-11.3.5. borclu şəxslərin sərhəd keçməsinə dair məlumatlar;
+11.3.4. borclunun, borclu hüquqi şəxsin icra orqanının rəhbərinin axtarışına dair məlumatlar; [^8]
+11.3.5. borclunun, borclu hüquqi şəxsin icra orqanının rəhbərinin sərhəd keçməsinə dair məlumatlar;
 11.3.6. borclu şəxslərin cəzaçəkmə müəssisələrində cəza çəkmələri barədə məlumatlar;
 11.3.7. borclu şəxslərin daşınmaz əmlakın dövlət reyestrində qeydiyyata alınmış mülkiyyət və digər əşya hüquqlarına, habelə onların məhdudlaşdırılmasına (yüklülüyünə) dair məlumatlar;
 11.3.8. borclu şəxslərin dövlət torpaq kadastrı üzrə torpaq sahələrinin hüquqi statusuna dair məlumatlar;
-11.3.9. borclu hüquqi və fiziki şəxslərin vergi ödəyicisi kimi uçotda olmasına, fəaliyyət sahəsinə, ünvanlarına, hüquqi şəxsin rəhbərinə dair məlumatlar;
+11.3.9. borclu hüquqi və fiziki şəxslərin vergi ödəyicisi kimi uçotda olmasına, fəaliyyət sahəsinə, ünvanlarına, borclu hüquqi şəxsin icra orqanının rəhbərinə dair məlumatlar; [^9]
 11.3.10. vergi orqanları tərəfindən qaldırılmış iddialar (ərizələr) əsasında qəbul edilmiş məhkəmə qərarları üzrə hüquqi və fiziki şəxslərin borclarına, həmin borclardan ödənilmiş məbləğə dair məlumatlar;
-11.3.11. icra sənədlərinin məcburi icraya yönəldilməsi ilə əlaqədar borcluların banklarda və digər kredit təşkilatlarında saxlancda əmlakının və hesabının mövcudluğu, habelə hesab üzrə qalıqlar barədə məlumatlar (hesabın nömrəsi, hesabın növü, hesabdakı vəsaitin miqdarı); [^2]
+11.3.11. icra sənədlərinin məcburi icraya yönəldilməsi ilə əlaqədar borcluların banklarda və digər kredit təşkilatlarında, elektron pul təşkilatlarında saxlancda əmlakının, hesabının və vəsaitinin mövcudluğu, habelə hesab üzrə qalıqlar barədə məlumatlar (hesabın nömrəsi, hesabın növü, hesabdakı vəsaitin miqdarı); [^10]
 11.3.12. borclu kommersiya hüquqi şəxslərinin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı paylarına dair məlumatlar;
-11.3.13. borclu fiziki şəxslərin dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına dair məlumatlar; [^3]
+11.3.13. borclu fiziki şəxslərin dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına dair məlumatlar; [^11]
 11.3.14. borclu fiziki şəxslərin pensiya, sosial müavinət və ünvanlı dövlət sosial yardım alıb-almamasına dair məlumatlar;
-11.3.15. borclu şəxslər üzrə məcburi dövlət sosial sığorta haqları hesabına alınan müavinətlərə dair məlumatlar; [^4]
+11.3.15. borclu şəxslər üzrə məcburi dövlət sosial sığorta haqları hesabına alınan müavinətlərə dair məlumatlar; [^12]
 11.3.16. borclu şəxslərin əmək müqavilələrinə dair məlumatlar;
 11.3.17. şəxslərin telefon nömrələrinə dair məlumatlar;
 11.3.18. icbari sığorta müqavilələrinə dair məlumatlar;
 11.3.19. borclu şəxslərin qiymətli kağızlar və onların yüklülüyünə dair məlumatlar;
 11.3.20. borclu şəxslərin mülkiyyətində və ya istifadəsində olan texnoloji nəqliyyat vasitələrinə, kiçikhəcmli gəmilərə, habelə Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 14 avqust tarixli 187 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi tərəfindən dövlət qeydiyyatı aparılan nəqliyyat vasitələrinin Siyahısı”nda qeyd olunan digər mexaniki nəqliyyat vasitələrinə dair məlumatlar;
-11.3.21. borclu şəxslərin mülkiyyətində və ya istifadəsində olan traktorlara, həmçinin meşə və kənd təsərrüfatında istifadə edilən, habelə Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 14 avqust tarixli 187 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi tərəfindən dövlət qeydiyyatı aparılan nəqliyyat vasitələrinin Siyahısı”nda qeyd olunan mexaniki nəqliyyat vasitələrinə dair məlumatlar;
+11.3.21. borclu şəxslərin mülkiyyətində və ya istifadəsində olan traktorlara, həmçinin meşə və kənd təsərrüfatında istifadə edilən, habelə Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 14 avqust tarixli 187 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi tərəfindən dövlət qeydiyyatı aparılan nəqliyyat vasitələrinin Siyahısı”nda qeyd olunan mexaniki nəqliyyat vasitələrinə dair məlumatlar;
 11.3.22. borclu şəxslərin mülkiyyətində və ya istifadəsində olan yarış məqsədli idman nəqliyyat vasitələrinə dair məlumatlar;
 11.3.23. borclu fiziki şəxsin müddətli həqiqi hərbi xidmətdə olmasına dair məlumatlar;
 11.3.24. borclu fiziki şəxsin həqiqi hərbi xidmətdə olubolmamasına dair məlumatlar;
@@ -176,7 +179,7 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 11.3.27. əcnəbilərin və vətəndaşlığı olmayan şəxslərin olduğu yer üzrə qeydiyyatına dair məlumatlar;
 11.3.28. Azərbaycan Respublikası Əhalisinin Dövlət Reyestrindən vətəndaşlara dair məlumatlar;
 11.3.29. “Elektron notariat” informasiya sistemindən icra qeydlərinə, vərəsəlik işlərinin açılıb-açılmamasına, daşınmaz əmlakın özgəninkiləşdirilməsi müqavilələrinə, ər-arvadın ümumi əmlakındakı paya mülkiyyət hüququ haqqında şəhadətnamənin verilməsinə, icarə müqaviləsinin təsdiq edilməsinə, nəqliyyat vasitəsinin icarə və ya digər əşya hüquqlarına dair müqavilə, yaxud nəqliyyat vasitəsindən istifadə edilməsi və ya ona dair sərəncam verilməsi hüquqları ilə bağlı etibarnamələrə və qiymətli kağızlara dair rəsmiləşdirilmiş müqavilələrə aid məlumatlar;
-11.3.30. “Elektron məhkəmə” informasiya sistemindən icra vərəqələri və məhkəmə əmrləri.
+11.3.30. “Elektron məhkəmə” informasiya sistemindən icra vərəqələri, məhkəmə əmrləri və borclu fiziki şəxsin, borclu hüquqi şəxsin icra orqanının rəhbərinin ölkədən getmək hüququnun müvəqqəti məhdudlaşdırılması barədə məhkəmə qərardadları. [^13]
 12. İnformasiya sisteminin fəaliyyətinin təşkili
 12.1. İnformasiya sisteminin fəaliyyətinin və təhlükəsizliyinin təşkili, aidiyyəti qurumlarla qarşılıqlı fəaliyyətin təmin edilməsi sahib tərəfindən həyata keçirilir.
 12.2. İnformasiya sistemi daxilində informasiya ehtiyatlarından istifadəyə buraxılış həddi sahib tərəfindən müəyyən edilir.
@@ -191,6 +194,7 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 13.1. İnformasiya sistemindən istifadə elektron kabinet vasitəsilə həyata keçirilir.
 13.2. İstifadəçilər və iştirakçılar Vahid Giriş Sistemi (“ASAN login”) ilə eyniləşdirildikdən sonra avtomatik qaydada yaradılmış elektron kabinetləri vasitəsilə özlərinə aid sənədləri (məlumatları) əldə edə, habelə onların gücləndirilmiş elektron imza ilə təsdiq edilmiş elektron variantlarını çap edə, ödənişlər və digər əməliyyatlar həyata keçirə bilərlər.
 13.3. İstifadəçilər informasiya sistemində yaradılan elektron kabinetləri vasitəsilə özləri haqqında toplanan məlumatlarda dəyişiklik edilməsi barədə müraciət edə, habelə həmin məlumatlardan istifadə olunması barədə informasiyanı əldə edə (onlarla tanış ola) bilərlər.
+13.3-1. İnformasiya ehtiyatları və sistemləri mövcud olmayan dövlət orqanları (qurumları) və bələdiyyələr icra sənədlərini informasiya sistemində həmin dövlət orqanları (qurumları) və bələdiyyələr üçün yaradılmış elektron kabinetlərdə yerləşdirməklə icraya yönəldirlər.[^14]
 13.4. Sahib istifadəçinin informasiya sistemindəki məlumatlarına (elektron kabinetə) giriş hüquqlarını aşağıdakı hallarda məhdudlaşdıra bilər:
 13.4.1. informasiya sisteminə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 13.4.2. bu Əsasnamə ilə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
@@ -198,9 +202,23 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 1. 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2023-cü il, “Xalq” qəzeti, 13 iyul 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1064)
 2. 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 sentyabr 2023-cü il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1339)
 3. 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 fevral 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 241)
+4. 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 may 2026-cı il, “Xalq” qəzeti, 14 may 2026-cı il, № 84)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^2]: 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.11-ci yarımbəndində “bütün növ bank hesablarının qalıqları” sözləri “banklarda və digər kredit təşkilatlarında saxlancda əmlakının və hesabının mövcudluğu, habelə hesab üzrə qalıqlar” sözləri ilə əvəz edilmişdir.
-[^3]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.13-cü yarımbəndində “məcburi dövlət sosial sığortası üzrə fərdi uçot sistemində sığortaolunan kimi qeydiyyatda olmasına” sözləri “dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına” sözləri ilə əvəz edilmişdir.
-[^4]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.15-ci yarımbəndinə “sığorta” sözündən sonra “haqları” sözü əlavə edilmişdir.
+[^2]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissə yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+[^3]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 2.1.1-ci yarımbəndində “və yerli özünüidarəetmə orqanları” sözləri “orqanları (qurumları) və bələdiyyələr” sözləri ilə əvəz edilmişdir.
+[^4]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 6.1.1-1-ci yarımbənd əlavə edilmişdir.
+[^5]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 6.1.11-1-ci yarımbənd əlavə edilmişdir.
+[^6]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 6.1.15-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 6.1.16-cı yarımbənd əlavə edilmişdir.
+[^7]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.1-ci bəndinə “Banklar haqqında” sözlərindən sonra “, Ödəniş xidmətləri və ödəniş sistemləri haqqında” sözləri əlavə edilmişdir.
+[^8]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.4-cü və 11.3.5-ci yarımbəndlərində “borclu şəxslərin” sözləri “borclunun, borclu hüquqi şəxsin icra orqanının rəhbərinin” sözləri ilə əvəz edilmişdir.
+[^9]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.9-cu yarımbəndində “hüquqi şəxsin” sözləri “borclu hüquqi şəxsin icra orqanının” sözləri ilə əvəz edilmişdir.
+[^10]: 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.11-ci yarımbəndində “bütün növ bank hesablarının qalıqları” sözləri “banklarda və digər kredit təşkilatlarında saxlancda əmlakının və hesabının mövcudluğu, habelə hesab üzrə qalıqlar” sözləri ilə əvəz edilmişdir.
+    8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.11-ci yarımbəndinə “təşkilatlarında” sözündən sonra “, elektron pul təşkilatlarında” sözləri əlavə edilmişdir və həmin yarımbənddə “və hesabının” sözləri “, hesabının və vəsaitinin” sözləri ilə əvəz edilmişdir.
+[^11]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.13-cü yarımbəndində “məcburi dövlət sosial sığortası üzrə fərdi uçot sistemində sığortaolunan kimi qeydiyyatda olmasına” sözləri “dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına” sözləri ilə əvəz edilmişdir.
+[^12]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.15-ci yarımbəndinə “sığorta” sözündən sonra “haqları” sözü əlavə edilmişdir.
+[^13]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.30-cu yarımbəndində “və” sözü vergül işarəsi ilə əvəz edilmişdir və həmin yarımbəndə “əmrləri” sözündən sonra “və borclu fiziki şəxsin, borclu hüquqi şəxsin icra orqanının rəhbərinin ölkədən getmək hüququnun müvəqqəti məhdudlaşdırılması barədə məhkəmə qərardadları” sözləri əlavə edilmişdir.
+[^14]: 8 may 2026-cı il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 13.3-1-ci bənd əlavə edilmişdir.
