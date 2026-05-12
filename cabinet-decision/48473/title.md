@@ -14,7 +14,7 @@ QAYDASI
 1.2. Məlumat mərkəzi (bundan sonra – Mərkəz) Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, texniki tənzimləmə sahəsində bildiriş və məlumatların verilməsini təmin etmək məqsədilə Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi (bundan sonra – Agentlik) tərəfindən təsis edilir.[^1]
 1.3. Bu Qaydada istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
 1.3.1. texniki reqlament - mallara, onlarla əlaqəli proseslərə və istehsal metodlarına dair məcburi tələbləri müəyyən edən texniki-normativ hüquqi akt;
-1.3.2. standart - təkrar və ümumi istifadə üçün nəzərdə tutulan, mala (işə, xidmətə), onunla əlaqəli prosesə (o cümlədən idarəetmə sisteminə) və istehsal metodlarına dair norma, qayda və tövsiyələri müəyyən edən, tətbiqi könüllü olan normativ sənəd;
+1.3.2. standart - təkrar və ümumi istifadə üçün nəzərdə tutulan, standartlaşdırma obyektlərinə dair qaydaları, tövsiyələri, texniki xarakteristikaları müəyyən edən, tətbiqi könüllü olan normativ sənəd;[^2]
 1.3.3. uyğunluğun qiymətləndirilməsi prosedurları - texniki reqlamentlərdə nəzərdə tutulmuş tələblərin yerinə yetirildiyini müəyyən etmək üçün istifadə olunan müvafiq prosedurlar.
 1.4. Bu Qaydanın məqsədi üçün istifadə olunan digər anlayışlar “Texniki tənzimləmə haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulan mənaları ifadə edir.
 2. Mərkəzin yaradılması
@@ -52,6 +52,10 @@ QAYDASI
 6.3. Mərkəzdə saxlanılan məlumatlar texniki reqlamentlərə, beynəlxalq standartlara və normativ hüquqi aktlara olan tələblərə uyğun arxivləşdirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
+2. 12 may 2026-cı il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2026-cı il, “Xalq” qəzeti, 16 may 2026-cı il, № 86, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 465)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məlumat mərkəzinin yaradılması və fəaliyyət Qaydası”nın 1.2-ci bəndində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi (bundan sonra – Nazirlik)” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi (bundan sonra – Agentlik)” sözləri ilə, 2.1-ci, 5.2-ci və 6.1-ci bəndlərində “Nazirliyin” sözü “Agentliyin” sözü ilə əvəz edilmişdir.
+[^2]: 12 may 2026-cı il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məlumat mərkəzinin yaradılması və fəaliyyət Qaydası”nın 1.3.2-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    1.3.2. standart - təkrar və ümumi istifadə üçün nəzərdə tutulan, mala (işə, xidmətə), onunla əlaqəli prosesə (o cümlədən idarəetmə sisteminə) və istehsal metodlarına dair norma, qayda və tövsiyələri müəyyən edən, tətbiqi könüllü olan normativ sənəd;

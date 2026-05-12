@@ -1,4 +1,3 @@
-y lang=AZ-LATIN link=blue vlink=blue style='tab-interval:35.4pt'>
 “Standartlaşdırma sahəsində normativ sənədlərin yoxlanılması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Standartlaşdırma haqqında” Azərbaycan Respublikasının 2019-cu il 17 may tarixli 1587-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 12 iyul tarixli 780 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -15,7 +14,7 @@ QAYDASI
 2.1. standartlaşdırma üzrə normativ sənədlərin elmi-texniki, sosial-iqtisadi və hüquqi səviyyəsinin təhlili;
 2.2. standartlaşdırma üzrə normativ sənədlərin texniki reqlamentlərə uyğunluğunun təhlili;
 2.3. iqtisadiyyatın müxtəlif sahələrinin standartlaşdırma üzrə normativ sənədlərlə təmin olunmasının təhlili.
-3. Standartlaşdırmanın aşağıda qeyd olunan subyektləri standartlaşdırma üzrə normativ sənədlərin yoxlanılmasını hər il həyata keçirməlidirlər:
+3. Standartlaşdırmanın aşağıda qeyd olunan subyektləri standartlaşdırma üzrə normativ sənədlərin yoxlanılmasını beş ildən gec olmayaraq həyata keçirməlidirlər: [^1]
 3.1. milli standartlaşdırma qurumu;
 3.2. standartlaşdırma üzrə texniki komitələr;
 3.3. səlahiyyətinə standartlaşdırma obyektləri daxil olan dövlət orqanları (qurumları).
@@ -23,7 +22,7 @@ QAYDASI
 4.1. dövlət standartları, o cümlədən ilkin dövlət standartları;
 4.2. Azərbaycan Respublikasında tətbiq edilən beynəlxalq, regional, dövlətlərarası və xarici dövlətlərin standartları;
 4.3. texniki şərtlər.
-5. Bu Qaydanın 3-cü hissəsində nəzərdə tutulan standartlaşdırmanın subyektləri özünün fəaliyyət sahəsinə aid olan standartlaşdırma üzrə normativ sənədlərin yoxlanılmasına hər il fevral ayının 1-də başlayır və sentyabr ayının 15-dək yoxlamanın nəticələri ilə əlaqədar əsaslandırılmış təklifləri müvafiq tədbirlərin görülməsi üçün milli standartlaşdırma qurumuna göndərirlər.
+5. Bu Qaydanın 3-cü hissəsində nəzərdə tutulan standartlaşdırmanın subyektləri özünün fəaliyyət sahəsinə aid olan standartlaşdırma üzrə normativ sənədlərin yoxlanılmasına yoxlamanın aparıldığı il fevral ayının 1-də başlayır və sentyabr ayının 15-dək yoxlamanın nəticələri ilə əlaqədar əsaslandırılmış təklifləri müvafiq tədbirlərin görülməsi üçün milli standartlaşdırma qurumuna göndərirlər. [^2]
 6. Milli standartlaşdırma qurumu standartlaşdırma üzrə normativ sənədlərin yoxlanılmasının nəticələrinə dair təkliflərə onların daxil olduğu tarixdən 30 (otuz) iş günü müddətində baxır.
 7. Milli standartlaşdırma qurumu yoxlamanın nəticələrinə dair noyabr ayının 1-dək standartlaşdırma sahəsində normativ sənədlərdə dəyişiklik edilməsi, ləğv olunması və ya yeni standartlaşdırma üzrə normativ sənədin hazırlanması ilə bağlı əsaslandırılmış təklifləri özündə əks etdirən hesabat hazırlayır.
 8. Hazırlanmış hesabat 3 (üç) iş günü müddətində münasibət bildirilməsi üçün texniki komitələrə və aidiyyəti dövlət orqanlarına (qurumlarına) göndərilir.
@@ -39,3 +38,9 @@ QAYDASI
 14. Milli standartlaşdırma qurumunun texniki şərtlərdə dəyişiklik və ya onun ləğv edilməsinə, habelə yeni texniki şərtin qəbuluna dair təklifi məqsədəuyğun hesab edildiyi təqdirdə 5 (beş) iş günü müddətində mövcud texniki şərtin qüvvədən düşməsinə dair qurum tərəfindən qərar qəbul edilir və bu barədə aidiyyəti təsərrüfat subyektinə məlumat verilir.
 15. Milli standartlaşdırma qurumu tərəfindən yoxlamanın nəticələri barədə bu Qaydanın 10-cu hissəsinə uyğun qəbul edilmiş qərar 5 (beş) iş günü müddətində qurumun rəsmi internet saytında yerləşdirilir.
 16. Milli standartlaşdırma qurumunun aparılan yoxlamalara dair bu Qaydanın 10-cu hissəsinə uyğun qəbul etdiyi qərar texniki komitələrin iş planlarının tərtibi, onlarda dəyişikliklərin və əlavələrin edilməsi zamanı nəzərə alınır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2026-cı il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2026-cı il, “Xalq” qəzeti, 16 may 2026-cı il, № 86, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 465)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2026-cı il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Standartlaşdırma sahəsində normativ sənədlərin yoxlanılması Qaydası”nın 3-cü hissəsində “hər il” sözləri “beş ildən gec olmayaraq” sözləri ilə əvəz edilmişdir.
+[^2]: 12 may 2026-cı il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Standartlaşdırma sahəsində normativ sənədlərin yoxlanılması Qaydası”nın 5-ci hissəsində “hər” sözü “yoxlamanın aparıldığı” sözləri ilə əvəz edilmişdir.
