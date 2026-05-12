@@ -39,30 +39,30 @@ Azərbaycan Respublikasının Vergi Məcəlləsinin 190.2-ci maddəsində göst�
 2402 90 000 9 | tərkibində tütün əvəzləyicisi olan siqaretlər | 1000 ədəd üçün 53,5 manat[^22]
 2403 11 000 0[^23] 2403 19 100 9 2403 19 900 9 2403 91 000 0 2403 99 100 0 2403 99 900 3 | qəlyan üçün tütünlər və tütün əvəzləyiciləri, istehsal məqsədli tütünlər istisna olmaqla digər çəkməli tütünlər, “homogenləşdirilmiş” və ya “bərpa edilmiş” tütünlər, çeynənilən və ya buruna çəkilən tütünlər | 1 kq üçün 30 manat
 2404 11 000 0[^24] | alışdırılmadan nəfəsə çəkilmək üçün nəzərdə tutulmuş tərkibində tütün və ya bərpa edilmiş tütün olan məhsullar | 1000 ədəd üçün 16 manat[^25]
-2404 12 000 1 2404 19 000 1 | elektron siqaretlər üçün maye | 1 litr üçün 100,0 manat
-2404 12 000 2 2404 19 000 2 | birdəfəlik istifadə olunan elektron siqaret, qəlyan və onların əvəzediciləri | 1 ədəd üçün 2 manat[^26]
-2710 12 110 0 | yüngül distilyatlar və məhsullar: emalın spesifik prosesləri üçün | 1 ton üçün 1,0 manat[^27]
+2404 12 000 1 2404 19 000 1[^26] | elektron siqaretlər üçün maye | 1 litr üçün 100,0 manat
+2404 12 000 2 2404 19 000 2 | birdəfəlik istifadə üçün elektron siqaret, qəlyan və onların əvəzediciləri[^27] | 1 ədəd üçün 2 manat[^28]
+2710 12 110 0 | yüngül distilyatlar və məhsullar: emalın spesifik prosesləri üçün | 1 ton üçün 1,0 manat[^29]
 2710 12 150 0 | yüngül distilyatlar və məhsullar: proseslərdə kimyəvi çevrilmələr üçün, 2710 12 110 0 alt yarımmövqeyində göstərilənlərdən başqa | 1 ton üçün 1,0 manat
 2710 12 210 0 | xüsusi benzinlər: uayt-spirit | 1 ton üçün 1,0 manat
 2710 12 250 0 | digər xüsusi benzinlər | 1 ton üçün 1,0 manat
 2710 12 310 0 | aviasiya benzinləri | 1 ton üçün 1,0 manat
-2710 12 413 0[^28] | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox olmayan, 95-dən az oktan ədədi ilə | 1 ton üçün 200 manat (2026-cı il 1 may tarixindən 2027-ci il 31 mart tarixinədək – 1,0 manat)
+2710 12 413 0[^30] | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox olmayan, 95-dən az oktan ədədi ilə | 1 ton üçün 200 manat (2026-cı il 1 may tarixindən 2027-ci il 31 mart tarixinədək – 1,0 manat)
 2710 12 450 0 | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox olmayan, 95 və ya daha çox, lakin 98-dən çox olmayan oktan ədədi ilə | 1 ton üçün 80 manat
 2710 12 490 0 | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox olmayan, 98 və ya çox oktan ədədi ilə | 1 ton üçün 120 manat
-2710 12 510 1[^29] | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox, 95-dən az oktan ədədi ilə | 1 ton üçün 200 manat (2026-cı il 1 may tarixindən 2027-ci il 31 mart tarixinədək – 1,0 manat)
+2710 12 510 1[^31] | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox, 95-dən az oktan ədədi ilə | 1 ton üçün 200 manat (2026-cı il 1 may tarixindən 2027-ci il 31 mart tarixinədək – 1,0 manat)
 2710 12 510 9 | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox, digərləri | 1 ton üçün 80 manat
 2710 12 590 0 | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox, 98 və ya çox oktan ədədi ilə | 1 ton üçün 120 manat
 2710 12 700 0 | reaktiv benzin yanacağı | 1 ton üçün 1,0 manat
 2710 12 900 0 | digər yüngül distilyatlar | 1 ton üçün 1,0 manat
 2710 19 110 0 | orta distilyatlar: emalın spesifik prosesləri üçün | 1 ton üçün 80 manat
 2710 19 150 0 | orta distilyatlar: proseslərdə kimyəvi çevrilmələr üçün, 2710 19 110 0 alt yarımmövqeyində göstərilənlərdən başqa | 1 ton üçün 1,0 manat
-2710 19 210 1[^30] | reaktiv mühərriklər üçün TC-1 markalı yanacaq | 1 ton üçün 80,0 manat (31.12.2026-cı il tarixinədək – 1,0 manat)
-2710 19 210 9[^31] | reaktiv mühərriklər üçün digər yanacaq | 1 ton üçün 80,0 manat (31.12.2026-cı il tarixinədək – 1,0 manat)
-2710 19 250 0 | digər məqsədlər üçün kerosin | 1 ton üçün 80 manat[^32]
+2710 19 210 1[^32] | reaktiv mühərriklər üçün TC-1 markalı yanacaq | 1 ton üçün 80,0 manat (31.12.2026-cı il tarixinədək – 1,0 manat)
+2710 19 210 9[^33] | reaktiv mühərriklər üçün digər yanacaq | 1 ton üçün 80,0 manat (31.12.2026-cı il tarixinədək – 1,0 manat)
+2710 19 250 0 | digər məqsədlər üçün kerosin | 1 ton üçün 80 manat[^34]
 2710 19 290 0 | digər məqsədlər üçün digər orta distilyatlar | 1 ton üçün 80 manat
-2710 19 310 0[^33] | emalın spesifik prosesləri üçün qazoyllar | 1 ton üçün 80 manat
+2710 19 310 0[^35] | emalın spesifik prosesləri üçün qazoyllar | 1 ton üçün 80 manat
 2710 19 350 0 | proseslərdə kimyəvi çevrilmələr üçün qazoyllar | 1 ton üçün 80 manat
-2710 19 421 1 – 2710 19 480 9[^34] | digər qazoyllar, o cümlədən dizel yanacağı | 1 ton üçün 80 manat (2026-cı il 1 may tarixindən 2027-ci il 31 mart tarixinədək – 1,0 manat)
+2710 19 421 1 – 2710 19 480 9[^36] | digər qazoyllar, o cümlədən dizel yanacağı | 1 ton üçün 80 manat (2026-cı il 1 may tarixindən 2027-ci il 31 mart tarixinədək – 1,0 manat)
 2710 19 510 0 – 2710 19 680 0 | maye yanacaq | 1 ton üçün 1,0 manat
 2710 19 710 0 | sürtkü yağları və digər yağlar; emalın spesifik prosesləri üçün | 1 ton üçün 1,0 manat
 2710 19 750 0 | sürtkü yağları və digər yağlar: proseslərdə kimyəvi çevrilmələr üçün, 2710 19 710 0 alt yarımmövqeyində göstərilənlərdən başqa | 1 ton üçün 1,0 manat
@@ -114,8 +114,9 @@ Azərbaycan Respublikasının Vergi Məcəlləsinin 190.2-ci maddəsində göst�
 31. 23 iyul 2024-cü il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2024-cü il, “Xalq” qəzeti, 26 iyul 2024-cü il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 914)
 32. 3 mart 2025-ci il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 mart 2025-ci il, “Xalq” qəzeti, 8 mart 2025-ci il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 265)
 33. 21 may 2025-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 25 may 2025-ci il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 512)
-34. 30 dekabr 2025-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 dekabr 2025-ci il, “Azərbaycan” qəzeti, 31 dekabr 2025-ci il, № 275)
-35. 27 aprel 2026-cı il tarixli 118 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 aprel 2026-cı il, “Xalq” qəzeti, 29 aprel 2026-cı il, № 73)
+34. 30 dekabr 2025-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 dekabr 2025-ci il, “Azərbaycan” qəzeti, 31 dekabr 2025-ci il, № 275, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1260)
+35. 27 aprel 2026-cı il tarixli 118 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 aprel 2026-cı il, “Xalq” qəzeti, 29 aprel 2026-cı il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 382)
+36. 12 may 2026-cı il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2026-cı il, “Xalq” qəzeti, 16 may 2026-cı il, № 86, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 466)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 fevral 2020-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
@@ -295,9 +296,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2403 99 900 2 | qızdırılma nəticəsində istehlak edilən (buxar) tütün və tütün məhsulları | 1000 ədəd üçün 14,0 manat
     2403 99 900 4 | birdəfəlik istifadə üçün elektron siqaret, qəlyan və onların əvəzediciləri | 1 ədəd üçün 0,25 manat
 [^25]: 23 iyul 2024-cü il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”nin “2404 11 000 0” alt yarımmövqeyinə aid sətrin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütununda “14” rəqəmləri “16” rəqəmləri ilə əvəz edilmişdir.
-[^26]: 23 iyul 2024-cü il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”nin “2404 12 000 2” və “2404 19 000 2” alt yarımmövqelərinə aid sətirlərin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütununda “0,25” rəqəmləri “2” rəqəmi ilə əvəz edilmişdir.
-[^27]: 25 iyul 2019-cu il tarixli 326 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 12 110 0 alt yarımmövqeyinə aid sətrin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütununda “1 ton üçün 80 manat” sözləri “1 ton üçün 1,0 manat” sözləri ilə əvəz edilmişdir.
-[^28]: 26 avqust 2019-cu il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 12 410 0 kodu 2710 12 413 0 kodu ilə əvəz edilmişdir.
+[^26]: 12 may 2026-cı il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”nin “2404 12 000 1”, “2404 19 000 1” alt yarımmövqelərinə aid sətirləri ləğv edilmişdir.
+[^27]: 12 may 2026-cı il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”nin “2404 12 000 2” və “2404 19 000 2” alt yarımmövqelərinə aid sətirlərin “Mal mövqelərinin adları” sütunundan “birdəfəlik istifadə üçün elektron siqaret,” sözləri çıxarılmışdır.
+[^28]: 23 iyul 2024-cü il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”nin “2404 12 000 2” və “2404 19 000 2” alt yarımmövqelərinə aid sətirlərin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütununda “0,25” rəqəmləri “2” rəqəmi ilə əvəz edilmişdir.
+[^29]: 25 iyul 2019-cu il tarixli 326 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 12 110 0 alt yarımmövqeyinə aid sətrin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütununda “1 ton üçün 80 manat” sözləri “1 ton üçün 1,0 manat” sözləri ilə əvəz edilmişdir.
+[^30]: 26 avqust 2019-cu il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 12 410 0 kodu 2710 12 413 0 kodu ilə əvəz edilmişdir.
     26 avqust 2019-cu il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 12 413 0 və 2710 12 510 1 alt yarımmövqelərinə aid sətirlərin “Aksiz dərəcələri (ölçü vahidinə görə manatla)” sütununda “1 ton üçün 200 manat” sözləri “1 ton üçün 1,0 manat” sözləri ilə əvəz edilmişdir. (Bu Qərar 2019-cu il 1 sentyabr tarixindən tətbiq olunur və 90 (doxsan) gün müddətində qüvvədədir.)
     29 yanvar 2022-ci il tarixli 33 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 12 413 0” və “2710 12 510 1” alt yarımmövqelərinə aid sətirlərin “Aksiz dərəcələri (ölçü vahidinə görə manatla)” sütununda “200” rəqəmləri “1,0” rəqəmləri ilə əvəz edilmişdir. (Bu Qərar 2022-ci il 1 fevral tarixindən tətbiq edilir və 2022-ci il 1 iyun tarixinədək qüvvədədir.)
     23 iyun 2022-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”nin “2710 12 413 0”, “2710 12 510 1”, “2710 19 310 0 - 2710 19 480 0”, “2710 19 210 0- 2710 19 250 0” alt yarımmövqeləri yeni redaksiyada verilmişdir. (Bu Qərar 2022-ci il 21 iyun tarixindən tətbiq edilir və 2022-ci il 10 iyul tarixinədək qüvvədədir.)
@@ -310,7 +313,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     27 aprel 2026-cı il tarixli 118 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 12 413 0” alt yarımmövqeinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 12 413 0 | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox olmayan, 95-dən az oktan ədədi ilə | 1 ton üçün 200 manat (2025-ci il 1 iyun tarixinədək – 1,0 manat)
-[^29]: 29 fevral 2024-cü il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 12 510 1” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^31]: 29 fevral 2024-cü il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 12 510 1” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 12 510 1 | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox, 95-dən az oktan ədədi ilə | 1 ton üçün 200 manat
     21 may 2025-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 12 510 1” alt yarımmövqeinə aid sətir yeni redaksiyada verilmişdir.
@@ -319,7 +322,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     27 aprel 2026-cı il tarixli 118 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 12 510 1” alt yarımmövqeinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 12 510 1 | mühərrik benzinləri, aviasiya benzinləri istisna olmaqla, tərkibində qurğuşunun miqdarı 0,013 q/l-dən çox, 95-dən az oktan ədədi ilə | 1 ton üçün 200 manat (2025-ci il 1 iyun tarixinədək – 1,0 manat)
-[^30]: 30 dekabr 2022-ci il tarixli 457 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 0” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^32]: 30 dekabr 2022-ci il tarixli 457 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 0” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 19 210 0 | digər məqsədlər üçün kerosin | 1 ton üçün 80 manat
     31 yanvar 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 0” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
@@ -327,20 +330,20 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2710 19 210 1 | reaktiv mühərriklər üçün TC-1 markalı yanacaq | 1 ton üçün 80,0 manat (31.12.2023-cü il tarixinədək – 1,0 manat)
     3 mart 2025-ci il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 1” və “2710 19 210 9” alt yarımmövqelərinə aid sətirlərin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütunlarında “31.12.2024-cü” sözləri “31.12.2025-ci” sözləri ilə əvəz edilmişdir.
     30 dekabr 2025-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 1” alt yarımmövqeinə aid sətirin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütunlarında “31.12.2025-ci” sözləri “31.12.2026-cı” sözləri ilə əvəz edilmişdir.
-[^31]: 31 yanvar 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 9” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^33]: 31 yanvar 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 9” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 19 210 9 | reaktiv mühərriklər üçün digər yanacaq | 1 ton üçün 80,0 manat (31.12.2023-cü il tarixinədək – 1,0 manat)
     30 dekabr 2025-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 9” alt yarımmövqeinə aid sətirin “Aksiz dərəcələri (ölçü vahidinə görə, manatla)” sütunlarında “31.12.2025-ci” sözləri “31.12.2026-cı” sözləri ilə əvəz edilmişdir.
-[^32]: 12 aprel 2019-cu il tarixli 166 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 19 210 0 və 2710 19 250 0 alt yarımmövqelərinə aid sətir yeni redaksiyada verilmişdir. (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra (14.05.2019) qüvvəyə minir və 2020-ci il yanvarın 1-dək qüvvədədir.)
+[^34]: 12 aprel 2019-cu il tarixli 166 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə 2710 19 210 0 və 2710 19 250 0 alt yarımmövqelərinə aid sətir yeni redaksiyada verilmişdir. (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra (14.05.2019) qüvvəyə minir və 2020-ci il yanvarın 1-dək qüvvədədir.)
     Əvvəlki redaksiyada deyilirdi:
     2710 19 210 0 2710 19 250 0 | digər məqsədlər üçün kerosin | 1 ton üçün 80 manat
     23 avqust 2022-ci il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 210 0” alt yarımmövqeyinə aid sətirlər aşağıdakı redaksiyada verilmişdir. (Bu Qərar 2022-ci il 31 dekabr tarixinədək qüvvədədir.)
     əvvəlki redaksiyada deyilirdi:
     2710 19 210 0 2710 19 250 0 | digər məqsədlər üçün kerosin | 1 ton üçün 80 manat
-[^33]: 29 fevral 2024-cü il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 310 0–2710 19 480 0” alt yarımmövqeyinə aid sətirlər yeni redaksiyada verilmişdir.
+[^35]: 29 fevral 2024-cü il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 310 0–2710 19 480 0” alt yarımmövqeyinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 19 310 0 – 2710 19 480 0 | qazoyllar | 1 ton üçün 80 manat
-[^34]: 21 may 2025-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 421 0 – 2710 19 480 0” alt yarımmövqelərinə aid sətir yeni redaksiyada verilmişdir.
+[^36]: 21 may 2025-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 421 0 – 2710 19 480 0” alt yarımmövqelərinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2710 19 421 0 – 2710 19 480 0 | digər qazoyllar, o cümlədən dizel yanacağı | 1 ton üçün 80 manat (2024-cü il 31 dekabr tarixinədək – 1,0 manat)
     27 aprel 2026-cı il tarixli 118 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri”ndə “2710 19 421 0 – 2710 19 480 0” alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
