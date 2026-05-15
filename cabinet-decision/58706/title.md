@@ -42,7 +42,7 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 10. | Mütəxəssis | 1714
 11. | Elektrik, sürücü, operator | 1595
 12. | Xadimə | 1158
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 10 yanvar tarixli 5 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 10 yanvar tarixli 5 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə[^1]
 Bakı Beynəlxalq Multikulturalizm Mərkəzinin işçilərinin aylıq vəzifə maaşlarının
 CƏDVƏLİ
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
@@ -245,3 +245,8 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 9. | Xəzinədar, katibə, kompüter operatoru | 468
 10. | Gözətçi, xidməti otaqları yığışdıran və fəhlə kateqoriyasına aid edilən digər xidmətedici heyət | 430
 *Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 may 2026-cı il, “Azərbaycan” qəzeti, 19 may 2026-cı il, № 87, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 474) (Qüvvəyə minir)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin işçilərinin aylıq vəzifə maaşlarının cədvəli” ləğv ediləcək. (Qüvvəyə minir)
