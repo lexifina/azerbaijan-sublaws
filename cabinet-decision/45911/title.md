@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 25-ci maddəsinə və Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 28 fevral tarixli 73-1 nömrəli Qərarı ilə təsdiq edilmiş “Yoluxucu, parazitar və kütləvi qeyri-yoluxucu xəstəliklərin əmələ gəlməsi, yaxud yayılması təhlükəsi yarandıqda karantin-təşkilat, profilaktika və digər zəruri tədbirlərin görülməsi Qaydaları”na əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Müəyyən edilsin ki:
 1.1. 2026-cı il 1 iyul saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
-1.1.1. yük daşımaları istisna olmaqla, ölkə ərazisinə yerüstü nəqliyyatla giriş-çıxışın dayandırılması;[^2]
+1.1.1. yük daşımaları və dəmiryol nəqliyyatı vasitəsilə Azərbaycan Respublikası ilə Gürcüstan arasında sərnişin daşımaları istisna olmaqla, ölkə ərazisinə yerüstü nəqliyyatla giriş-çıxışın dayandırılması;[^2]
 1.1.2. ölkənin şəhər və rayonlarından yerustü və hava nəqliyyatı ilə sərnişin daşımalarının dayandırılması;[^3]
 1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Mingəçevir, Şəki, Lənkəran şəhərlərinin, Ağstafa, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba və Xaçmaz rayonlarının inzibati ərazisinə giriş-çıxışın dayandırılması;[^4]
 1.1.2-1. mədəniyyət obyektləri, eləcə də kinoteatrlar, teatrlar və konfrans zalları, istirahət və əyləncə məkanları, həmçinin uşaq əyləncə məkanları (bulvar və parkların ərazisində olanlar daxil olmaqla), habelə iri ticarət mərkəzlərinin nəzdindəki uşaq və digər əyləncə mərkəzləri, kinoteatrlar saat 00:00-dək fəaliyyət göstərir;[^5]
@@ -125,7 +125,8 @@ Fəaliyyətinə icazə verilən sahələr
 48. 23 iyun 2025-ci il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyun 2025-ci il, “Xalq” qəzeti, 24 iyun 2025-ci il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 600)
 49. 22 sentyabr 2025-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 sentyabr 2025-ci il, “Xalq” qəzeti, 23 sentyabr 2025-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 875)
 50. 19 dekabr 2025-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1252)
-51. 16 mart 2026-cı il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 mart 2026-cı il, “Azərbaycan” qəzeti, 17 mart 2026-cı il, № 49)
+51. 16 mart 2026-cı il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 mart 2026-cı il, “Azərbaycan” qəzeti, 17 mart 2026-cı il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 282)
+52. 20 may 2026-cı il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2026-cı il, “Xalq” qəzeti, 23 may 2026-cı il, № 91)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin mətnində “30 sentyabr saat 00:00-dək” sözləri “2 noyabr saat 06:00-dək” sözləri ilə əvəz edilmişdir.
@@ -162,6 +163,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     19 dekabr 2025-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “yanvar” sözü “aprel” sözü ilə əvəz edilmişdir.
     16 mart 2026-cı il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “aprel” sözü “iyul” sözü ilə əvəz edilmişdir.
 [^2]: 27 mart 2023-cü il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.1-ci yarımbəndində “və hava nəqliyyatı ilə” sözləri “nəqliyyatla” sözü ilə əvəz edilmişdir.
+    20 may 2026-cı il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.1-ci yarımbəndə “daşımaları” sözündən sonra “və dəmiryol nəqliyyatı vasitəsilə Azərbaycan Respublikası ilə Gürcüstan arasında sərnişin daşımaları” sözləri əlavə edilmişdir.
 [^3]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-ci, 1.1.2-1-ci, 1.1.6-cı, 1.1.13-cü, 1.2.1-ci, 1.2.4-cü, 1.2.6-cı yarımbəndlər və 1.3-cü bənd ləğv edilmişdir.
 [^4]: 13 oktyabr 2020-ci il tarixli 386 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
     14 oktyabr 2020-ci il tarixli 390 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci yarımbəndə “Kiş kəndinə,” sözlərindən sonra “Lənkəran rayonunun Şağlaküçə və Şıxəkəran kəndlərinə, Quba şəhərinə, Quba rayonunun Rustov və Zərdabi kəndlərinə” sözləri əlavə edilmişdir.
@@ -182,10 +184,10 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     1.1.15. Gəncə, Yevlax, Mingəçevir, Lənkəran, Şəki, Şirvan şəhərlərində və Göygöl, Samux, Sabirabad, Quba, Ağstafa, Biləsuvar, Xaçmaz, İsmayıllı, Qax, Zaqatala, Cəlilabad, Masallı rayonlarında 17 oktyabr saat 00:00-dan 19 oktyabr saat 06:00-dək, 24 oktyabr saat 00:00-dan 26 oktyabr saat 06:00-dək və 31 oktyabr saat 00:00-dan 2 noyabr saat 06:00-dək ictimai nəqliyyatın hərəkətinin dayandırılması.
     6 noyabr 2020-ci il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     1.1.15. Gəncə, Yevlax, Mingəçevir, Lənkəran, Şəki, Şirvan şəhərlərində və Göygöl, Samux, Sabirabad, Quba, Ağstafa, Biləsuvar, Xaçmaz, İsmayıllı, Qax, Zaqatala, Cəlilabad, Masallı rayonlarında 7 noyabr saat 00:00-dan 9 noyabr saat 06:00-dək, 14 noyabr saat 00:00-dan 16 noyabr saat 06:00-dək, 21 noyabr saat 00:00-dan 23 noyabr saat 06:00-dək və 28 noyabr saat 00:00-dan 30 noyabr saat 06:00-dək ictimai nəqliyyatın hərəkətinin dayandırılması;
     19 noyabr 2020-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     1.1.15. Gəncə, Yevlax, Mingəçevir, Şirvan şəhərlərinin, Göygöl, Samux, Sabirabad, Ağstafa rayonlarının inzibati ərazisində 7 noyabr saat 00:00-dan 9 noyabr saat 06:00-dək, 14 noyabr saat 00:00-dan 16 noyabr saat 06:00-dək, 21 noyabr saat 00:00-dan 23 noyabr saat 06:00-dək və 28 noyabr saat 00:00-dan 30 noyabr saat 06:00-dək ictimai nəqliyyatın hərəkətinin dayandırılması.
     25 dekabr 2020-ci il tarixli 511 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
