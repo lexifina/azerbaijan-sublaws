@@ -16,7 +16,7 @@ bu Fərmanın 2-ci bəndində Azərbaycan Respublikası Nazirlər Kabinetinin s�
 2.2. həmin Qanunun 3.2-ci, 11.4-cü (birinci halda) və 12.3-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^3]
 2.3. həmin Qanunun 5.1-ci və 11.4-cü (ikinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti həyata keçirir;[^4]
 2.4. həmin Qanunun 5.3-cü maddəsinin birinci və ikinci cümlələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Müdafiə Nazirliyi, Xarici İşlər Nazirliyi, Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Dövlət Təhlükəsizliyi Xidməti, "Azərbaycan Hava Yolları" Qapalı Səhmdar Cəmiyyəti, “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti və “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti həyata keçirirlər;[^5]
-2.5. həmin Qanunun 11.3-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Tarif (qiymət) Şurası həyata keçirir.
+2.5. həmin Qanunun 11.3-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti həyata keçirir. [^6]
 Heydər ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 avqust 2003-cü il
@@ -31,6 +31,7 @@ Bakı şəhəri, 4 avqust 2003-cü il
 7. 31 may 2022-ci il tarixli 1708 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 476)
 8. 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
 9. 5 may 2025-ci il tarixli 384 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2025-ci il, “Azərbaycan” qəzeti, 6 may 2025-ci il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 446)
+10. 20 may 2026-cı il tarixli 668 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2026-cı il, “Xalq” qəzeti, 21 may 2026-cı il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, I kitab, maddə 414)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 noyabr 2008-ci il tarixli 10 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bəndinin yeddinci abzasında "xəsarət" sözündən sonra "(yaralanma, travma, kontuziya)" sözləri əlavə edilmişdir.
@@ -51,3 +52,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 5 may 2025-ci il tarixli 384 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndə “Qanunun” sözündən sonra “3.2-ci,” sözləri əlavə edilmişdir.
 [^4]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
 [^5]: 31 may 2022-ci il tarixli 1708 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^6]: 20 may 2026-cı il tarixli 668 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bənddə “Respublikasının Tarif (qiymət) Şurası” sözləri “Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
