@@ -12,7 +12,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.7. 6.3-cü bənddə “kənarlaşdıqda” sözü “az olduqda” sözləri ilə əvəz edilsin;
 1.8. aşağıdakı məzmunda 6.3-1-ci bənd əlavə edilsin:
 “6.3-1. Dövlət büdcəsinin icrası prosesində dövlət büdcəsinin gəlirləri və onun kəsirinin maliyyələşdirilməsi üzrə faktiki daxilolmalar cari ilin rüblük göstəricilərinə görə Qanunun 17.1-ci maddəsinə uyğun olaraq müəyyən olunmuş göstəricilərdən 10 faiz və ya bu daxilolmalar Azərbaycan Respublikasının Dövlət Neft Fondundan dövlət büdcəsinə nəzərdə tutulmuş transfert istisna olmaqla, müəyyən olunmuş rüblük göstəricilərdən 5 faiz az olduqda, dövlət büdcəsinin icrasında ahəngdarlığın, habelə onun gəlirləri və xərcləri arasında tarazlığın pozulması təhlükəsi yarandıqda və həmin halların Qanunun 18.4-cü, 18.5-ci, 18.6-cı və 19.6-cı maddələrində nəzərdə tutulan dəyişikliklər aparılmaqla aradan qaldırılması mümkün olmadıqda, Azərbaycan Respublikasının Nazirlər Kabineti cari ilin dövlət büdcəsinə yenidən baxılaraq sekvestr tətbiq olunması və (və ya) dövlət büdcəsinin təsdiq olunmuş xərclərinin çatışmayan hissəsinin təmin edilməsi məqsədilə büdcə qaydasının tətbiqinin dayandırılması barədə qanunvericilik təşəbbüsü qaydasında oktyabr ayının 25-dən gec olmayaraq Azərbaycan Respublikasının Milli Məclisinə müraciət edilməsi ilə bağlı Azərbaycan Respublikası Maliyyə Nazirliyinin təklifi əsasında Azərbaycan Respublikasının Prezidenti qarşısında məsələ qaldırır.”.
-2. “Büdcə ili ərzində vahid xəzinə hesabında olan vəsaitin qalığının (sərbəst qalığın) idarəetməyə verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 6 aprel tarixli 62 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 4, maddə 389; 2011, № 7, maddə 746, № 12, maddə 1256, 2017, № 11, maddə 2165) aşağıdakı dəyişikliklər edilsin:
+2. “Büdcə ili ərzində vahid xəzinə hesabında olan vəsaitin qalığının (sərbəst qalığın) idarəetməyə verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 6 aprel tarixli 62 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 4, maddə 389; 2011, № 7, maddə 746, № 12, maddə 1256, 2017, № 11, maddə 2165) aşağıdakı dəyişikliklər edilsin: [^1]
 2.1. adında, 1-ci hissəsində “vahid xəzinə hesabında olan vəsaitin qalığının (sərbəst qalığın)” sözləri “vahid xəzinə hesabının sərbəst qalığının” sözləri ilə əvəz edilsin;
 2.2. həmin qərarla təsdiq edilmiş “Büdcə ili ərzində vahid xəzinə hesabında olan vəsaitin qalığının (sərbəst qalığın) idarəetməyə verilməsi Qaydaları” üzrə:
 2.2.1. adında “vahid xəzinə hesabında olan vəsaitin qalığının (sərbəst qalığın)” sözləri “vahid xəzinə hesabının sərbəst qalığının” sözləri ilə əvəz edilsin;
@@ -21,3 +21,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 27 oktyabr 2018-ci il
 № 468
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 may 2026-cı il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2026-cı il, “Xalq” qəzeti, 23 may 2026-cı il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 483)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 may 2026-cı il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndi ləğv edilmişdir.
