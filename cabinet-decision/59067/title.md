@@ -101,7 +101,7 @@ QAYDASI
 2.2. Rotasiya olunanla birgə yaşayan hər bir ailə üzvü üçün bu Qaydanın 2.1-ci bəndi ilə müəyyən edilən müvafiq kompensasiyanın 50 faizi məbləğində pul kompensasiyası ödənilir.
 2.3. Rotasiyanın tətbiq edildiyi vəzifədə qulluq müddəti ərzində ailə üzvlərinin tərkibində hər hansı dəyişiklik olduqda, rotasiya olunan bu barədə 10 (on) gündən gec olmayaraq, dövlət orqanının kadr qurumuna, strukturunda kadr qurumu nəzərdə tutulmayan dövlət orqanlarında isə kadr qurumunun funksiyalarını həyata keçirən kadr məsələləri üzrə məsul şəxsə məlumat verməlidir.
 2.4. Yaşadığı inzibati ərazi vahidindən 50 kilometrdən artıq uzaqlıqda yerləşən quruma qulluq keçmək üçün rotasiya olunan, lakin yaşayış yerini dəyişməyən dövlət qulluqçusuna yalnız bu Qaydanın 2.1-ci bəndində nəzərdə tutulan kompensasiya ödənilir.
-2.5. Azərbaycan Respublikası Əmək Məcəlləsinin 21-1-ci maddəsinin şərtləri nəzərə alınmaqla, Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində qulluq keçmək üçün rotasiya olunanlara bu Qaydanın 2.1-ci və 2.2-ci bəndlərinə uyğun ödənilən kompensasiyalara 1,5 əmsal tətbiq edilir.
+2.5. Azərbaycan Respublikası Əmək Məcəlləsinin 21-1-ci maddəsinin şərtləri nəzərə alınmaqla, Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində qulluq keçmək üçün rotasiya olunanlara bu Qaydanın 2.1-ci və 2.2-ci bəndlərinə uyğun ödənilən kompensasiyalara 1,5 əmsal tətbiq edilir.[^1] (Bu bənd 2027-ci il yanvarın 1-dən ləğv edilir.)
 3. Birdəfəlik ödəniş
 3.1. Rotasiya qaydasında yaşadığı inzibati ərazi vahidindən kənarda vəzifəyə keçirilən dövlət qulluqçularına ölkə üzrə müəyyən edilmiş minimum aylıq əməkhaqqının 3 (üç) misli məbləğində birdəfəlik ödəniş verilir.
 3.2. Birdəfəlik ödəniş yaşadığı inzibati ərazi vahidini dəyişən rotasiya olunana yeni inzibati ərazi vahidinə yerləşməsi üçün köç xərci və digər zəruri xərclərin ödənilməsi məqsədilə verilir.
@@ -110,3 +110,8 @@ QAYDASI
 4.1. Bu Qaydaya uyğun olaraq kompensasiya və birdəfəlik ödənişin verilməsi dövlət büdcəsi vəsaitləri hesabına həyata keçirilir.
 4.2. Bu Qaydanın qüvvəyə mindiyi günədək rotasiyanın tətbiq edildiyi sahələrə və vəzifələrə təyin edilən şəxslərə bu Qayda şamil edilmir.
 4.3. Bu Qaydanın 2.1-ci bəndində nəzərdə tutulan kompensasiyanın məbləğinə üç ildə bir dəfə yenidən baxılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2026-cı il, “Azərbaycan” qəzeti, 26 may 2026-cı il, № 92, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 481) (Bu Qərar 2027-ci il yanvarın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rotasiya qaydasında yaşadığı inzibati ərazi vahidindən kənarda vəzifəyə təyin olunan dövlət qulluqçularına kompensasiya və birdəfəlik ödəniş verilməsi Qaydası”nın 2.5-ci bəndi ləğv edilmişdir. (Bu bənd 2027-ci il yanvarın 1-dən qüvvəyə minir.)

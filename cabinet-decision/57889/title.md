@@ -12,7 +12,7 @@ Bakı şəhəri, 6 sentyabr 2024-cü il
 Gömrük orqanlarının vəzifəli şəxslərinin və onların ailəsinin yeni qulluq yerinə köçməsi, habelə əmlakının daşınması xərclərinin və birdəfəlik kompensasiyanın ödənilməsi
 QAYDASI
 1. Ümumi müddəa
-Bu Qayda Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”nin 59-cu maddəsinə əsasən hazırlanmışdır və gömrük orqanlarının vəzifəli şəxslərinin (bundan sonra - vəzifəli şəxs) və onların ailəsinin yeni qulluq yerinə köçməsi, habelə əmlakının daşınması xərclərinin və birdəfəlik kompensasiyanın ödənilməsi qaydasını müəyyən edir.
+Bu Qayda Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”nin 59-cu maddəsinə əsasən hazırlanmışdır və gömrük orqanlarının vəzifəli şəxslərinin (bundan sonra – vəzifəli şəxs) və onların ailəsinin yeni qulluq yerinə köçməsi, habelə əmlakının daşınması xərclərinin və birdəfəlik kompensasiyanın ödənilməsi qaydasını müəyyən edir.
 2. Yeni qulluq yerinə köçmə, habelə əmlakın daşınması xərclərinin və birdəfəlik kompensasiyanın məbləğləri
 2.1. Vəzifəli şəxsə və onun ailə üzvlərinə yeni qulluq yerinə köçməsi ilə əlaqədar aşağıdakı xərc və kompensasiyalar ödənilir:
 2.1.1. yeni qulluq yerinə köçməsi ilə əlaqədar nəqliyyat xərci;
@@ -48,13 +48,14 @@ Bu Qayda Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömr�
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 6 sentyabr tarixli 407 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 Gömrük orqanlarında qulluq yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan gömrük orqanlarının vəzifəli şəxslərinə və onların ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının ödənilməsi Qaydası və məbləği
 1. Ümumi müddəa
-Bu Qayda Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”nin 59-1-ci maddəsinə əsasən hazırlanmışdır və gömrük orqanlarında qulluq yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan gömrük orqanlarının vəzifəli şəxslərinə (bundan sonra - vəzifəli şəxs) və onların ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının ödənilməsi qaydasını və məbləğini müəyyən edir.
+1.1. Bu Qayda Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”nin 59-1-ci maddəsinə əsasən hazırlanmışdır və gömrük orqanlarında qulluq yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan gömrük orqanlarının vəzifəli şəxslərinə (bundan sonra – vəzifəli şəxs) və onların ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının ödənilməsi qaydasını və məbləğini müəyyən edir.
+1.2. Bu Qaydanın 2-ci hissəsi Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində xidmətdə olan gömrük orqanlarının işçilərinə və onların ailə üzvlərinə şamil edilmir.[^1] (Bu bənd 2027-ci il yanvarın 1-dən qüvvəyə minir.)
 2. Mənzil kirayəsi üçün pul kompensasiyasının məbləği
 2.1. Gömrük orqanlarında qulluq yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan vəzifəli şəxslərə qulluq keçdiyi dövr ərzində yaşayış məntəqəsindən asılı olaraq mənzil kirayəsi üçün pul kompensasiyası hər ay aşağıdakı məbləğlərdə ödənilir:
-2.1.1. Bakı şəhərində - 150 manat;
-2.1.2. Gəncə, Naxçıvan, Sumqayıt, Xırdalan şəhərləri və Abşeron rayonunda - 100 manat;
-2.1.3. başqa şəhər və rayon mərkəzlərində - 75 manat;
-2.1.4. digər yaşayış məntəqələrində - 55 manat.
+2.1.1. Bakı şəhərində – 150 manat;
+2.1.2. Gəncə, Naxçıvan, Sumqayıt, Xırdalan şəhərləri və Abşeron rayonunda – 100 manat;
+2.1.3. başqa şəhər və rayon mərkəzlərində – 75 manat;
+2.1.4. digər yaşayış məntəqələrində – 55 manat.
 2.2. Bu Qaydanın 2.1-ci bəndində qeyd olunan vəzifəli şəxsə onun hər bir ailə üzvünə görə həmin bənddə nəzərdə tutulan müvafiq kompensasiyaların 50 faizi məbləğində hər ay əlavə pul kompensasiyası ödənilir.
 2.3. Bu Qaydanın 2.1-ci və 2.2-ci bəndləri ilə müəyyən edilən ödənişlər “Nağdsız hesablaşmalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.
 3. Mənzil kirayəsi üçün pul kompensasiyasının ödənilməsi
@@ -69,3 +70,8 @@ Bu Qayda Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömr�
 3.5. Vəzifəli şəxsin ailə tərkibində dəyişikliklər baş verərsə, bu barədə həmin şəxs tərəfindən rəhbərliyə məruzə edilməli və pul kompensasiyası ilə bağlı müvafiq sənədlər bu Qaydanın 3.2-ci bəndinin tələbləri nəzərə alınmaqla təqdim edilməlidir.
 3.6. Mənzil kirayəsi üçün pul kompensasiyası vəzifəli şəxsin kirayə üçün faktiki ödədiyi haqq məbləğində, lakin bu Qaydanın 2-ci hissəsi ilə müəyyən edilmiş məbləğlərdən artıq olmamaq şərtilə ödənilir.
 3.7. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi tərəfindən xidməti yaşayış sahəsi ilə (digər yaşayış sahəsi ilə) təmin edilmiş vəzifəli şəxslərə mənzil kirayəsi üçün pul kompensasiyası ödənilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2026-cı il, “Azərbaycan” qəzeti, 26 may 2026-cı il, № 92, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 481) (Bu Qərar 2027-ci il yanvarın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə – “Gömrük orqanlarında qulluq yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan gömrük orqanlarının vəzifəli şəxslərinə və onların ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının ödənilməsi Qaydası və məbləği”nın 1-ci hissəsinin mətni 1.1-ci bənd hesab edilmişdir və yeni məzmunda 1.2-ci bənd əlavə edilmişdir. (Bu bənd 2027-ci il yanvarın 1-dən qüvvəyə minir.)

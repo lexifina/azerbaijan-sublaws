@@ -11,13 +11,14 @@ Bakı şəhəri, 4 sentyabr 2024-cü il
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 4 sentyabr tarixli 391 nömrəli Qərarı ilə təsdiq edilmişdir.
 Yaşayış yerindən kənarda yerləşən vergi orqanında xidmətə qəbul olunması və ya vergi orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar olaraq yaşayış yeri olmayan vergi orqanının vəzifəli şəxsinə və onun ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının verilməsi Qaydası və məbləği
 1. Ümumi müddəa
-Bu Qayda Azərbaycan Respublikasının 2001-ci il 12 iyun tarixli 141-IIQ nömrəli Qanunu ilə təsdiq edilmiş “Dövlət vergi orqanlarında xidmət haqqında Əsasnamə”nin 54-6-cı maddəsinə əsasən hazırlanmışdır və yaşayış yerindən kənarda yerləşən vergi orqanında xidmətə qəbul olunması və ya vergi orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar olaraq yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan vergi orqanının vəzifəli şəxsinə və onun ailə üzvlərinə xidmət keçdiyi dövr ərzində müvəqqəti yaşayış sahəsi üçün yaşayış məntəqəsindən asılı olaraq mənzil kirayəsi üçün pul kompensasiyasının verilməsi qaydasını və məbləğini müəyyən edir.
+1.1. Bu Qayda Azərbaycan Respublikasının 2001-ci il 12 iyun tarixli 141-IIQ nömrəli Qanunu ilə təsdiq edilmiş “Dövlət vergi orqanlarında xidmət haqqında Əsasnamə”nin 54-6-cı maddəsinə əsasən hazırlanmışdır və yaşayış yerindən kənarda yerləşən vergi orqanında xidmətə qəbul olunması və ya vergi orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar olaraq yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan vergi orqanının vəzifəli şəxsinə və onun ailə üzvlərinə xidmət keçdiyi dövr ərzində müvəqqəti yaşayış sahəsi üçün yaşayış məntəqəsindən asılı olaraq mənzil kirayəsi üçün pul kompensasiyasının verilməsi qaydasını və məbləğini müəyyən edir.
+1.2. Bu Qaydanın 2-ci hissəsi Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində xidmətdə olan vergi orqanlarının vəzifəli şəxslərinə və onların ailə üzvlərinə şamil edilmir.[^1] (Bu bənd 2027-ci il yanvarın 1-dən qüvvəyə minir.)
 2. Mənzil kirayəsi üçün pul kompensasiyasının məbləği
 2.1. Yaşayış yerindən kənarda yerləşən vergi orqanında xidmətə qəbul olunması və ya vergi orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar olaraq yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan vergi orqanının vəzifəli şəxsinə xidmət keçdiyi dövr ərzində müvəqqəti yaşayış sahəsi üçün yaşayış məntəqəsindən asılı olaraq mənzil kirayəsi üçün pul kompensasiyası hər ay aşağıdakı məbləğlərdə verilir:
-2.1.1. Bakı şəhərində - 150 manat;
-2.1.2. Gəncə, Naxçıvan, Sumqayıt, Xırdalan şəhərləri və Abşeron rayonunda - 100 manat;
-2.1.3. başqa şəhər və rayon mərkəzlərində - 75 manat;
-2.1.4. digər yaşayış məntəqələrində - 55 manat.
+2.1.1. Bakı şəhərində – 150 manat;
+2.1.2. Gəncə, Naxçıvan, Sumqayıt, Xırdalan şəhərləri və Abşeron rayonunda – 100 manat;
+2.1.3. başqa şəhər və rayon mərkəzlərində – 75 manat;
+2.1.4. digər yaşayış məntəqələrində – 55 manat.
 2.2. Bu Qaydanın 2.1-ci bəndində qeyd olunan vəzifəli şəxsə onun hər bir ailə üzvünə görə həmin bənddə nəzərdə tutulan müvafiq kompensasiyaların 50 faizi məbləğində əlavə pul kompensasiyası verilir.
 2.3. Bu Qaydanın 2.1-ci və 2.2-ci bəndləri ilə müəyyən edilmiş ödənişlər “Nağdsız hesablaşmalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.
 3. Mənzil kirayəsi üçün pul kompensasiyasının verilməsi
@@ -30,3 +31,8 @@ Bu Qayda Azərbaycan Respublikasının 2001-ci il 12 iyun tarixli 141-IIQ nömr�
 3.4. Bu Qaydanın 3.1-ci bəndinə uyğun olaraq tələb olunan sənədlərin və ya məlumatların “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinə əsasən Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar vergi orqanının vəzifəli şəxsindən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi vergi orqanının vəzifəli şəxsinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya vergi orqanının vəzifəli şəxsi tərəfindən təmin edilir.
 3.5. Mənzilin kirayəsi üçün pul kompensasiyası vergi orqanının vəzifəli şəxsinin təqdim etdiyi müqavilədə nəzərdə tutulan kirayə haqqı məbləğində, lakin bu Qaydanın 2-ci hissəsi ilə müəyyən edilmiş məbləğlərdən artıq olmamaq şərti ilə verilir.
 3.6. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən xidməti yaşayış sahəsi ilə (digər yaşayış sahəsi ilə) təmin edilmiş vergi orqanının vəzifəli şəxsinə mənzil kirayəsi üçün pul kompensasiyası verilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2026-cı il, “Azərbaycan” qəzeti, 26 may 2026-cı il, № 92, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 481) (Bu Qərar 2027-ci il yanvarın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşayış yerindən kənarda yerləşən vergi orqanında xidmətə qəbul olunması və ya vergi orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar olaraq yaşayış yeri olmayan vergi orqanının vəzifəli şəxsinə və onun ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının verilməsi Qaydası və məbləği”nin 1-ci hissəsinin mətni 1.1-ci bənd hesab edilmişdir və yeni məzmunda 1.2-ci bənd əlavə edilmişdir. (Bu bənd 2027-ci il yanvarın 1-dən qüvvəyə minir.)

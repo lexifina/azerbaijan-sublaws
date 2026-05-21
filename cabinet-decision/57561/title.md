@@ -12,13 +12,14 @@ Bakı şəhəri, 25 iyul 2024-cü il
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Ədliyyə orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun 23.4-1-ci maddəsinə əsasən hazırlanmışdır və ədliyyə orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan ədliyyə orqanları işçilərinə və onların ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının məbləğini və ödənilməsi qaydasını müəyyən edir.
-1.2. Mənzil kirayəsi üçün pul kompensasiyası ədliyyə orqanlarının işçilərinə (bundan sonra - ədliyyə işçisi) və onların ailə üzvlərinə verilir.
+1.2. Mənzil kirayəsi üçün pul kompensasiyası ədliyyə orqanlarının işçilərinə (bundan sonra – ədliyyə işçisi) və onların ailə üzvlərinə verilir.
+1.3. Bu Qaydanın 2-ci hissəsi Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində xidmətdə olan ədliyyə orqanlarının işçilərinə və onların ailə üzvlərinə şamil edilmir.[^1] (Bu bənd 2027-ci il yanvarın 1-dən qüvvəyə minir.)
 2. Mənzil kirayəsi üçün pul kompensasiyasının məbləği
 2.1. Ədliyyə orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan ədliyyə işçisinə və onun ailə üzvlərinə qulluq keçdiyi dövr ərzində yaşayış məntəqəsindən asılı olaraq, mənzil kirayəsi üçün pul kompensasiyası hər ay aşağıdakı məbləğlərdə ödənilir:
-2.1.1. Bakı şəhərində - 150 manat;
+2.1.1. Bakı şəhərində – 150 manat;
 2.1.2. Gəncə, Naxçıvan, Sumqayıt, Xırdalan şəhərləri və Abşeron rayonunda – 100 manat;
-2.1.3. başqa şəhər və rayon mərkəzlərində - 75 manat;
-2.1.4. digər yaşayış məntəqələrində - 55 manat.
+2.1.3. başqa şəhər və rayon mərkəzlərində – 75 manat;
+2.1.4. digər yaşayış məntəqələrində – 55 manat.
 2.2. Ədliyyə işçisinə onun hər bir ailə üzvünə görə bu Qaydanın 2.1-ci bəndində göstərilən müvafiq kompensasiyaların 50 faizi məbləğində hər ay əlavə pul kompensasiyası ödənilir.
 2.3. Bu Qaydanın 2.1-ci və 2.2-ci bəndləri ilə müəyyən edilmiş ödənişlər “Nağdsız hesablaşmalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.
 3. Mənzil kirayəsi üçün pul kompensasiyasının ödənilməsi
@@ -32,3 +33,8 @@ QAYDASI
 3.4. Bu Qaydanın 3.1-ci bəndi ilə müəyyən edilmiş sənədlər hər il yenidən toplanaraq təqdim edilməlidir (bu Qaydanın 3.2-ci bəndinin tələbləri nəzərə alınmaqla).
 3.5. Ədliyyə işçisinin ailə tərkibində dəyişikliklər baş verərsə, bu barədə işçi tərəfindən rəhbərliyə məruzə edilməli və pul kompensasiyası ilə bağlı müvafiq sənədlər təqdim olunmalıdır (bu Qaydanın 3.2-ci bəndinin tələbləri nəzərə alınmaqla).
 3.6. Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən xidməti yaşayış sahəsi ilə (digər yaşayış sahəsi ilə) təmin edilmiş ədliyyə işçilərinə mənzil kirayəsi üçün pul kompensasiyası ödənilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2026-cı il, “Azərbaycan” qəzeti, 26 may 2026-cı il, № 92, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 481) (Bu Qərar 2027-ci il yanvarın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 may 2026-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ədliyyə orqanlarında xidmət yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan ədliyyə orqanları işçilərinə və onların ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının məbləği və ödənilməsi Qaydası”na yeni məzmunda 1.3-cü bənd əlavə edilmişdir. (Bu bənd 2027-ci il yanvarın 1-dən qüvvəyə minir.)
