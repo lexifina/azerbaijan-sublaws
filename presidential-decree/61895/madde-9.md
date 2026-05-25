@@ -1,0 +1,6 @@
+Maddə 9
+Məlumatların və sənədlərin istifadəsinə dair məhdudiyyətlər
+9.1. Əgər məlumatları və ya sənədləri təqdim edən Tərəfin səlahiyyətli orqanı onların açıqlanmasını arzuolunmaz hesab edirsə, Tərəfin səlahiyyətli orqanı digər Tərəfin səlahiyyətli orqanından alınmış məlumatların və sənədlərin konfidensiallığını təmin edir.
+9.2. Bu Saziş əsasında edilmiş sorğunun nəticəsində alınmış məlumat və sənədlər, onları təqdim edən Tərəfin səlahiyyətli orqanının əvvəlcədən yazılı razılığı olmadan, sorğu edildiyi və təqdim edildiyi məqsədlərdən başqa digər məqsədlər üçün istifadə edilə bilməz. Belə sənəd və məlumatları digər məqsədlər üçün istifadə etdikdə, Sorğu edən Tərəfin səlahiyyətli orqanı onların istifadəsinə dair Sorğu edilən Tərəfin səlahiyyətli orqanının müəyyən etdiyi məhdudiyyətlərə riayət edir.
+9.3. Bu Saziş əsasında Tərəfin səlahiyyətli orqanının aldığı məlumatların və sənədlərin üçüncü tərəfə ötürülməsi üçün bu məlumatları və sənədləri təmin edən Tərəfin səlahiyyətli orqanından əvvəlcədən yazılı razılıq tələb olunur.
+9.4. Bu Saziş çərçivəsində qəbul edilən məlumat və sənədlər, onun ötürülmə məqsədi üçün zəruri olan müddətdən artıq saxlanılmır və Tərəflərin Dövlətlərinin milli qanunvericiliyinə uyğun olaraq məhv edilir.

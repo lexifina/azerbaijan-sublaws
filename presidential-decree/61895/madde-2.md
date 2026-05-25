@@ -1,0 +1,22 @@
+Maddə 2
+Əməkdaşlıq sahələri
+2.1. Tərəflər öz səlahiyyətləri çərçivəsində və öz Dövlətlərinin milli qanunvericiliklərinə və bu Sazişə uyğun olaraq aşağıdakı cinayətlərin qarşısının alınması, aşkar olunması, aradan qaldırılması və açılması sahəsində əməkdaşlıq edirlər:
+2.1.1. həyat və sağlamlıq, şəxsiyyətin azadlığı və ləyaqəti əleyhinə cinayətlər;
+2.1.2. narkotik vasitələrin, psixotrop maddələrin və onların prekursorlarının qanunsuz dövriyyəsi;
+2.1.3. güclü təsir edən, zəhərli, zəhərləyici, radioaktiv, partlayıcı maddələr və qurğular, hərbi silah və avadanlıqlar, odlu silah və ya döyüş sursatı, nüvə, kimyəvi, bioloji və digər kütləvi qırğın silah növləri ilə, habelə kütləvi qırğın silahlarının hazırlanmasında istifadə oluna bilən və Tərəflərin dövlətlərinin gömrük sərhədlərindən keçirilməsinin xüsusi qaydaları müəyyən edilmiş material və avadanlıqlarla bağlı və ya onlarla törədilmiş cinayətlər;
+2.1.4. insan alveri, məcburi əmək və qanunsuz miqrasiya;
+2.1.5. cinayət yolu ilə əldə edilmiş əmlakı leqallaşdırma;
+2.1.6. tarixi, mədəni və arxeoloji əhəmiyyəti olan əşyaların, abidələrin, incəsənət əsərlərinin və mühüm dəyərə malik digər materialların, habelə qiymətli metalların və qiymətli daşların oğurlanması və ya qanunsuz dövriyyəsi;
+2.1.7. mülkiyyət əleyhinə cinayətlər;
+2.1.8. əqli mülkiyyət əleyhinə cinayətlər;
+2.1.9. ekoloji cinayətlər;
+2.1.10. Tərəflərin Dövlətlərinin milli qanunvericiliyinə əsasən, qanunla mülki dövriyyədə olmasına yol verilməyən (mülki dövriyyədən çıxarılmış) əşyaları qanunsuz olaraq hazırlama, əldəetmə, saxlama, daşıma, gəzdirmə, ötürmə və ya satma cinayətləri;
+2.1.11. rəsmi sənədləri, dövlət təltiflərini, möhürləri, ştampları, blankları saxtalaşdırma, qanunsuz hazırlama, satma və ya saxta sənədlərdən istifadə etmə;
+2.1.12. saxta pul və ya qiymətli kağızlar, eləcə də saxta ödəniş alətlərini və ya qiymətli kağız sayılmayan ödəniş sənədlərini hazırlama, əldə etmə və ya satma;
+2.1.13. pasportların, yol sənədlərinin, vizaların, sürücülük vəsiqələrinin, nəqliyyat vasitələrinə dair sənədlərin və digər oxşar rəsmi sənədlərin saxtalaşdırılması;
+2.1.14. mütəşəkkil cinayətkarlığın digər növləri.
+2.2. Tərəflər, həmçinin öz səlahiyyətləri çərçivəsində öz Dövlətlərinin milli qanunvericiliklərinə və bu Sazişə uyğun olaraq aşağıdakı sahələrdə əməkdaşlıq edirlər:
+2.2.1. ictimai asayişin qorunması və ictimai təhlükəsizliyin təmin olunması;
+2.2.2. elmi tədqiqat fəaliyyəti, informasiya və telekommunikasiya sistemlərinin inkişafı, rabitə vasitələri və sistemlərinin, xüsusi vasitələrin, texnika və avadanlıqların tətbiqi və istifadəsi;
+2.2.3. mövcud imkanlara və resurslara uyğun olaraq iş təcrübəsinin mübadiləsi, o cümlədən kadrların ixtisasının artırılması, hazırlığının və peşəkarlığının artırılması üçün təlimlərin, iş təcrübələrinin, məsləhətləşmələrin, seminarların və kursların təşkili və keçirilməsi.
+2.3. Tərəflər arasında əməkdaşlıq fərdi məlumatların mübadiləsini əhatə etmir.
