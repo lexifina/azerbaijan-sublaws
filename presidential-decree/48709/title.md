@@ -12,3 +12,8 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 dekabr 2021-ci il
 № 1510
 *Əlavələr dərc edilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 mart 2023-cü il tarixli nömrəli 2059 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 mart 2023-cü il, “Xalq” qəzeti, 5 mart 2023-cü il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 354)
+2. 13 noyabr 2023-cü il tarixli nömrəli 2347 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1501)
+3. 23 fevral 2026-cı il tarixli 603 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 122)
+4. 25 may 2026-cı il tarixli 672 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2026-cı il, “Xalq” qəzeti, 26 may 2026-cı il, № 92)
