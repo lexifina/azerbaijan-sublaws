@@ -29,7 +29,7 @@ QAYDASI
 1.5. Agentliyin vəsaiti onun dövlət sifarişi əsasında ayrılan məqsədli vəsaitləri, büdcədənkənar vəsaitləri, o cümlədən cəlb etdiyi kreditlər, qrantlar, ianələr, bu Qaydanın 9.1-ci bəndində qeyd edilən, eləcə də qanunla qadağan edilməyən digər mənbələrdən daxil olan vəsaitlər hesabına formalaşır.
 1.6. Agentliyin vəsaitindən, bu Qaydanın 1.2-ci bəndində qeyd edilən məqsədlərə uyğun olaraq, aşağıdakı istiqamətlər üzrə istifadə olunur:
 1.6.1. ölkənin rəqəmsal infrastrukturunun qurulması, yerli rəqəmsal texnologiyaların, eləcə də rəqəmsal platformaların, həllərin, tətbiqlərin və kontentlərin hazırlanması;
-1.6.2. informasiya infrastrukturunun informasiya təhlükəsizliyinin təmini, eləcə də elektron təhlükələrin qabaqlanması və ya qarşısının alınması üçün rəqəmsal məhsulların (rəqəmsal və ya elektron mühitdə müasir, o cümlədən də rəqəmsal texnologiyalar əsasında (rəqəmsal formatda) yaradılan, təqdim edilən, saxlanılan və istifadə olunan məhsul və ya xidmət) hazırlanmasının dəstəklənməsi;
+1.6.2. informasiya infrastrukturunun informasiya təhlükəsizliyinin təmini, eləcə də kibertəhlükələrin qabaqlanması və ya qarşısının alınması üçün rəqəmsal məhsulların (rəqəmsal və ya elektron mühitdə müasir, o cümlədən də rəqəmsal texnologiyalar əsasında (rəqəmsal formatda) yaradılan, təqdim edilən, saxlanılan və istifadə olunan məhsul və ya xidmət) hazırlanmasının dəstəklənməsi;[^4]
 1.6.3. xidmətlərin rəqəmsallaşdırılması yolu ilə əlçatanlığının və keyfiyyətinin artırılması;
 1.6.4. fərdi məlumatların işlənilməsi və mühafizəsi ilə bağlı proseslərin rəqəmsallaşdırılması;
 1.6.5. innovasiya təşəbbüskarlığının təbliğinin həyata keçirilməsi və belə təşəbbüslərin dəstəklənməsi;
@@ -197,6 +197,7 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 avqust 2023-cü il tarixli 2281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2023-cü il, “Xalq” qəzeti, 3 avqust 2023-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1148)
 2. 10 yanvar 2025-ci il tarixli 280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 yanvar 2025-ci il, “Xalq” qəzeti, 11 yanvar 2025-ci il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 20)
+3. 2 iyun 2026-cı il tarixli 676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 iyun 2026-cı il, “Xalq” qəzeti, 3 iyun 2026-cı il, № 95, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 497)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 yanvar 2025-ci il tarixli 280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın adında və 1-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində İnnovasiya və Rəqəmsal İnkişaf” sözləri ilə əvəz edilmişdir.
@@ -313,3 +314,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     8. Yekun müddəalar
     8.1. Müvəkkil kredit təşkilatının Agentliyin hesabına qaytardığı kredit vəsaitindən, habelə digər daxilolmalardan Agentliyin Nizamnaməsinə uyğun olaraq onun hüquq və vəzifələrinin həyata keçirilməsi və bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş sahələrin maliyyələşdirilməsi üçün istifadə edilir.
     8.2. Agentliyin maliyyə vəsaiti hesabına həyata keçirilən layihələr və hazırlanan məhsullar barədə informativ və təbliğat materiallarında onların Agentliyin dəstəyi ilə həyata keçirilməsi qeydi olmalıdır.
+[^4]: 2 iyun 2026-cı il tarixli 676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində İnnovasiya və Rəqəmsal İnkişaf Agentliyinin vəsaitindən istifadə Qaydası”nın 1.6.2-ci yarımbəndində “elektron təhlükələrin” sözləri “kibertəhlükələrin” sözü ilə əvəz edilmişdir.

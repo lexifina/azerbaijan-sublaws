@@ -7,7 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4. “Feldyeger rabitəsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2003-cü il 4 avqust tarixli 903 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 8, maddə 432; 2007, № 6, maddə 601; 2008, № 9, maddə 797, № 11, maddələr 966, 969; 2014, № 4, maddə 364; 2018, № 7, maddə 1472) 2.4-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilsin.
 5. “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2004-cü il 26 may tarixli 65 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 5, maddə 338; 2017, № 4, maddə 533) 2.3-cü və 2.5-ci bəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilsin.
 6. “Fitosanitar nəzarəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 2 avqust tarixli 441 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 8, maddə 667; 2007, № 6, maddə 613; 2010, № 3, maddə 186, № 5, maddə 402; 2014, № 11, maddə 1393; 2015, № 2, maddə 133; 2016, № 6, maddə 1041, № 12, maddə 2094; 2018, № 4, maddə 673, № 12 (I kitab), maddə 2554; 2019, № 2, maddə 248, № 5, maddə 864; 2020, № 5, maddə 562) 2.4-1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilsin.
-7. “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Elektron Təhlükəsizlik Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 5 mart tarixli 833 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 3, maddə 235; 2014, № 9, maddə 1027; 2017, № 3, maddə 353; 2018, № 9, maddə 1839; 2019, № 3, maddə 410, № 12, maddə 1928; 2021, № 12, maddə 1430) aşağıdakı dəyişikliklər edilsin:
+7. “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Elektron Təhlükəsizlik Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 5 mart tarixli 833 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 3, maddə 235; 2014, № 9, maddə 1027; 2017, № 3, maddə 353; 2018, № 9, maddə 1839; 2019, № 3, maddə 410, № 12, maddə 1928; 2021, № 12, maddə 1430) aşağıdakı dəyişikliklər edilsin:[^1]
 7.1. adında və 1-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilsin;
 7.2. həmin Fərmanla təsdiq edilmiş “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Elektron Təhlükəsizlik Xidməti haqqında Əsasnamə” üzrə:
 7.2.1. adında, 1.1-ci və 1.2-ci bəndlərdə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilsin;
@@ -16,4 +16,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 may 2022-ci il
-№1708
+№ 1708
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 iyun 2026-cı il tarixli 676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 iyun 2026-cı il, “Xalq” qəzeti, 3 iyun 2026-cı il, № 95, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 497)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 iyun 2026-cı il tarixli 676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci bənd ləğv edilmişdir.

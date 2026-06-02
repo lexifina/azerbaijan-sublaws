@@ -250,7 +250,7 @@ QAYDALARI
 7.1.8. elektron xidmətlərin, eləcə də inteqrasiya olunan dövlət informasiya ehtiyatının və sisteminin təhlükəsiz, dayanıqlı və fasiləsiz fəaliyyətini elektron xidmət təminatçısından, dövlət informasiya ehtiyatının və sisteminin sahibindən, operatorundan və iştirakçısından tələb etmək;[^34]
 7.1.9. bütün dövlət qurumları tərəfindən istifadəsi nəzərdə tutulan yardımçı dövlət informasiya sistemlərinin siyahısını müəyyən etmək və vahid həllərin tətbiqi ilə bağlı aidiyyəti üzrə təkliflər vermək;
 7.1.10. inteqrasiya olunan dövlət informasiya ehtiyatının və sisteminin sahibi və ya operatoru tərəfindən normativ hüquqi aktların tələbləri pozulduqda və ya dövlət informasiya ehtiyatının və sisteminin fəaliyyətini ləngidəcək, dayandıracaq və ya onlara zərər vura biləcək davranışlara yol verildikdə, məlumat mübadiləsinin bu nöqsanlar aradan qaldırılanadək dayandırılmasını tələb etmək;
-7.1.11. yaranan elektron təhlükələr barədə aidiyyəti dövlət qurumlarına məlumat vermək və birgə tədbirlər həyata keçirmək;
+7.1.11. yaranan kibertəhlükələr barədə aidiyyəti dövlət qurumlarına məlumat vermək və birgə tədbirlər həyata keçirmək;[^35]
 7.1.12. fərdi məlumatların konfidensiallığının və onların mühafizəsi ilə bağlı tələblərin pozulmasına səbəb olan faktlar aşkarlandıqda onların aradan qaldırılması üçün aidiyyəti qurumlarla birgə tədbirlər görmək;
 7.1.13. dövlət xidmətlərinin həyata keçirilməsi üçün zəruri olan informasiya sistemləri və ehtiyatlarının saxlanmasını həyata keçirən data mərkəzlərin təkmilləşdirilməsi ilə bağlı təkliflər vermək, onların həyata keçirilməsinə nəzarət etmək;
 7.1.14. dövlət xidmətlərinin elektronlaşdırılması ilə bağlı prioritetlərin müəyyən edilməsinə dair Azərbaycan Respublikasının Prezidentinə təkliflər vermək, elektron xidmətlərin “bir pəncərə” prinsipi əsasında EHİS vasitəsilə göstərilməsini təşkil etmək;
@@ -274,6 +274,7 @@ QAYDALARI
 3. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
 4. 28 sentyabr 2024-cü il tarixli 199 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 sentyabr 2024-cü il, “Xalq” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1004)
 5. 12 avqust 2025-ci il tarixli 474 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2025-ci il, “Xalq” qəzeti, 13 avqust 2025-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 759)
+6. 2 iyun 2026-cı il tarixli 676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 iyun 2026-cı il, “Xalq” qəzeti, 3 iyun 2026-cı il, № 95, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 497)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 avqust 2025-ci il tarixli 474 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci və 3-cü hissələr ləğv edilmişdir.
@@ -320,3 +321,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^34]: 12 avqust 2025-ci il tarixli 474 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın 7.1.8-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     7.1.8. inteqrasiya olunan dövlət informasiya ehtiyatının və sisteminin təhlükəsiz, dayanıqlı və fasiləsiz fəaliyyətini informasiya ehtiyatının və sisteminin iştirakçısından tələb etmək;
+[^35]: 2 iyun 2026-cı il tarixli 676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın 7.1.11-ci yarımbəndində “elektron təhlükələr” sözləri “kibertəhlükələr” sözü ilə əvəz edilmişdir.
