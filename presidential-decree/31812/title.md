@@ -27,4 +27,5 @@ ________________________
 8. 7 may 2021-ci il tarixli 1330 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 437)
 9. 26 iyul 2022-ci il tarixli 1764 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3 maddə 366)
 10. 27 mart 2023-cü il tarixli 2071 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3 maddə 367)
-11. 2 iyun 2026-cı il tarixli 677 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2026-cı il, “Xalq” qəzeti, 4 iyun 2026-cı il, № 96)
+11. 2 iyun 2026-cı il tarixli 677 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2026-cı il, “Xalq” qəzeti, 4 iyun 2026-cı il, № 96, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 498)
+12. 6 iyul 2026-cı il tarixli 712 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 634)
