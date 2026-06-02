@@ -179,8 +179,7 @@ QAYDALARI
 16.6. Ərizəçi bu Qaydaların 4-cü hissəsinə uyğun olaraq Agentlikdə nəzəri bilik imtahanından keçməlidir.
 16.7. Ərizəçilər hava şarında kapitan pilot qismində veriləcək imtiyazlara uyğun şəkildə prosedurları və manevrləri yerinə yetirmək bacarığını nümayiş etdirməli və bununla praktiki bacarıq testini keçməlidirlər.
 16.8. Ərizəçi Sinif 2 tibbi sertifikata malik olmalıdır.
-17. Naviqator (şturman), bort mühəndisi, bort radiooperatoru və uçuş
-dispetçerinə şəhadətnamələrin verilməsinə dair tələblər
+17. Naviqator (şturman), bort mühəndisi, bort radiooperatoru və uçuş dispetçerinə şəhadətnamələrin verilməsinə dair tələblər
 17.1. Ərizəçi naviqator (şturman), bort mühəndisi, bort radiooperatoru və uçuş dispetçeri şəhadətnaməsini əldə etmək üçün nəzəri bilik, təcrübə, bacarıq və bu Qaydalara uyğun olaraq tibbi yararlılıq tələblərinə cavab verməlidir.
 17.2. Naviqator (şturman), bort radiooperatoru və bort mühəndisi şəhadətnaməsinin verilməsi üçün yaşı 18-dən az olmayan şəxslər müraciət etmək hüququna malikdirlər.
 17.3. Müraciət etdikdə uçuş dispetçerinin yaşı 21-dən az olmamalıdır.
@@ -194,16 +193,14 @@ dispetçerinə şəhadətnamələrin verilməsinə dair tələblər
 17.9. Ərizəçinin Agentlik tərəfindən şəhadətnamə verilmiş və təyin edilmiş bort mühəndisinin nəzarəti altında müvafiq sahələrdə bort mühəndisi vəzifələrinin icrası üzrə verilmiş əməliyyat təcrübəsi olmalıdır.
 17.10. Bort mühəndisinə münasibətdə bacarıqların nümayişi zamanı tələb olunan hər hansı prosedurların yerinə yetirilməsi üçün uçuşu imitasiya edən təlim qurğularından istifadə onların tapşırığa uyğun olmasını müəyyən edən Agentlik tərəfindən təsdiqlənir.
 17.11. Bort mühəndisi şəhadətnaməsi sahibinin həmin şəhadətnamənin imtiyazlarından istifadə etmək səlahiyyətinə malik olduğu hava gəmilərinin növləri ya şəhadətnaməyə daxil edilir, ya da Agentlik tərəfindən müəyyən edilir.
-18. Havada hərəkəti idarəetmə tələbə-dispetçeri şəhadətnaməsinin
-verilməsinə dair tələblər
+18. Havada hərəkəti idarəetmə tələbə-dispetçeri şəhadətnaməsinin verilməsinə dair tələblər
 18.1. Şəhadətnamənin sahibi iş yerində təlim üzrə təlimatçının nəzarəti altında şəhadətnamədə olan ixtisas qeydlərinə və ixtisas qeydi təsdiqlərinə uyğun olaraq hava hərəkətinə nəzarət xidmətləri göstərmək və ixtisas qeydi təsdiqi üçün təlim keçmək hüququna malikdir.
 18.2. Ərizəçiyə dair tələblər aşağıdakılardır:
 18.2.1. yaşı 21-dən az olmalıdır;
 18.2.2. şəhadətnamədə olan ixtisas qeydlərinə və (və ya) əlavə qeydlərə uyğun olaraq təsdiq olunmuş təlim təşkilatında ilkin təlimi uğurla başa vurmalıdır;
 18.2.3. Sinif 3 tibbi sertifikata malik olmalıdır;
 18.2.4. tələb olunduqda lazımi səviyyədə xarici dil biliyinə malik olmalıdır.
-19. Havada hərəkəti idarəetmə dispetçeri şəhadətnaməsinin
-verilməsinə dair tələblər
+19. Havada hərəkəti idarəetmə dispetçeri şəhadətnaməsinin verilməsinə dair tələblər
 19.1. Havada hərəkəti idarəetmə dispetçeri şəhadətnaməsinin sahibləri öz ixtisas qeydi və şəhadətnamələrinə əlavə edilmiş digər qeydlərə uyğun olaraq hava hərəkətinin idarə edilməsi xidmətlərini göstərmək və sözügedən qeydlərin imtiyazlarından istifadə etmək hüququna malikdirlər.
 19.2. Havada hərəkəti idarəetmə dispetçeri şəhadətnaməsinin verilməsi üçün yaşı 21-dən az olmayan şəxslər müraciət etmək hüququna malikdirlər.
 19.3. Havada hərəkəti idarəetmə dispetçeri şəhadətnaməsinin əldə edilməsi üçün ərizəçi:
@@ -223,8 +220,7 @@ verilməsinə dair tələblər
 20.2. Dispetçerlərin şəhadətnamələrinə bu Qaydaların 20.1-ci bəndində nəzərdə tutulmuş ixtisas qeydləri ilə bağlı əlavə qeydlər (AIR, GMC, TWR, RAD və s.) daxil edilməsinə yol verilir.
 20.3. Havada hərəkəti idarəetmə dispetçeri şəhadətnaməsinə daxil edilən qeydlərdən biri bölmə qeydidir. Bölmə qeydi (“unit endorsment”) şəhadətnamənin sahibinə hava hərəkətinə xidmət bölməsinin məsuliyyəti altında olan konkret sektor, sektorlar qrupu və ya vəzifələr üçün hava hərəkətinin idarə edilməsi xidmətlərini göstərməyə səlahiyyət verir. Bu qeyd üçün müraciət edən ərizəçi bölmə qeydi ilə bağlı kurs keçməlidir.
 20.4. İxtisas qeydləri və digər qeydlər müddətli verilir. Agentlik tərəfindən Beynəlxalq Mülki Aviasiya Təşkilatının beynəlxalq standartlarına və təcrübəsinə uyğun olaraq ixtisas qeydinin etibarlılıq müddətinin uzadılmasına və ya yenilənməsinə yol verilir.
-21. Mülki hava gəmisinə texniki xidmət üzrə şəhadətnamənin
-verilməsinə dair tələblər
+21. Mülki hava gəmisinə texniki xidmət üzrə şəhadətnamənin verilməsinə dair tələblər
 21.1. Mülki hava gəmisinə texniki xidmət üzrə şəhadətnamələrə aşağıdakı kateqoriyalar, müvafiq hallarda altkateqoriyalar və sistem ixtisas qeydləri daxildir:
 21.1.1. A kateqoriyası. Bu kateqoriya aşağıdakı altkateqoriyalardan ibarətdir:
 21.1.1.1. A1 turbinli təyyarə;
@@ -309,8 +305,7 @@ verilməsinə dair tələblər
 21.8. Mülki hava gəmisinə texniki xidmət üzrə şəhadətnamənin alınması, onda dəyişiklik edilməsi və ya etibarlılıq müddətinin uzadılması üçün fiziki şəxs ərizəni, şəxsiyyət vəsiqəsini və bu Qaydaların aidiyyəti nəzəri bilik, təlim və təcrübə tələblərinə dair sübutedici sənədləri Agentliyə təqdim edir. Mövcud şəhadətnamədə dəyişiklik edilməsi və ya onun etibarlılıq müddətinin uzadılması üçün əlavə olaraq şəhadətnamənin əsli təqdim edilir.
 21.9. Ərizəçinin yaşı 18-dən az olmamalıdır.
 21.10. Şəhadətnamə 5 (beş) il müddətinə verilir. Həmin müddət bitdikdən sonra şəhadətnamənin sahibi sertifikatlaşdırma imtiyazlarından istifadə etmək hüququnu itirir.
-22. Mülki hava gəmisinə texniki xidmət üzrə şəhadətnamənin
-verilməsi üçün bilik və təcrübə tələbləri
+22. Mülki hava gəmisinə texniki xidmət üzrə şəhadətnamənin verilməsi üçün bilik və təcrübə tələbləri
 22.1. Texniki xidmət üzrə şəhadətnamənin verilməsi üçün ərizəçi Agentlikdə və ya Agentliyin nəzarəti altında təsdiq edilmiş texniki xidmət üzrə təlim təşkilatında bu Qaydaların 1 nömrəli əlavəsində nəzərdə tutulmuş aidiyyəti nəzəri bilik imtahanlarını müvəffəqiyyətlə verməlidir. Təlim təşkilatı Agentlik tərəfindən təsdiq edilmiş aidiyyəti kursların iştirakçıları üçün nəzəri bilik imtahanlarını təşkil edir.
 22.2. Nəzəri bilik imtahanlarının nəticələri 10 (on) il müddətində etibarlıdır. Ərizəçilər yalnız bu müddət ərzində şəhadətnamənin alınması və ya ona dəyişikliyin edilməsi üçün Agentliyə müraciət etmək hüququna malikdirlər.
 22.3. Texniki xidmət şəhadətnaməsinin alınması üçün ərizəçi istismar olunan hava gəmisində aşağıdakı müddətlər ərzində praktiki və geniş təcrübəyə malik olmalıdır:
@@ -330,8 +325,7 @@ verilməsi üçün bilik və təcrübə tələbləri
 22.3.5.3. güc qurğusu ilə hərəkətə gətirilən mürəkkəb hava gəmiləri istisna olmaqla, hava gəmilərinə münasibətdə C kateqoriyası üçün güc qurğusu ilə hərəkətə gətirilən mürəkkəb hava gəmilərindən başqa digər hava gəmilərinə texniki xidmət göstərən təşkilatda vaxtaşırı texniki xidmət üzrə köməkçi heyət qismində 6 aylıq təcrübə daxil olmaqla köməkçi heyət və ya həmin heyətlə yanaşı, istismara buraxılış personalı qismində B1, B2, B2L, B3 və ya L kateqoriyalı şəhadətnamələrin imtiyazlarının 3 (üç) illik tətbiqi.
 22.4. Tələb olunan təcrübənin ən azı 1 (bir) ili ilkin şəhadətnamənin kateqoriyasına (altkateqoriyasına) aid hava gəmilərində əldə olunmalıdır. Mövcud şəhadətnaməyə digər kateqoriyaların (altkateqoriyaların) əlavə edilməsi üçün tələb olunan əlavə son texniki xidmət təcrübəsi ən azı 3 ay olmalıdır. Tələb olunan təcrübə mövcud və istənilən kateqoriya (altkateqoriya) arasındakı fərqi tamamlamalıdır. Belə əlavə təcrübə istənilən şəhadətnamə kateqoriyası (altkateqoriyası) üçün xarakterik olmalıdır.
 22.5. Təcrübə hava gəmisinə texniki xidmət şəhadətnaməsi üçün müraciətdən və ya belə şəhadətnaməyə kateqoriya və ya altkateqoriyanın əlavə edilməsindən əvvəlki 10 (on) il ərzində əldə edilməlidir.
-23. Texniki xidmət şəhadətnaməsinə hava gəmisi ixtisas
-qeydlərinin əlavə edilməsi
+23. Texniki xidmət şəhadətnaməsinə hava gəmisi ixtisas qeydlərinin əlavə edilməsi
 23.1. Hər hansı bir hava gəmisi növündə A kateqoriyasından başqa digər kateqoriyalı şəhadətnamənin verdiyi sertifikatlaşdırma imtiyazlarından istifadə etmək hüququna malik olmaq üçün şəhadətnamə müvafiq hava gəmisi ixtisas qeydi ilə təsdiq edilməlidir.
 23.2. İxtisas qeydinin əlavə edilməsi üçün ərizəçi müvafiq hava gəmisinin növü üzrə təlimi son 3 (üç) ildə uğurla bitirməlidir.
 23.3. C kateqoriyalı şəhadətnamələr istisna olmaqla, digər şəhadətnamələrə münasibətdə verilmiş kateqoriya və ya altkateqoriya daxilində ilk hava gəmisi ixtisas qeydinin təsdiqi üçün bu Qaydaların 23.2-ci bəndinin tələbi yerinə yetirilməli və iş yerində müvafiq praktiki təlim uğurla başa çatdırılmalıdır.
@@ -427,9 +421,7 @@ qeydlərinin əlavə edilməsi
 28.4.1. eşitmə qabiliyyətinə münasibətdə saf səsli audiometriya müayinəsi zamanı ərizəçinin ayrılıqda hər bir qulaqda eşitmə qabiliyyətinin zəifliyi 500, 1000 və ya 2000 Hs tezliklərindən hər hansı birində 35 dB-dən çox və ya 3000 Hs tezlikdə 50 dB-dən çox olmamalıdır;
 28.4.2. həmin göstəricilərdən daha çox eşitmə zəifliyi olan ərizəçi bu şərtlə yararlı qiymətləndirilir ki, o, iş yerində adi səs-küyü təkrarlayan və ya imitasiya edən səs-küy fonunda normal eşitmə itiliyinə malik olsun. Şəhadətnaməyə və ixtisas qeydlərinə uyğun olaraq ərizəçinin eşitmə qabiliyyətinin iş şəraitində də praktiki yoxlanışının aparılmasına yol verilir.
 28.5. Sinif 3 tibbi sertifikat üçün müraciət edən şəxslərin tibbi yararlılığının qiymətləndirilməsinin nəticəsi bu Qaydaların 2 nömrəli əlavəsi ilə müəyyən edilir.
-29. Aviasiya personalına verilən şəhadətnamənin,
-ixtisas qeydinin, vəsiqənin, sertifikatın və digər analoji sənədlərin
-etibarlılıq müddəti
+29. Aviasiya personalına verilən şəhadətnamənin, ixtisas qeydinin, vəsiqənin, sertifikatın və digər analoji sənədlərin etibarlılıq müddəti
 29.1. Aviasiya personalının şəhadətnamələrinin etibarlılıq müddəti şəhadətnaməyə əlavə edilən ixtisas qeydlərindən, verilmiş sertifikat, vəsiqə və digər təsdiq sənədlərinin etibarlılıq müddətindən asılı olaraq dəyişir. Qeyd olunan hər bir sənəd üzrə etibarlılıq müddəti bitdikdə şəhadətnamənin sahibi müddətin uzadılması və ya yenidən təsdiq edilməsi üçün Agentliyə müraciət etməlidir.
 29.2. Şəhadətnamənin sahibi şəhadətnamə şərtlərini yerinə yetirmədikdə və şəhadətnamənin verildiyi dövlətin müəyyən etdiyi son təcrübə tələblərinə cavab vermədikdə həmin şəhadətnamə və ixtisas qeydi üzrə imtiyazlardan istifadə edə bilməz.
 29.3. İlkin və ya qüvvədən düşdükdən sonra həyata keçirilən tibbi qiymətləndirmənin etibarlılıq müddəti ərizəçinin tibbi müayinədən keçdiyi gündən başlayır və aşağıdakılardan çox olmayan müddətə qüvvədədir:
@@ -457,9 +449,10 @@ etibarlılıq müddəti
 31.5. Agentlik üzv dövlət tərəfindən verilmiş şəhadətnamə və analoji sənədlərin təsdiq edilməsi məqsədilə ərizəçidən həmin sənədlərin verildiyi dövlətin səlahiyyətli mülki aviasiya qurumu tərəfindən təqdim olunmuş təsdiq məktubunu tələb etmək və ya sorğu əsasında əldə etmək hüququna malikdir.
 31.6. Şəhadətnamə və digər analoji sənədlərin təsdiqi onun qüvvədə olduğu müddət ərzində həyata keçirilir.
 32. Şəhadətnamənin konvertasiyası
-32.1. Ərizəçinin müraciəti əsasında və bu Qaydalarda nəzərdə tutulmuş şəhadətnamə tələblərinə uyğun olduqda Agentlik ərizəçinin digər üzv dövlət tərəfindən verilmiş şəhadətnaməsini Azərbaycan Respublikasının aviasiya personalına məxsus şəhadətnaməyə konvertasiya etmək hüququna malikdir.
+32.1. Ərizəçinin müraciəti əsasında Agentlik onun digər üzv dövlət tərəfindən verilmiş şəhadətnaməsini Konvensiya, Konvensiyaya 1 nömrəli Əlavə və “Doc 9379, dövlətin aviasiya personalının sertifikatlaşdırma sisteminin yaradılması və idarə olunması üzrə prosedurlara dair vəsait” sənədinin tələblərinə uyğun olaraq Azərbaycan Respublikasının aviasiya personalına məxsus şəhadətnaməyə konvertasiya etmək hüququna malikdir.[^1]
 32.2. Konvertasiya prosesi zamanı üzv dövlət tərəfindən verilən və Agentlik tərəfindən imtiyazları doğrulanmış (“verification”) şəhadətnaməyə ekvivalent şəhadətnamə verilir. Bu halda ərizəçi mövcud ixtisas qeydi, uçuş və ya digər əlaqədar təcrübə, tibbi yararlılıq və digər səriştələrin sübutu olaraq təsdiqləyici sənədləri Agentliyə təqdim etməlidir.
-32.3. Konvertasiyanın edilməsi üçün üzv dövlət tərəfindən verilmiş şəhadətnamədə ən azı bir ixtisas qeydi mövcud olmalıdır. Şəhadətnaməyə əlavə edilmiş qüvvədə olan ixtisas qeydləri mövcud tələblərə cavab vermədikdə yeni şəhadətnaməyə əlavə edilir. Konvertasiya prosesində Agentlik ərizəçidən mövcud şəhadətnaməsinə uyğun olaraq əlavə təlim və ya imtahanlardan keçməyi tələb etmək hüququna malikdir.
+32.3. Konvertasiyanın edilməsi üçün üzv dövlət tərəfindən verilmiş şəhadətnamədə ən azı bir ixtisas qeydi mövcud olmalıdır. Şəhadətnaməyə əlavə edilmiş qüvvədə olan ixtisas qeydləri mövcud tələblərə cavab vermədikdə yeni şəhadətnaməyə əlavə edilir. Konvertasiya prosesində Agentlik ərizəçidən mövcud şəhadətnaməsinə uyğun olaraq əlavə təlim və ya imtahanlardan keçməyi tələb etmək hüququna malikdir. [^2]
+32.4. Konvertasiya prosesində Agentlik ərizəçidən onun mövcud şəhadətnaməsinə uyğun olaraq əlavə təlim və ya imtahanlardan keçməyi tələb etmək hüququna malikdir.[^3]
 33. Agentlik tərəfindən müraciətlərə baxılması
 33.1. Ərizəçi bu Qaydalarla müəyyən edilmiş tələbləri tam yerinə yetirdikdən sonra şəxsən və ya səlahiyyətli nümayəndəsi vasitəsilə Agentlik tərəfindən müəyyən edilmiş ərizə forması və bu Qaydaların tələblərinə uyğunluğunu təsdiqləyən sənədlərlə və məlumatlarla birlikdə Agentliyə müraciət etməlidir.
 33.2. Agentlik tərəfindən ərizəyə əlavə edilməli olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir. Həmin sənədlər kağız daşıyıcıda və ya elektron sənəd formasında təqdim edilə bilər.
@@ -480,12 +473,10 @@ etibarlılıq müddəti
 33.8.9. sənədi vermiş səlahiyyətli şəxsin imzası;
 33.8.10. sənədi verən orqanın möhürü;
 33.8.11. əgər varsa, sənədə əlavə edilməli olan ixtisas qeydləri və digər məlumatlar (əlavə qeyd və s.) (olduqda).
-34. Şəhadətnamə və digər analoji sənədlərin müddətinin
-uzadılması və yenilənməsi
+34. Şəhadətnamə və digər analoji sənədlərin müddətinin uzadılması və yenilənməsi
 34.1. Şəhadətnamə və digər analoji sənədlərin yenilənməsi və ya müddətinin uzadılması üçün Agentliyə müraciət edilməlidir.
 34.2. Ərizə ərizəçilərin Agentlik tərəfindən müəyyən edilən şəhadətnamə və digər analoji sənədlərinin yenilənməsi və ya uzadılması tələblərinə, habelə bu Qaydalarla müəyyən edilmiş tələblərə uyğunluğunu təsdiq edən sənədlərlə müşayiət olunmalıdır.
-35. Şəhadətnamənin məhdudlaşdırılması, qüvvəsinin
-dayandırılması və ya ləğvi
+35. Şəhadətnamənin məhdudlaşdırılması, qüvvəsinin dayandırılması və ya ləğvi
 35.1. Bu Qaydaların tələblərinə uyğun olaraq verilmiş şəhadətnamə və ona əlavə edilən ixtisas qeydi, sertifikat və ya digər analoji sənədlər üzrə tələblər yerinə yetirilmədikdə və ya sənədin sahibi bu Qaydaların tələblərinə uyğun olmadıqda Agentlik şəhadətnamə üzrə səlahiyyətləri məhdudlaşdırmaq, şəhadətnamənin qüvvəsini dayandırmaq və ya onu ləğv etmək hüququna malikdir. Həmin sənədlərin qüvvəsi dayandırıldıqda və ya ləğv edildikdə, sənəd sahibi onu dərhal Agentliyə qaytarmalıdır.
 35.2. Bu Qaydaların 35.1-ci bəndində nəzərdə tutulmuş sənədlərin ləğv edilməsi və ya qüvvəsinin dayandırılması barədə qərar Agentlik tərəfindən qəbul edilir. Bu halda şəhadətnamənin sahibi Agentliyin verdiyi qərara əsasən öz imtiyazlarından istifadə edə bilməz.
 35.3. Agentlik şəhadətnamənin qüvvəsini dayandırmazdan və ya onu ləğv etməzdən əvvəl sənədin sahibinə əsası göstərilməklə dayandırılma və ya ləğv edilməsi barədə bildiriş göndərir. Şəhadətnamənin məhdudlaşdırılması, qüvvəsinin dayandırılması və ya ləğv edilməsinə əsas verən hallar barədə məlumat əldə edən xidmət təminatçıları bu barədə Agentliyə dərhal məlumat verməlidir.
@@ -660,3 +651,12 @@ Sıra№-si | Xəstəliklər (o cümlədən vəziyyətlər) | Qeydlər
 121. | İntraserebral bədxassəli yenitörəmə | Sinif 3 tibbi sertifikat üçün müraciət edən şəxs yararsız qiymətləndirilir. Lakin onkoloji müayinədən sonra şəxs qənaətbəxş nəticə əldə etdikdə onun yararlı qiymətləndirilməsinə yol verilir
 Qeyd. Aviasiya-tibbi qiymətləndirmə zamanı kliniki və ya epidemioloji göstərişlər olduqda, Agentliyin tibbi eksperti və ya aviasiya tibb eksperti müraciət edən şəxsin əlavə tibbi müayinə olunmasını və ya yoxlamadan keçməsini tələb etməlidir.
 __________________________________
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 iyun 2026-cı il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 iyun 2026-cı il, “Xalq” qəzeti, 6 iyun 2026-cı il, № 98, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 558)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 iyun 2026-cı il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya personalına şəhadətnamələrin, vəsiqələrin və ya sertifikatların verilməsi və digər dövlətdə verilmiş analoji sənədlərin tanınması Qaydaları”nın 32.1-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    32.1. Ərizəçinin müraciəti əsasında və bu Qaydalarda nəzərdə tutulmuş şəhadətnamə tələblərinə uyğun olduqda Agentlik ərizəçinin digər üzv dövlət tərəfindən verilmiş şəhadətnaməsini Azərbaycan Respublikasının aviasiya personalına məxsus şəhadətnaməyə konvertasiya etmək hüququna malikdir.
+[^2]: 2 iyun 2026-cı il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya personalına şəhadətnamələrin, vəsiqələrin və ya sertifikatların verilməsi və digər dövlətdə verilmiş analoji sənədlərin tanınması Qaydaları”nın 32.3-cü bəndin üçüncü cümləsi çıxarılmışdır.
+[^3]: 2 iyun 2026-cı il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya personalına şəhadətnamələrin, vəsiqələrin və ya sertifikatların verilməsi və digər dövlətdə verilmiş analoji sənədlərin tanınması Qaydaları”na yeni məzmunda 32.4-cü bənd əlavə edilmişdir.
