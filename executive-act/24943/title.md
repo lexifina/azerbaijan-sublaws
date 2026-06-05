@@ -5,7 +5,7 @@ Bakı şəhəri 29 noyabr 2012-ci il
 “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”nin təsdiq edilməsi barədə
 Məhkəmə eksperti ixtisasının verilməsi işinin daha şəffaf prosedurlar əsasında həyata keçirilməsi, məhkəmə ekspertizalarının təsnifatının beynəlxalq təcrübəyə uyğunlaşdırılması və digər məsələlərlə əlaqədar, habelə “Normativ hüquqi aktlar haqqında” Azərbaycan Respublikasının Konstitusiya Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 384 nömrəli Fərmanına uyğun olaraq “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”nin 19-cu bəndinə əsasən Kollegiya
 QƏRARA ALIR:
-1. "Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə” yeni redaksiyada təsdiq edilsin (əlavə olunur).
+1. “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə” yeni redaksiyada təsdiq edilsin (əlavə olunur).
 2. Məhkəmə ekspertizası növlərinin və ekspert ixtisaslarının yeni siyahısı barədə məhkəmələrin və istintaq orqanlarının məlumatlandırılması təmin edilsin (F.Cavadov).
 3. “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”nin təsdiq edilməsi barədə” nazirlik üzrə 14.06.2000-ci il tarixli 93 ş/h nömrəli əmr (19.06.2000-ci il tarixli 1712 saylı Şəhadətnamə) ləğv edilsin.
 4. Bu Qərarın Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A.Əliyev).
@@ -13,17 +13,18 @@ QƏRARA ALIR:
 Azərbaycan Respublikasının ədliyyə naziri
 I dərəcəli dövlət ədliyyə müşaviri | Fikrət Məmmədov
  | Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2012-ci il 29 noyabr tarixli 24-N nömrəli Qərarı ilə təsdiq edilmişdir
-Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə
+Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında
+ƏSASNAMƏ
 1. Ümumi müddəalar
-1.1. Məhkəmə ekspertizası mərkəzində (bundan sonra - Mərkəz) məhkəmə ekspertizaları Azərbaycan Respublikasının “Dövlət məhkəmə ekspertizası fəaliyyəti haqqında” Qanununa, cinayət, mülki və inzibati prosessual qanunvericiliyə, Mərkəzdə məhkəmə ekspertizalarının keçirilməsinə dair normativ-hüquqi aktlara uyğun olaraq yalnız məhkəmə eksperti ixtisasına (bundan sonra - ekspert ixtisası) malik olan əməkdaşlar tərəfindən həyata keçirilir.
+1.1. Məhkəmə ekspertizası mərkəzində (bundan sonra – Mərkəz) məhkəmə ekspertizaları Azərbaycan Respublikasının “Dövlət məhkəmə ekspertizası fəaliyyəti haqqında” Qanununa, cinayət, mülki və inzibati prosessual qanunvericiliyə, Mərkəzdə məhkəmə ekspertizalarının keçirilməsinə dair normativ-hüquqi aktlara uyğun olaraq yalnız məhkəmə eksperti ixtisasına (bundan sonra – ekspert ixtisası) malik olan əməkdaşlar tərəfindən həyata keçirilir.
 1.2. Ekspert ixtisasının verilməsinin məqsədi Azərbaycan Respublikasının prosessual qanunvericiliyi, elm və texnikanın müasir nailiyyətləri əsasında məhkəmə ekspertizalarının icrasının təmin edilməsidir.
-1.3. Ekspert ixtisası Mərkəzin Ekspert-ixtisas komissiyasının (bundan sonra - komissiya) qərarı əsasında məhkəmə ekspertizasının növləri və ekspert ixtisasları (1 nömrəli əlavə) üzrə bu Əsasnamə ilə müəyyən edilmiş qaydada məhkəmə ekspertizalarının icrası üçün xüsusi biliyə malik olan ali təhsilli, məhkəmə ekspertizası sahəsində müvafiq hazırlıq (təcrübə) keçmiş şəxslərə verilir.
+1.3. Ekspert ixtisası Mərkəzin Ekspert-ixtisas komissiyasının (bundan sonra – komissiya) qərarı əsasında məhkəmə ekspertizasının növləri və ekspert ixtisasları (1 nömrəli əlavə) üzrə bu Əsasnamə ilə müəyyən edilmiş qaydada məhkəmə ekspertizalarının icrası üçün xüsusi biliyə malik olan ali təhsilli, məhkəmə ekspertizası sahəsində müvafiq hazırlıq (təcrübə) keçmiş şəxslərə verilir.
 1.4. Ekspert ixtisasına malik olan əməkdaşa məhkəmə ekspertizasının başqa sahəsi üzrə ekspert ixtisası bu Əsasnamənin tələblərinə əməl edilməklə verilir.
 1.5. Mərkəzə digər ekspertiza idarələrindən işə qəbul edilmiş mütəxəssislərə məhkəmə eksperti ixtisası bu Əsasnamənin tələblərinə uyğun olaraq verilir.
 1.6. Ekspert-ixtisas komissiyasının yaradılması və onun işinin təşkili Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 2 may tarixli 93 nömrəli Qərarı ilə təsdiq edilmiş “Məhkəmə ekspertlərinin attestasiyasının keçirilməsi və onlara ixtisas dərəcəsinin verilməsi Qaydası” ilə tənzimlənir.
 2. Məhkəmə eksperti ixtisası üzrə təcrübənin keçirilməsi
 2.1. Təcrübə müddəti Mərkəzin rəisi tərəfindən təsdiq olunmuş fərdi iş planı əsasında onun təyin etdiyi təcrübəli əməkdaşın rəhbərliyi ilə 6 ay müddətinə planlaşdırılır.
-Bu müddət təcrübə keçən şəxsin hazırlığından asılı olaraq təcrübə rəhbərinin vəsatəti əsasında komissiyanın qərarı ilə 6 aydan az olmamaq şərti ilə qısaldılır. [^1]
+Bu müddət təcrübə keçən şəxsin hazırlığından asılı olaraq təcrübə rəhbərinin vəsatəti əsasında komissiyanın qərarı ilə 6 aydan az olmamaq şərti ilə qısaldılır.[^1]
 2.2. Məhkəmə ekspertizasının başqa sahəsi üzrə ekspert ixtisası almaq istəyən məhkəmə ekspertinin təcrübə müddəti təcrübə rəhbərinin vəsatəti əsasında komissiyanın qərarı ilə 4 ay müəyyənləşdirilir.
 2.3. Fərdi iş planı təcrübə keçən şəxsin təhsili və iş təcrübəsi nəzərə alınmaqla ümumi ekspert ixtisas proqramları əsasında konkret ekspert ixtisası üzrə hazırlanır.
 2.4. Təcrübə zamanı verilən tapşırıqlar, onların öyrənilmə ardıcıllığı, icra müddəti namizəd tərəfindən xüsusi tərtib edilmiş gündəlikdə əks olunur. Təcrübə rəhbəri ayda bir dəfədən az olmayaraq, tapşırıqların yerinə yetirilməsini yoxlayır. Hazırlığın ümumi gedişi rübdə bir dəfədən az olmayaraq struktur bölmənin yığıncağında müzakirə olunur.
@@ -70,9 +71,9 @@ icraatı üzrə verilmiş ekspert rəylərinin surətləri.
 4.7. Barəsində komissiyanın qərarı çıxarılan və ekspert ixtisası verilən hər bir ekspert üçün komissiyanın katibi tərəfindən məhkəmə ekspertinin vərəqəsi (5 nömrəli əlavə)doldurulur və komissiyanın kartotekasında saxlanılır.
 4.8. Başqa ekspertiza idarələrinin əməkdaşlarına məhkəmə eksperti ixtisası verilməsi haqqında komissiyanın qərarının surəti həmin təşkilatın ünvanına göndərilir.
 4.9. Komissiyanın qərarından Azərbaycan Respublikasının ədliyyə nazirinə şikayət verilə bilər. Şikayətə baxılmasının nəticəsi barədə namizədə yazılı cavab verilir. Şikayətə baxılmanın nəticələrindən razı olmayan namizəd məhkəməyə müraciət edə bilər.
- | "Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə"yə 1 nömrəli əlavə
+ | “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”yə 1 nömrəli əlavə
 Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisası verilən məhkəmə ekspertizası növlərinin və ekspert ixtisaslarının
-S İ Y A H I S I
+SİYAHISI
 Sıra № | Məhkəmə ekspertizasının növü |  | Ekspert ixtisası
 1. | Məhkəmə-xətşünaslıq ekspertizası | 1.1 | Xətt və imzaların tədqiqi
 2. | Məhkəmə-müəllifşünaslıq ekspertizası | 2.1 | Yazılı nitqin tədqiqi
@@ -115,6 +116,7 @@ Sıra № | Məhkəmə ekspertizasının növü |  | Ekspert ixtisası
 18. | Məhkəmə-psixoloji ekspertizası | 18.1 | İnsanın psixologiyasının və psixofiziologiyasının tədqiqi
 19. | Əqli mülkiyyət obyektlərinin məhkəmə ekspertizası | 19.1 | Əqli mülkiyyət obyektlərinin tədqiqi
 20. | Kontrafakt məhsulların məhkəmə ekspertizası | 20.1 | Məhsulların kontrafaktlığının müəyyən edilməsinin tədqiqi
+21.[^4] | Məhkəmə yerquruluşu ekspertizası | 21.1 | Məhkəmə yerquruluşu obyektlərinin tədqiqi
  | "Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə"yə 2 nömrəli əlavə
 Məhkəmə ekspertinin modeli
 I. Sosial-əxlaqi keyfiyyətlər
@@ -192,9 +194,11 @@ A.A.S.____________________________________ Doğulduğu il ______________________
 1. 12 dekabr 2017-ci il tarixli 24-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712120024, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 dekabr 2012-ci il)
 2. 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 2023-cü il)
 3. 2 aprel 2025-ci il tarixli 4-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504020004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2025-ci il)
+4. 4 iyun 2026-cı il tarixli 3-16/1-KQ/8/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202606040008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 dekabr 2017-ci il tarixli 24-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712120024, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 dekabr 2012-ci il) ilə “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”nin 2.1-ci bəndin birinci abzasında “1 il” sözləri “6 ay” sözləri ilə əvəz edilmişdir və ikinci abzası çıxarılmışdır.
 [^2]: 12 dekabr 2017-ci il tarixli 24-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712120024, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 dekabr 2012-ci il) ilə “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”nin 3.12-ci bəndin ikinci cümləsində “3” rəqəmi “1” rəqəmi ilə əvəz edilmişdir.
 [^3]: 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 2023-cü il) ilə “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”nin 4.3-cü bəndinin ikinci abzasının ikinci cümləsində “kadrlar xidməti” sözləri “İnsan resursları baş idarəsi” sözləri ilə əvəz edilmişdir.
     2 aprel 2025-ci il tarixli 4-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504020004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2025-ci il) ilə “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”nin 4.3-cü bəndinin ikinci abzasının ikinci cümləsində “İnsan resursları baş idarəsi” sözləri “İnsan resursları idarəsi” sözləri ilə əvəz edilmişdir.
+[^4]: 4 iyun 2026-cı il tarixli 3-16/1-KQ/8/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202606040008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2026-cı il) ilə “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisasının verilməsi haqqında Əsasnamə”yə 1 nömrəli əlavə - “Məhkəmə ekspertizası mərkəzində məhkəmə eksperti ixtisası verilən məhkəmə ekspertizası növlərinin və ekspert ixtisaslarının Siyahısı”na yeni məzmunda 21-ci hissə əlavə edilmişdir.
