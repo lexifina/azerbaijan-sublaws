@@ -34,7 +34,7 @@ QAYDALARI
 2.11. Mühəndis-kommunikasiya təminatı sistemlərinin parametrləri və digər xarakteristikaları bina və ya qurğuların istismar olunduğu zaman layihə sənədlərinin tələblərinə uyğun olmalıdır.
 3. İctimai, inzibati və məişət binaları
 3.1. İctimai, inzibati və məişət binalarında mühəndis-kommunikasiya təminatı sistemləri layihə tapşırığının tələblərinə uyğun olmalıdır.
-3.2. İctimai binalarda qaz təchizatı sistemləri şəhərsalma və tikintiyə dair normativ sənədlərin tələblərinə və qaz təsərrüfatında təhlükəsizlik qaydalarına uyğun olaraq layihələndirilməlidir.
+3.2. İctimai binalarda qaz təchizatı sistemləri şəhərsalma və tikintiyə dair normativ sənədlərin tələblərinə və “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 24.7-ci maddəsində nəzərdə tutulan qaz təchizatı obyektlərində təhlükəsizlik qaydalarına uyğun olaraq layihələndirilməlidir.[^1]
 3.3. Məktəbəqədər təhsil müəssisələrində, teatr və kinoteatrların bufetlərində qaz cihazlarının quraşdırılması qadağandır.
 3.4. Məktəb binalarında havaisitmə sistemi ventilyasiya sistemi ilə birləşdirilmiş şəkildə layihələndirildikdə, sistemlərin avtomatik idarə olunması nəzərdə tutulmalıdır.
 3.5. Tədris otaqlarının isitmə sistemlərində havanın resirkulyasi-yasına ancaq qeyri-iş vaxtlarında yol verilir.
@@ -43,9 +43,11 @@ QAYDALARI
 4.2. Hündürlüyü 10 mərtəbədən çox olan yaşayış binalarının qaz kəməri boruları qüvvədə olan qaz təchizatı üzrə layihələndirmə normalarına uyğun olaraq, binanın fasadı ilə çəkilməlidir.
 4.3. Damda yerləşən qazanxanaların yaşayış sahələrinin bilavasitə örtüklərinin üstündə (yaşayış sahəsinin örtüyü qazanxananın döşəməsi üçün əsas ola bilməz) və ya yaşayış sahələri ilə yanaşı (hündürlüyü fərqli olan binalarda) yerləşdirilməsinə yol verilmir.
 4.4. Binanın damından yağış sularının kənarlaşdırılması şəhərsalma və tikintiyə dair normativ sənədlərin tələblərinə uyğun olaraq həll olunmalıdır.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.[^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.[^2]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1.2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-cü il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 440)
+1. 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-cü il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 440)
+2. 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 567)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin mühəndis-kommunikasiya təminatı Qaydaları”nın “Qeyd” hissəsi ləğv edilmişdir.
+[^1]: 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin mühəndis-kommunikasiya təminatı Qaydaları”nın 3.2-ci bəndində “qaz təsərrüfatında təhlükəsizlik qaydalarına” sözləri “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 24.7-ci maddəsində nəzərdə tutulan qaz təchizatı obyektlərində təhlükəsizlik qaydalarına” sözləri ilə əvəz edilmişdir.
+[^2]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin mühəndis-kommunikasiya təminatı Qaydaları”nın “Qeyd” hissəsi ləğv edilmişdir.

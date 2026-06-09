@@ -322,7 +322,7 @@ min ton
 3.8.7. | Hesabat dövrünün sonuna qalıq | min ton
 3.9. | Ölkə üzrə nəql və istehlak üçün qəbul olunan | milyon m³
 3.10. | Qəbul olunan qazın nəqli (istiqamətlər üzrə) | milyon m³
-3.10.1. | Qaz paylayıcısına | milyon m³
+3.10.1. | Qazpaylayıcı sistem operatoruna[^5] | milyon m³
 3.10.2. | Elektroenergetika subyektlərinə, o cümlədən: | milyon m³
 3.10.2.1. | elektrik enerjisinin kommersiya məqsədilə ixracı üzrə | milyon m³
 3.10.2.2. | yüksəkgərginlikli elektrik şəbəkəsindən birbaşa elektrik enerjisi satılan istehlakçılar üzrə | milyon m³
@@ -338,7 +338,7 @@ min ton
 3.10.9. | Nəql zamanı itkilər | milyon m³
 %
 3.11. | Hidrogen istehsalına yönəldilən təbii qaz | milyon m³
-3.12. | Qaz paylayıcısının qəbul etdiyi qaz həcmi | milyon m³
+3.12. | Qazpaylayıcı sistem operatorunun qəbul etdiyi qaz həcmi | milyon m³
 3.12.1. | İstehlak | milyon m³
 3.12.1.1. | əhali | milyon m³
 3.12.1.2. | sənaye | milyon m³
@@ -364,7 +364,7 @@ min ton
 %
 3.13.4. | Yeraltı qaz anbarında qalıq (hesabat dövrünün sonuna) | milyon m³
 Naxçıvan Muxtar Respublikası üzrə təbii qazın hərəkəti
-3.14. | Qaz paylayıcısının qəbul etdiyi qaz həcmi | milyon m³
+3.14. | Qazpaylayıcı sistem operatorunun qəbul etdiyi qaz həcmi | milyon m³
 3.14.1. | İstehlak | milyon m³
 3.14.1.1. | əhali | milyon m³
 3.14.1.2. | sənaye | milyon m³
@@ -435,7 +435,7 @@ Elektrik enerjisinin istehsalını və onun ötürülməsini vahid mərkəzdən 
  | ondan stansiyalar üzrə
 4.12. | Elektrik enerjisinin şindən buraxılışı | milyon kVt∙st
  | ondan stansiyalar üzrə
-4.13.[^5] | İdxal | milyon kVt∙st
+4.13.[^6] | İdxal | milyon kVt∙st
 4.13.1. | paralel işin təmin edilməsi məqsədilə | milyon kVt∙st
 4.13.2. | kommersiya məqsədilə | milyon kVt∙st
 4.14. | İxrac | milyon kVt∙st
@@ -455,7 +455,7 @@ Elektrik enerjisinin istehsalını və onun ötürülməsini vahid mərkəzdən 
 4.19.1. | Yüksəkgərginlikli elektrik şəbəkəsindən birbaşa satılan (tranzitsiz) | milyon kVt∙st
  | ondan subyektlər üzrə
 4.19.2. | Paylayıcı elektrik şəbəkəsinə ötürülən (MES-lərdən tranzitsiz) | milyon kVt∙st
-4.19.3.[^6] | Sənaye parklarının idarəedici təşkilatı | milyon kVt∙st
+4.19.3.[^7] | Sənaye parklarının idarəedici təşkilatı | milyon kVt∙st
 4.19.3.1. | bərpa olunan enerji mənbələrindən istehsal edilmiş | milyon kVt∙st
  | ondan mənbələr üzrə:
 4.19.3.2. | digər mənbələrdən istehsal edilmiş | milyon kVt∙st
@@ -494,7 +494,7 @@ Elektrik enerjisinin paylanması və satışını həyata keçirən müəssisəl
 4.29.1. | Əhali | milyon kVt∙st
 4.29.2. | Qeyri-əhali | milyon kVt∙st
 4.29.2.1. | sənaye | milyon kVt∙st
-4.29.2.1.1. | sənaye parklarının idarəedici təşkilatı[^7] | milyon kVt∙st
+4.29.2.1.1. | sənaye parklarının idarəedici təşkilatı[^8] | milyon kVt∙st
 4.29.2.1.1.1. | bərpa olunan enerji mənbələrindən istehsal edilmiş | milyon kVt∙st
  | ondan mənbələr üzrə:
 4.29.2.1.1.2. | digər mənbələrdən istehsal edilmiş | milyon kVt∙st
@@ -617,6 +617,7 @@ Qeyd. Ayrı-ayrı subyektlər, elektrik stansiyaları və idxal-ixrac ölkələr
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 303)
 2. 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 869)
+3. 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2-ci bənddən “Cəmiyyəti və Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar” sözləri çıxarılmışdır.
@@ -627,6 +628,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 2.7-ci bəndində “və Azərbaycan Respublikasının Maliyyə Nazirliyi” sözləri “, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilmişdir.
 [^4]: 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 3.9-cu bəndindən “, Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinin” sözləri çıxarılmışdır.
     16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 3.9-cu bəndinə “Komitəsinin” sözündən sonra “, Azərbaycan Dövlət Su Ehtiyatları Agentliyinin” sözləri əlavə edilmişdir.
-[^5]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturun (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” 4.13 - 4.43-cü sətirləri müvafiq olaraq 4.16 - 4.46-cı sətirlər hesab olunmuşdur və yeni məzmunda 4.13 - 4.15-ci sətirlər əlavə edilmişdir.
-[^6]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.19.3-cü alt sətir əlavə edilmişdir.
-[^7]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.29.2.1.1-ci alt sətir əlavə edilmişdir.
+[^5]: 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”na əlavə - “Azərbaycan Respublikasının enerji balansı”nın strukturu”nun 3.10.1-ci, 3.12-ci və 3.14-cü sətirlərində ismin müvafiq hallarında “Qaz paylayıcısı” sözləri ismin müvafiq hallarında “Qazpaylayıcı sistem operatoru” sözləri ilə əvəz edilmişdir.
+[^6]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturun (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” 4.13 - 4.43-cü sətirləri müvafiq olaraq 4.16 - 4.46-cı sətirlər hesab olunmuşdur və yeni məzmunda 4.13 - 4.15-ci sətirlər əlavə edilmişdir.
+[^7]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.19.3-cü alt sətir əlavə edilmişdir.
+[^8]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.29.2.1.1-ci alt sətir əlavə edilmişdir.

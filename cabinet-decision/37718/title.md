@@ -82,8 +82,8 @@ Burada, Nnəq - nəqliyyat xidmətlərinin illik xərc normativi (manatla), Nys 
 Bu istiqamət üzrə xərc normativinə sayğacın göstərişinə əsasən istifadə olunan elektrik enerjisinin dəyərinin və sabit tarifin ödənilməsi ilə bağlı xərclər daxildir.
 Vəsaitin proqnozlaşdırılması sayğac göstəricilərinə uyğun istifadə olunmuş elektrik enerjisi üzrə ortaillik sərfiyyatla və sabit tariflə bağlı təqdim edilmiş sifariş əsasında həyata keçirilir;
 2.1.11. “Qaz haqqının ödənilməsi” xərc normativinin hesablanması
-Bu istiqamət üzrə xərc normativinə istifadə olunan qazın dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
-İstilik sistemi quraşdırılmış qaz cihazlarının texniki göstəricilərinə uyğun təqdim edilmiş sifariş əsasında, sayğac göstəricilərinə uyğun illik qaz sərfiyyatı əsasında vəsaitin proqnozlaşdırılması həyata keçirilir;
+Bu istiqamət üzrə xərc normativinə istifadə olunan qazın dəyərinin və sabit tarifin ödənilməsi ilə bağlı xərclər daxildir.[^4]
+İstilik sistemi quraşdırılmış qaz cihazlarının texniki göstəricilərinə uyğun təqdim edilmiş sifariş əsasında, sayğac göstəricilərinə uyğun illik qaz sərfiyyatı və sabit tarif əsasında vəsaitin proqnozlaşdırılması həyata keçirilir;
 2.1.12. “Su haqqının ödənilməsi” xərc normativinin hesablanması
 Bu istiqamət üzrə xərc normativinə dövlət məktəbəqədər təhsil müəssisələrində istifadə olunan suyun dəyərinin ödənilməsi ilə bağlı xərclər daxildir.
 Sayğac göstəricilərinə əsasən istifadə olunmuş suyun ortaillik sərfiyyatına uyğun təqdim edilmiş sifariş əsasında vəsaitin proqnozlaşdırılması həyata keçirilir;
@@ -144,6 +144,7 @@ Bu istiqamət üzrə xərc normativinə əsas vəsaitlərin əsaslı təmiri il�
 2. 27 yanvar 2021-ci il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 yanvar 2021-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 1, maddə 100)
 3. 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 404)
 4. 14 yanvar 2026-cı il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2026-cı il, “Xalq” qəzeti, 22 yanvar 2026-cı il, № 12, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 82)
+5. 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 567)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədən “və yerli” sözləri çıxarılmışdır.
@@ -269,3 +270,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Bu istiqamət üzrə xərc normativinə abadlaşdırma xidmətlərinin göstərilməsi ilə bağlı xərclər daxildir.
     2.1.27. Normativlərə daxil edilməyən, lakin ödənişi zəruri hesab olunan xərclər (fəxri adlara görə təqaüdlər, müvəqqəti iş qabiliyyətini itirməyə görə işçilərə ödənilən müavinətlər, işçinin vəfatı ilə əlaqədar əmək müqaviləsinə xitam verildikdə vəfat edənin vərəsələrinə ödənilən müavinət və bank xərcləri) üzrə ödəmələr faktiki tələbata uyğun olaraq, büdcə təşkilatlarının sifarişləri əsasında həyata keçirilir.
 [^3]: 14 yanvar 2026-cı il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə normativləri”nin 2.1.6-cı yarımbəndinin beşinci abzasında “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarı ilə müəyyən edilmiş” sözləri “Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilmiş” sözləri ilə əvəz edilmişdir.
+[^4]: 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə normativləri”nin 2.1.11-ci yarımbəndinin ikinci abzasına “dəyərinin” sözündən sonra “və sabit tarifin” sözləri, üçüncü abzasına “sərfiyyatı” sözündən sonra “və sabit tarif” sözləri əlavə edilmişdir.

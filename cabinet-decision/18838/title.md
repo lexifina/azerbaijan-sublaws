@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına əlavələr və dəyişikliklər edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 "Elektroenergetika haqqında" Azərbaycan Respublikasının Qanununa, "Qaz təchizatı haqqında" Azərbaycan Respublikasının Qanununa və "Su təchizatı və tullantı suları haqqında" Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli 168 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 31 may tarixli 87 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 5, maddə 336; 2006-cı il, № 9, maddə 822; 2008-ci il, № 5, maddə 432) ilə təsdiq edilmiş "Qaz paylayıcıları tərəfindən qaz təchizatının ümumi şərtlərini təyin edən Qaydalar"a aşağıdakı dəyişikliklər və əlavələr edilsin:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 31 may tarixli 87 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 5, maddə 336; 2006-cı il, № 9, maddə 822; 2008-ci il, № 5, maddə 432) ilə təsdiq edilmiş "Qaz paylayıcıları tərəfindən qaz təchizatının ümumi şərtlərini təyin edən Qaydalar"a aşağıdakı dəyişikliklər və əlavələr edilsin:[^1]
 1.1. 4.1-ci bənd aşağıdakı redaksiyada verilsin:
 "4.1. Qaz paylayıcısı aşağıdakı hallarda qazın verilməsini dayandıra bilər:
 4.1.1. istehlakçının müvafiq yazılı müraciəti (qaz təchizatının dayandırılmasının səbəbi və müddəti göstərilməklə) olduqda;
@@ -57,3 +57,8 @@ Qaz paylayıcısı ilə istehlakçı arasında qazın alqı-satqısı müqavilə
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 6 yanvar 2010-cu il
 № 3
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 567)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
