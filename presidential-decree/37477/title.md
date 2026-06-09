@@ -60,10 +60,10 @@ NİZAMNAMƏSİ
 2.2.1. ipoteka, o cümlədən güzəştli ipoteka kreditləşməsini həyata keçirir;
 2.2.2. ipoteka kreditləri üzrə təminatlar, sahibkarların müvəkkil banklardan manatla aldıqları kreditlərə, habelə manatla emissiya etdikləri istiqrazlar üzrə öhdəliklərinə təminatlar verir;[^4]
 2.2.2-1. yaşayış sahələrini alır və satmaq öhdəliyi ilə kirayəyə verir;[^5]
-2.2.3. sahibkarların müvəkkil banklardan manatla aldıqları kreditlərə hesablanmış faizlərin bir hissəsinə dövlət büdcəsinin vəsaiti hesabına Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallarda və qaydada subsidiyalar verir;
-2.2.4. təminat verdiyi öhdəliklər üzrə sahibkarlıq subyektlərində monitorinqlərin aparılmasını təmin edir;[^6]
-2.2.5. “Elektron ipoteka və kredit zəmanət” sistemini təşkil edir və onun fəaliyyətini təmin edir;[^7]
-2.2.6. fəaliyyətinin təmin edilməsi məqsədilə istiqrazlar emissiya edir, həmçinin ipoteka kreditləşməsi sahəsində likvidliyin təmin olunması, Fondun fəaliyyətinin inkişaf etdirilməsi, səmərəliliyinin və etibarlılığının yüksəldilməsi üçün digər formada investisiyaların cəlb olunması üzrə fəaliyyəti həyata keçirir; [^8]
+2.2.3. sahibkarların müvəkkil banklardan manatla aldıqları kreditlərə hesablanmış faizlərin bir hissəsinə dövlət büdcəsinin vəsaiti hesabına Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallarda və qaydada subsidiyalar verir; [^6]
+2.2.4. təminat verdiyi öhdəliklər üzrə sahibkarlıq subyektlərində monitorinqlərin aparılmasını təmin edir;[^7]
+2.2.5. “Elektron ipoteka və kredit zəmanət” sistemini təşkil edir və onun fəaliyyətini təmin edir;[^8]
+2.2.6. fəaliyyətinin təmin edilməsi məqsədilə istiqrazlar emissiya edir, həmçinin ipoteka kreditləşməsi sahəsində likvidliyin təmin olunması, Fondun fəaliyyətinin inkişaf etdirilməsi, səmərəliliyinin və etibarlılığının yüksəldilməsi üçün digər formada investisiyaların cəlb olunması üzrə fəaliyyəti həyata keçirir; [^9]
 2.2.7. Fondun fəaliyyətinin sabitliyini və likvidliyini təmin etmək, o cümlədən Fondun fəaliyyətində riskləri azaltmaq məqsədilə risklərin idarə edilməsi sistemini formalaşdırır və tətbiqini təmin edir;
 2.2.8. Fondun əqli mülkiyyətini idarə edir və onun barəsində sərəncam verir;
 2.2.9. mülkiyyətindəki (balansındakı) əmlakdan səmərəli istifadə olunmasını təmin edir;
@@ -76,7 +76,7 @@ NİZAMNAMƏSİ
 2.2.16. Fondda kadr hazırlığını təmin edir, həmçinin mütəxəssislərin hazırlanması və əlavə təhsili üçün tədbirlər görür;
 2.2.17. strukturunun və fəaliyyətinin təkmilləşdirilməsi üçün tədbirlər görür;
 2.2.18. fəaliyyət istiqamətlərinə aid məsələlər üzrə islahatlar aparılmasına dair təkliflər hazırlayır və aidiyyəti üzrə təqdim edir;
-2.2.19. malların (işlərin və xidmətlərin) satın alınması üçün “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalmalar keçirir və müqavilələr bağlayır;[^9]
+2.2.19. malların (işlərin və xidmətlərin) satın alınması üçün “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalmalar keçirir və müqavilələr bağlayır;[^10]
 2.2.20. fəaliyyəti ilə bağlı daxil olan müraciətlərə baxır;
 2.2.21. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirir.
 2.3. Fondun aşağıdakı hüquqları vardır:
@@ -100,15 +100,15 @@ NİZAMNAMƏSİ
 4.3. Fondda təsisçinin səlahiyyətlərinin Azərbaycan Respublikasının Prezidentinə aid edilmiş hissəsi istisna olmaqla, Fondun fəaliyyəti ilə bağlı məsələlərə dair qərar qəbul etməkdə Şura müstəqildir.
 4.4. Şura aşağıdakı vəzifələri yerinə yetirir:
 4.4.1. Fondun Nizamnaməsində, o cümlədən nizamnamə kapitalının miqdarında dəyişiklik edilməsi, Fondun yenidən təşkili və ləğvi məsələləri ilə bağlı Azərbaycan Respublikasının Prezidentinə təkliflər verir;
-4.4.2. Fondun kənar auditor rəyi ilə birlikdə illik hesabatını, habelə maliyyə hesabatlarını təsdiq edir;[^10]
+4.4.2. Fondun kənar auditor rəyi ilə birlikdə illik hesabatını, habelə maliyyə hesabatlarını təsdiq edir;[^11]
 4.4.3. aidiyyəti şəxslə əqdin bağlanması haqqında qərar qəbul edir;
 4.4.4. Fondun törəmə cəmiyyətlərinin yaradılmasına, yenidən təşkilinə və ya ləğvinə, həmçinin idarə, filial və nümayəndəliklərinin yaradılmasına və ya ləğvinə razılıq verir;
 4.4.5. Fondun strateji məqsəd və planlarını, habelə inkişaf istiqamətlərini, büdcəsini və investisiya proqramını təsdiq edir;
 4.4.6. bu Nizamnamənin 4.8-ci bəndində nəzərdə tutulmuş Əsasnaməni, Azərbaycan Respublikası Prezidentinin aktı ilə nəzərdə tutulmuş hallar istisna olmaqla, fəaliyyət istiqamətlərinə aid edilmiş məsələlər üzrə limitlərin müəyyənləşdirilməsi qaydalarını və bu Nizamnamənin 2.2.4-cü yarımbəndinə əsasən sahibkarlıq subyektlərində monitorinqlərin aparılmasının təşkili ilə bağlı daxili qaydaları təsdiq edir;
-4.4.7. Bakı şəhəri, habelə onun qəsəbə və kəndləri üzrə zonalarda, ölkənin digər şəhər və rayon ərazilərində çoxmənzilli binalardakı mənzillərin və yaşayış evlərinin yaşayış sahəsinin 1 kvadratmetri üçün orta bazar qiymətlərini təsdiq edir; [^11]
-4.4.8. ipoteka kreditinin, o cümlədən güzəştli ipoteka kreditinin maksimal məbləğini, habelə həmin kreditlər üzrə illik faiz dərəcələrinin yuxarı həddini təsdiq edir;[^12]
+4.4.7. Bakı şəhəri, habelə onun qəsəbə və kəndləri üzrə zonalarda, ölkənin digər şəhər və rayon ərazilərində çoxmənzilli binalardakı mənzillərin və yaşayış evlərinin yaşayış sahəsinin 1 kvadratmetri üçün orta bazar qiymətlərini təsdiq edir; [^12]
+4.4.8. ipoteka kreditinin, o cümlədən güzəştli ipoteka kreditinin maksimal məbləğini, habelə həmin kreditlər üzrə illik faiz dərəcələrinin yuxarı həddini təsdiq edir;[^13]
 4.4.9. müvəkkil banklar üzrə təminatların maksimum limitinin müəyyənləşdirilməsi üçün daxili təsnifləşdirmə modelini təsdiq edir;
-4.4.10. hər bir müvəkkil bank üçün faiz subsidiyası ilə əhatə olunan hər təqvim ili üzrə faiz subsidiyası limitini müəyyən edir;[^13]
+4.4.10. hər bir müvəkkil bank üçün faiz subsidiyası ilə əhatə olunan hər təqvim ili üzrə faiz subsidiyası limitini müəyyən edir;[^14]
 4.4.11. Fondun strukturunu təsdiq edir;
 4.4.12. Fondun mərkəzləşdirilmiş fondlarının yaradılması və onlardan istifadə qaydaları barədə qərarlar qəbul edir;
 4.4.13. İdarə Heyəti üzvlərinin mükafatlandırılması məsələsinə baxır;
@@ -145,7 +145,7 @@ NİZAMNAMƏSİ
 5.4.3. Şuranın razılığı ilə Fondun törəmə cəmiyyətlərinin yaradılması, yenidən təşkili və ləğvi, həmçinin idarə, filial və nümayəndəliklərinin yaradılması və ya ləğvi barədə qərar qəbul edir;
 5.4.4. aidiyyəti şəxslə əqdin bağlanması barədə Şuraya təkliflər verir;
 5.4.5. Fondun strukturu barədə Şuraya təkliflər verir;
-5.4.6. müvəkkil banklar, sığortaçılar, qiymətləndiricilər və ya qiymətləndirici təşkilatlarla müvafiq müqavilələr bağlanması haqqında qərar qəbul edir;[^14]
+5.4.6. müvəkkil banklar, sığortaçılar, qiymətləndiricilər və ya qiymətləndirici təşkilatlarla müvafiq müqavilələr bağlanması haqqında qərar qəbul edir;[^15]
 5.4.7. Fond tərəfindən digər müəssisələrin səhmlərinin (paylarının) əldə olunması (aidiyyəti şəxslə əqdin bağlanması istisna olmaqla), istiqrazların emissiyası şərtləri barədə qərar qəbul edir;
 5.4.8. Fondun cari fəaliyyəti ilə bağlı bu Nizamnamə ilə İdarə Heyətinə həvalə edilmiş vəzifələrin icra vəziyyəti barədə Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq Şuraya hesabat verir;
 5.4.9. daxili audit yoxlamalarının nəticələri barədə Şuraya hesabat verir;
@@ -170,9 +170,9 @@ NİZAMNAMƏSİ
 5.6.4. Fondun səmərəli fəaliyyət göstərməsini təmin edir;
 5.6.5. Fondun ştat cədvəlini təsdiq edir və struktur bölmələrinin işini təşkil edir, Aparatının struktur bölmələrini müəyyən edir;
 5.6.6. öz təşəbbüsü ilə, İdarə Heyətinin digər üzvünün və ya Şuranın təşəbbüsü ilə İdarə Heyətinin iclaslarını çağırır;
-5.6.7. Fondun illik hesabatını, mühasibat balansını və digər maliyyə hesabatlarını imzalayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə Şuraya təqdim edir;[^15]
+5.6.7. Fondun illik hesabatını, mühasibat balansını və digər maliyyə hesabatlarını imzalayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə Şuraya təqdim edir;[^16]
 5.6.8. bu Nizamnamədə Azərbaycan Respublikası Prezidentinin və İdarə Heyətinin səlahiyyətlərinə aid edilmiş hallar istisna olmaqla, Fondun digər işçilərini vəzifəyə təyin və vəzifədən azad edir, habelə işçilərlə əmək müqavilələri bağlayır və onların fəaliyyətinə rəhbərlik edir, qanunla nəzərdə tutulmuş qaydada həvəsləndirmə və intizam tənbehi tədbirləri tətbiq edir;
-5.6.9. Fondun istiqrazlarının buraxılması üçün emissiya prospektini təsdiq edir; [^16]
+5.6.9. Fondun istiqrazlarının buraxılması üçün emissiya prospektini təsdiq edir; [^17]
 5.6.10. Fondun işçilərinin sosial müdafiəsinin və əmək şəraitinin yaxşılaşdırılması, əməyin mühafizəsi ilə bağlı tədbirlər görür;
 5.6.11. Fondun fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
 5.6.12. Fondun idarə edilməsi, cari fəaliyyətinin tənzimlənməsi üçün ona verilmiş səlahiyyətlər daxilində icrası məcburi olan əmrlər, sərəncamlar və göstərişlər verir;
@@ -192,10 +192,10 @@ NİZAMNAMƏSİ
 5.9. İdarə Heyətinin üzvləri İdarə Heyətinin iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər.
 6. Fondun nizamnamə kapitalı, əmlakı və maliyyə fəaliyyətinin əsasları
 6.1. Fondun nizamnamə kapitalı və fəaliyyəti üçün digər aktivlər, onun Nizamnaməsinə uyğun olaraq, təsisçinin qərarı ilə Fondun istifadəsinə verilmiş və qanunla müəyyən edilmiş qaydada qiymətləndirilmiş aktivlərin balans dəyərindən təşkil olunur.
-6.2. Fondun nizamnamə kapitalı 1 153 400 000 (bir milyard yüz əlli üç milyon dörd yüz min) manatdır.[^17]
+6.2. Fondun nizamnamə kapitalı 1 153 400 000 (bir milyard yüz əlli üç milyon dörd yüz min) manatdır.[^18]
 6.3. Fondun əmlakı onun müstəqil balansında əks olunur. Fond öz əmlakı üzərində sahiblik, istifadə və sərəncam (bu Nizamnamənin 6.10-cu və 6.11-ci bəndləri nəzərə alınmaqla) vermək hüquqlarına malikdir.
 6.4. Fondun əmlakı nizamnamə kapitalına daxil olan əmlak, dövlət büdcəsindən ayırmalar, öz fəaliyyətindən əldə olunan daxilolmalar, Fondun emissiya etdiyi istiqrazların yerləşdirilməsindən əldə olunan vəsaitlər, alınmış kreditlər, yardımlar, qrantlar, habelə qanunla qadağan olunmayan digər mənbələr hesabına formalaşır.
-6.5. Fondun nizamnamə kapitalının artırılması və ya azaldılması Azərbaycan Respublikasının Mülki Məcəlləsində nəzərdə tutulmuş qaydada həyata keçirilir. [^18]
+6.5. Fondun nizamnamə kapitalının artırılması və ya azaldılması Azərbaycan Respublikasının Mülki Məcəlləsində nəzərdə tutulmuş qaydada həyata keçirilir. [^19]
 6.6. Fond qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra özünün, törəmə cəmiyyət, idarə, filial və nümayəndəliklərinin fəaliyyətindən əldə edilmiş mənfəət üzərində müstəqil sərəncam vermək hüququna malikdir. Fond xərclərini öz gəlirləri hesabına maliyyələşdirir.
 6.7. Fond öz əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir.
 6.8. Fondun milli valyutada pul vəsaiti Azərbaycan Respublikasının Mərkəzi Bankında açılan bank hesablarında saxlanılır.
@@ -230,7 +230,7 @@ NİZAMNAMƏSİ
 9. Fondda uçot və hesabat
 9.1. Fond “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq mühasibat uçotunu aparır, maliyyə hesabatlarını tərtib, təqdim və dərc edir.
 9.2. Fond “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik uçot aparır və statistik hesabatları tərtib edir.
-9.3. Fondun illik hesabatlarını Şura təsdiq edir.[^19]
+9.3. Fondun illik hesabatlarını Şura təsdiq edir.[^20]
 9.4. Fond öz əmlakından istifadə haqqında hesabatları hər il dərc edir.
 9.5. Şuranın və İdarə Heyətinin üzvləri, habelə Fondun struktur bölmələrinin (filial, nümayəndəlik, idarə və s.) rəhbərləri özlərinin, Azərbaycan Respublikası Mülki Məcəlləsinin 49-1.1.3-cü və 49-1.1.5-ci maddələrində göstərilən şəxslərin bağlanılan əqdə münasibətdə aidiyyəti şəxs qismində çıxış etmələri, həmçinin həmin əqdlə əlaqədar öz maraqlarının xüsusiyyətləri (onun yaranması, həcmi və s.) barədə məlumatı Azərbaycan Respublikası Mülki Məcəlləsinin 49-1.5-ci, 49-1.6-cı və 49-1.7-ci maddələrində müəyyən edilmiş qaydada təqdim etməlidir.
 10. Fondun yenidən təşkili və ləğvi
@@ -252,34 +252,40 @@ Fondun yenidən təşkili və ləğvi barədə qərarı Azərbaycan Respublikas�
 14. 9 oktyabr 2024-cü il tarixli 207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 oktyabr 2024-cü il, “Xalq” qəzeti, 10 oktyabr 2024-cü il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1124)
 15. 15 aprel 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 aprel 2025-ci il, “Azərbaycan” qəzeti, 16 aprel 2025-ci il, № 74, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 333)
 16. 25 iyul 2025-ci il tarixli 454 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyul 2025-ci il, “Xalq” qəzeti, 26 iyul 2025-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 657)
+17. 9 iyun 2026-cı il tarixli 680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 10 iyun 2026-cı il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 501)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “mexanizminin” sözü “və yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə vermə mexanizmlərinin” sözləri ilə əvəz edilmişdir.
     24 avqust 2022-ci il tarixli 1831 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndə “sahibkarların” sözündən sonra “manatla emissiya etdikləri istiqrazlar üzrə öhdəliklərinə və” sözləri əlavə edilmişdir.
+    9 iyun 2026-cı il tarixli 680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddən “və müvəkkil banklardan manatla aldıqları kreditlərə” və “və Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallarda və qaydada həmin kreditlərə hesablanmış faizlərin bir hissəsinə subsidiya verən” sözləri çıxarılmışdır.
 [^2]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 1.1-ci bəndində “mexanizminin” sözü “və yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə vermə mexanizmlərinin” sözləri ilə əvəz edilmişdir.
     24 avqust 2022-ci il tarixli 1831 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 1.1-ci və 2.1-ci bəndlərə “sahibkarların” sözündən sonra “manatla emissiya etdikləri istiqrazlar üzrə öhdəliklərinə və” sözləri əlavə edilmişdir.
+    9 iyun 2026-cı il tarixli 680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 1.1-ci bəndindən “və müvəkkil banklardan manatla aldıqları kreditlərə” və “və həmin kreditlərə hesablanmış faizlərin bir hissəsinə subsidiya verən” sözləri çıxarılmışdır.
 [^3]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.1-ci bəndinə “təmin edilməsi” sözlərindən sonra “və yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi” sözləri əlavə edilmişdir.
+    9 iyun 2026-cı il tarixli 680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.1-ci bəndindən “və müvəkkil banklardan manatla aldıqları kreditlərə” və “və həmin kreditlərə hesablanmış faizlərin bir hissəsinə subsidiya” sözləri çıxarılmışdır.
 [^4]: 24 avqust 2022-ci il tarixli 1831 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.2-ci yarımbəndə “kreditlərə” sözündən sonra “, habelə manatla emissiya etdikləri istiqrazlar üzrə öhdəliklərinə” sözləri əlavə edilmişdir.
+    9 iyun 2026-cı il tarixli 680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.2-ci yarımbəndindən “müvəkkil banklardan manatla aldıqları kreditlərə, habelə” sözləri çıxarılmışdır.
 [^5]: 1 may 2018-ci il tarixli 29 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nə yeni məzmunda 2.2.2-1-ci yarımbənd əlavə edilmişdir.
-[^6]: 24 avqust 2022-ci il tarixli 1831 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.4-cü yarımbənd yeni redaksiyada verilmişdir.
+[^6]: 9 iyun 2026-cı il tarixli 680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.3-cü yarımbəndi ləğv edilmişdir.
+[^7]: 24 avqust 2022-ci il tarixli 1831 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.4-cü yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2.4. kreditlərin anderraytinqinə, vəsaitdən təyinatına uyğun istifadəyə nəzarəti təmin etmək, habelə bank tərəfindən kredit reytinqi modelinin tətbiqini yoxlamaq məqsədilə qanunla müəyyən olunmuş qaydada sahibkarlıq subyektlərində monitorinqlərin aparılmasını təmin edir;
-[^7]: 1 may 2018-ci il tarixli 29 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.5-ci yarımbəndində “Elektron ipoteka” sözləri “Elektron ipoteka və kredit zəmanət” sözləri ilə əvəz edilmişdir.
-[^8]: 18 oktyabr 2022-ci il tarixli 1857 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nın 2.2.6-cı yarımbəndinə “istiqrazlar” sözündən əvvəl “fəaliyyətinin təmin edilməsi məqsədilə” sözləri əlavə edilmişdir.
-[^9]: 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.19-cu yarımbəndində “qanunla müəyyən edilmiş qaydada tenderlər (müsabiqələr)” sözləri “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalmalar” sözləri ilə əvəz edilmişdir.
-[^10]: 1 mart 2019-cu il tarixli 570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.2-ci yarımbəndində “mühasibat balansını, mənfəət və zərər” sözləri “habelə maliyyə” sözləri ilə əvəz edilmişdir.
-[^11]: 14 yanvar 2019-cu il tarixli 470 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.7-ci yarımbəndi ləğv edilmişdir.
-[^12]: 27 avqust 2018-ci il tarixli 240 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.8-ci yarımbəndində “dərəcələrini” sözü “dərəcələrinin yuxarı həddini” sözləri ilə əvəz edilmişdir.
-[^13]: 1 may 2018-ci il tarixli 29 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.10-cu yarımbəndi ləğv edilmişdir.
-[^14]: 15 aprel 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 5.4.6-cı yarımbəndində “və qiymətləndiricilərlə” sözləri “, qiymətləndiricilər və ya qiymətləndirici təşkilatlarla” sözləri ilə əvəz edilmişdir.
-[^15]: 1 mart 2019-cu il tarixli 570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 5.6.7-ci yarımbəndindən “mühasibat balansını və digər” sözləri çıxarılmışdır.
-[^16]: 27 mart 2024-cü il tarixli 23 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 5.6.9-cu yarımbəndi ləğv edilmişdir.
-[^17]: 7 mart 2019-cu il tarixli 576 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 6.2-ci bəndində “466 000 000 (dörd yüz altmış altı milyon)” sözləri “566 000 000 (beş yüz altmış altı milyon)” sözləri ilə əvəz edilmişdir.
+[^8]: 1 may 2018-ci il tarixli 29 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.5-ci yarımbəndində “Elektron ipoteka” sözləri “Elektron ipoteka və kredit zəmanət” sözləri ilə əvəz edilmişdir.
+[^9]: 18 oktyabr 2022-ci il tarixli 1857 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nın 2.2.6-cı yarımbəndinə “istiqrazlar” sözündən əvvəl “fəaliyyətinin təmin edilməsi məqsədilə” sözləri əlavə edilmişdir.
+[^10]: 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 2.2.19-cu yarımbəndində “qanunla müəyyən edilmiş qaydada tenderlər (müsabiqələr)” sözləri “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalmalar” sözləri ilə əvəz edilmişdir.
+[^11]: 1 mart 2019-cu il tarixli 570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.2-ci yarımbəndində “mühasibat balansını, mənfəət və zərər” sözləri “habelə maliyyə” sözləri ilə əvəz edilmişdir.
+[^12]: 14 yanvar 2019-cu il tarixli 470 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.7-ci yarımbəndi ləğv edilmişdir.
+[^13]: 27 avqust 2018-ci il tarixli 240 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.8-ci yarımbəndində “dərəcələrini” sözü “dərəcələrinin yuxarı həddini” sözləri ilə əvəz edilmişdir.
+[^14]: 1 may 2018-ci il tarixli 29 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 4.4.10-cu yarımbəndi ləğv edilmişdir.
+[^15]: 15 aprel 2025-ci il tarixli 366 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 5.4.6-cı yarımbəndində “və qiymətləndiricilərlə” sözləri “, qiymətləndiricilər və ya qiymətləndirici təşkilatlarla” sözləri ilə əvəz edilmişdir.
+[^16]: 1 mart 2019-cu il tarixli 570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 5.6.7-ci yarımbəndindən “mühasibat balansını və digər” sözləri çıxarılmışdır.
+[^17]: 27 mart 2024-cü il tarixli 23 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 5.6.9-cu yarımbəndi ləğv edilmişdir.
+[^18]: 7 mart 2019-cu il tarixli 576 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 6.2-ci bəndində “466 000 000 (dörd yüz altmış altı milyon)” sözləri “566 000 000 (beş yüz altmış altı milyon)” sözləri ilə əvəz edilmişdir.
     16 dekabr 2019-cu il tarixli 880 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 6.2-ci bəndində “566 000 000 (beş yüz altmış altı milyon)” sözləri “637 000 000 (altı yüz otuz yeddi milyon)” sözləri ilə əvəz edilmişdir.
     3 may 2021-ci il tarixli 1327 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 6.2-ci bəndində “637 000 000 (altı yüz otuz yeddi milyon)” sözləri “798 000 000 (yeddi yüz doxsan səkkiz milyon)” sözləri ilə əvəz edilmişdir.
     18 oktyabr 2022-ci il tarixli 1857 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nın 6.2-ci bəndində “798 000 000 (yeddi yüz doxsan səkkiz milyon)” sözləri “893 000 000 (səkkiz yüz doxsan üç milyon)” sözləri ilə əvəz edilmişdir.
     15 sentyabr 2023-cü il tarixli 2321 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 6.2-ci bəndində “893 000 000 (səkkiz yüz doxsan üç milyon)” sözləri “980 700 000 (doqquz yüz səksən milyon yeddi yüz min)” sözləri ilə əvəz edilmişdir.
     9 oktyabr 2024-cü il tarixli 207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 6.2-ci bəndində “980 700 000 (doqquz yüz səksən milyon yeddi yüz min)” sözləri “1 068 400 000 (bir milyard altmış səkkiz milyon dörd yüz min)” sözləri ilə əvəz edilmişdir.
     25 iyul 2025-ci il tarixli 454 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 6.2-ci bəndində “1 068 400 000 (bir milyard altmış səkkiz milyon dörd yüz min)” sözləri “1 153 400 000 (bir milyard yüz əlli üç milyon dörd yüz min)” sözləri ilə əvəz edilmişdir.
-[^18]: 18 oktyabr 2022-ci il tarixli 1857 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nın 6.5-ci bənd ləğv edilmişdir.
-[^19]: 1 mart 2019-cu il tarixli 570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 9.3-cü bəndində “hesabatını” sözü “hesabatlarını” sözü ilə əvəz edilmişdir.
+[^19]: 18 oktyabr 2022-ci il tarixli 1857 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nın 6.5-ci bənd ləğv edilmişdir.
+[^20]: 1 mart 2019-cu il tarixli 570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun Nizamnaməsi”nin 9.3-cü bəndində “hesabatını” sözü “hesabatlarını” sözü ilə əvəz edilmişdir.
