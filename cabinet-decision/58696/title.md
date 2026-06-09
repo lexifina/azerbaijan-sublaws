@@ -129,3 +129,9 @@ Bakı şəhəri, 30 oktyabr 2025-ci il
 SİYAHISI
 Sıra №-si | Dövlət orqanının (qurumunun) adı | İnformasiya sisteminin adı
 1. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti | Avtomatlaşdırılmış Vergi İnformasiya Sistemi
+2.[^1] | Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti | Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin Mərkəzləşdirilmiş İnformasiya və Rəqəmsal Analitika Sistemi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 iyun 2026-cı il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 563)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 iyun 2026-cı il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yüksəkixtisaslı miqrant” portalına inteqrasiya olunacaq informasiya sistemlərinin siyahısı”na yeni məzmunda 2-ci hissə əlavə edilmişdir.

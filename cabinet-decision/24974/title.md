@@ -48,6 +48,7 @@ Sıra №-si | İnformasiya sisteminin adı | Dövlət orqanının adı
 36.[^11] | Dövlət Xidmətlərinin Elektron Reyestri | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi
 37.[^12] | “Elektron məhkəmə” informasiya sistemi | Məhkəmə-Hüquq Şurası[^13]
 38. [^14] | “Elektron prokurorluq” informasiya sistemi | Azərbaycan Respublikasının Baş Prokurorluğu
+39.[^15] | Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin Mərkəzləşdirilmiş İnformasiya və Rəqəmsal Analitika Sistemi | Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 yanvar 2014-cü il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 01 fevral 2014-cü il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 1, maddə 71)
 2. 14 fevral 2014-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 20 fevral 2014-cü il, № 37, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, №02, maddə 201)
@@ -65,6 +66,7 @@ Sıra №-si | İnformasiya sisteminin adı | Dövlət orqanının adı
 14. 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 386)
 15. 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 iyun 2022-ci il, № 136, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 6, maddə 685)
 16. 3 sentyabr 2024-cü il tarixli 386 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 sentyabr 2024-cü il, “Xalq” qəzeti, 8 sentyabr 2024-cü il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1049)
+17. 9 iyun 2026-cı il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 563)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 yanvar 2014-cü il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və 1-ci hissəsində “Ünvan Reyestri” sözləri “Ünvan Reyestri İnformasiya Sistemi” sözləri ilə əvəz edilmişdir.
@@ -84,3 +86,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^12]: 26 oktyabr 2020-ci il tarixli 416 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ünvan Reyestri İnformasiya Sistemi ilə inteqrasiya olunacaq digər dövlət orqanlarının informasiya sistemlərinin dairəsi”nə yeni məzmunda 37-ci hissə əlavə edilmişdir.
 [^13]: 3 sentyabr 2024-cü il tarixli 386 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ünvan Reyestri İnformasiya Sistemi ilə inteqrasiya olunacaq digər dövlət orqanlarının informasiya sistemlərinin dairəsi”nin “Dövlət orqanının adı” sütunu üzrə 37-ci hissədə “Azərbaycan Respublikasının Ədliyyə Nazirliyi” sözləri “Məhkəmə-Hüquq Şurası” sözləri ilə əvəz edilmişdir.
 [^14]: 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ünvan Reyestri İnformasiya Sistemi ilə inteqrasiya olunacaq digər dövlət orqanlarının informasiya sistemlərinin dairəsi”nə yeni məzmunda 38-ci hissə əlavə edilmişdir.
+[^15]: 9 iyun 2026-cı il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ünvan Reyestri İnformasiya Sistemi ilə inteqrasiya olunacaq digər dövlət orqanlarının informasiya sistemlərinin dairəsi”nə yeni məzmunda 39-cu hissə əlavə edilmişdir.
