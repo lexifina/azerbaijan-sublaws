@@ -456,7 +456,7 @@ Yerli icra hakimiyyətinin başçısı müvafiq ərazidə fəaliyyət göstərə
 3. Digər mərkəzi icra hakimiyyəti orqanları üçün qanunvericilikdə başqa hallar və başqa qayda nəzərdə tutula bilər.
 4. Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələri istisna olmaqla, dövlətə məxsus müəssisələrin və səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərinin müvafiq inzibati ərazi vahidində fəaliyyət göstərən yerli qurumlarının rəhbərləri yerli icra hakimiyyətinin başçısı ilə razılaşdırılmaqla vəzifəyə təyin və vəzifədən azad edilirlər. [^77]
 Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçıları aparatlarının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı[^78]
-Sıra №-si | Struktur bölmələr və vəzifələr | Ştat vahidləri
+Sıra №-si[^79] | Struktur bölmələr və vəzifələr | Ştat vahidləri
 1. | Bakı Şəhər İcra Hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
 1.1. | Rəhbərlik
 1.1.1. | İcra hakimiyyətinin başçısı | 1
@@ -464,125 +464,139 @@ Sıra №-si | Struktur bölmələr və vəzifələr | Ştat vahidləri
 1.1.3. | Başçının müavini | 3
 1.1.4. | Aparatın rəhbəri | 1
 1.1.5. | Başçının müşaviri | 2
-1.1.6. | Sektor müdiri – başçının köməkçisi | 1
-1.1.7. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
-1.1.8. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
-1.1.9. | Məsləhətçi | 1
-1.1.10. | Cəmi | 12
-1.2. | Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+1.1.6. | Başçının köməkçisi | 1
+1.1.7. | Böyük məsləhətçi - Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+1.1.8. | Cəmi | 10
+1.2. | Ərazi-təşkilat məsələləri şöbəsi
 1.2.1. | Şöbə müdiri | 1
 1.2.2. | Şöbə müdirinin müavini | 1
-1.2.3. | Baş məsləhətçi | 9
-1.2.4. | Cəmi | 11
+1.2.3. | Baş məsləhətçi | 3
+1.2.4. | Böyük məsləhətçi | 3
+1.2.5. | Aparıcı məsləhətçi | 2
+1.2.6. | Məsləhətçi | 1
+1.2.7. | Cəmi | 11
 1.3. | Hüquq və kadr məsələləri şöbəsi
 1.3.1. | Şöbə müdiri | 1
-1.3.2. | Baş məsləhətçi | 1
-1.3.3. | Böyük məsləhətçi | 1
-1.3.4. | Aparıcı məsləhətçi | 1
-1.3.5. | Kadrların uçotu sektoru
-1.3.5.1. | Sektor müdiri | 1
-1.3.5.2. | Məsləhətçi | 1
-1.3.6. | Cəmi | 6
-1.4. | İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi
+1.3.2. | Hüquq sektoru
+1.3.2.1. | Sektor müdiri | 1
+1.3.2.2. | Böyük məsləhətçi | 1
+1.3.2.3. | Aparıcı məsləhətçi | 1
+1.3.3. | Kadrların uçotu sektoru
+1.3.3.1. | Sektor müdiri | 1
+1.3.3.2. | Aparıcı məsləhətçi | 1
+1.3.3.3. | Məsləhətçi | 2
+1.3.4. | Cəmi | 8
+1.4. | İctimai-siyasi məsələlər şöbəsi
 1.4.1. | Şöbə müdiri | 1
-1.4.2. | Şöbə müdirinin müavini – dini qurumlarla işin təşkilatçısı | 1
-1.4.3. | Baş məsləhətçi | 2
-1.4.4. | Böyük məsləhətçi | 2
-1.4.5. | Cəmi | 6
-1.5. | Şəhərin mədəni irsinin qorunması şöbəsi
+1.4.2. | İctimai-siyasi və humanitar məsələlər sektoru
+1.4.2.1. | Şöbə müdirinin müavini - sektor müdiri | 1
+1.4.2.2. | Baş məsləhətçi | 1
+1.4.2.3. | Böyük məsləhətçi | 1
+1.4.2.4. | Aparıcı məsləhətçi | 3
+1.4.2.5. | Aparıcı məsləhətçi - Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+1.4.3. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili sektoru
+1.4.3.1. | Şöbə müdirinin müavini - sektor müdiri | 1
+1.4.3.2. | Böyük məsləhətçi | 1
+1.4.3.3. | Məsləhətçi | 1
+1.4.4. | Cəmi | 11
+1.5. | Sosial-iqtisadi məsələlər və mədəni irsin qorunması şöbəsi
 1.5.1. | Şöbə müdiri | 1
-1.5.2. | Baş məsləhətçi | 2
-1.5.3. | Böyük məsləhətçi | 1
-1.5.4. | Cəmi | 4
-1.6. | Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+1.5.2. | Sosial-iqtisadi məsələlər sektoru
+1.5.2.1. | Sektor müdiri | 1
+1.5.2.2. | Böyük məsləhətçi | 1
+1.5.2.3. | Aparıcı məsləhətçi | 1
+1.5.3. | Mədəni irsin qorunması sektoru
+1.5.3.1. | Şöbə müdirinin müavini - sektor müdiri | 1
+1.5.3.2. | Baş məsləhətçi | 2
+1.5.3.3. | Böyük məsləhətçi | 1
+1.5.4. | Cəmi | 8
+1.6. | Ərazinin planlaşdırılması və inkişafı şöbəsi
 1.6.1. | Şöbə müdiri | 1
-1.6.2. | Baş məsləhətçi | 2
-1.6.3. | Böyük məsləhətçi | 1
-1.6.4. | Cəmi | 4
-1.7. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+1.6.2. | Ərazinin planlaşdırılması sektoru
+1.6.2.1. | Şöbə müdirinin müavini - sektor müdiri | 1
+1.6.2.2. | Baş məsləhətçi (memar) | 1
+1.6.2.3. | Baş məsləhətçi (mühəndis) | 1
+1.6.3. | Mühəndis təminatı sektoru
+1.6.3.1. | Sektor müdiri | 1
+1.6.3.2. | Böyük məsləhətçi | 2
+1.6.3.3. | Aparıcı məsləhətçi | 1
+1.6.4. | Toponimika, memarlıq abidələri və ayrılmış ərazilərin qeydiyyatı sektoru
+1.6.4.1. | Sektor müdiri | 1
+1.6.4.2. | Böyük məsləhətçi | 2
+1.6.5. | Cəmi | 11
+1.7. | Şəhər təsərrüfatı və mənzil fondunun uçotu şöbəsi
 1.7.1. | Şöbə müdiri | 1
-1.7.2. | Böyük məsləhətçi | 1
-1.7.3. | Cəmi | 2
-1.8. | Ərazinin planlaşdırılması və inkişafı şöbəsi
+1.7.2. | Şəhər təsərrüfatı sektoru
+1.7.2.1. | Sektor müdiri | 1
+1.7.2.2. | Baş məsləhətçi | 1
+1.7.2.3. | Böyük məsləhətçi | 3
+1.7.2.4. | Aparıcı məsləhətçi | 1
+1.7.2.5. | Məsləhətçi | 1
+1.7.3. | Mənzil fondunun uçotu sektoru
+1.7.3.1. | Şöbə müdirinin müavini - sektor müdiri | 1
+1.7.3.2. | Baş məsləhətçi | 1
+1.7.3.3. | Aparıcı məsləhətçi | 1
+1.7.3.4. | Məsləhətçi | 1
+1.7.4. | Cəmi | 12
+1.8. | Beynəlxalq əlaqələr və informasiya təminatı şöbəsi
 1.8.1. | Şöbə müdiri | 1
-1.8.2. | Şöbə müdirinin müavini | 1
-1.8.3. | Baş məsləhətçi (memar) | 2
-1.8.4. | Baş məsləhətçi (mühəndis) | 2
-1.8.5. | Mühəndis təminatı sektoru
-1.8.5.1. | Sektor müdiri | 1
-1.8.5.2. | Böyük məsləhətçi | 2
-1.8.5.3. | Aparıcı məsləhətçi | 1
-1.8.6. | Toponimika, memarlıq abidələri və ayrılmış ərazilərin qeydiyyatı sektoru
-1.8.6.1. | Sektor müdiri | 1
-1.8.6.2. | Böyük məsləhətçi | 2
-1.8.7. | Cəmi | 13
-1.9. | Şəhər təsərrüfatı şöbəsi
+1.8.2. | Beynəlxalq əlaqələr sektoru
+1.8.2.1. | Sektor müdiri | 1
+1.8.2.2. | Baş məsləhətçi | 1
+1.8.2.3. | Böyük məsləhətçi | 1
+1.8.2.4. | Aparıcı məsləhətçi | 1
+1.8.3. | İnformasiya təminatı sektoru
+1.8.3.1. | Sektor müdiri | 1
+1.8.3.2. | Baş məsləhətçi | 2
+1.8.4. | Cəmi | 8
+1.9. | Nəzarət və tikinti məsələləri şöbəsi
 1.9.1. | Şöbə müdiri | 1
-1.9.2. | Baş məsləhətçi | 3
-1.9.3. | Böyük məsləhətçi | 3
-1.9.4. | Cəmi | 7
-1.10. | Tikinti məsələləri şöbəsi
+1.9.2. | Nəzarət sektoru
+1.9.2.1. | Sektor müdiri | 1
+1.9.2.2. | Baş məsləhətçi | 1
+1.9.2.3. | Aparıcı məsləhətçi | 2
+1.9.2.4. | Məsləhətçi | 1
+1.9.3. | Tikinti məsələləri sektoru
+1.9.3.1. | Şöbə müdirinin müavini - sektor müdiri | 1
+1.9.3.2. | Baş məsləhətçi | 1
+1.9.3.3. | Aparıcı məsləhətçi | 1
+1.9.4. | Cəmi | 9
+1.10. | Sənəd dövriyyəsi, vətəndaş müraciətləri və inzibati işlər şöbəsi
 1.10.1. | Şöbə müdiri | 1
-1.10.2. | Baş məsləhətçi | 2
-1.10.3. | Cəmi | 3
-1.11. | Mənzil fondunun uçotu şöbəsi
-1.11.1. | Şöbə müdiri | 1
-1.11.2. | Baş məsləhətçi | 3
-1.11.3. | Cəmi | 4
-1.12. | Xarici iqtisadi və beynəlxalq əlaqələr şöbəsi
-1.12.1. | Şöbə müdiri | 1
-1.12.2. | Baş məsləhətçi | 2
-1.12.3. | Böyük məsləhətçi | 1
-1.12.4. | Cəmi | 4
-1.13. | Nəzarət-təftiş şöbəsi
-1.13.1. | Şöbə müdiri | 1
-1.13.2. | Baş məsləhətçi | 5
-1.13.3. | Cəmi | 6
-1.14. | Sənədlərlə və vətəndaş müraciətləri ilə iş şöbəsi
-1.14.1. | Şöbə müdiri | 1
-1.14.2. | Şöbə müdirinin müavini | 1
-1.14.3. | Baş məsləhətçi (məxfi sənədlərlə işin aparıcısı) | 1
-1.14.4. | Baş məsləhətçi (məsul növbətçi işinin aparıcısı) | 1
-1.14.5. | Baş məsləhətçi (informasiya texnologiyaları üzrə işin aparıcısı) | 1
-1.14.6. | Böyük məsləhətçi (məsul növbətçi işinin aparıcısı) | 2
-1.14.7. | Böyük məsləhətçi (informasiya texnologiyaları üzrə işin aparıcısı) | 2
-1.14.8. | Böyük məsləhətçi (arxiv üzrə işin aparıcısı) | 1
-1.14.9. | Məsləhətçi (arxiv üzrə işin aparıcısı) | 1
-1.14.10. | Baş mütəxəssis | 1
-1.14.11. | Böyük mütəxəssis | 8
-1.14.12. | Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
-1.14.12.1. | Sektor müdiri | 1
-1.14.12.2. | Baş məsləhətçi (vətəndaşların qəbulu üzrə işin aparıcısı) | 1
-1.14.12.3. | Baş məsləhətçi | 2
-1.14.12.4. | Böyük məsləhətçi | 1
-1.14.12.5. | Məsləhətçi | 6
-1.14.13. | Sənədləri rəsmiləşdirmə və protokollaşdırma sektoru
-1.14.13.1. | Sektor müdiri | 1
-1.14.13.2. | Məsləhətçi | 3
-1.14.14. | Tərcümə və redaktə sektoru
-1.14.14.1. | Sektor müdiri | 1
-1.14.14.2. | Baş məsləhətçi | 1
-1.14.15. | Cəmi | 37
-1.15. | İcra hakimiyyətinin fəaliyyətinin təminatı sektoru
-1.15.1. | Sektor müdiri | 1
-1.15.2. | Baş mütəxəssis – sürücü | 13
-1.15.3. | Baş mütəxəssis – komendant | 1
-1.15.4. | Baş mütəxəssis – anbardar | 1
-1.15.5. | Baş mütəxəssis – texnik-elektrik | 1
-1.15.6. | Böyük mütəxəssis – dülgər | 1
-1.15.7. | Xadimə | 9
-1.15.8. | Gözətçi | 3
-1.15.9. | Cəmi | 30
-1.16. | Mətbuat xidməti (sektor hüququnda)
-1.16.1. | Xidmətin rəhbəri | 1
-1.16.2. | Baş məsləhətçi | 2
-1.16.3. | Cəmi | 3
-1.17. | Mühasibat (sektor hüququnda)
-1.17.1. | Sektor müdiri – baş mühasib | 1
-1.17.2. | Böyük məsləhətçi (mühasib) | 1
-1.17.3. | Aparıcı məsləhətçi (mühasib) | 1
-1.17.4. | Cəmi | 3
-1.18. | Yekun | 155
+1.10.2. | İnzibati məsələlər sektoru
+1.10.2.1. | Şöbə müdirinin müavini - sektor müdiri | 1
+1.10.2.2. | Baş məsləhətçi (məxfi sənədlərlə işin aparıcısı) | 1
+1.10.2.3. | Baş məsləhətçi | 1
+1.10.2.4. | Böyük məsləhətçi | 2
+1.10.2.5. | Aparıcı məsləhətçi | 2
+1.10.2.6. | Məsləhətçi | 2
+1.10.2.7. | Baş mütəxəssis | 1
+1.10.2.8. | Böyük mütəxəssis | 8
+1.10.3. | Vətəndaş müraciətləri ilə iş sektoru
+1.10.3.1. | Sektor müdiri | 1
+1.10.3.2. | Baş məsləhətçi | 2
+1.10.3.3. | Böyük məsləhətçi | 1
+1.10.3.4. | Aparıcı məsləhətçi | 1
+1.10.3.5. | Məsləhətçi | 6
+1.10.4. | Sənədlərlə iş sektoru
+1.10.4.1. | Sektor müdiri | 1
+1.10.4.2. | Məsləhətçi | 4
+1.10.5. | Mühasibat sektoru
+1.10.5.1. | Sektor müdiri - baş mühasib | 1
+1.10.5.2. | Aparıcı məsləhətçi (mühasib) | 1
+1.10.5.3. | Məsləhətçi (mühasib) | 1
+1.10.6. | Cəmi | 38
+1.11. | Təminat sektoru
+1.11.1. | Sektor müdiri | 1
+1.11.2. | Baş mütəxəssis - sürücü | 13
+1.11.3. | Baş mütəxəssis - komendant | 1
+1.11.4. | Baş mütəxəssis - anbardar | 1
+1.11.5. | Baş mütəxəssis - texnik-elektrik | 1
+1.11.6. | Böyük mütəxəssis - dülgər | 1
+1.11.7. | Xadimə | 9
+1.11.8. | Gözətçi | 2
+1.11.9. | Cəmi | 29
+1.12. | Yekun | 155
 2. | Bakı şəhəri Xəzər, Qaradağ, Sabunçu, Suraxanı, Pirallahı, Binəqədi, Səbail, Nəsimi, Nərimanov, Nizami, Xətai, Yasamal rayonlarının icra hakimiyyəti başçıları aparatlarının nümunəvi strukturu və ştat vahidlərinin sayı
 2.1. | Rəhbərlik
 2.1.1. | İcra hakimiyyətinin başçısı | 1
@@ -1127,6 +1141,7 @@ Sıra №-si | Struktur bölmələr və vəzifələr | Ştat vahidləri
 73. 10 dekabr 2025-ci il tarixli 546 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1137)
 74. 19 dekabr 2025-ci il tarixli 556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 dekabr 2025-ci il, “Azərbaycan” qəzeti, 20 dekabr 2025-ci il, № 268, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1147)
 75. 16 yanvar 2026-cı il tarixli 584 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2026-cı il, “Azərbaycan” qəzeti, 17 yanvar 2026-cı il, № 10, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 32)
+76. 10 iyun 2026-cı il tarixli 683 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 iyun 2026-cı il, “Xalq” qəzeti, 11 iyun 2026-cı il, № 101)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2384 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4 - 3.6-cı bəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
@@ -2387,3 +2402,131 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Aparıcı mütəxəssis | 1 | 1
     Xadimə | 1 | 1
      | Cəmi: | 6 | 7
+[^79]: 10 iyun 2026-cı il tarixli 683 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası şəhər, rayon və şəhər rayonu icra hakimiyyəti başçıları aparatlarının, icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəliklərinin nümunəvi strukturu və ştat vahidlərinin sayı”nın 1-ci hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    1. | Bakı Şəhər İcra Hakimiyyəti başçısı Aparatının nümunəvi strukturu və ştat vahidlərinin sayı
+    1.1. | Rəhbərlik
+    1.1.1. | İcra hakimiyyətinin başçısı | 1
+    1.1.2. | Başçının birinci müavini | 1
+    1.1.3. | Başçının müavini | 3
+    1.1.4. | Aparatın rəhbəri | 1
+    1.1.5. | Başçının müşaviri | 2
+    1.1.6. | Sektor müdiri – başçının köməkçisi | 1
+    1.1.7. | Böyük məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsul katibi | 1
+    1.1.8. | Aparıcı məsləhətçi – Uşaq hüquqlarının müdafiəsi üzrə komissiyanın məsləhətçi-psixoloqu | 1
+    1.1.9. | Məsləhətçi | 1
+    1.1.10. | Cəmi | 12
+    1.2. | Ərazi idarəetmə və yerli özünüidarəetmə orqanları ilə iş şöbəsi
+    1.2.1. | Şöbə müdiri | 1
+    1.2.2. | Şöbə müdirinin müavini | 1
+    1.2.3. | Baş məsləhətçi | 9
+    1.2.4. | Cəmi | 11
+    1.3. | Hüquq və kadr məsələləri şöbəsi
+    1.3.1. | Şöbə müdiri | 1
+    1.3.2. | Baş məsləhətçi | 1
+    1.3.3. | Böyük məsləhətçi | 1
+    1.3.4. | Aparıcı məsləhətçi | 1
+    1.3.5. | Kadrların uçotu sektoru
+    1.3.5.1. | Sektor müdiri | 1
+    1.3.5.2. | Məsləhətçi | 1
+    1.3.6. | Cəmi | 6
+    1.4. | İctimai-siyasi, humanitar məsələlər və dini qurumlarla iş şöbəsi
+    1.4.1. | Şöbə müdiri | 1
+    1.4.2. | Şöbə müdirinin müavini – dini qurumlarla işin təşkilatçısı | 1
+    1.4.3. | Baş məsləhətçi | 2
+    1.4.4. | Böyük məsləhətçi | 2
+    1.4.5. | Cəmi | 6
+    1.5. | Şəhərin mədəni irsinin qorunması şöbəsi
+    1.5.1. | Şöbə müdiri | 1
+    1.5.2. | Baş məsləhətçi | 2
+    1.5.3. | Böyük məsləhətçi | 1
+    1.5.4. | Cəmi | 4
+    1.6. | Sosial-iqtisadi inkişafın təhlili və proqnozlaşdırılması şöbəsi
+    1.6.1. | Şöbə müdiri | 1
+    1.6.2. | Baş məsləhətçi | 2
+    1.6.3. | Böyük məsləhətçi | 1
+    1.6.4. | Cəmi | 4
+    1.7. | Müharibə iştirakçıları və şəhid ailələri ilə işin təşkili şöbəsi
+    1.7.1. | Şöbə müdiri | 1
+    1.7.2. | Böyük məsləhətçi | 1
+    1.7.3. | Cəmi | 2
+    1.8. | Ərazinin planlaşdırılması və inkişafı şöbəsi
+    1.8.1. | Şöbə müdiri | 1
+    1.8.2. | Şöbə müdirinin müavini | 1
+    1.8.3. | Baş məsləhətçi (memar) | 2
+    1.8.4. | Baş məsləhətçi (mühəndis) | 2
+    1.8.5. | Mühəndis təminatı sektoru
+    1.8.5.1. | Sektor müdiri | 1
+    1.8.5.2. | Böyük məsləhətçi | 2
+    1.8.5.3. | Aparıcı məsləhətçi | 1
+    1.8.6. | Toponimika, memarlıq abidələri və ayrılmış ərazilərin qeydiyyatı sektoru
+    1.8.6.1. | Sektor müdiri | 1
+    1.8.6.2. | Böyük məsləhətçi | 2
+    1.8.7. | Cəmi | 13
+    1.9. | Şəhər təsərrüfatı şöbəsi
+    1.9.1. | Şöbə müdiri | 1
+    1.9.2. | Baş məsləhətçi | 3
+    1.9.3. | Böyük məsləhətçi | 3
+    1.9.4. | Cəmi | 7
+    1.10. | Tikinti məsələləri şöbəsi
+    1.10.1. | Şöbə müdiri | 1
+    1.10.2. | Baş məsləhətçi | 2
+    1.10.3. | Cəmi | 3
+    1.11. | Mənzil fondunun uçotu şöbəsi
+    1.11.1. | Şöbə müdiri | 1
+    1.11.2. | Baş məsləhətçi | 3
+    1.11.3. | Cəmi | 4
+    1.12. | Xarici iqtisadi və beynəlxalq əlaqələr şöbəsi
+    1.12.1. | Şöbə müdiri | 1
+    1.12.2. | Baş məsləhətçi | 2
+    1.12.3. | Böyük məsləhətçi | 1
+    1.12.4. | Cəmi | 4
+    1.13. | Nəzarət-təftiş şöbəsi
+    1.13.1. | Şöbə müdiri | 1
+    1.13.2. | Baş məsləhətçi | 5
+    1.13.3. | Cəmi | 6
+    1.14. | Sənədlərlə və vətəndaş müraciətləri ilə iş şöbəsi
+    1.14.1. | Şöbə müdiri | 1
+    1.14.2. | Şöbə müdirinin müavini | 1
+    1.14.3. | Baş məsləhətçi (məxfi sənədlərlə işin aparıcısı) | 1
+    1.14.4. | Baş məsləhətçi (məsul növbətçi işinin aparıcısı) | 1
+    1.14.5. | Baş məsləhətçi (informasiya texnologiyaları üzrə işin aparıcısı) | 1
+    1.14.6. | Böyük məsləhətçi (məsul növbətçi işinin aparıcısı) | 2
+    1.14.7. | Böyük məsləhətçi (informasiya texnologiyaları üzrə işin aparıcısı) | 2
+    1.14.8. | Böyük məsləhətçi (arxiv üzrə işin aparıcısı) | 1
+    1.14.9. | Məsləhətçi (arxiv üzrə işin aparıcısı) | 1
+    1.14.10. | Baş mütəxəssis | 1
+    1.14.11. | Böyük mütəxəssis | 8
+    1.14.12. | Vətəndaşların qəbulu və müraciətləri ilə iş sektoru
+    1.14.12.1. | Sektor müdiri | 1
+    1.14.12.2. | Baş məsləhətçi (vətəndaşların qəbulu üzrə işin aparıcısı) | 1
+    1.14.12.3. | Baş məsləhətçi | 2
+    1.14.12.4. | Böyük məsləhətçi | 1
+    1.14.12.5. | Məsləhətçi | 6
+    1.14.13. | Sənədləri rəsmiləşdirmə və protokollaşdırma sektoru
+    1.14.13.1. | Sektor müdiri | 1
+    1.14.13.2. | Məsləhətçi | 3
+    1.14.14. | Tərcümə və redaktə sektoru
+    1.14.14.1. | Sektor müdiri | 1
+    1.14.14.2. | Baş məsləhətçi | 1
+    1.14.15. | Cəmi | 37
+    1.15. | İcra hakimiyyətinin fəaliyyətinin təminatı sektoru
+    1.15.1. | Sektor müdiri | 1
+    1.15.2. | Baş mütəxəssis – sürücü | 13
+    1.15.3. | Baş mütəxəssis – komendant | 1
+    1.15.4. | Baş mütəxəssis – anbardar | 1
+    1.15.5. | Baş mütəxəssis – texnik-elektrik | 1
+    1.15.6. | Böyük mütəxəssis – dülgər | 1
+    1.15.7. | Xadimə | 9
+    1.15.8. | Gözətçi | 3
+    1.15.9. | Cəmi | 30
+    1.16. | Mətbuat xidməti (sektor hüququnda)
+    1.16.1. | Xidmətin rəhbəri | 1
+    1.16.2. | Baş məsləhətçi | 2
+    1.16.3. | Cəmi | 3
+    1.17. | Mühasibat (sektor hüququnda)
+    1.17.1. | Sektor müdiri – baş mühasib | 1
+    1.17.2. | Böyük məsləhətçi (mühasib) | 1
+    1.17.3. | Aparıcı məsləhətçi (mühasib) | 1
+    1.17.4. | Cəmi | 3
+    1.18. | Yekun | 155
