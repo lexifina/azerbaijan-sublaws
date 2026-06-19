@@ -585,7 +585,7 @@ Digər elektrik stansiyaları
 6.3.3. | Təhsil | min Qkal
 6.3.4. | Səhiyyə | min Qkal
 6.3.5. | Digər sahələr | min Qkal
-Əsas fəaliyyəti istilik enerjisinin istehsalı, ötürülməsi, paylanması və satışı olan müəssisələr
+Əsas fəaliyyəti istilik enerjisinin istehsalı, ötürülməsi, paylanması o cümlədən ötürülməsi və satışı olan müəssisələr[^9]
 6.4. | İstilik enerjisinin buraxılışı | min Qkal
 6.5. | Alınan istilik enerjisi | min Qkal
 6.6. | İtkilər | min Qkal
@@ -617,7 +617,8 @@ Qeyd. Ayrı-ayrı subyektlər, elektrik stansiyaları və idxal-ixrac ölkələr
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 303)
 2. 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 869)
-3. 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102)
+3. 9 iyun 2026-cı il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 567)
+4. 19 iyun 2026-cı il tarixli 185 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2026-cı il, “Azərbaycan” qəzeti, 20 iyun 2026-cı il, № 107, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 579)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2-ci bənddən “Cəmiyyəti və Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar” sözləri çıxarılmışdır.
@@ -632,3 +633,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturun (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” 4.13 - 4.43-cü sətirləri müvafiq olaraq 4.16 - 4.46-cı sətirlər hesab olunmuşdur və yeni məzmunda 4.13 - 4.15-ci sətirlər əlavə edilmişdir.
 [^7]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.19.3-cü alt sətir əlavə edilmişdir.
 [^8]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.29.2.1.1-ci alt sətir əlavə edilmişdir.
+[^9]: 19 iyun 2026-cı il tarixli 185 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”na əlavə – “Azərbaycan Respublikasının enerji balansı”nın strukturu (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)”nun 6-cı hissəsindən “ötürülməsi,” sözü çıxarılsın və həmin hissəyə “paylanması” sözündən sonra “o cümlədən ötürülməsi” sözləri əlavə edilmişdir.
