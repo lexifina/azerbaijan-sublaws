@@ -10,17 +10,25 @@ Bakı şəhəri, 1 fevral 2024-cü il
  | Azərbaycan Respublikası Prezidentinin 2024-cü il 1 fevral tarixli 2462 nömrəli Fərmanı ilə təsdiq edilmişdir
 İnvestisiya təşviqi sənədinin verilməsi nəzərdə tutulan strateji investisiya layihələrinin istiqamətləri[^1]
 1. Yerli xammal bazasına (metal filiz, alüminium, neft, qaz, kimya, tikinti materialları, pambıq və barama) əsaslanan istehsal layihələri
+1-1. Bərpaolunan enerji mənbələri hesabına enerji istehsalı üçün istifadə edilən avadanlığın istehsalı layihələri[^2]
 2. Bərpaolunan enerji mənbələri hesabına enerji istehsalı layihələri
 3. Tullantıların idarə olunması və təkrar emalı layihələri
 4. Dəniz suyunun duzsuzlaşdırılması layihələri
 5. Özəl sənaye məhəllələrinin yaradılması layihələri və sənaye məhəllələrinin rezidentləri tərəfindən həyata keçirilən istehsal layihələri
 6. 2023-cü il yanvarın 1-dən sonra keçirilən investisiya müsabiqələri vasitəsilə özəlləşdirilən qeyri-neft/qaz sənayesi müəssisələrinin istehsal layihələri
-7. Azərbaycan Respublikasında istehsalı ilk dəfə təşkil edilən, yerli məhsullarla özünü təminetmə səviyyəsini (idxalın əvəzlənməsini) və ya qeyri-neft sektorunun ixrac potensialının artırılmasını təşviq edən iqtisadi fəaliyyət sahələrinin yaradılması istiqamətində həyata keçirilən “Azərbaycanda ilk” (“First in Azerbaijan”) layihələri
+7. Azərbaycan Respublikasında istehsalı olmayan məhsulların yerli istehsalının təşkili layihələri[^3]
 8. Dərman vasitələrinin və əczaçılıq məhsullarının istehsalı (qablaşdırma fəaliyyəti istisna olmaqla) layihələri
 9. Dəmir yolu hərəkət tərkibinin təmiri və onun ehtiyat hissələrinin istehsalı layihələri
 10. Hərbi təyinatlı məhsulların istehsalı layihələri.
+11. Aqroparklarda həyata keçirilən kənd təsərrüfatı məhsullarının istehsalı və emalı layihələri[^4]
+12. Kənd təsərrüfatında istifadə olunan gübrələrin, pestisidlərin, toxum və yem məhsullarının istehsalı layihələri
+13. Kənd təsərrüfatı məhsullarının çeşidlənməsi və qablaşdırılması layihələri
+14. Avtomatlaşdırılmış iqlimə nəzarət sistemləri ilə təchiz edilmiş dördüncü nəsil istixana komplekslərinin (minimum 3 hektar) yaradılması layihələri
+15. Kənd təsərrüfatı təyinatlı texnikaların, habelə elevator, taxıl silosu, soyuducu anbar, çeşidləmə, saxlanma və qablaşdırma avadanlığının istehsalı layihələri
+16. İnformasiya və kommunikasiya texnologiyaları üzrə sənaye məhsullarının istehsalı layihələri.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 6 fevral 2026-cı tarixli 595 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 fevral 2026-cı il, “Xalq” qəzeti, 7 fevral 2026-cı il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 114)
+2. 19 iyun 2026-cı il tarixli 689 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2026-cı il, “Xalq” qəzeti, 20 iyun 2026-cı il, № 107, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 510)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 fevral 2026-cı tarixli 595 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnvestisiya təşviqi sənədinin verilməsi nəzərdə tutulan strateji investisiya layihələrinin istiqamətləri” yeni redaksiyada verilmişdir.
@@ -39,3 +47,8 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     11. Alüminium məhsullarının istehsalı layihələri;
     12. Dövlət−özəl tərəfdaşlığı (dövlətin satınalma öhdəliyi ilə özəl sektor tərəfindən həyata keçirilən elektrik enerjisi istehsalı layihələri daxil olmaqla) layihələri;
     13. COP29 beynəlxalq tədbiri çərçivəsində qonaqlama layihəsi.
+[^2]: 19 iyun 2026-cı il tarixli 689 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnvestisiya təşviqi sənədinin verilməsi nəzərdə tutulan strateji investisiya layihələrinin istiqamətləri”nə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
+[^3]: 19 iyun 2026-cı il tarixli 689 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnvestisiya təşviqi sənədinin verilməsi nəzərdə tutulan strateji investisiya layihələrinin istiqamətləri”nin 7-ci hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    7. Azərbaycan Respublikasında istehsalı ilk dəfə təşkil edilən, yerli məhsullarla özünü təminetmə səviyyəsini (idxalın əvəzlənməsini) və ya qeyri-neft sektorunun ixrac potensialının artırılmasını təşviq edən iqtisadi fəaliyyət sahələrinin yaradılması istiqamətində həyata keçirilən “Azərbaycanda ilk” (“First in Azerbaijan”) layihələri
+[^4]: 19 iyun 2026-cı il tarixli 689 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnvestisiya təşviqi sənədinin verilməsi nəzərdə tutulan strateji investisiya layihələrinin istiqamətləri”nin 10-cu hissənin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 11 – 16-cı hissələr əlavə edilmişdir.
