@@ -51,6 +51,10 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 21 fevral 2025-ci il
 № 43
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 may 2026-cı il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 may 2026-cı il, “Xalq” qəzeti, 8 may 2026-cı il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 453)
+2. 22 iyun 2026-cı il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyun 2026-cı il, “Xalq” qəzeti, 2 iyul 2026-cı il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 583)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 2026-cı il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12-ci bənd ləğv edilmişdir.
 [^2]: 4 may 2026-cı il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13-cü bənd ləğv edilmişdir.
