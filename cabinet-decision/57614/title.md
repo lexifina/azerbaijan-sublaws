@@ -7,7 +7,7 @@ Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 29 iyul 2024-cü il
 № 363
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 29 iyul tarixli 363 nömrəli Qərarı ilə təsdiq edilmişdir.
- | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin rəisi cənab ____________________ (adı, soyadı)
+ | Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin sədri[^1] cənab ____________________ (adı, soyadı)
  | ____________________________________________tərəfindən (hüquqi şəxsin tam adı və ya fiziki şəxsin, soyadı, adı, atasının adı)
 ______________________ |  |  | __________________
 (tarix, gün, ay, il) |  |  | (nömrəsi)
@@ -25,3 +25,8 @@ Sıra №-si | Sənədlərin adı | Vərəqlərin sayı
 Məsul şəxs
 ___________________ |  | ______________________
 (imzası) |  | (soyadı, adı)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 586)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Rəqabət Məcəlləsinin 30.1-ci maddəsində nəzərdə tutulan ərizənin forması”nda “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin rəisi” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin sədri” sözləri ilə əvəz edilmişdir.

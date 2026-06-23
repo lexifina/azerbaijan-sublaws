@@ -18,7 +18,7 @@ QAYDASI
 1.4. Qanunun 49.1.1-ci və 49.1.2.2-ci maddələrində göstərilən bir mənbədən satınalma metodları istisna olmaqla satınalan təşkilat tərəfindən ehtimal olunan qiymət təsdiq olunmadan satınalmaya başlanıla bilməz.
 1.5. Satınalan təşkilat ehtimal olunan qiymətini bu Qaydanın əlavələrinə uyğun formalar əsasında tərtib edib təsdiqləyərək müvafiq təsdiqedici sənədləri ilə birlikdə Qanunun 40.2.3-cü maddəsinə uyğun olaraq satınalmaya dair hesabata əlavə edir.
 1.6. Satınalan təşkilat ehtimal olunan qiyməti təkliflərin qiymətləndirilməsi üçün istifadə edir.
-1.7. Satınalma planında göstərilən ehtimal olunan qiymətlə bağlı Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətində şübhələr yarandıqda və bununla bağlı satınalan təşkilat tərəfindən qaneedici izahat təqdim edilmədikdə ehtimal olunan qiymət bu Qaydanın 2-ci hissəsində göstərilmiş üsullarla yenidən hesablanır.
+1.7. Satınalma planında göstərilən ehtimal olunan qiymətlə bağlı Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyində şübhələr yarandıqda və bununla bağlı satınalan təşkilat tərəfindən qaneedici izahat təqdim edilmədikdə ehtimal olunan qiymət bu Qaydanın 2-ci hissəsində göstərilmiş üsullarla yenidən hesablanır.[^1]
 2. Ehtimal olunan qiymətin hesablanması üsulları
 2.1. Mal, xidmət və bu Qaydanın 9-cu hissəsinin tələbləri nəzəri alınmaqla işlərin ehtimal olunan qiymətinin hesablanması üsulları aşağıdakılardır:
 2.1.1. statistik üsul;
@@ -80,9 +80,9 @@ adı | təsviri, texniki və keyfiyyət xüsusiyyəti | ölçü vahidi | miqdar�
 Yekun məbləğ (manatla):
 Ehtimal olunan qiyməti hesablayan şəxsin (şəxslərin) | __________ | ____________________
  | (imzası) | (soyadı, adı)
- | “Ehtimal olunan qiymətin hesablanması Qaydası”na 3 nömrəli əlavə
+ |  |  | “Ehtimal olunan qiymətin hesablanması Qaydası”na 3 nömrəli əlavə
 “TƏSDİQ EDİRƏM”
-_____________________________________________________________
+________________________________________________________________________________
 (satınalan təşkilatın rəhbərinin imzası, soyadı və adı)
 “_____”____________ 20__ il
 Ehtimal olunan qiymətinin bazar araşdırması üsulu ilə hesablanması üçün Sorğu vərəqəsi
@@ -90,15 +90,16 @@ Sorğunun təqdim olunma tarixi: (tarixi daxil edin)
 Kimə: (təchizatçının adını daxil edin)
 Satınalma predmeti: (satınalma predmetini daxil edin)
 Sizi “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun 19.4-cü maddəsinə uyğun olaraq qeyd edilən satınalma predmeti üzrə aşağıdakıları nəzərə almaqla qiymət təklifi təqdim etməyə dəvət edirik.
-● Satınalma predmetinin icra yeri: (ünvanı daxil edin)
-● Qiymət təklifində nəzərə alınmalı tələblər: (satınalma predmetinin dəyərindən başqa, digər xərclərin (nəqliyyat, sığorta xərcləri, vergilər və rüsumlar) daxil edilə biləcəyi haqqında məlumat daxil edin)
-● İcra müddəti və son icra tarixi: (icra müddətini və son icra tarixini daxil edin)
-● Satınalmanın planlaşdırılan elan tarixi: (tarixi daxil edin)
-● Satınalma müqaviləsinin və ya çərçivə sazişinin əsas şərtlərinin qısa xülasəsi: (ödəniş şərtləri və s. barədə məlumat daxil edin)
+● Satınalma predmetinin icra yeri: (ünvanı daxil edin) ● Qiymət təklifində nəzərə alınmalı tələblər: (satınalma predmetinin dəyərindən başqa, digər xərclərin (nəqliyyat, sığorta xərcləri, vergilər və rüsumlar) daxil edilə biləcəyi haqqında məlumat daxil edin) ● İcra müddəti və son icra tarixi: (icra müddətini və son icra tarixini daxil edin) ● Satınalmanın planlaşdırılan elan tarixi: (tarixi daxil edin) ● Satınalma müqaviləsinin və ya çərçivə sazişinin əsas şərtlərinin qısa xülasəsi: (ödəniş şərtləri və s. barədə məlumat daxil edin)
 Sıra №-si | Satınalma predmetinin | Miqdarı (həcmi) | Ölçü vahidi
 adı | təsviri, texniki və keyfiyyət xüsusiyyəti
 1.
 Qoşma. Satınalma predmetinin zəruri texniki və keyfiyyət xüsusiyyətləri (o cümlədən planlar, çertyojlar və eskizlər).
 Satınalan təşkilatın məsul şəxsi
-_______________ | ___________________________
-(imzası) | (soyadı, adı)
+_______________ |  | ___________________________
+(imzası) |  | (soyadı, adı)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 586)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ehtimal olunan qiymətin hesablanması Qaydası”nın 1.7-ci bəndində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətində” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyində” sözləri ilə əvəz edilmişdir.

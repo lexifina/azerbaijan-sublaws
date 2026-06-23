@@ -19,7 +19,7 @@ TƏLƏBLƏR
 8. Hüquqi şəxslər affinaj işini mineral və (və ya) qiymətli metal tullantıları xammalının sahibi ilə müqavilə əsasında aparmalıdırlar.
 9. Hüquqi şəxslər texnoloji normativlərə uyğun olaraq xammallardan qiymətli metalların tam həcmdə çıxarılmasını təmin etməlidirlər.
 10. Hüquqi şəxslər mövcud texnologiya üzrə tərkibindəki qiymətli metalların çıxarılması mümkün olmayan kondisiyalı tullantıların uçotunu onların tərkibindəki qiymətli metalların miqdarını göstərməklə aparmalıdırlar.
-11. Hüquqi şəxslər Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyinə və Azərbaycan Respublikasının Maliyyə Nazirliyinə onlar tərəfindən müəyyən edilmiş müddətlərdə affinaj nəticəsində əldə olunmuş qiymətli metalların miqdarı (o cümlədən pul ifadəsində) və bağlanmış müqavilələr üzrə qarşılıqlı hesablaşma vəziyyəti, qiymətli metalların metallurji balansı, bağlanmış müqavilələrin sayı və hazır məhsulun planlaşdırılan tədarük həcmi haqqında məlumat verməlidirlər. [^1]
+11. Hüquqi şəxslər Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyinə və Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə onlar tərəfindən müəyyən edilmiş müddətlərdə affinaj nəticəsində əldə olunmuş qiymətli metalların miqdarı (o cümlədən pul ifadəsində) və bağlanmış müqavilələr üzrə qarşılıqlı hesablaşma vəziyyəti, qiymətli metalların metallurji balansı, bağlanmış müqavilələrin sayı və hazır məhsulun planlaşdırılan tədarük həcmi haqqında məlumat verməlidirlər. [^1]
 Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 20 iyun tarixli 153 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Qiymətli metallarla affinaj işi aparan hüquqi şəxslərin fəaliyyət
 QAYDALAR I
@@ -43,16 +43,19 @@ fikir ayrılıqlarının tənzimlənməsi qaydası.
 Müəyyən olunmuş normativlərə və hazır məhsulun keyfiyyətinə aid standartlara əməl olunmadığı hallarda qüvvədə olan qanunvericiliklə nəzərdə tutulan cəza tədbirləri tətbiq edilə bilər.
 2.3. Affinaj təşkilatlarında mövcud olan texnologiya üzrə tərkibindəki qiymətli metalların çıxarılması mümkün olmayan kondisiyalı tullantıların xüsusi uçotu onların tərkibində olan qiymətli metalların miqdarı göstərilməklə aparılmalıdır.
 2.4. Qiymətli metalların geri qaytarılan emal olunmuş tullantılarının satışından əldə edilmiş mədaxil affinaj təşkilatı və xammalın sahibi arasında bağlanmış müqavilə ilə müəyyən olunmuş qaydada bölünməlidir.
-2.5. Affinaj təşkilatları Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyinə və Azərbaycan Respublikasının Maliyyə Nazirliyinə aşağıdakıları təqdim etməlidirlər: [^2]
+2.5. Affinaj təşkilatları Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyinə və Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə aşağıdakıları təqdim etməlidirlər: [^2]
 affinaj nəticəsində əldə olunmuş qiymətli metalların miqdarı (o cümlədən pul ifadəsində) və bağlanmış müqavilələr üzrə qarşılıqlı hesablaşma vəziyyəti haqqında məlumat (müəyyən olunmuş qaydada) - hər ay;
 qiymətli metalların metallurji balansı - hər il;
 xammal sahibləri ilə bağlanmış müqavilələrin sayı və hazır məhsulun planlaşdırılan tədarük həcmi haqqında məlumat - cari ilin 1 yanvar - 1 iyul tarixinə olan vəziyyətinə görə.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 fevral 2014-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 20 fevral 2014-cü il, № 37, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, №02, maddə 201)
 2. 13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 20 may 2016-cı il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 5, maddə 955)
+3. 22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 586)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 fevral 2014-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qiymətli metalların affinajını həyata keçirən hüquqi şəxslərə dair Tələblər”in 11-ci hissəsində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
     13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qiymətli metalların affinajını həyata keçirən hüquqi şəxslərə dair Tələblər”in 11-ci hissəsindən “və Sənaye” sözləri çıxarılmışdır.
+    22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qiymətli metalların affinajını həyata keçirən hüquqi şəxslərə dair Tələblər”in 11-ci hissəsində “Azərbaycan Respublikasının Maliyyə Nazirliyinə” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə” sözləri ilə əvəz edilmişdir.
 [^2]: 14 fevral 2014-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qiymətli metallarla affinaj işi aparan hüquqi şəxslərin fəaliyyət Qaydaları”nın 2.5-ci bəndində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
     13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qiymətli metallarla affinaj işi aparan hüquqi şəxslərin fəaliyyət Qaydaları”nın 2.5-ci bəndindən “və Sənaye” sözləri çıxarılmışdır.
+    22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qiymətli metallarla affinaj işi aparan hüquqi şəxslərin fəaliyyət Qaydaları”nın 2.5-ci bəndində “Azərbaycan Respublikasının Maliyyə Nazirliyinə” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə” sözləri ilə əvəz edilmişdir.

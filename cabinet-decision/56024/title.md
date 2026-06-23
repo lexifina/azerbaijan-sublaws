@@ -34,7 +34,7 @@ Dövlət satınalmalarının vahid internet portalı haqqında
 1.2.18. satınalan təşkilatların, satınalma müqavilələrinin və etibarsız təchizatçıların reyestrlərinin yerləşdirilməsini;
 1.2.19. satınalma prosedurlarını tənzimləyən normativ hüquqi aktların və digər sənədlərin yerləşdirilməsini;
 1.2.20. Qanuna uyğun olaraq digər məsələlərin həyata keçirilməsini.
-1.3. Portalın fəaliyyətinin təşkilini, idarə olunmasını və inkişafını onun operatoru olan Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti təmin edir.
+1.3. Portalın fəaliyyətinin təşkilini, idarə olunmasını və inkişafını onun operatoru olan Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi təmin edir.[^1]
 1.4. Bu Əsasnamədə istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 1.4.1. istifadəçi – satınalan təşkilat, təchizatçı və operatorun Portaldan istifadə hüququ olan əməkdaşı;
 1.4.2. satınalan təşkilatın elektron kabineti – satınalma planlarının, satınalma prosedurları haqqında elanların (bildirişlərin) və həmin prosedurların nəticələrinin dərc edilməsini, ödənişlərin həyata keçirilməsini, operatorla və təchizatçı ilə əlaqəni təmin edən xüsusi fərdi elektron hesab;
@@ -124,3 +124,8 @@ Bu Qaydalar “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Q
 9.1.5. satınalan təşkilata qanunazidd hərəkətlər (hərəkətsizlik) etməyi və ya qərarlar qəbul etməyi, yaxud prosedurlar tətbiq etməyi qadağan etmək;
 9.1.6. satınalan təşkilatın və ya satınalma komissiyasının qanunazidd qərarını ləğv etmək və yeni qərar qəbul etmək və ya satınalan təşkilatın əvəzinə öz qərarını qəbul etmək;
 9.1.7. təkliflərin yenidən qiymətləndirilməsi və ya satınalmanın ləğv edilməsi barədə qərar qəbul etmək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 586)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 iyun 2026-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət satınalmalarının vahid internet portalı haqqında Əsasnamə”nin 1.3-cü bəndində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
