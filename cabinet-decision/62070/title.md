@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 2 fevral tarixli 21 nömrəli Qərarı ilə təsdiq edilmiş “Bağlaşma əsasında həqiqi hərbi xidmətə daxilolmanın halları və Qaydası”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Hərbi xidmətkeçmə haqqında” Əsasnamənin təsdiq edilməsi barədə” və “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 9 dekabr tarixli 306-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 29 dekabr tarixli 562 nömrəli Fərmanının 2-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 2 fevral tarixli 21 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 2, maddə 211 (Cild I); 2025, № 12 (II kitab), maddə 1257; 2026, № 1, maddə 84, № 2, maddə 196; Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 20 may tarixli 153 nömrəli Qərarı) ilə təsdiq edilmiş “Bağlaşma əsasında həqiqi hərbi xidmətə daxilolmanın halları və Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+1. 2.10.3-cü yarımbəndə “qulluqçular,” sözündən sonra “hərbi xidmətdə olmağın son yaş həddinə çatmamış ehtiyatda olan gizirlər və miçmanlar,” sözləri əlavə edilsin və həmin yarımbənddə “hərbi vəzifəlilər (zabitlər istisna olmaqla)” sözləri “ehtiyatda olan əsgərlər, matroslar, çavuşlar” sözləri ilə əvəz edilsin.
+2. 3.25.2-ci yarımbəndə “5 il” sözlərindən sonra “(hərbi qulluqçu hazırlayan xüsusi təyinatlı orta ixtisas təhsili müəssisələrini, habelə xarici ölkələrin analoji orta ixtisas təhsili müəssisələrini bitirmiş gizir və miçmanlar üçün – 10 il)” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 22 iyun 2026-cı il
+№ 191
