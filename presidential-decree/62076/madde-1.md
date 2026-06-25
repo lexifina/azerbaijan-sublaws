@@ -1,0 +1,17 @@
+Maddə 1
+Sazişdə aşağıdakı dəyişikliklər edilsin:
+1. Maddə 2 aşağıdakı redaksiyada verilsin:
+“Bu Sazişdə istifadə olunan terminlər aşağıdakı anlayışları ifadə edir:
+“istehsalatda bədbəxt hadisə” (bundan sonra “bədbəxt hadisə”) işçinin bədən xəsarəti (xəsarətləri), o cümlədən başqa şəxs tərəfindən yetirilməsi ilə nəticələnən hadisədir, istilik vurması, yanıq, donma, suda boğulma, elektrik cərəyanı vurması, ildırım vurması, şüalanma, heyvanlar və ya həşəratlar, flora və faunanın digər canlıları tərəfindən dişləmə və digər bədən xəsarətləri, partlayışlar, qəzalar, bina, tikili və konstruksiyaların dağılması, təbii fəlakətlər (zəlzələ, torpaq sürüşməsi, daşqın, qasırğa, yanğın və s.) və digər fövqəladə hallar nəticəsində alınan xəsarətlər, kəskin sağlamlıq pozuntuları (zəhərlənmə) (işçilərin spirtli içki, narkotik maddə və ya digər toksik maddələrin qəbulu nəticəsində baş verən və bu maddələrin istifadə edildiyi texnoloji prosesin pozulması ilə əlaqədar olmayan kəskin zəhərlənmə halları), xarici amillərin təsiri nəticəsində işçinin başqa işə keçirilməsi zərurəti ilə nəticələnən, əmək qabiliyyətinin müvəqqəti və ya daimi itirilməsi və ya işçinin ölümü ilə nəticələnən digər sağlamlıq pozuntuları, əgər bu hadisələr əmək vəzifələrini yerinə yetirərkən və ya işəgötürənlə əmək münasibətləri çərçivəsində müəyyən edilən, yaxud onun mənafeyinə uyğun olaraq yerinə yetirilən digər qanuni hərəkətlərin icrası zamanı baş vermişdirsə;
+“işçi” - Tərəflərdən birinin digər Tərəfin ərazisində xidməti ezamiyyətdə müvəqqəti olan vətəndaşı;
+“işəgötürən” - mülkiyyət formasından və idarə mənsubiyyətindən asılı olmayaraq, işçini işə qəbul edən Tərəfin qanunvericiliyinə uyğun olaraq əmək münasibətlərində olduğu müəssisə, idarə, təşkilat və ya fiziki şəxs;
+“xidməti ezamiyyət” - işəgötürənin yazılı sərəncamı ilə müəyyən müddətə digər Tərəfin ərazisində xidməti tapşırığı yerinə yetirmək üçün işçinin səfəridir”.
+2. 3-cü maddənin birinci hissəsinə “həyata keçirilir” sözündən sonra “bədbəxt hadisənin baş verdiyi müəssisə tərəfindən,” sözləri əlavə edilsin.
+3. 5-ci maddənin dördüncü cümləsinə “qrup halında baş verən bədbəxt hadisələr” sözlərindən sonra “, ağır bədbəxt hadisələr” sözləri əlavə edilsin.
+4. Sazişə aşağıdakı məzmunda 8.1-ci maddə əlavə edilsin:
+“Maddə 8.1.
+Digər Tərəfin müəssisəsinin işçisinin xidməti ezamiyyət yerinə gedərkən (o cümlədən tranzitlə) və geriyə qayıdarkən onunla baş vermiş bədbəxt hadisə barədə məlumat daxil olduqda, ərazisində bədbəxt hadisə baş vermiş Tərəfin əməyin mühafizəsi qanunvericiliyinə əməl olunmasına nəzarət edən dövlət orqanı baş vermiş bədbəxt hadisə barədə müvafiq məlumatı zərərçəkmişin işəgötürəninin ərazisində yerləşdiyi Tərəfin əməyin mühafizəsinə dair qanunvericiliyə əməl olunmasına nəzarət edən dövlət orqanına göndərir.
+Qeyd olunan bədbəxt hadisənin təhqiqatı işəgötürənin yerləşdiyi yer üzrə Tərəfin müvafiq normativ hüquqi aktları ilə müəyyən edilmiş qaydada işəgötürən tərəfindən həyata keçirilir.
+Əməyin mühafizəsinə dair qanunvericiliyə əməl olunmasına nəzarəti həyata keçirən dövlət orqanı bədbəxt hadisə barədə məlumat əldə etdikdən sonra bədbəxt hadisənin təhqiqatına nəzarət etmək üçün zəruri tədbirlər görür.”.
+5. Sazişə Əlavə yeni redaksiyada verilsin və bu Protokolun 1 nömrəli əlavəsi hesab edilsin.
+6. Sazişə 2 nömrəli əlavə - bu Protokolun “İstehsalatda bədbəxt hadisə barədə aktın doldurulması qaydasına dair N-1M forması üzrə Təlimat” əlavə edilsin.
