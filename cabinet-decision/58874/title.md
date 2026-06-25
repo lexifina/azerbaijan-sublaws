@@ -16,7 +16,7 @@ Bu Qaydalar “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 
 2.1. Kiçik elektrik nəqliyyat vasitələri üçün parklanma yerləri, park ərazilərində, yaşayış zonalarında, səkilərdə, velosiped yollarına bitişik hissədə digər hərəkət iştirakçılarına maneə yaratmamaq şərti ilə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Bakı şəhərinin inzibati ərazisində isə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi tərəfindən müəyyən edilir.
 2.2. Parklanma yerləri müəyyən edilərkən aşağıdakı meyarlar nəzərə alınmalıdır:
 2.2.1. cəlbetmə məntəqələrinin (ictimai iaşə obyektləri, iş yerləri, ticarət obyektləri, idman və əyləncə obyektləri, təhsil müəssisələri və s.) mövcudluğu;
-2.2.2. nəqliyyat infrastrukturu obyektlərinin (metro və dəmiryol stansiyaları, avtobus dayanacaqları, nəqliyyat mübadilə məntəqələri) mövcudluğu;
+2.2.2. nəqliyyat infrastrukturu obyektlərinin (metro və dəmiryol stansiyaları, müntəzəm sərnişin daşımalarını yerinə yetirən avtomobil nəqliyyatı üçün dayanacaq məntəqələri, nəqliyyat mübadilə məntəqələri) mövcudluğu;[^1]
 2.2.3. insanların sıx məskunlaşdığı və gündəlik olaraq intensiv hərəkət etdiyi ərazilərdə bir-birindən ən azı 200-300 metr piyada gedişi məsafəsinin, digər ərazilərdə isə ən azı 300-400 metr piyada gedişi məsafəsinin mövcudluğu.
 2.3. Parklanma yerləri elə təşkil olunmalıdır ki, parklanan kiçik elektrik nəqliyyat vasitələri skamyaların, yanğınsöndürmə hidrantlarının və küçədə mövcud olan digər qurğu və avadanlıqların istifadəsinə, habelə nəqliyyat vasitələrinin və yol hərəkəti iştirakçılarının hərəkətinə maneə törətməsin və onlara təhlükə yaratmasın.
 2.4. Parklanma yerləri piyadaların hərəkəti üçün nəzərdə tutulan ərazilərdə, o cümlədən səkilərdə təşkil edildiyi halda, piyadalar üçün minimum 1,5 metr hərəkət hissəsi saxlanılmalıdır.
@@ -42,3 +42,8 @@ Kiçik elektrik nəqliyyat vasitələri operatorlarının kiçik elektrik nəqli
 2. Kiçik elektrik nəqliyyat vasitələri operatorlarının kiçik elektrik nəqliyyat vasitələrinin ərazi (zona) üzrə say hədləri aşağıdakı tələblərə uyğun olaraq müəyyən edilir:
 2.1. Bakı, Sumqayıt, Xırdalan və Gəncə şəhərlərinin inzibati-ərazi vahidləri daxilində əhalinin hər 1000 nəfərə ümumilikdə 6-dan çox olmamaqla;
 2.2. Azərbaycan Respublikasının digər şəhər və rayonlarının inzibati-ərazi vahidləri daxilində əhalinin hər 1000 nəfərə ümumilikdə 4-dən çox olmamaqla.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 iyun 2026-cı il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 591)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 iyun 2026-cı il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kiçik elektrik nəqliyyat vasitələri üçün parklanma yerlərinin müəyyən edilməsi, parklanma yerlərinə dair tələblər və onlardan istifadə Qaydaları”nın 2.2.2-ci yarımbəndində “avtobus dayanacaqları” sözləri “müntəzəm sərnişin daşımalarını yerinə yetirən avtomobil nəqliyyatı üçün dayanacaq məntəqələri” sözləri ilə əvəz edilmişdir.
