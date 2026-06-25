@@ -34,16 +34,17 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 8.1. | Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı
 8.2. | Məişət zorakılığı ilə bağlı məlumat bankı
  | İcbari Tibbi Sığorta üzrə Dövlət Agentliyi üzrə
-9.1. | İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin icbari tibbi sığorta sahəsində vahid elektron informasiya sistemi
+9.1. | İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin icbari tibbi sığorta sahəsində vahid elektron informasiya sistemi[^6]
  | Kredit Büroları üzrə
 10.1. | Kredit tarixçələrinin məlumat bazası
- | Məhkəmə-Hüquq Şurası üzrə[^6]
+ | Məhkəmə-Hüquq Şurası üzrə[^7]
 11.1. | “Elektron məhkəmə” informasiya sistemi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 349)
 2. 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 iyul 2023-cü il, “Azərbaycan” qəzeti, 13 iyul 2023-cü il, № 144, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 932)
 3. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
 4. 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2025-ci il, “Xalq” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 341)
+5. 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2026-cı il, “Xalq” qəzeti, 26 iyun 2026-cı il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 518)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adına və 1 – 3-cü hissələrə “uşaqlar” sözündən sonra “, himayədar ailə” sözləri əlavə edilmişdir.
@@ -51,4 +52,5 @@ FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın adına “uşaqlar” sözündən sonra “, himayədar ailə” sözləri əlavə edilmişdir.
 [^4]: 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 3.3-cü bənd ləğv edilmişdir.
 [^5]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın “İnformasiya sisteminin və ehtiyatının adı” sütununda “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^6]: 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda on birinci hissə əlavə edilmişdir.
+[^6]: 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın doqquzuncu hissəsi ləğv edilmişdir.
+[^7]: 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda on birinci hissə əlavə edilmişdir.

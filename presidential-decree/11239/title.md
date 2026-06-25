@@ -96,7 +96,7 @@ Azərbaycan Respublikası elm və təhsil nazirinin müavini[^16]
 Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müavini
 Azərbaycan Respublikası Dövlət Gömrük Komitəsi sədrinin müavini
 Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin müavini[^17]
-Azərbaycan Respublikası Dövlət Statistika Komitəsi sədrinin müavini[^18]
+Azərbaycan Respublikası Dövlət Statistika Komitəsi sədrinin müavini.[^18]
 İcbari Tibbi Sığorta üzrə Dövlət Agentliyi İdarə Heyətinin sədri.
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 20 iyun 2008-ci il tarixli 780 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 498)
@@ -113,6 +113,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 12. 07 aprel 2023-cü il tarixli 2085 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 07 aprel 2023-cü il, “Xalq” qəzeti, 08 aprel 2023-cü il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 470)
 13. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
 14. 27 fevral 2025-ci il tarixli 344 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2025-ci il, “Xalq” qəzeti, 28 fevral 2025-ci il, № 45, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 136)
+15. 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2026-cı il, “Xalq” qəzeti, 26 iyun 2026-cı il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 518)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 17 mart 2016-cı il tarixli 848 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Tarif (qiymət) Şurası haqqında Əsasnamə”nin 1.1-ci bəndinə “dövlət tənzimlənməsi” sözlərindən əvvəl “Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilmiş hallar istisna olmaqla,” sözləri əlavə edilmişdir.
@@ -145,3 +146,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^16]: 03 mart 2023-cü il tarixli 2050 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Tarif (qiymət) Şurasının tərkibi”nin “Şuranın üzvləri” hissəsində “təhsil” sözü “elm və təhsil” sözləri ilə əvəz edilmişdir.
 [^17]: 20 iyun 2008-ci il tarixli 780 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə "Azərbaycan Respublikasının Tarif (qiymət) Şurasının tərkibi"nin "Şuranın üzvləri" hissəsində "Dövlət Tikinti və Arxitektura Komitəsi" sözləri "Dövlət Şəhərsalma və Arxitektura Komitəsi" sözləri ilə əvəz edilmişdir.
 [^18]: 07 aprel 2023-cü il tarixli 2085 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Tarif (qiymət) Şurasının tərkibi”nin “Şuranın üzvləri” hissəsinə yeni məzmunda on birinci və on ikinci abzaslar əlavə edilmişdir.
+    25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Tarif (qiymət) Şurasının tərkibi”nin “Şuranın üzvləri:” hissəsinin on birinci abzasının “müavini” sözündən sonra nöqtə işarəsi əlavə olunmuşdur və on ikinci abzası ləğv edilmişdir.

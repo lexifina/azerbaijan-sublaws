@@ -50,7 +50,7 @@ SİYAHISI
 28. Qarabağ Dirçəliş Fondu[^11]
 29. Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində Təhsildə Keyfiyyət Təminatı Agentliyi[^12]
 30. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyi
-31. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyi[^13]
+31. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Tibbi Sığorta və Ekspertiza Agentliyi[^13]
 32. Şuşa Şəhəri Dövlət Qoruğu İdarəsi[^14]
 33. Azərbaycan Respublikasının Minatəmizləmə Agentliyi[^15]
 34. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində Dövlət Ekoloji Ekspertiza Agentliyi[^16]
@@ -92,6 +92,7 @@ SİYAHISI
 15. 11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 mart 2025-ci il, “Xalq” qəzeti, 12 mart 2025-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 224)
 16. 31 iyul 2025-ci il tarixli 459 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 iyul 2025-ci il, “Xalq” qəzeti, 1 avqust 2025-ci il, № 158, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 662)
 17. 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1018)
+18. 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2026-cı il, “Xalq” qəzeti, 26 iyun 2026-cı il, № 111)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 iyul 2025-ci il tarixli 459 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 9-cu hissəsi ləğv edilmişdir.
@@ -108,6 +109,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^11]: 8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 27-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 28-ci hissə əlavə edilmişdir.
 [^12]: 03 mart 2023-cü il tarixli 2058 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin Siyahısı”nın 29-cu hissəsində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^13]: 21 iyun 2021-ci il tarixli 1369 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 28-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 29 – 31-ci hissələr əlavə edilmişdir.
+    25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 31-ci hissəsində “Tibbi-Sosial Ekspertiza və Reabilitasiya” sözləri “Tibbi Sığorta və Ekspertiza” sözləri ilə əvəz edilmişdir.
 [^14]: 21 sentyabr 2021-ci il tarixli 1444 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 31-ci hissəsinin sonundan nöqtə işarəsi çıxarılsın və yeni məzmunda 32-ci hissə əlavə edilmişdir.
 [^15]: 11 yanvar 2022-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 32-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 33-cü hissə əlavə edilmişdir.
 [^16]: 17 mart 2022-ci il tarixli 1636 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 33-cü hissəsinin sonundan nöqtə işarəsi çıxarılmışdır, yeni məzmunda 34-cü və 35-ci hissələr əlavə edilmişdir.

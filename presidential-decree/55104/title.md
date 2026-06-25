@@ -7,7 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndinə
 1.3. dinc dövrdə həqiqi hərbi xidmətə yararsızlıq, müharibə dövründə məhdud yararlılıq haqqında;
 1.4. həm dinc dövrdə, həm də müharibə dövründə hərbi xidmətə yararsızlıq haqqında.
 2. Müəyyən edilsin ki:
-2.1. yekun tibbi müayinə Nazirliyin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyi (bundan sonra – Agentlik) tərəfindən hərbi həkim komissiyalarının tibbi müayinə nəticələri və müddətli həqiqi hərbi xidmətə çağırılan vətəndaşların əyani tibbi müayinəsi əsasında aparılır;
+2.1. yekun tibbi müayinə Nazirliyin tabeliyində Dövlət Tibbi Sığorta və Ekspertiza Agentliyi (bundan sonra – Agentlik) tərəfindən hərbi həkim komissiyalarının tibbi müayinə nəticələri və müddətli həqiqi hərbi xidmətə çağırılan vətəndaşların əyani tibbi müayinəsi əsasında aparılır;[^1]
 2.2. yekun tibbi müayinə ilə bağlı məlumatların toplanılması və həmin müayinənin nəticələrinin rəsmiləşdirilməsi Nazirliyin Mərkəzləşdirilmiş elektron informasiya sisteminin “Hərbi-həkim ekspertizası və tibbi şəhadətləndirilmə” altsistemi (bundan sonra – altsistem) üzərindən həyata keçirilir.
 3. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmanın 1-ci hissəsi nəzərə alınmaqla altı ay müddətində:
 3.1. müddətli həqiqi hərbi xidmətə çağırılan vətəndaşların tibbi şəhadətləndirilməsi sahəsində göstərilən xidmətlərin optimallaşdırılması və elektronlaşdırılması ilə bağlı normativ hüquqi aktların təkmilləşdirilməsinə dair təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -21,3 +21,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndinə
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 sentyabr 2023-cü il
 № 2317
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2026-cı il, “Xalq” qəzeti, 26 iyun 2026-cı il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 518)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bəndində “Tibbi-Sosial Ekspertiza və Reabilitasiya” sözləri “Tibbi Sığorta və Ekspertiza” sözləri ilə əvəz edilmişdir.

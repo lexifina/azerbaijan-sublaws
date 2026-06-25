@@ -43,7 +43,7 @@ Sıra №-si | Xərclərin istiqamətləri | Məbləğ (manatla)
 3.3.2.6. | xidməti və xüsusi təyinatlı nəqliyyat vasitələrinin alınması xərcləri | 5 000 000,00
 3.3.2.7. | işğaldan azad olunmuş ərazilərdə mobil hospitalların tikintisi, quraşdırılması və zəruri avadanlıqla təchizatı xərcləri | 1 000 000,00
 3.3.2.8. | icbari tibbi sığorta sisteminin rəqəmsallaşdırılması üçün tibb müəssisələrində İT infrastrukturunun qurulması ilə bağlı xərclər, o cümlədən: | 18 000 000,00
-3.3.2.8.1. | “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” publik hüquqi şəxsin məlumat mərkəzlərində informasiya təhlükəsizliyinin qorunması və elektron sistemlərin davamlı fəaliyyətinin təmin edilməsi (qeyri-maddi aktivlərin və avadanlığın alınması, quraşdırılması, sazlanması, proqram təminatı, texniki dəstək və lisenziyalar) xərcləri | 17 000 000,00
+3.3.2.8.1. | “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” publik hüquqi şəxsin məlumat mərkəzlərində informasiya təhlükəsizliyinin qorunması və elektron sistemlərin davamlı fəaliyyətinin təmin edilməsi (qeyri-maddi aktivlərin və avadanlığın alınması, quraşdırılması, sazlanması, proqram təminatı, texniki dəstək və lisenziyalar) xərcləri[^1] | 17 000 000,00
 3.3.2.8.2. | digər xərclər | 1 000 000,00
 3.3.3. | “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyində olmayan tibb müəssisələrinə tibbi xidmətlərə görə sığorta ödənişləri | 410 000 000,00
 3.3.4. | Aptek təşkilatlarına ambulator şəraitdə istifadə olunan dərman vasitələrinə görə sığorta ödənişi | 40 000 000,00
@@ -57,8 +57,15 @@ Sıra №-si | Xərclərin istiqamətləri | Məbləğ (manatla)
 4.2. “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki və Naxçıvan Muxtar Respublikasının ərazisindəki tibb müəssisələrinin xərclər smetasında nəzərdə tutulmuş məbləğlə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” publik hüquqi şəxsin (bundan sonra – Agentlik) həmin qurumlara ödədiyi sığorta ödənişlərinin məbləği arasında kəsir yarandığı halda, həmin kəsir aylıq əsaslarla icbari tibbi sığorta fondunun 2026-cı il büdcəsinin 3.3.1-ci yarımbəndində nəzərdə tutulan vəsait hesabına maliyyələşdirilir. Agentlik tərəfindən tibb müəssisələrinin smetaları əsasında ödənilən vəsaitin xərclənməmiş hissəsi büdcə ilinin sonunadək Agentliyə qaytarılır;
 4.3. icbari tibbi sığorta fondunun 2026-cı il büdcəsinin 3.4-cü bəndində “Sair xərclər” üzrə nəzərdə tutulmuş vəsaitdən Agentliyin İdarə Heyətinin qərarı əsasında icbari tibbi sığortanın tətbiqi məqsədilə digər tədbirlərin maliyyələşdirilməsi üçün istifadə olunur;
 4.4. icbari tibbi sığorta fondunun 2026-cı il büdcəsinin 3.7-ci bəndində “Yeni növ koronavirus (COVID–19) pandemiyası ilə mübarizə tədbirlərinin bir hissəsinin maliyyələşdirilməsi xərcləri” üzrə nəzərdə tutulmuş vəsaitin bölgüsünü Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırmaqla Agentlik həyata keçirir.
+4.5. Bu Fərmanın 3.1-ci və 4.2 – 4.4-cü bəndlərinin icrası “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı gündən Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Tibbi Sığorta və Ekspertiza Agentliyi tərəfindən həyata keçirilir.[^2]
 5. Bu Fərman 2026-cı il yanvarın 1-dən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 dekabr 2025-ci il
 № 568
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2026-cı il, “Xalq” qəzeti, 26 iyun 2026-cı il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 518)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3.2.8.1-ci abzasdan “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” publik hüquqi şəxsin məlumat mərkəzlərində” sözləri çıxarılmışdır.
+[^2]: 25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 4.5-ci bənd əlavə edilmişdir.

@@ -16,7 +16,7 @@ bu Fərmanın 2-ci bəndində Azərbaycan Respublikasının Nazirlər Kabinetini
 2.1-1. həmin Qanunun 8-ci maddəsinin ikinci hissəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^2]
 2.2. həmin Qanunun 13-cü maddəsinin üçüncü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
 2.3. həmin Qanunun 4-cü maddəsinin beşinci və səkkizinci hissələrində, 8-ci maddəsinin ikinci hissəsinin ikinci cümləsində və üçüncü hissəsində, 9-cu və 12-ci maddələrinin ikinci hissələrində, 16-cı maddəsinin beşinci abzasında nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir; [^3]
-2.4. həmin Qanunun 1-ci maddəsinin onuncu abzasında “orqan (qurum)” dedikdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyi nəzərdə tutulur.[^4]
+2.4. həmin Qanunun 1-ci maddəsinin onuncu abzasında “orqan (qurum)” dedikdə Dövlət Tibbi Sığorta və Ekspertiza Agentliyi qismində Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur.[^4]
 Azərbaycan Respublikasının Prezidenti
 Heydər Əlİyev
 Bakı şəhəri, 6 mart 2000-ci il № 296
@@ -25,6 +25,7 @@ Bakı şəhəri, 6 mart 2000-ci il № 296
 12 sentyabr 2008-ci il tarixli 826 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 13 sentyabr 2008-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 9, maddə 798)
 30 dekabr 2020-ci il tarixli 1239 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 8 yanvar 2021-ci il, № 3, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, I kitab, maddə 1501)
 12 iyun 2021-ci il tarixli 1353 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 13 iyun 2021-ci il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 568)
+25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2026-cı il, “Xalq” qəzeti, 26 iyun 2026-cı il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 518)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 avqust 2002-ci il tarixli 761 nömrəli Fərman ilə 1-ci bəndin səkkizinci abzası qüvvədən düşmüş hesab edilmişdir.
@@ -37,6 +38,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     həmin Qanunun 4-cü maddəsinin dördüncü və altıncı hissələrində, 9-cu maddəsinin ikinci hissəsində, 16-cı maddəsinin dördüncü abzasında və 17-ci maddəsinin ikinci hissəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
     həmin Qanunun 10-cu maddəsinin birinci və ikinci hissələrində nəzərdə tutulmuş dövlət mülkiyyətində olan və dövlət təminatı və səhiyyənin məqsədyönlü proqramlarının həyata keçirilməsində istifadə olunmayan əmlakın, habelə səhiyyə üçün nəzərdə tutulan, tam tikilməyən və əsaslı təmirə ehtiyacı olan binaların özəl tibb fəaliyyəti subyektlərinə icarəyə verilməsi qanunvericiliklə müəyyən edilmiş qaydada Azərbaycan Respublikasının Dövlət Əmlakı Nazirliyi tərəfindən həyata keçirilir.
     12 sentyabr 2008-ci il tarixli 826 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2-ci bəndinin üçüncü abzasından “və 17-ci maddəsinin ikinci hissəsində” sözləri çıxarılmışdır.
+    25 iyun 2026-cı il tarixli 697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bəndində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Dövlət Tibbi Sığorta və Ekspertiza Agentliyi qismində Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi” sözləri ilə əvəz edilmişdir.
     30 dekabr 2020-ci il tarixli 1239 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2. Müəyyən edilsin ki:
