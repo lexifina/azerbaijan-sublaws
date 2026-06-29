@@ -62,18 +62,18 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 2.3.3.2. | sənədlərin (doğum haqqında şəhadətnamə, şəxsiyyət vəsiqəsi, işlə təmin olunması üçün lazım olan sənədlər və s.) əldə edilməsinə köməklik göstərilməsi | xidmət müddəti ərzində
 2.3.4. Sosial-mədəni xidmətlər[^9]
 2.3.4.1. | uşağın asudə vaxtının səmərəli təşkilinin təmin edilməsi, onun potensialına və maraqlarına uyğun olaraq təşkil olunan tədbirlərə cəlb olunması və digər mədəni-kütləvi tədbirlərdə iştirakının təmin edilməsi | xidmət müddətində
-2.4. Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlar üçün
+2.4. Valideyn himayəsindən məhrum olmuş uşaqlar üçün[^10]
 2.4.1. Sosial-psixoloji xidmətlər
 2.4.1.1. | uşağın intellektual səviyyəsinin və psixososial vəziyyətinin ilkin qiymətləndirilməsi | Fərdi Reabilitasiya Proqramına əsasən
-2.4.1.2. | uşağın çətin həyat şəraitində olması, uğursuz ailədən olması və ya valideynlərini itirməsi, valideyn himayəsindən məhrum olması səbəbindən yaranmış psixoloji sarsıntının aradan qaldırılması üçün aktiv həyata motivasiyanın yaradılması, psixoloji inkişafın yaş xüsusiyyətlərinə uyğunluğunun təmin edilməsi istiqamətlərində tədbirlərin həyata keçirilməsi | Fərdi Reabilitasiya Proqramına əsasən
-2.4.1.3. | uğurlu nəticənin əldə edilməsi məqsədi ilə valideynlərlə və ya digər qanuni nümayəndələrlə psixoloji konsultasiya işinin aparılması[^10] | Fərdi Reabilitasiya Proqramına əsasən
+2.4.1.2. | uşağın çətin həyat şəraitində olması, o cümlədən valideyn himayəsindən məhrum olması səbəbindən yaranmış psixoloji sarsıntının aradan qaldırılması üçün aktiv həyata motivasiyanın yaradılması, psixoloji inkişafın yaş xüsusiyyətlərinə uyğunluğunun təmin edilməsi istiqamətlərində tədbirlərin həyata keçirilməsi[^11] | Fərdi Reabilitasiya Proqramına əsasən
+2.4.1.3. | uğurlu nəticənin əldə edilməsi məqsədi ilə valideynlərlə və ya digər qanuni nümayəndələrlə psixoloji konsultasiya işinin aparılması[^12] | Fərdi Reabilitasiya Proqramına əsasən
 2.4.2. Sosial-pedaqoji xidmətlər
 2.4.2.1. | uşağın mövcud potensialına və maraqlarına uyğun olaraq fiziki və əqli qabiliyyətinin inkişafı ilə bağlı tədbirlərin həyata keçirilməsi | Fərdi Reabilitasiya Proqramına əsasən
-2.4.2.2.[^11] | dərsdən sonrakı asudə vaxtının səmərəli təşkili | Fərdi Reabilitasiya Proqramına əsasən
-2.4.2.3. | uşağın dünyagörüşünün genişləndirilməsi, ünsiyyət qabiliyyətinin artırılması, yaradıcılıq fəaliyyətinin inkişaf etdirilməsi məqsədilə qrup və fərdi fəaliyyətin təşkil edilməsi[^12] | Fərdi Reabilitasiya Proqramına əsasən
+2.4.2.2.[^13] | dərsdən sonrakı asudə vaxtının səmərəli təşkili | Fərdi Reabilitasiya Proqramına əsasən
+2.4.2.3. | uşağın dünyagörüşünün genişləndirilməsi, ünsiyyət qabiliyyətinin artırılması, yaradıcılıq fəaliyyətinin inkişaf etdirilməsi məqsədilə qrup və fərdi fəaliyyətin təşkil edilməsi[^14] | Fərdi Reabilitasiya Proqramına əsasən
 2.4.2.4. | uşağı müxtəlif peşələr və onların xüsusiyyətləri haqqında məlumatlandırmaqla, onun peşə meyillərinin aşkar edilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.4.2.5. | uşağın əmək, özünəqulluq, məişətdə və ictimai yerlərdə davranış, özünənəzarət, ünsiyyət və həyat fəaliyyətinin digər sahələrində bacarıqlarının artırılması | Fərdi Reabilitasiya Proqramına əsasən
-2.4.3. Sosial-mədəni xidmətlər[^13]
+2.4.3. Sosial-mədəni xidmətlər[^15]
 2.4.3.1. | uşağın dərsdən sonrakı asudə vaxtının səmərəli təşkilinin təmin edilməsi, onun potensialına və maraqlarına uyğun olaraq təşkil olunan tədbirlərə cəlb olunması və digər mədəni-kütləvi tədbirlərdə iştirakının təmin edilməsi | xidmət müddətində
 2.5. İnsan alveri qurbanları üçün
 2.5.1. Sosial-psixoloji xidmətlər
@@ -84,9 +84,9 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 2.5.3. Sosial-hüquqi xidmətlər
 2.5.3.1. | insan alveri qurbanlarına maraq və hüquqlarının müdafiəsi üçün hüquqi məsləhətlərin verilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.5.3.2. | sənədlərin bərpası, boşanma, alimentin alınması, uşaqlarla bağlı və digər sənədlərin hazırlanmasına köməklik göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
-2.5.4. Sosial-mədəni xidmətlər[^14]
+2.5.4. Sosial-mədəni xidmətlər[^16]
 2.5.4.1. | insan alveri qurbanlarının asudə vaxtının səmərəli təşkilinin təmin edilməsi, onların potensialına və maraqlarına uyğun olaraq təşkil olunan tədbirlərə cəlb olunması və digər mədəni-kütləvi tədbirlərdə iştirakının təmin edilməsi | xidmət müddətində
-2.6. Məişət zorakılığından zərər çəkmiş şəxslər üçün[^15]
+2.6. Məişət zorakılığından zərər çəkmiş şəxslər üçün[^17]
 2.6.1. Sosial-psixoloji xidmətlər
 2.6.1.1. | "qaynar xətt" vasitəsilə söhbət, fərdi məsləhətləşmələrin aparılması | xidmət müddətində
 2.6.1.2. | zərərçəkmiş şəxsin psixoloji və emosional vəziyyətinin ilkin qiymətləndirilməsi | Fərdi Reabilitasiya Proqramına əsasən
@@ -96,7 +96,7 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 2.6.2.1. | zərərçəkmiş şəxslərin peşə hazırlığı kurslarına istiqamətləndirilməsi və onların məşğulluğunun təmin edilməsinə köməklik göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.6.2.2. | zərərçəkmiş şəxslərə qanunvericiliklə müəyyən edilmiş sosial müavinətlərin alınmasında kömək göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.6.3. Sosial-hüquqi xidmətlər
-2.6.3.1. | sənədlərin əldə edilməsinə kömək göstərilməsi, şifahi və ya yazılı hüquqi məsləhətlərin verilməsi, ərizələrin, şikayətlərin və hüquqi xarakterli sənədlərin tərtib edilməsi[^16] | Fərdi Reabilitasiya Proqramına əsasən
+2.6.3.1. | sənədlərin əldə edilməsinə kömək göstərilməsi, şifahi və ya yazılı hüquqi məsləhətlərin verilməsi, ərizələrin, şikayətlərin və hüquqi xarakterli sənədlərin tərtib edilməsi[^18] | Fərdi Reabilitasiya Proqramına əsasən
 2.7. Müəyyən yaşayış yeri olmayan şəxslər üçün
 2.7.1. Sosial-məişət xidmətləri
 2.7.1.1. | diyetik yeməklər də daxil olmaqla, isti yeməklərlə təmin edilməsi | xidmət müddətində
@@ -119,28 +119,28 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 2.9.1. Sosial-psixoloji xidmətlər
 2.9.1.1. | şəxsin psixososial vəziyyətinin ilkin qiymətləndirilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.9.1.2. | şəxsin psixoloji və emosional vəziyyətinə nəzarət edilməsi | Fərdi Reabilitasiya Proqramına əsasən
-2.9.1.3. | şəxsin sosial bacarıqlarının inkişafına nail olmaq məqsədi ilə sosial-psixoloji məsləhətlərin verilməsi[^17] | Fərdi Reabilitasiya Proqramına əsasən
+2.9.1.3. | şəxsin sosial bacarıqlarının inkişafına nail olmaq məqsədi ilə sosial-psixoloji məsləhətlərin verilməsi[^19] | Fərdi Reabilitasiya Proqramına əsasən
 2.9.2. Sosial-hüquqi xidmətlər
 2.9.2.1. | sosial yadırğama (dezadaptasiya) və sosial məhrumiyyət (deprivasiya) vəziyyətində olan şəxslərə maraq və hüquqlarının müdafiəsi üçün hüquqi məsləhətlərin verilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.9.2.2. | sənədlərin bərpası, əmlak məsələləri ilə bağlı və digər sənədlərin hazırlanmasında köməklik göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
-2.9.3. Sosial-mədəni xidmətlər[^18]
+2.9.3. Sosial-mədəni xidmətlər[^20]
 2.9.3.1. | sosial yadırğama (dezadaptasiya) və sosial məhrumiyyət (deprivasiya) vəziyyətində olan şəxslərin asudə vaxtının səmərəli təşkilinin təmin edilməsi, onların maraqlarına uyğun olaraq təşkil olunan tədbirlərə cəlb olunması və digər mədəni-kütləvi tədbirlərdə iştirakının təmin edilməsi | xidmət müddətində
 3. Stasionar sosial xidmət
 3.1. Xəstəlik, əlillik və ya ahıllıqla əlaqədar özünəqulluq qabiliyyəti, habelə onlara qulluq və kömək edə biləcək əmək qabiliyyətli qohumları və ya qanuni nümayəndələri olmayan şəxslər (ailələr) üçün
 3.1.1. Sosial-məişət xidmətləri
 3.1.1.1. | diyetik yeməklər də daxil olmaqla, isti yeməklərlə təmin edilməsi | xidmət müddətində
 3.1.1.2. | yaşayış sahəsinin təmizlənməsi | xidmət müddətində
-3.1.1.3.[^19] | mədəni-asudə vaxtın təşkilinə kömək göstərilməsi, kitablar, dövrü mətbuat, stolüstü və digər oyunlarla təmin edilməsi | xidmət müddətində
-3.1.1.4. | geyim, ayaqqabı və yumşaq inventarlarla təmin edilməsi[^20] | xidmət müddətində
+3.1.1.3.[^21] | mədəni-asudə vaxtın təşkilinə kömək göstərilməsi, kitablar, dövrü mətbuat, stolüstü və digər oyunlarla təmin edilməsi | xidmət müddətində
+3.1.1.4. | geyim, ayaqqabı və yumşaq inventarlarla təmin edilməsi[^22] | xidmət müddətində
 3.1.2. Tibbi-sosial xidmətlər
 3.1.2.1. | ilkin tibbi yardımın göstərilməsi və dərman preparatlarının verilməsi | xidmət müddətində
 3.1.2.2. | sanitariya-gigiyena tələblərinin yerinə yetirilməsinin təmin edilməsi | xidmət müddətində
 3.1.2.3. | tibbi-sosial ekspertizanın keçirilməsinin təşkil edilməsi | xidmət müddətində
 3.1.3. Sosial-iqtisadi xidmətlər
-3.1.3.1. | peşə-əmək reabilitasiyasının həyata keçirilməsi[^21] | Fərdi Reabilitasiya Proqramına əsasən
+3.1.3.1. | peşə-əmək reabilitasiyasının həyata keçirilməsi[^23] | Fərdi Reabilitasiya Proqramına əsasən
 3.1.4. Sosial-hüquqi xidmətlər
 3.1.4.1. | hüquqi-məsləhət yardımları | Fərdi Reabilitasiya Proqramına əsasən
-3.1.5. Sosial-mədəni xidmətlər[^22]
+3.1.5. Sosial-mədəni xidmətlər[^24]
 3.1.5.1. | xidmətə götürülmüş şəxslərin asudə vaxtının səmərəli təşkilinin təmin edilməsi, onların maraqlarına uyğun olaraq təşkil olunan tədbirlərə cəlb olunması və digər mədəni-kütləvi tədbirlərdə iştirakının təmin edilməsi | xidmət müddətində
 3.2. Əlilliyi olan uşaqlar üçün
 3.2.1. Sosial-məişət xidmətləri
@@ -154,11 +154,11 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 3.2.3.1. | uşaqların gündəlik həyatda lazım olan vərdiş və bacarıqlarının, böyük və kiçik motorika, ünsiyyət və koqnitiv bacarıqlarının inkişaf etdirilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.2.3.2. | uşaqların sağlamlıq və əqli imkanlarına uyğun olaraq, ilkin biliklərə yiyələnməsinə, təhsil almasına və ya peşəyə yiyələnməsinə köməklik göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.2.4. Tibbi-sosial xidmətlər
-3.2.4.1. | tibbi reabilitasiya tədbirlərinin yerinə yetirilməsi[^23] | Fərdi Reabilitasiya Proqramına əsasən
+3.2.4.1. | tibbi reabilitasiya tədbirlərinin yerinə yetirilməsi[^25] | Fərdi Reabilitasiya Proqramına əsasən
 3.2.4.2. | ilkin tibbi yardımın göstərilməsi və dərman preparatlarının verilməsi | xidmət müddətində
-3.2.5. Sosial-mədəni xidmətlər[^24]
+3.2.5. Sosial-mədəni xidmətlər[^26]
 3.2.5.1. | uşağın asudə vaxtının səmərəli təşkilinin təmin edilməsi, onun potensialına və maraqlarına uyğun olaraq təşkil olunan tədbirlərə cəlb olunması və digər mədəni-kütləvi tədbirlərdə iştirakının təmin edilməsi | xidmət müddətində
-3.3. Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlar üçün
+3.3. Valideyn himayəsindən məhrum olmuş uşaqlar üçün[^27]
 3.3.1. Sosial-məişət xidmətləri
 3.3.1.1. | diyetik yeməklər də daxil olmaqla, isti yeməklərlə təmin edilməsi | xidmət müddətində
 3.3.1.2. | yaşayış sahəsinin təmizlənməsi | xidmət müddətində
@@ -168,13 +168,13 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 3.3.2.2. | yaradıcılıq, intellektual və fiziki imkanlarına, eləcə də yaş xüsusiyyətlərinə uyğun olaraq psixoloji yardımın göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.3.3. Sosial-pedaqoji xidmətlər
 3.3.3.1. | bu məqsədlə yaradılmış stasionar müəssisədə uşağın mövcud potensialına və maraqlarına uyğun olaraq fiziki və əqli qabiliyyətinin inkişafına, həmçinin ilkin biliklərə yiyələnməsinə, təhsil almasına köməklik göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
-3.3.3.2.[^25] | bu məqsədlə yaradılmış stasionar müəssisədə dərsdən sonrakı asudə vaxtının səmərəli təşkilinin təmin edilməsi | Fərdi Reabilitasiya Proqramına əsasən
-3.3.3.3. | uşağın dünyagörüşünün genişləndirilməsi, ünsiyyət qabiliyyətinin artırılması, yaradıcılıq fəaliyyətinin inkişaf etdirilməsi məqsədilə qrup və fərdi fəaliyyətin təşkil edilməsi[^26] | Fərdi Reabilitasiya Proqramına əsasən
+3.3.3.2.[^28] | bu məqsədlə yaradılmış stasionar müəssisədə dərsdən sonrakı asudə vaxtının səmərəli təşkilinin təmin edilməsi | Fərdi Reabilitasiya Proqramına əsasən
+3.3.3.3. | uşağın dünyagörüşünün genişləndirilməsi, ünsiyyət qabiliyyətinin artırılması, yaradıcılıq fəaliyyətinin inkişaf etdirilməsi məqsədilə qrup və fərdi fəaliyyətin təşkil edilməsi[^29] | Fərdi Reabilitasiya Proqramına əsasən
 3.3.3.4. | uşağı müxtəlif peşələr və onların xüsusiyyətləri haqqında məlumatlandırmaqla, onun peşə meyillərinin aşkar edilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.3.3.5. | uşağın əmək, özünəqulluq, məişətdə və ictimai yerlərdə davranış, özünənəzarət, ünsiyyət və həyat fəaliyyətinin digər sahələrində bacarıqlarının artırılması | Fərdi Reabilitasiya Proqramına əsasən
 3.3.4. Tibbi-sosial xidmətlər
 3.3.4.1. | ilkin tibbi yardımın göstərilməsi və dərman preparatlarının verilməsi | xidmət müddətində
-3.3.5. Sosial-mədəni xidmətlər[^27]
+3.3.5. Sosial-mədəni xidmətlər[^30]
 3.3.5.1. | uşağın dərsdən sonrakı asudə vaxtının səmərəli təşkilinin təmin edilməsi, onun potensialına və maraqlarına uyğun olaraq təşkil olunan tədbirlərə cəlb olunması və digər mədəni-kütləvi tədbirlərdə iştirakının təmin edilməsi | xidmət müddətində
 4. Sosial məsləhət yardımı
 4.1. Çətin həyat şəraitində olan şəxslər (ailələr) üçün
@@ -189,6 +189,7 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 6. 11 sentyabr 2025-ci il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 859)
 7. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 8. 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 dekabr 2025-ci il, “Azərbaycan” qəzeti, 12 dekabr 2025-ci il, № 262, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1225)
+9. 25 iyun 2026-cı il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 592)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 1.1.2.1-ci yarımbəndində “əlillərin” sözü “əlilliyi olan şəxslərin” sözləri ilə əvəz edilmişdir.
@@ -207,27 +208,30 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     uşağın dünyagörüşünün genişləndirilməsinə, ünsiyyət qabiliyyətinin artırılmasına, yaradıcılıq fəaliyyətinin inkişaf etdirilməsinə yönəlmiş tədbirlərin təşkili, mədəni-kütləvi tədbirlərdə (ekskursiya, teatr, sərgi, konsert, yubileylər və digər) uşağın iştirakının təmin edilməsi
 [^9]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 2.3.4-cü yarımbənd əlavə edilmişdir.
-[^10]: 11 aprel 2017-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.4.1.3-cü yarımbənddə “onları əvəz edən şəxslərlə” sözləri “digər qanuni nümayəndələrlə” sözləri ilə əvəz edilmişdir.
-[^11]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4.2.2-ci yarımbəndi ləğv edilmişdir.
-[^12]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4.2.3-cü yarımbəndinin “Xidmətlər” sütunu yeni redaksiyada verilmişdir.
+[^10]: 25 iyun 2026-cı il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4-cü bəndinin adında “Valideynlərini itirmiş və valideyn” sözləri “Valideyn” sözü ilə əvəz edilmişdir.
+[^11]: 25 iyun 2026-cı il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4.1.2-ci yarımbəndində “uğursuz ailədən olması və ya valideynlərini itirməsi,” sözləri “o cümlədən” sözləri ilə əvəz edilmişdir.
+[^12]: 11 aprel 2017-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.4.1.3-cü yarımbənddə “onları əvəz edən şəxslərlə” sözləri “digər qanuni nümayəndələrlə” sözləri ilə əvəz edilmişdir.
+[^13]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4.2.2-ci yarımbəndi ləğv edilmişdir.
+[^14]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4.2.3-cü yarımbəndinin “Xidmətlər” sütunu yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     uşağın dünyagörüşünün geniləndirilməsinə, ünsiyyət qabiliyyətinin artırılmasına, yaradıcılıq fəaliyyətinin inkişaf etdirilməsinə yönəlmiş tədbirlərin təşkili, mədəni-kütləvi tədbirlərdə (ekskursiya, teatr, sərgi, konsert, yubileylər və digər) uşağın iştirakının təmin edilməsi
-[^13]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4.2.2-ci yarımbəndi ləğv edilmişdir.
-[^14]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 2.5.4-cü yarımbənd əlavə edilmişdir.
-[^15]: 23 iyul 2024-cü il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.6-cı bənddə “zərərçəkənlər” sözü “zərər çəkmiş şəxslər” sözləri ilə əvəz edilmişdir.
-[^16]: 23 iyul 2024-cü il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 6.3.1-ci yarımbəndin “Xidmətlər” sütunu yeni redaksiyada verilmişdir.
+[^15]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.4.2.2-ci yarımbəndi ləğv edilmişdir.
+[^16]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 2.5.4-cü yarımbənd əlavə edilmişdir.
+[^17]: 23 iyul 2024-cü il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.6-cı bənddə “zərərçəkənlər” sözü “zərər çəkmiş şəxslər” sözləri ilə əvəz edilmişdir.
+[^18]: 23 iyul 2024-cü il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 6.3.1-ci yarımbəndin “Xidmətlər” sütunu yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     sənədlərin bərpası, boşanma, alimentin alınması, əmlak məsələləri, uşaqlarla bağlı və digər sənədlərin hazırlanmasında köməklik göstərilməsi
-[^17]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.9.1.3-cü yarımbəndində “sosial adaptasiyasına” sözləri “sosial bacarıqlarının inkişafına” sözləri ilə əvəz edilmişdir.
-[^18]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 2.9.3-cü yarımbənd əlavə edilmişdir.
-[^19]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.1.3-cü yarımbəndi ləğv edilmişdir.
-[^20]: 11 sentyabr 2025-ci il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.1.4-cü, 3.2.1.3-cü və 3.3.1.3-cü yarımbəndlərində “yumşaq inventarlarla (paltar, ayaqqabı, yataq əşyaları və s.)” sözləri “geyim, ayaqqabı və yumşaq inventarlarla” sözləri ilə əvəz edilmişdir.
-[^21]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.3.1-ci yarımbəndində “peşə” sözü “peşə-əmək” sözləri ilə əvəz edilmişdir.
-[^22]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 3.1.5-ci yarımbənd əlavə edilmişdir.
-[^23]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.2.4.1-ci yarımbəndində “tibbi-sosial xarakterli” sözləri “tibbi” sözü ilə əvəz edilmişdir.
-[^24]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 3.2.5-ci yarımbənd əlavə edilmişdir.
-[^25]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.3.3.2-ci yarımbəndi ləğv edilmişdir.
-[^26]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.3.3.3-cü yarımbəndinin “Xidmətlər” sütunu yeni redaksiyada verilmişdir.
+[^19]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.9.1.3-cü yarımbəndində “sosial adaptasiyasına” sözləri “sosial bacarıqlarının inkişafına” sözləri ilə əvəz edilmişdir.
+[^20]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 2.9.3-cü yarımbənd əlavə edilmişdir.
+[^21]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.1.3-cü yarımbəndi ləğv edilmişdir.
+[^22]: 11 sentyabr 2025-ci il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.1.4-cü, 3.2.1.3-cü və 3.3.1.3-cü yarımbəndlərində “yumşaq inventarlarla (paltar, ayaqqabı, yataq əşyaları və s.)” sözləri “geyim, ayaqqabı və yumşaq inventarlarla” sözləri ilə əvəz edilmişdir.
+[^23]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.3.1-ci yarımbəndində “peşə” sözü “peşə-əmək” sözləri ilə əvəz edilmişdir.
+[^24]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 3.1.5-ci yarımbənd əlavə edilmişdir.
+[^25]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.2.4.1-ci yarımbəndində “tibbi-sosial xarakterli” sözləri “tibbi” sözü ilə əvəz edilmişdir.
+[^26]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 3.2.5-ci yarımbənd əlavə edilmişdir.
+[^27]: 25 iyun 2026-cı il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.3-cü bəndinin adında “Valideynlərini itirmiş və valideyn” sözləri “Valideyn” sözü ilə əvəz edilmişdir.
+[^28]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.3.3.2-ci yarımbəndi ləğv edilmişdir.
+[^29]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.3.3.3-cü yarımbəndinin “Xidmətlər” sütunu yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     uşağın dünyagörüşünün genişləndirilməsinə, ünsiyyət qabiliyyətinin artırılmasına, yaradıcılıq fəaliyyətinin inkişaf etdirilməsinə yönəlmiş tədbirlərin təşkili, mədəni-kütləvi tədbirlərdə (ekskursiya, teatr, sərgi, konsert, yubileylər və digər) uşağın iştirakının təmin edilməsi
-[^27]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 3.3.5-ci yarımbənd əlavə edilmişdir.
+[^30]: 4 dekabr 2025-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nə yeni məzmunda 3.3.5-ci yarımbənd əlavə edilmişdir.

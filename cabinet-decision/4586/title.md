@@ -24,7 +24,7 @@ c) tərbiyə müəssisələrinin istehsalat-təsərrüfat bazasının möhkəml�
 ç) məhkumların ictimai faydalı əməyə cəlb edilməsində;
 d) məhkumlara lazımi maddi-məişət şəraitinin yaradılmasında və tibbi sanitariya təminatında;
 e) məhkumların qidalarının təşkilində, onların paltar və zəruri mallar ilə təmin olunmalarının yaxşılaşdırılması üçün əlavə imkanların axtarılmasında və vasitələrin əldə olunmasında;
-ə) valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş məhkumlar üzərində himayəçilik işinin təşkilində, onlara cəza çəkməkdən azad edilmə müddətində müvafiq kömək göstərilməsində;
+ə) valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş məhkumlar üzərində himayəçilik işinin təşkilində, onlara cəza çəkməkdən azad edilmə müddətində müvafiq kömək göstərilməsində;[^3]
 f) tərbiyə müəssisələrindən azad edilmiş məhkumların yaşayış yerinə müşayiət edilməsində və onların əmək və məişət şəraiti ilə təmin olunmasında.
 Himayəçilik Şurasına Azərbaycan Respublikasının qanunvericiliyi ilə digər vəzifələr də həvalə oluna bilər.
 9. Himayəçilik Şurası onun səlahiyyətlərinə aid olan məsələlər üzrə aşağıdakı hüquqlara malikdir:
@@ -38,8 +38,10 @@ c) keçirilən müşavirələrə aidiyyəti üzrə müəssisələrin əməkdaşl
 1. 14 oktyabr 2006-cı il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 10, maddə 902)
 2. 29 mart 2010-cu il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 3, maddə 264)
 3. 19 dekabr 2018-ci il tarixli 541 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 dekabr 2018-ci il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №12, II kitab, maddə 2737)
+4. 25 iyun 2026-cı il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 592)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 oktyabr 2006-cı il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Tərbiyə müəssisələrinin nəzdində Himayəçilik Şurasının işinin təşkili və fəaliyyət Qaydası”nın 4-cü və 7-ci bəndlərində ismin müvafiq hallarında “Məhkəmə Qərarları İcrası Baş İdarəsi” sözləri müvafiq olaraq “Penitensiar Xidməti” sözləri ilə əvəz edilmişdir.
 [^2]: 29 mart 2010-cu il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8-ci bəndinin «b» yarımbəndində «orta və peşə təhsilinə» sözləri «ümumi və ilk-peşə ixtisas təhsilinə» sözləri ilə əvəz edilmişdir.
     19 dekabr 2018-ci il tarixli 541 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tərbiyə müəssisələrinin nəzdində Himayəçilik Şurasının işinin təşkili və fəaliyyət Qaydası”nın 8-ci hissəsinin “b” bəndində “ilk-peşə ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+[^3]: 25 iyun 2026-cı il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tərbiyə müəssisələrinin nəzdində Himayəçilik Şurasının işinin təşkili və fəaliyyət Qaydası”nın 8-ci hissəsinin “ə” bəndindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
