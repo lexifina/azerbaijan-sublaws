@@ -21,34 +21,31 @@ Gömrük yığımlarının məbləğləri
 1.3.3. malların saxlancına görə gömrük yığımları;
 1.3.4. gömrük rəsmiləşdirilməsi üzrə mütəxəssislərə ixtisas attestatının verilməsinə görə gömrük yığımları;
 1.3.5. bankların və bank olmayan kredit təşkilatlarının Azərbaycan Respublikası Dövlət Gömrük Komitəsinin reyestrinə daxil edilməsinə görə gömrük yığımları.
-1.4. Mallara və nəqliyyat vasitələrinə gömrük nəzarəti gömrük orqanlarının iş vaxtından kənar saatlarda və ya iş yerindən kənarda həyata keçirildikdə, bu Sənədin 1.3.1-ci yarımbəndində qeyd olunan gömrük nəzarətinin həyata keçirilməsi ilə bağlı gömrük yığımları (bu Sənədin 2.1-1-ci bəndində nəzərdə tutulan gömrük yığımları istisna olmaqla)* ikiqat məbləğdə alınır.[^1]
+1.4. Mallara və nəqliyyat vasitələrinə gömrük nəzarəti gömrük orqanlarının iş vaxtından kənar saatlarda və ya iş yerindən kənarda həyata keçirildikdə, bu Sənədin 1.3.1-ci yarımbəndində qeyd olunan gömrük nəzarətinin həyata keçirilməsi ilə bağlı gömrük yığımları ikiqat məbləğdə alınır.
 2. Malların gömrük rəsmiləşdirilməsinə görə gömrük yığımlarının məbləği
-2.1. Bu Sənədin 2.1-1-ci bəndi nəzərə alınmaqla, malların* və nəqliyyat vasitələrinin müvafiq gömrük proseduru altında yerləşdirilməsi (tranzit xüsusi gömrük proseduru istisna olmaqla) və bu prosedurun başa çatdırılması üzrə həyata keçirilən hərəkətlərə, həmçinin fiziki şəxslər tərəfindən istehsal, yaxud kommersiya məqsədləri üçün nəzərdə tutulmayan malların gömrük sərhədindən keçirilməsi zamanı gömrük borcu yarandığı halda həmin malların rəsmiləşdirilməsinə və yük (karqo) manifesti vasitəsilə Azərbaycan Respublikasının ərazisində hava gəmilərinin konstruksiyası ilə müəyyən edilmiş tutumlarına doldurulan və heyət üzvlərinin, xidmətedici heyətin, sərnişinlərin istifadəsi və hava gəmisinin istismarı üçün ehtiyatlar hesab olunan malların gömrük rəsmiləşdirilməsinə görə aşağıdakı məbləğdə gömrük yığımları alınır:[^2]
+2.1. Malların və nəqliyyat vasitələrinin müvafiq gömrük proseduru altında yerləşdirilməsi (tranzit xüsusi gömrük proseduru istisna olmaqla) və bu prosedurun başa çatdırılması üzrə həyata keçirilən hərəkətlərə, həmçinin fiziki şəxslər tərəfindən istehsal, yaxud kommersiya məqsədləri üçün nəzərdə tutulmayan malların gömrük sərhədindən keçirilməsi zamanı gömrük borcu yarandığı halda həmin malların rəsmiləşdirilməsinə və yük (karqo) manifesti vasitəsilə Azərbaycan Respublikasının ərazisində hava gəmilərinin konstruksiyası ilə müəyyən edilmiş tutumlarına doldurulan və heyət üzvlərinin, xidmətedici heyətin, sərnişinlərin istifadəsi və hava gəmisinin istismarı üçün ehtiyatlar hesab olunan malların gömrük rəsmiləşdirilməsinə görə aşağıdakı məbləğdə gömrük yığımları alınır:
 2.1.1. gömrük dəyəri 1 000 manatadək olduqda 15 manat;
 2.1.2. gömrük dəyəri 1 000 manatdan yuxarı və 10 000 manatadək olduqda 60 manat;
 2.1.3. gömrük dəyəri 10 000 manatdan yuxarı və 50 000 manatadək olduqda 120 manat;
-2.1.4. gömrük dəyəri 50 000 manatdan yuxarı və 100 000 manatadək olduqda 200 manat;[^3]
+2.1.4. gömrük dəyəri 50 000 manatdan yuxarı və 100 000 manatadək olduqda 200 manat;[^1]
 2.1.5. gömrük dəyəri 100 000 manatdan yuxarı və 500 000 manatadək olduqda 300 manat;
 2.1.6. gömrük dəyəri 500 000 manatdan yuxarı və 1 000 000 manatadək olduqda 600 manat;
-2.1.7. gömrük dəyəri 1 000 000 manatdan yuxarı olduqda 1000 manat.[^4]
-2.1-1. Bu Sənədin 2.1-ci bəndi ilə müəyyən olunmuş gömrük yığımlarına əlavə olaraq, aşağıdakı malların sərbəst dövriyyəyə buraxılış gömrük proseduru altında yerləşdirilməsinə görə müvafiq məbləğlərdə gömrük yığımları alınır:*
-2.1-1.1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin təsdiqedici sənədinə əsasən, işğaldan azad edilmiş ərazilərdə yerləşən sənaye parklarının rezidenti olan hüquqi şəxslər tərəfindən sənaye parklarında istehsal məqsədi ilə xammal kimi idxal istisna olmaqla, xarici iqtisadi fəaliyyətin mal nomenklaturunun 7213 (7213 91 410 0 alt yarımmövqeyi istisna olmaqla) və 7214 mal mövqeyində təsnifləşdirilən “dəmirdən və ya aşqarlanmamış poladdan çubuqlar”ın 1 tonu üçün - 150 manat;
-2.1-1.2. xarici iqtisadi fəaliyyətin mal nomenklaturunun 7005 10 050 0, 7005 10 250 0, 7005 10 300 0, 7005 10 800 0, 7005 21 250 0, 7005 21 300 0, 7005 21 800 0, 7005 29 250 0, 7005 29 350 0, 7005 29 800 0 alt yarımmövqelərində təsnifləşdirilən armaturlaşdırılmamış şüşələrin 1 tonu üçün - 100 manat.[^5]
+2.1.7. gömrük dəyəri 1 000 000 manatdan yuxarı olduqda 1000 manat.[^2]
 2.2. Azərbaycan Respublikasının gömrük sərhədindən tranzit xüsusi gömrük proseduru altında keçirilən malların gömrük rəsmiləşdirilməsinə görə 30 manat məbləğində gömrük yığımı alınır.
 2.3. Hasilatın pay bölgüsü haqqında sazişlərin icrası ilə bağlı Azərbaycan Respublikasının gömrük ərazisinə gətirilən və bu ərazidən aparılan malların, o cümlədən mənfəət karbohidrogenlərinin gömrük rəsmiləşdirilməsinə görə bu sazişlərin müvafiq müddəaları ilə müəyyən edilmiş məbləğdə gömrük yığımları alınır.
-2.4. Malların və nəqliyyat vasitələrinin müvafiq gömrük proseduru altında tam yerləşdirilməsini nəzərdə tutan bütün növ gömrük bəyannamələrinin hər vərəqi üçün elektron gömrük xidmətinin göstərilməsinə görə 30 manat məbləğində gömrük yığımı alınır. [^6]
+2.4. Malların və nəqliyyat vasitələrinin müvafiq gömrük proseduru altında tam yerləşdirilməsini nəzərdə tutan bütün növ gömrük bəyannamələrinin hər vərəqi üçün elektron gömrük xidmətinin göstərilməsinə görə 30 manat məbləğində gömrük yığımı alınır. [^3]
 2.5. Fiziki şəxslər tərəfindən istehsal, yaxud kommersiya məqsədləri üçün nəzərdə tutulmayan malların gömrük sərhədindən keçirilməsi zamanı gömrük borcu yarandığı halda təqdim edilən sadələşdirilmiş bəyannamələrin rəsmiləşdirilməsi üçün 10 manat məbləğində gömrük yığımı alınır.
 2.6. Azərbaycan Respublikasının gömrük ərazisinə gətirilən, o cümlədən müvəqqəti gətirilən nəqliyyat vasitələrinin qeydə alınması üçün vəsiqə verilməsinə görə aşağıdakı məbləğdə gömrük yığımları alınır:
-2.6.1. yük və minik avtomobilləri, mikroavtobus və avtobuslar üçün - 30 manat;[^7]
-2.6.2. digər avtonəqliyyat vasitələri üçün - 25 manat.[^8]
+2.6.1. yük və minik avtomobilləri, mikroavtobus və avtobuslar üçün - 30 manat;[^4]
+2.6.2. digər avtonəqliyyat vasitələri üçün - 25 manat.[^5]
 2.7. Aşağıdakı hallarda malların gömrük rəsmiləşdirilməsinə görə gömrük yığımları alınmır:
 2.7.1. Azərbaycan Respublikasının Gömrük Məcəlləsi və Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 14 oktyabr tarixli 305 nömrəli qərarı ilə təsdiq edilmiş “Fiziki şəxslər tərəfindən istehsal, yaxud kommersiya məqsədləri üçün nəzərdə tutulmayan malların gömrük sərhədindən keçirilməsinin güzəştli və sadələşdirilmiş Qaydaları” ilə gömrük ödənişlərindən azadolma tətbiq edildiyi hallarda;
 2.7.2. elektrik enerjisinin qarşılıqlı ötürülməsi hallarında;
 2.7.3. qrant müqaviləsi (qərarı) əsasında xaricdən alınan qrantlar hesabına malların idxalı və qrant müqaviləsi (qərarı) əsasında qrantlar hesabına malların xaricə ixracı hallarında;
 2.7.4. humanitar və texniki yardım məqsədi ilə gömrük sərhədindən keçirilən malların gömrük rəsmiləşdirilməsi zamanı;
 2.7.5. silah və texnikanın alınması daxil olmaqla, dövlət müdafiə sifarişləri, Azərbaycan Respublikası Silahlı Qüvvələrinin tərkib hissəsi olan qurumlar tərəfindən bağlanmış müqavilələr və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələr əsasında hərbi təyinatlı malların idxalı hallarında;
-2.7.6. 2.7.5-ci yarımbənddə qeyd olunmuş hərbi təyinatlı malların təmiri üçün müvəqqəti ixrac və təkrar idxal əməliyyatları hallarında;[^9]
-2.7.7. Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən qanunvericilikdə nəzərdə tutulmuş vəzifələrinin yerinə yetirilməsi ilə bağlı mal və avadanlıqların idxalı hallarında.[^10]
+2.7.6. 2.7.5-ci yarımbənddə qeyd olunmuş hərbi təyinatlı malların təmiri üçün müvəqqəti ixrac və təkrar idxal əməliyyatları hallarında;[^6]
+2.7.7. Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən qanunvericilikdə nəzərdə tutulmuş vəzifələrinin yerinə yetirilməsi ilə bağlı mal və avadanlıqların idxalı hallarında.[^7]
 2.8. Gömrük rəsmiləşdirilməsinə görə gömrük yığımlarının hesablanması bəyannamənin və ya gömrük rəsmiləşdirilməsinə əsas verən müvafiq sənədin gömrük orqanına təqdim edildiyi gün qüvvədə olan gömrük yığımlarının məbləğləri əsasında həyata keçirilir.
 2.9. Gömrük rəsmiləşdirilməsinə görə gömrük yığımlarının ödənilməsi bəyannamə və ya gömrük rəsmiləşdirilməsinə əsas verən müvafiq sənəd təsdiq (qəbul) edilənədək və ya təsdiqi (qəbulu) ilə eyni vaxtda həyata keçirilir.
 3. Gömrük nəzarəti və rəsmiləşdirilməsi ilə əlaqədar olaraq bəyannaməçinin, mallar barəsində səlahiyyəti olan şəxslərin və ya onların nümayəndələrinin təşəbbüsü ilə malların gömrük ekspertizasının aparılmasına görə gömrük yığımlarının məbləği
@@ -71,7 +68,7 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 3.6. | spirtin və spirtli içkilərin xromatoqrafik ekspertizası | 80
 3.7. | yağların xromatoqrafik ekspertizası | 100
 3.8. | mikotoksinlərin ekspertizası | 110
-3.9.[^11] | qida məhsullarında və suda pestisidlərin ekspertizası | 125
+3.9.[^8] | qida məhsullarında və suda pestisidlərin ekspertizası | 125
 3.10. | ekspress-rentgenspektral ekspertiza | 30
 3.11. | rentgenspektral ekspertiza | 70
 3.12. | rentgendifraktometrik analiz | 50
@@ -85,7 +82,7 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 3.20. | qida məhsullarında qida əlavələrinin (konservantların, boyaq maddələrinin və s.) ekspertizası (hər bir parametr üzrə) | 30
 3.21. | fiziki-kimyəvi ekspertiza (bir parametr üzrə) | 10
 3.22. | orqanoleptik ekspertiza | 10
-3.23. [^12] | dərman və tibb vasitələrinin, habelə dərman maddələrinin, bioloji aktiv qida məhsullarının ekspertizası (hər bir parametr üzrə)[^13] | 30
+3.23. [^9] | dərman və tibb vasitələrinin, habelə dərman maddələrinin, bioloji aktiv qida məhsullarının ekspertizası (hər bir parametr üzrə)[^10] | 30
 3.24. | malların tərkibində güclü təsirli, zəhərli, narkotik, psixotrop maddələrin və onların prekursorlarının müəyyən edilməsi üzrə ekspertiza | 100
 3.25. | neft və neft məhsullarının ekspertizası | 100
 3.26. | malların keyfiyyət göstəricilərinin tədqiqi | 70
@@ -109,7 +106,7 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 5. Gömrük müşayiətinə görə gömrük yığımlarının məbləği
 5.1. Gömrük müşayiətinə görə aşağıdakı məbləğdə gömrük yığımları alınır:
 5.1.1. gömrük orqanlarının vəzifəli şəxsləri tərəfindən hər avtonəqliyyat vasitəsinin və ya vahid qatarın və ya dəniz, çay gəmisinin və ya hava gəmisinin fiziki olaraq gömrük müşayiətinin aparılmasına görə - 100 manat;
-5.1.2. stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə (hər 24 saat üçün) - 10 manat.[^14]
+5.1.2. stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə (hər 24 saat üçün) - 10 manat.[^11]
 5.2. Gömrük müşayiətinə görə gömrük yığımlarının hesablanması müşayiətin başlandığı gün qüvvədə olan gömrük yığımlarının məbləğləri əsasında həyata keçirilir.
 5.3. Bu Sənədin 5.1.1-ci yarımbəndi ilə müəyyən edilmiş gömrük müşayiətinə görə gömrük yığımları müşayiətə başlanılmazdan əvvəl ödənilir.
 5.4. Stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə gömrük yığımları hesablanarkən, 24 saatdan az olan müddət tam 24 saata bərabər tutulur.
@@ -143,22 +140,19 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 8. 12 yanvar 2026-cı il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 yanvar 2026-cı il, “Xalq” qəzeti, 13 yanvar 2026-cı il, № 6, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 79) (Bu Qərar 2026-cı il 2 yanvar tarixindən tətbiq edilir və 2026-cı il 30 iyun tarixinədək qüvvədədir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 12 yanvar 2026-cı il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 1.4-cü bəndinə “gömrük yığımları” sözlərindən sonra “(bu Sənədin 2.1-1-ci bəndində nəzərdə tutulan gömrük yığımları istisna olmaqla)” sözləri əlavə edilmişdir. (Bu Qərar 2026-cı il 2 yanvar tarixindən tətbiq edilir və 2026-cı il 30 iyun tarixinədək qüvvədədir.)
-[^2]: 12 yanvar 2026-cı il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.1-ci bəndində “Malların” sözü “Bu Sənədin 2.1-1-ci bəndi nəzərə alınmaqla, malların” sözləri ilə əvəz edilmişdir. (Bu Qərar 2026-cı il 2 yanvar tarixindən tətbiq edilir və 2026-cı il 30 iyun tarixinədək qüvvədədir.)
-[^3]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.1.1-2.1.4-cü yarımbəndləri yeni redaksiyada verilmişdir.
+[^1]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.1.1-2.1.4-cü yarımbəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.1.1. gömrük dəyəri 1 000 manata qədər olduqda 10 manat;
     2.1.2. gömrük dəyəri 1 001 manatdan 10 000 manata qədər olduqda 50 manat;
     2.1.3. gömrük dəyəri 10 001 manatdan 100 000 manata qədər olduqda 100 manat;
     2.1.4. gömrük dəyəri 100 001 manatdan yuxarı olduqda isə 275 manat.
-[^4]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nə yeni məzmunda 2.1.5-2.1.7-ci yarımbəndlər əlavə edilmişdir.
-[^5]: 12 yanvar 2026-cı il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nə yeni məzmunda 2.1-1-ci bənd əlavə edilmişdir. (Bu Qərar 2026-cı il 2 yanvar tarixindən tətbiq edilir və 2026-cı il 30 iyun tarixinədək qüvvədədir.)
-[^6]: 5 iyun 2023-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.4-cü bəndi ləğv edilmişdir.
-[^7]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.6.1-ci yarımbəndində “20” rəqəmi “30” rəqəmi ilə əvəz edilmişdir.
-[^8]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.6.2-ci yarımbəndində “15” rəqəmi “25” rəqəmi ilə əvəz edilmişdir.
-[^9]: 4 fevral 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.4-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.7.5-ci və 2.7.6-cı yarımbəndlər əlavə edilmişdir.
-[^10]: 25 dekabr 2023-cü il tarixli 473 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.7.7-ci yarımbənd əlavə edilmişdir.
-[^11]: 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.9-cu, 3.15-ci, 3.17-3.20-ci sütunlarda “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
-[^12]: 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.23-cü sütunda “bioloji fəal qida əlavələrinin” sözləri “bioloji aktiv qida məhsullarının” sözləri ilə əvəz edilmişdir.
-[^13]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndinin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.23-cü bəndinin 2-ci sütununda “dərman vasitələrinin və bioloji aktiv qida məhsullarının və onların substansiyalarının” sözləri “dərman və tibb vasitələrinin, habelə dərman maddələrinin, bioloji aktiv qida məhsullarının” sözləri ilə əvəz edilmişdir.
-[^14]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 5.1.2-ci yarımbəndində “5” rəqəmi “10” rəqəmi ilə əvəz edilmişdir.
+[^2]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nə yeni məzmunda 2.1.5-2.1.7-ci yarımbəndlər əlavə edilmişdir.
+[^3]: 5 iyun 2023-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.4-cü bəndi ləğv edilmişdir.
+[^4]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.6.1-ci yarımbəndində “20” rəqəmi “30” rəqəmi ilə əvəz edilmişdir.
+[^5]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.6.2-ci yarımbəndində “15” rəqəmi “25” rəqəmi ilə əvəz edilmişdir.
+[^6]: 4 fevral 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.4-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.7.5-ci və 2.7.6-cı yarımbəndlər əlavə edilmişdir.
+[^7]: 25 dekabr 2023-cü il tarixli 473 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.7.7-ci yarımbənd əlavə edilmişdir.
+[^8]: 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.9-cu, 3.15-ci, 3.17-3.20-ci sütunlarda “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^9]: 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.23-cü sütunda “bioloji fəal qida əlavələrinin” sözləri “bioloji aktiv qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^10]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndinin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.23-cü bəndinin 2-ci sütununda “dərman vasitələrinin və bioloji aktiv qida məhsullarının və onların substansiyalarının” sözləri “dərman və tibb vasitələrinin, habelə dərman maddələrinin, bioloji aktiv qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^11]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 5.1.2-ci yarımbəndində “5” rəqəmi “10” rəqəmi ilə əvəz edilmişdir.
