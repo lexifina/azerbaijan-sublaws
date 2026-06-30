@@ -1,7 +1,6 @@
-body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:35.4pt'>
 “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının Hərbi Şurası haqqında Əsasnamə”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
-“Daxili qoşunların statusu haqqında” Azərbaycan Respublikası Qanununun 12-ci maddəsinə uyğun olaraq qərara alıram:
+“Azərbaycan Respublikasının daxili qoşunları haqqında” Azərbaycan Respublikası Qanununun 6.1.7-ci maddəsinə uyğun olaraq qərara alıram: [^1]
 1. “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının Hərbi Şurası haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, iki ay müddətində:
 2.1. qüvvədə olan qanunvericilik aktlarının bu Fərmana uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -14,7 +13,7 @@ Bakı şəhəri, 22 may 2009-cu il
 Azərbaycan Respublikası Prezidentinin 2009-cu il 22 may tarixli 96 nömrəli Fərmanı ilə təsdiq edilmişdir
 Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının Hərbi Şurası haqqında
 Ə S A S N A M Ə
-1. “Daxili qoşunların statusu haqqında” Azərbaycan Respublikasının Qanununa müvafiq olaraq yaradılan Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının Hərbi Şurası (bundan sonra – Şura) Daxili Qoşunların rəhbər vəzifəli şəxslərindən ibarət məşvərətçi orqandır. Şura Daxili Qoşunlar Baş İdarəsində fəaliyyət göstərir.
+1. “Azərbaycan Respublikasının daxili qoşunları haqqında” Azərbaycan Respublikasının Qanununa müvafiq olaraq yaradılan Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının Hərbi Şurası (bundan sonra – Şura) Daxili Qoşunların rəhbər vəzifəli şəxslərindən ibarət məşvərətçi orqandır. Şura Daxili Qoşunlar Baş İdarəsində fəaliyyət göstərir. [^2]
 2. Şura öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri və bu Əsasnaməni rəhbər tutur.
 3. Şuranın iclaslarında daxili qoşunların fəaliyyətinin əsas istiqamətləri, döyüş və səfərbərlik hazırlığının, xidməti-döyüş tapşırıqlarının yerinə yetirilməsinin, döyüş təliminin və hərbi intizamın vəziyyəti, kadr məsələləri, əmrlərin və digər aktların layihələri müzakirə edilir, vəzifəli şəxslərin hesabatları dinlənilir, fəaliyyəti ilə bağlı digər mühüm məsələlərə baxılır və qərarlar qəbul edilir.
 4. Şura Azərbaycan Respublikasının daxili işlər naziri qarşısında məsuliyyət daşıyır.
@@ -42,3 +41,9 @@ Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının H�
 18. Şuranın sədri və onun üzvləri arasında fikir ayrılığı olduqda, Şuranın sədri öz əsaslandırılmış qərarını həyata keçirir və bu haqda Azərbaycan Respublikasının daxili işlər nazirinə məruzə edir. Şuranın üzvləri şəxsi fikirlərini Azərbaycan Respublikasının daxili işlər nazirinə çatdıra bilərlər.
 19. Şuranın iclasları protokollaşdırılır. İclas protokolu Şuranın sədri və katibi tərəfindən imzalanır.
 20. Şuranın iclaslarında qəbul edilmiş qərarlar daxili işlər nazirinin əmri ilə həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyun 2026-cı il tarixli 705 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2026-cı il, “Xalq” qəzeti, 1 iyul 2026-cı il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 526)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyun 2026-cı il tarixli 705 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə preambulada “Daxili qoşunların statusu” sözləri “Azərbaycan Respublikasının daxili qoşunları” sözləri ilə, “12-ci” sözləri “6.1.7-ci” sözləri ilə əvəz edilmişdir.
+[^2]: 30 iyun 2026-cı il tarixli 705 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının Hərbi Şurası haqqında Əsasnamə”nin 1-ci hissəsində “Daxili qoşunların statusu” sözləri “Azərbaycan Respublikasının daxili qoşunları” sözləri ilə əvəz edilmişdir.
