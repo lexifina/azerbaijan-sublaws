@@ -75,16 +75,19 @@ Logistika operatoru
 Merçandayzer
 Kənd təsərrüfatı məhsullarının saxlanılması və anbarlanması üzrə logistika mütəxəssisi
 Tədbirlərin təşkilatçısı[^10]
+Tədbirlərin planlaşdırılması və təşkili[^11]
+Satış və marketinq
+Satınalmaların təşkili
 030205 | Dispetçer (istehsalat-dispetçer) xidməti | Dispetçer (istehsalat-dispetçer) xidmətinin operatoru
 030206 | Qaz avadanlıqlarının təmiri və istismarı | Qaz avadanlıqlarının təmiri və istismarı üzrə çilingər
 Yeraltı qaz kəmərlərinin təmiri və istismarı üzrə çilingər
-Qaz təsərrüfatı qurğularının istismarı[^11]
+Qaz təsərrüfatı qurğularının istismarı[^12]
 030207 | Kino-video nümayişi | Kino-video nümayişçisi
 Video çəkilişi üzrə operator
 İşıq operatoru
 Media və audiovizual texnologiyaların istismarı
 Kinomontajçı
-Səs operatoru[^12]
+Səs operatoru[^13]
 030208 | İaşə xidməti | Ofisiant
 Barmen
 Bufetçi
@@ -94,13 +97,13 @@ Aşpaz
 Barmen-ofisiant
 Turizm sahəsində iaşə üzrə mütəxəssis
 Somelye
-Barista[^13]
-Qida və içki üzrə nəzarətçi[^14]
+Barista[^14]
+Qida və içki üzrə nəzarətçi[^15]
 030209 | Kimyəvi təmizləmə aparatçısı | Kimyəvi təmizləmə aparatına xidmət edən usta
 Hazırlanan malların keyfiyyətinə nəzarətçi
 Yumşaldıcı (buğla)-presləyici
 Ləkəçıxaran
-Kimyəvi və quru təmizləmə işləri üzrə operator[^15]
+Kimyəvi və quru təmizləmə işləri üzrə operator[^16]
 030210 | Bərbərlik | Bərbər
 Bərbər-vizajist-manikürçü
 Bərbər-manikürçü
@@ -108,25 +111,27 @@ Bərbər-vizajist
 Qrimçi-pastijor
 Lazer epilyasiyası və depilyasiya texniki
 Makiyaj ustası
-Saç kəsimi və gözəllik xidmətlərinin təşkili[^16]
+Saç kəsimi və gözəllik xidmətlərinin təşkili[^17]
 030211 | Fotoqraf işi | Fotoqraf
 Fotolaborant
 030212 | Dağ-xizək turizmi | Dağ-xizək turizm növü üzrə bələdçi
 030213 | Bələdçilik | Ekoturizm üzrə bələdçi
 Milli park bələdçisi
 Yerli bələdçi
-Turizm təşkilatçısı[^17]
-Turizm bələdçiliyi[^18]
+Turizm təşkilatçısı[^18]
+Turizm bələdçiliyi[^19]
 030214 | Avtomatlaşdırılmış texnologiyalar və istehsal | Avtomatlaşdırılmış texnologiyalar və istehsal üzrə operator
 Avtomatika sistemlərinin istismarı
-Avtomatika üzrə usta[^19]
-Robototexnika[^20]
+Avtomatika üzrə usta[^20]
+Robototexnika[^21]
+Mexatronika[^22]
+İstehsalata rəqəmsal nəzarət sistemləri
 030215 | Mühafizə-yanğın siqnalizasiyası | Mühafizə-yanğın siqnalizasiyasının elektromontyoru
 030216 | Nəzarət-ölçü cihazları və avtomatika | Nəzarət-ölçü və avtomatika cihazlarının çilingəri
 030217 | Gəmiçilik xidməti | Gəmi stüardı
 Bort bələdçisi
 Növbətçi köməkçisi
-Növbətçi[^21]
+Növbətçi[^23]
 Gəmi aşpazı
 Kambuzçu
 030218 | Dəmiryol nəqliyyatında daşıma sənədlərinin emalı və xidməti | Yük və baqaj üzrə xəzinədar
@@ -134,7 +139,7 @@ Bilet üzrə xəzinədar
 Daşıma sənədlərinin emalı operatoru
 Sərnişin vaqonu bələdçisi
 Yüklərin müşayiəti və xüsusi vaqonlar üzrə bələdçi
-030219 | İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti | Kompüterlərin təmiri və xidməti üzrə texnik[^22]
+030219 | İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti | Kompüterlərin təmiri və xidməti üzrə texnik[^24]
 Lokal şəbəkələrə xidmət üzrə texnik
 Telekommunikasiyada kompüter texnikasının istismarı üzrə operator
 Veb-dizayner
@@ -151,11 +156,13 @@ Veb-dizayn və proqram təminatı
 İnformasiya-kommunikasiya texnologiyaları üzrə texnik
 Kompüter sistemlərində proqram təminatı
 Kompüter şəbəkələri və şəbəkə inzibatçılığı
-Kompüter ustası[^23]
-Veb proqram tərtibatçısı[^24]
+Kompüter ustası[^25]
+Veb proqram tərtibatçısı[^26]
+Rəqəmsal məzmun idarəçiliyi[^27]
+3D rəqəmsal oyun dizayneri
 030220 | Kosmetologiya | Kosmetoloq, texnik
 Kosmesevt
-Masajist[^25]
+Masajist[^28]
 030221 | Mühafizə işi | Mühafizəçi
 030222 | Mehmanxana işi | Mehmanxanada təsərrüfat işləri üzrə nəzarətçi
 Oteldə konsiyerj
@@ -163,7 +170,7 @@ Mehmanxana inzibatçısı
 Mehmanxana qeydiyyatçısı
 Mehmanxana və restoran işinin təşkili və idarə edilməsi
 Turanimator
-030223 | Kinoloji xidmət | Kinoloq[^26]
+030223 | Kinoloji xidmət | Kinoloq[^29]
 III. “KƏND TƏSƏRRÜFATI, BALIQ VƏ MEŞƏ TƏSƏRRÜFATI” PEŞƏ İSTİQAMƏTİ ÜZRƏ
 030301 | Bitkiçilik | Üzüm ustası
 Tərəvəz ustası
@@ -180,25 +187,26 @@ Baramaçı
 Bitkiçilik mütəxəssisi
 İntensiv bağçılıq üzrə işçi
 İstixana operatoru
-Meyvə ustası[^27]
-Bağçılıq və tərəvəzçilik[^28]
+Meyvə ustası[^30]
+Bağçılıq və tərəvəzçilik[^31]
 Aqronomluq
+Bitki mühafizəsi və fumiqasiya işləri üzrə texnik[^32]
 030302 | Kənd təsərrüfatı nəqliyyatı və elektrik avadanlığına xidmət | Geniş profilli traktorçu-maşinist, təmirçi-çilingər, avtomobil sürücüsü (BC kateqoriyası)
 Geniş profilli traktorçu-maşinist, təmirçi-çilingər
 Traktorçu-maşinist
 Motonəqliyyat vasitələrinin sürücüsü
 Kənd təsərrüfatı məhsullarının istehsalı üzrə fermer, avtomobil sürücüsü (BC)
-Dizel mühərrikinin motorçusu[^29]
+Dizel mühərrikinin motorçusu[^33]
 Elektrik avadanlıqlarına xidmət və təmir üzrə elektrik montyoru-avtomobil sürücüsü
 Avtomobil və traktorların elektrik avadanlıqlarının təmiri üzrə çilingər-elektrik, avtomobil sürücüsü
 Kəndin elektrikləşdirilməsi və rabitəsi üzrə elektrik montyoru, avtomobil sürücüsü
 Kənd təsərrüfatı məhsullarının istehsalı üzrə fermer
-Kənd təsərrüfatı və inşaat texnikasının (maşınlarının) istismarı[^30]
-Aqrar (fermer) təsərrüfatının təşkili[^31]
+Kənd təsərrüfatı və inşaat texnikasının (maşınlarının) istismarı[^34]
+Aqrar (fermer) təsərrüfatının təşkili[^35]
 030303 | Maşın-traktor parkına texniki xidmət | Maşın-traktor parkına texniki xidmət üzrə sazlayıcı-usta
 Kənd təsərrüfatı maşın və avadanlıqlarının təmiri üzrə çilingər
 Avtomobil və traktorların elektrik avadanlıqlarının təmiri üzrə çilingər-elektrik
-Aqroservis mütəxəssisi[^32]
+Aqroservis mütəxəssisi[^36]
 030304 | Heyvandarlıq üzrə mütəxəssis | Heyvandarlıq kompleksləri və mexanikləşdirilmiş fermaların mexanizatoru, elektrik montyoru
 Heyvandarlıq kompleksləri və mexanikləşdirilmiş fermaların operatoru
 Heyvanlarda süni mayalanma üzrə texnik
@@ -207,14 +215,14 @@ Maşınla sağım operatoru
 Quşçuluq fabriklərinin və mexanikləşdirilmiş fermaların operatoru
 Baytar texniki
 Baytarlıq və heyvandarlıq işi
-Heyvandarlıq mütəxəssisi[^33]
+Heyvandarlıq mütəxəssisi[^37]
 030305 | Atların minik təlimi | At təlimçisi
 030306 | Arıçılıq | Arıçı
 030307 | Meliorasiya və çilingər işləri | Meliorasiya işlərinin traktorçusu, təmirçi-çilingər, avtomobil sürücüsü
 Meliorasiya işlərinin traktorçusu, təmirçi-çilingər
 Suvarma maşınları və nasos qurğuları maşinisti
-Suvarma sistemlərinin operatoru[^34]
-Su təsərrüfatı qurğularının istismarı[^35]
+Suvarma sistemlərinin operatoru[^38]
+Su təsərrüfatı qurğularının istismarı[^39]
 030308 | Mədən avadanlıqlarının təmiri | Avadanlıqların təmiri və onlara xidmət üzrə elektrik-çilingər
 030309 | Yeraltı mədən işləri | Təmizləmə quyusunun mədən işçisi
 Yeraltı mədən işçisi
@@ -224,7 +232,7 @@ Qazmaçı
 Yeraltı mədən montajçısı
 Yeraltı elektrik çilingəri
 Qatılaşdırıcıların aparatçısı
-Dağ-mədən işləri üzrə mütəxəssis[^36]
+Dağ-mədən işləri üzrə mütəxəssis[^40]
 030310 | Faydalı qazıntıları saflaşdırma | Şadaraçı
 Zənginləşdirmə məhsullarının nəzarətçisi
 Dəyirman maşinisti
@@ -239,10 +247,10 @@ Laylarda təzyiqin tənzimlənməsi üzrə operator
 Laylan hidropartlatma üzrə operator
 030312 | Quyuların təmiri | Quyuların yeraltı və əsaslı təmirə hazırlanması üzrə operator
 Quyuların əsaslı təmiri üzrə qazmaçının köməkçisi
-Quyuların əsaslı təmiri üzrə qazmaçı[^37]
+Quyuların əsaslı təmiri üzrə qazmaçı[^41]
 Qaldırıcı qurğuların maşinisti
 030313 | İstismar və kəşfiyyat quyularının qazılması | İstismar və kəşfiyyat quyularının qazılmasında qazmaçı
-İstismar və kəşfiyyat quyularının elektrik üsulu ilə qazmaçısı[^38]
+İstismar və kəşfiyyat quyularının elektrik üsulu ilə qazmaçısı[^42]
 030314 | Qazma qurğuları | Neft və qaz qazma qurğularının maşinisti
 Qaldırıcı qurğu maşinisti
 Qazma qurğularına xidmət üzrə çilingər
@@ -253,7 +261,7 @@ Quyuların sementlənməsi üzrə operator
 Qüllə montajçısı-qaynaqçı
 Qüllə montajçısı-elektrik montyoru
 030317 | Quyuların dəniz qazması | Dənizdə üzən qazma aqreqatının qazmaçı köməkçisi
-Dənizdə üzən qazma aqreqatının qazmaçısı[^39]
+Dənizdə üzən qazma aqreqatının qazmaçısı[^43]
 Dənizdə üzən qazma aqreqatının dizelçisi
 Dəniz qazma estakadalarının quraşdırılması və təmiri üzrə çilingər
 Dəniz qazma estakadalarının quraşdırılması və təmiri üzrə çilingər
@@ -261,21 +269,21 @@ Dəniz qazma estakadalarının quraşdırılması və təmiri üzrə çilingər
 Meşəçi
 030319 | Bağ-park və landşaft sahələrinə nəzarət | Bağban
 Yaşıl təsərrüfat fəhləsi
-Bağban-dekorator[^40]
+Bağban-dekorator[^44]
 030320 | Kibrit hazırlanmasında avtomat və yarımavtomat xətlər, kibrit istehsalı avadanlıqlarının işlədilməsi | Kibrit hazırlanmasında avtomat xətlərin operatoru
 Kibrit qutularının hazırlanmasında yarımavtomat xətlərin operatoru
 Etiketvuran dəzgahın operatoru
-Qutudoldurma dəzgahının operatoru[^41]
+Qutudoldurma dəzgahının operatoru[^45]
 Kibrit avtomatlarının operatoru
 030321 | Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması | Kağız-sellüloz istehsalının yoxlayıcısı
 Kağızhazırlayan (kartonhazırlayan) maşınların maşinisti (torçu)
 Prespat maşinisti (torçu)
 Kağızhazırlayan (kartonhazırlayan) maşınların presçisi
 Kağızhazırlayan (kartonhazırlayan) maşınların quruducusu
-Mebel ustası[^42]
-Üzlükçü dizayner[^43]
-Mebel dizayneri[^44]
-030322 | Balıqçılıq | Balıq yetişdirilməsi üzrə mütəxəssis[^45]
+Mebel ustası[^46]
+Üzlükçü dizayner[^47]
+Mebel dizayneri[^48]
+030322 | Balıqçılıq | Balıq yetişdirilməsi üzrə mütəxəssis[^49]
 IV. “ENERGETİKA, ELEKTROTEXNİKA, CİHAZQAYIRMA VƏ OPTİK TEXNİKA, RADİOTEXNİKA, RABİTƏ VƏ İNFORMASİYA TEXNOLOGİYALARI” PEŞƏ İSTİQAMƏTİ ÜZRƏ
 030401 | Qazanxana maşın və avadanlıqlarına xidmət | Qazanxana maşinisti
 Qazanxana avadanlıqlarına baxan maşinist
@@ -298,7 +306,7 @@ Avtomatik və rele mühafizəsi aparatlarının təmiri üzrə elektrik montyoru
 Hava elektrikötürücü xətlərinin təmiri üzrə elektrik montyoru
 İkinci kommutasiya və rabitənin təmiri üzrə elektrik montyoru
 Kabel xətlərinin quraşdırılması və təmiri üzrə elektrik montyoru
-Elektrik xətlərinin quraşdırılması və təmiri üzrə mütəxəssis[^46]
+Elektrik xətlərinin quraşdırılması və təmiri üzrə mütəxəssis[^50]
 030404 | Yüksəkgərginlikli hava xətlərinin və kontakt şəbəkələrinin quraşdırılması | Yüksəkgərginlikli hava xətlərinin və kontakt şəbəkələrinin quraşdırıcısı üzrə elektrik montyoru-xətçi
 030405 | Lift təmiri | Lift üzrə elektromexanik
 Transformatorların sarğılarının yığıcısı
@@ -309,7 +317,7 @@ Elektrik maşınlarının və aparatlarının yığıcısı
 030407 | Elektrikölçən cihazların təmiri | Elektrikölçən cihazların yığıcısı
 030408 | Elektroquraşdırma-sxem işi | Elektroquraşdırıcı-sxemçi
 030409 | Elektrik avadanlıqlarına xidmət və təmiri (sahələr üzrə) | Elektrik avadanlıqlarına xidmət və təmir üzrə elektrik montyoru
-Sənaye və mülki binalarda elektrik avadanlıqlarının quraşdırılması və istismarı[^47]
+Sənaye və mülki binalarda elektrik avadanlıqlarının quraşdırılması və istismarı[^51]
 030410 | Eynəkquraşdırma | Eynək quraşdırıcısı
 030411 | Optik-mexanik | Optik cihazların və hissələrin yoxlayıcısı
 Optik
@@ -333,7 +341,7 @@ Mikroqaynaq operatoru
 Mikrosxemlərin yığıcısı
 Yarımkeçirici cihazların yığıcısı
 Elektronika və kommunikasiya sistemlərinin istismarı
-Elektronika ustası[^48]
+Elektronika ustası[^52]
 030421 | Texnoloji avadanlıqlara xidmət | Sınaq avadanlığının sazlayıcı-quraşdırıcısı
 Texnoloji avadanlığın sazlayıcısı
 030422 | Gəmi naviqasiya avadanlıqlarının quraşdırılması | Gəmi radioquraşdırıcısı
@@ -359,13 +367,14 @@ Rabitə quraşdırıcısı-lehimçi
 030431 | Rabitə | Rabitə operatoru
 Teleqrafçı
 Telefonçu
-Çağrı mərkəzi operatoru[^49]
+Çağrı mərkəzi operatoru[^53]
 030432 | Alternativ və bərpa olunan enerji mənbələri sistemlərinə xidmət | Külək turbinləri quraşdırıcısı və təmirçisi
 Günəş panelləri quraşdırıcısı və təmirçisi
 Bərpa olunan enerji avadanlıqlarının quraşdırıcısı
-Alternativ enerji qurğu və avadanlıqlarının istismarı[^50]
-030433[^51] | Geomatika | Geodeziya üzrə mütəxəssis
+Alternativ enerji qurğu və avadanlıqlarının istismarı[^54]
+030433[^55] | Geomatika | Geodeziya üzrə mütəxəssis
 Kartoqrafiya üzrə mütəxəssis
+Geodeziya və kartoqrafiya[^56]
 V. “METALLURGİYA, MAŞINQAYIRMA VƏ METAL EMALI” PEŞƏ İSTİQAMƏTİ ÜZRƏ
 030501 | Metallurgiya istehsalatında kran maşınlarına xidmət | Metallurgiya istehsalatında kran maşinisti
 030502 | Domnaçılıq | Domna sobasının su kəməri işçisi
@@ -374,7 +383,7 @@ Domna sobasının operatoru
 Domna sobasının kürəçisi
 030503 | Poladəritmə (istehsalın növlərinə görə) | Marten sobası poladəridicisi
 Elektrik sobası poladəridicisi
-Elektroşlak yenidənəritmə qurğusunun poladəridicisi[^52]
+Elektroşlak yenidənəritmə qurğusunun poladəridicisi[^57]
 030504 | Prokat istehsalı | Kletlərin yenidən əridilməsi və yığılması üzrə yaymaçı
 Profilelastikləşdirici aqreqatın yaymaçısı
 İsti yayma dəzgahının yaymaçısı
@@ -421,14 +430,14 @@ Avtomat və yarımavtomat maşınların elektrik qaynaqçısı
 Elektrik qaz qaynaqçısı
 Əl elektrik qaynaqçısı
 Sənayedə avadanlıqların quraşdırılması və texniki istismarı
-Sənayedə quraşdırma işləri üzrə usta[^53]
+Sənayedə quraşdırma işləri üzrə usta[^58]
 030515 | Tökmə avadanlıqlarının sazlanması | Tökmə maşınlarının sazlayıcısı
 Qəlibləyici və qollu maşınların sazlayıcısı
 030516 | Lazer qurğularında qaynaq | Lazer qurğularında qaynaqçı
 030517 | Elektronşüa qaynaq qurğularında qaynaq | Elektronşüa qaynaq qurğularında qaynaqçı
 030518 | Ağac tədarükü və daşıma | Krançı-maşinist
 Daşıma maşınlarının maşinisti
-Qırılacaq meşə sahəsinin hazırlanmasında, ağacın daşınmasında və çıxarılmasında traktorçu[^54]
+Qırılacaq meşə sahəsinin hazırlanmasında, ağacın daşınmasında və çıxarılmasında traktorçu[^59]
 030519 | Ağac tədarükü avadanlıqlarının təmiri | Ağac tədarükü avadanlıqlarının təmiri üzrə çilingər
 030520 | Ağac emalı və kağız istehsalı avadanlıqlarının sazlanması | Kağız istehsalında avadanlıqların sazlayıcısı
 Ağac emalı avadanlıqlarının sazlayıcısı
@@ -443,7 +452,7 @@ Kənd təsərrüfatı avadanlıqlarının quraşdırıcısı
 Şaxta avadanlıqlarının yerin üzərində quraşdırıcısı
 030523 | İnşaat materialları istehsalında texnoloji avadanlıqlar | İnşaat materialları istehsalında texnoloji avadanlıqların ustası
 030524 | Soyuducu qurğulara xidmət | Soyuducu qurğuların maşinisti
-Soyuducu qurğularda məhsulların saxlanması və anbarlanması üzrə operator[^55]
+Soyuducu qurğularda məhsulların saxlanması və anbarlanması üzrə operator[^60]
 030525 | Dəzgah və çilingərlik işlərinə nəzarət | Alət və məmulatların komplektləşdiricisi
 Dəzgah və çilingərlik işlərinə nəzarətçi
 030526 | Mexaniki emalda dəzgah və avadanlıqların sazlanması | Avtomat xətlərin və aqreqat dəzgahlarının sazlayıcısı
@@ -451,11 +460,11 @@ Avtomat və yarımavtomatların sazlayıcısı
 Proqram idarəli dəzgah və manipulyatorların sazlayıcısı
 Proqramla idarə olunan dəzgahların operatoru
 Genişprofilli dəzgahçı
-Proqramla idarə edilən sənaye avadanlıqlarının texniki istismarı[^56]
+Proqramla idarə edilən sənaye avadanlıqlarının texniki istismarı[^61]
 030527 | Torna və frezer dəzgahı | Tornaçı
 Frezerçi
 Rəqəmli idarə olunan dəzgahların kompüter operatoru (CAD/CAM/ CAE)
-Torna və frezer dəzgahlarının operatoru[^57]
+Torna və frezer dəzgahlarının operatoru[^62]
 030528 | Cilalama | Universal cilalayıcı
 030529 | Çilingərlik | Alətçi-çilingər
 Mexaniki yığma işləri üzrə çilingər
@@ -463,10 +472,10 @@ Təmirçi-çilingər
 VI. “AVİASİYA, KOSMİK RAKET, DƏNİZ TEXNİKASI VƏ NƏQLİYYAT VASİTƏLƏRİ” PEŞƏ İSTİQAMƏTİ ÜZRƏ
 030601 | Uçan aparatların planer və sistemlərinin təmiri və istismarı | Planer və mühərrik üzrə mexanik
 Güc qurğuları üzrə mexanik
-Uçan aparatların hidropnevmatik sistemləri üzrə mexanik[^58]
+Uçan aparatların hidropnevmatik sistemləri üzrə mexanik[^63]
 Yerüstü aviasiya avadanlıqları üzrə mexanik
 Aviasiya yanacaq-sürtkü materiallarının texnoloji avadanlıqları üzrə mexanik
-Dronların texniki xidməti və təmiri üzrə texnik[^59]
+Dronların texniki xidməti və təmiri üzrə texnik[^64]
 030602 | Uçan aparatların elektrik, cihaz və radio avadanlıqlarının təmiri və istismarı | Uçan aparatların elektrik avadanlıqları üzrə elektromexanik
 Uçan aparatların cihaz avadanlıqları üzrə elektromexanik
 Uçan aparatların radio avadanlıqları üzrə elektromexanik
@@ -496,17 +505,17 @@ Növbətçi elektrik
 Matros
 Sükan-universalçı
 Sahil matrosu
-Şkiper köməkçisi[^60]
+Şkiper köməkçisi[^65]
 Şkiper
 Kapitan-mexanik (dalğıc, xilasedici gəminin, motorlu katerin)
 Patrul, xilasedici katerlərin kapitanı (baş motorçu-sükançı)
 Kapitan (starşina, şkiper)
-Növbə matrosu[^61]
+Növbə matrosu[^66]
 030610 | Dalğıclıq | Dalğıc
 Matros-dalğıc
 030611 | Dokerman-matros | Tankerlərdə yükləmə-boşaltma əməliyyatçısı
 030612 | Bosman | Bosman
-Matros[^62]
+Matros[^67]
 Sahil bosmanı
 030613 | Gəmi rəngsazı | Gəmi rəngsazı
 Rəngsaz
@@ -523,8 +532,8 @@ Dəmiryol stansiyasının növbətçisi
 Texniki xidmət məntəqələrində lokomotivlərin baxıcısı və təmiri çilingəri
 Elektrik avadanlıqlarının təmiri üzrə çilingər-elektrik
 Elektrik avadanlıqlarının təmiri və xidməti elektrik montyoru
-Dəmiryol stansiyası və keçidi növbətçisi[^63]
-Qatar elektromexaniki[^64]
+Dəmiryol stansiyası və keçidi növbətçisi[^68]
+Qatar elektromexaniki[^69]
 030617 | Dartı yarımstansiyası | Dartı yarımstansiyasının elektrik montyoru
 Kontakt şəbəkəsinin elektrik montyoru
 030618 | İşarəvermə, mərkəzləşdirmə, bloklama qurğuları (İMB) | İşarəvermə, mərkəzləşdirmə, bloklama qurğularının təmiri və xidməti elektrik montyoru
@@ -540,22 +549,22 @@ Eskalatorların təmiri və xidməti çilingər-elektriki
 Kran maşinisti (krançı)
 Avtomobil (dəniz, çay) nəqliyyatında hərəkət və yükləmə-boşaltma işləri dispetçer məntəqəsinin operatoru
 Avtoyükləyici operator
-Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları üzrə operator[^65]
+Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları üzrə operator[^70]
 030623 | Yanacaqdoldurma stansiyaları | Yanacaqdoldurma stansiyalarının operatoru
 030624 | Avtomobillərin təmiri - sürücülük | Avtomobillərin təmiri çilingəri-avtomobil sürücüsü
 Avtomobillərin təmiri çilingəri
-Dizel mühərriklərində yanacaq aparatlarının çilingəri[^66]
+Dizel mühərriklərində yanacaq aparatlarının çilingəri[^71]
 Avtomobil təmiri üzrə tənəkəçi-qaynaqçı
 Avtomobil üzrə elektrik
 Avtomobil sürücüsü
-Avtomobil diaqnostikası və təmiri ustası[^67]
+Avtomobil diaqnostikası və təmiri ustası[^72]
 Avtomobil rəngsazı
 Avtomobil üzrə dəmirçi
-Avtomobil mexatronikası üzrə texnik[^68]
-Elektrik və hibrid avtomobillərin texniki qulluğu və təmiri üzrə texnik[^69]
+Avtomobil mexatronikası üzrə texnik[^73]
+Elektrik və hibrid avtomobillərin texniki qulluğu və təmiri üzrə texnik[^74]
 030625 | Avtomotonəqliyyat vasitələrinin texniki vəziyyəti | Avtomobil mühərriklərinin yığıcısı
 Avtomotonəqliyyat vasitələrinin texniki vəziyyətinin yoxlayıcısı
-Nəqliyyat vasitələrinin texniki istismarı (avtomobil üzrə)[^70]
+Nəqliyyat vasitələrinin texniki istismarı (avtomobil üzrə)[^75]
 030626 | Yolbasan maşınına xidmət | Hamar vallı özügedən yolbasan maşinisti
 Pnevmatik təkərli yarımqoşqulu və özügedən yolbasan maşinisti
 Bərkidici və planlaşdırma-bərkidici maşının maşinisti
@@ -566,7 +575,7 @@ Avtokompressor maşinisti
 Səyyar boruəyən qurğu maşinisti
 Borutəmizləyən maşının maşinisti
 030630 | İnşaat maşınına xidmət | Traktor və yol inşaatı maşınlarının təmiri üzrə çilingər
-Ekskavator maşinisti[^71]
+Ekskavator maşinisti[^76]
 030631 | Metropolitendə stansiya növbəsi | Metropolitenin stansiya növbətçisi
 030632 | Mərkəzləşdirmə postunun operatoru | Mərkəzləşdirmə postunun operatoru
 İşarəçi
@@ -581,12 +590,12 @@ Kran elektriki
 Gəmi buraxılış məntəqəçisi
 Tral briqadasının yol fəhləsi
 Sahil fəhləsi
-Stividor[^72]
+Stividor[^77]
 Gəmi yolları avadanlıqlarının növbətçi fəhləsi
 Gəmi yolları avadanlıqlarının növbə briqadiri
 Məcra kəşfiyyatçı dəstəsinin yol fəhləsi
 Məcra kəşfiyyatçı dəstəsinin briqadiri
-030635[^73] | Hava nəqliyyatı vasitələrinin texniki vəziyyəti | Nəqliyyat vasitələrinin texniki istismarı (hava nəqliyyatı üzrə)
+030635[^78] | Hava nəqliyyatı vasitələrinin texniki vəziyyəti | Nəqliyyat vasitələrinin texniki istismarı (hava nəqliyyatı üzrə)
 VII. “KİMYƏVİ VƏ BİOKİMYƏVİ TEXNOLOGİYA” PEŞƏ İSTİQAMƏTİ ÜZRƏ
 030701 | Laborant-analitik | Laborant-mikrobioloq
 Laborant-polyaroqrafçı
@@ -692,7 +701,7 @@ Rezin məmulatların birləşdiricisi
 Presdə tekstilin birləşdiricisi
 Rezin məmulatların və hissələrin biçicisi
 Presçi-vulkanizatorçu
-VIII. “İLKİN TƏLƏBAT VƏ QİDA MƏHSULLARININ TEXNOLOGİYASI” PEŞƏ İSTİQAMƏTİ ÜZRƏ[^74]
+VIII. “İLKİN TƏLƏBAT VƏ QİDA MƏHSULLARININ TEXNOLOGİYASI” PEŞƏ İSTİQAMƏTİ ÜZRƏ[^79]
 030801 | Elevator, unüyütmə, yarma və yem istehsalının aparatı | Yem istehsalının aparatçısı
 Yarma istehsalının aparatçısı
 Unüyütmə istehsalının aparatçısı
@@ -700,17 +709,17 @@ Taxıl emalı aparatçısı
 030802 | Çörək məmulatlarının hazırlanması | Çörək ustası
 Xəmirhazırlayan maşının maşinisti
 Xəmir qəlibçisi
-Çörək və unlu qənnadı məmulatlarının texnologiyası[^75]
+Çörək və unlu qənnadı məmulatlarının texnologiyası[^80]
 030803 | Xammalın qabsız saxlanılması qurğusu | Xammalın qabsız saxlanılması qurğusunun operatoru
 Mayatutan
 030804 | Axın-avtomat xətti (makaron istehsalı) | Axın-avtomat xəttinin operatoru
 Yarımfabrikat makaron məmulatlarının presləyicisi
 030805 | Şəkər istehsalı aparatı | Utfel qaynadıcısının aparatçısı
-Diffuz şirəsinin defeksaturasiya aparatçısı[^76]
+Diffuz şirəsinin defeksaturasiya aparatçısı[^81]
 Diffuziya aparatçısı
 030806 | Dondurma istehsalı | Bişirici
 Vafli ustası
-Dondurmanın möhkəmləndiricisi[^77]
+Dondurmanın möhkəmləndiricisi[^82]
 030807 | Şəkərli məmulatların hazırlanması | Karamel hazırlayan
 Konfet hazırlayan
 Marmelad-pastila məmulatlarını hazırlayan
@@ -724,11 +733,11 @@ Quş və dovşan cəmdəklərinin çeşidləyicisi
 Ət məhsullarının termik emalı aparatçısı
 Bişmiş kolbasa istehsalında avtomat operatoru
 Qiyməhazırlama xəttinin operatoru
-Qiymə tərtibatçısı[^78]
+Qiymə tərtibatçısı[^83]
 Kolbasa məmulatlarının qəlibçisi
 Ət və əlavə məhsulların ayırıcısı
 Ət yarımfabrikatlarını hazırlayan
-Ət kəsimi və satışı işçisi, qəssab[^79]
+Ət kəsimi və satışı işçisi, qəssab[^84]
 030810 | Süd və süd məhsulları | Pasterilizə aparatçısı
 Yağ sənayesi işçisi
 Yağ sənayesi işçisi-usta
@@ -743,9 +752,10 @@ Qida məhsullarının quruducusu
 Kulinariya və qənnadı yağlarını hazırlayan aparatçı
 Marqarin istehsalı xəttinin operatoru
 Yağ özüllərinin tamperasiyaçısı
+Qida emalı texnologiyaları[^85]
 030812 | Qida məhsulları istehsalı avadanlıqları | Qida məhsulları istehsalı avadanlıqlarının sazlayıcısı
 Tomat və tərəvəz konservləri hazırlayan usta
-Üzümçülük və şərab ustası[^80]
+Üzümçülük və şərab ustası[^86]
 030813 | Toxuculuq istehsalı | Keyfiyyət yoxlayıcısı
 Zərif darama avadanlığının operatoru
 Eşmə avadanlığının operatoru
@@ -769,7 +779,7 @@ Biçici
 Dərzi
 030819 | Modelçilik və dizayner | Geyim üzrə dizayner
 Moda dizaynı
-Səhnə kostyumları üzrə dərzi[^81]
+Səhnə kostyumları üzrə dərzi[^87]
 030820 | Tikiş istehsalı üzrə maşın və avadanlıqlar | Maşın və avadanlıqların sazlayıcısı
 Təmirçi-çilingər
 030821 | Ayaqqabı (geniş profilli) istehsalı | Ayaqqabıların təmiri üzrə usta
@@ -783,7 +793,7 @@ Dəriçi-biçici
 Dəri xammalını emal edən
 030823 | Poliqrafiya avadanlıqlarına xidmət | Poliqrafiya avadanlıqlarının sazlayıcısı
 Yarımfabrikat və hazır məmulatların nəzarətçisi
-030824 | Elektron yığma və səhifələmə | Kompüter üzrə operator, dizayner[^82]
+030824 | Elektron yığma və səhifələmə | Kompüter üzrə operator, dizayner[^88]
 Poliqrafiya üzrə dizayner
 030825 | Cildçilik | Kitabbağlayan
 Cildçi
@@ -803,7 +813,7 @@ Sənaye kərpic borularının baca ustası
 Polad taxtapuş üzrə taxtapuşçu
 030905 | Mənzil-kommunal təsərrüfatı | Çilingər-santexnik
 İşıqlandırma şəbəkəsinin elektrik quraşdırıcısı
-Mənzil təsərrüfatı xidməti üzrə mütəxəssis[^83]
+Mənzil təsərrüfatı xidməti üzrə mütəxəssis[^89]
 030906 | Xarrat-dülgər və parket istehsalı | Parketçi
 Dülgər
 İnşaat xarratı
@@ -813,7 +823,7 @@ Xarrat-dülgər və parket ustası
 Üzlükçü-mozaikaçı
 Sintetik materialların üzlükçüsü
 Suvaqçı
-Rəngsaz və suvaq ustası[^84]
+Rəngsaz və suvaq ustası[^90]
 030908 | Ümumi inşaat işləri | Armaturçu
 Betonçu
 Bənna
@@ -822,13 +832,14 @@ Polad və dəmir-beton konstruksiyaların quraşdırılması üzrə quraşdırı
 İnşaat ustası
 Binaların tikintisi və istismarı
 İnteryer dizayn
-Quru inşaat işləri ustası[^85]
+Quru inşaat işləri ustası[^91]
+Rəqəmsal inşaat üzrə mütəxəssis[^92]
 030909 | Elektrik qaldırıcılarına (liftlərə) xidmət | Elektrik qaldırıcılarının (liftlərin) quraşdırıcısı
 030910 | İnşaatda quraşdırma işləri | İnşaat çilingəri
 Metal konstruksiyaların yığılması üzrə çilingər
 İnşaat elektrik çilingəri
 Dəmirbənd və taxtabənd quraşdırıcısı
-Plastik qapı və pəncərə ustası[^86]
+Plastik qapı və pəncərə ustası[^93]
 030911 | Armatur tor və karkas hazırlama | Armatur tor və karkas qaynaqçısı
 Armatur karkasını əl üsulu ilə məftillərlə bərkidən armaturçu
 030912 | Dəmir-beton məmulatları | Qəlibləmə aqreqatının maşinisti
@@ -838,10 +849,10 @@ Betonqarışdıran qurğuların motorçusu
 030913 | İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları | Sanitar-texniki sistemlərin hissə və qovşaqlarının hazırlanması üzrə çilingər
 Ventilyasiya, havanın kondisiyalaşması, pnevmonəqliyyat və aspirasiya sistemlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər və quraşdırıcı
 Texnoloji boru kəmərlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər
-İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı[^87]
+İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı[^94]
 Plastik boru qaynaqçısı
 Kombi və kondisioner ustası
-İsitmə və soyutma sistemlərinə xidmət üzrə mütəxəssis[^88]
+İsitmə və soyutma sistemlərinə xidmət üzrə mütəxəssis[^95]
 030914 | Büzücü və divar materiallarının istehsalında texniki avadanlıqlara xidmət | Tikinti məmulatlarının istehsalında avadanlıqların idarəetmə pultunun operatoru
 030915 | Daş emalı | Daşyonan
 Daş mişarçısı
@@ -855,15 +866,16 @@ Kabel şəbəkələri elektroquraşdırıcısı
 Elektrik avadanlıqları və güc şəbəkələri elektroquraşdırıcısı
 Elektrik maşınları elektroquraşdırıcısı
 Elektroquraşdırıcı-sazlayıcı
+Elektrik sayğacları texniki[^96]
 030919 | Yol maşınlarına xidmət | Dəmiryol tikinti maşın və mexanizmlərinin sazlayıcısı
 Defektoskop arabasının operatoru
 Yol maşın və mexanizmlərinin təmiri çilingəri
 Yol montyoru
 Yolun və süni qurğuların cari təmiri və saxlanması üzrə briqadir
 Qeydlər:
-1. Tabeliyindən asılı olmayaraq, peşə təhsili sahəsi üzrə kadr hazırlığı Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən təsdiq edilmiş peşə və ixtisaslar üzrə nümunəvi təhsil proqramları (kurikulumlar) əsasında həyata keçirilir.[^89]
+1. Tabeliyindən asılı olmayaraq, peşə təhsili sahəsi üzrə kadr hazırlığı Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən təsdiq edilmiş peşə və ixtisaslar üzrə nümunəvi təhsil proqramları (kurikulumlar) əsasında həyata keçirilir.[^97]
 2. Adları bu Təsnifata daxil olmayan peşə və ixtisaslar üzrə kadr hazırlanması müəssisə və təşkilatların (işəgötürənlərin) sifarişi əsasında Azərbaycan Respublikası Elm və Təhsil Nazirliyinin razılığı ilə müvafiq qaydada həyata keçirilə bilər.
-3. Bu Təsnifatda “Merçandayzer” dedikdə satış obyektlərinin satışı və marketinqi ilə əlaqəli işlərin icraçısı, “Somelye” dedikdə iaşə müəssisələrində şərabın saxlanılmasını və müştərilərə təqdim edilməsini həyata keçirən işçi, “Barista” dedikdə qəhvə və digər isti (soyuq) içkiləri hazırlayan, habelə təqdim edən işçi, “Oteldə konsiyerj” dedikdə otel xidmətləri üzrə müştəriləri məlumatlandıran işçi, “Stividor” dedikdə gəmiyə yüklərin yüklənilməsi və boşaldılması ilə məşğul olan işçi başa düşülür.[^90]
+3. Bu Təsnifatda “Merçandayzer” dedikdə satış obyektlərinin satışı və marketinqi ilə əlaqəli işlərin icraçısı, “Somelye” dedikdə iaşə müəssisələrində şərabın saxlanılmasını və müştərilərə təqdim edilməsini həyata keçirən işçi, “Barista” dedikdə qəhvə və digər isti (soyuq) içkiləri hazırlayan, habelə təqdim edən işçi, “Oteldə konsiyerj” dedikdə otel xidmətləri üzrə müştəriləri məlumatlandıran işçi, “Stividor” dedikdə gəmiyə yüklərin yüklənilməsi və boşaldılması ilə məşğul olan işçi başa düşülür.[^98]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 dekabr 2018-ci il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №12, II kitab, maddə 2740)
 2. 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 oktyabr 2021-ci il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1179)
@@ -871,6 +883,7 @@ Qeydlər:
 4. 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2023-cü il, “Xalq” qəzeti, 9 sentyabr 2023-cü il, № 194, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1334)
 5. 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 80)
 6. 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 oktyabr 2024-cü il, “Azərbaycan” qəzeti, 10 oktyabr 2024-cü il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1159)
+7. 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2026-cı il, “Xalq” qəzeti, 16 iyul 2026-cı il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 594)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın adında və 1-ci hissəsində “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
@@ -883,84 +896,92 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^8]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030203 Sığorta işi” ixtisas qrupuna “Sığorta agenti” ixtisasından sonra “Sığorta işçisi” ixtisası əlavə edilmişdir.
 [^9]: 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nda “II. “İQTİSADİYYAT, XİDMƏT, AVTOMATİKA VƏ İDARƏETMƏ” PEŞƏ İSTİQAMƏTİ ÜZRƏ” hissənin “030204 Kommersiya” ixtisas qrupunda hər iki halda “Ərzaq” sözü “Qida” sözü ilə, “qeyri-ərzaq” sözü “qeyri-qida” sözü ilə, hər iki halda “malları” sözü “məhsulları” sözü ilə əvəz edilmişdir.
 [^10]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030204 Kommersiya” ixtisas qrupuna “Təchizat üzrə agent” ixtisasından sonra “Dayə”, “Logistika operatoru”, “Merçandayzer”, “Kənd təsərrüfatı məhsullarının saxlanılması və anbarlanması üzrə logistika mütəxəssisi” və “Tədbirlərin təşkilatçısı” ixtisasları əlavə edilmişdir.
-[^11]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030206 Qaz avadanlıqlarının təmiri və istismarı” ixtisas qrupuna “Yeraltı qaz kəmərlərinin təmiri və istismarı üzrə çilingər” ixtisasından sonra “Qaz təsərrüfatı qurğularının istismarı” ixtisası əlavə edilmişdir.
-[^12]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030207 Kino-video nümayişi” ixtisas qrupuna “Video çəkilişi üzrə operator” ixtisasından sonra “İşıq operatoru”, “Media və audiovizual texnologiyaların istismarı”, “Kinomontajçı” və “Səs operatoru” ixtisasları əlavə edilmişdir.
-[^13]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030208 İaşə xidməti” ixtisas qrupuna “Barmen-ofisiant” ixtisasından sonra “Turizm sahəsində iaşə üzrə mütəxəssis”, “Somelye” və “Barista” ixtisasları əlavə edilmişdir.
-[^14]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030208 İaşə xidməti” ixtisas qrupuna “Barista” ixtisasından sonra “Qida və içki üzrə nəzarətçi” ixtisası əlavə edilmişdir.
-[^15]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030209 Kimyəvi təmizləmə aparatçısı” ixtisas qrupuna “Ləkəçıxaran” ixtisasından sonra “Kimyəvi və quru təmizləmə işləri üzrə operator” ixtisası əlavə edilmişdir.
-[^16]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030210 Bərbərlik” ixtisas qrupuna “Bərbər-vizajist” ixtisasından sonra “Qrimçi-pastijor”, “Lazer epilyasiyası və depilyasiya texniki”, “Makiyaj ustası” və “Saç kəsimi və gözəllik xidmətlərinin təşkili” ixtisasları əlavə edilmişdir.
-[^17]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030213 Bələdçilik” ixtisas qrupuna “Yerli bələdçi” ixtisasından sonra “Turizm təşkilatçısı” ixtisası əlavə edilmişdir.
-[^18]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030213 Bələdçilik” ixtisas qrupuna “Turizm təşkilatçısı” ixtisasından sonra “Turizm bələdçiliyi” ixtisası əlavə edilmişdir.
-[^19]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030214 Avtomatlaşdırılmış texnologiyalar və istehsal” ixtisas qrupuna “Avtomatlaşdırılmış texnologiyalar və istehsal üzrə operator” ixtisasından sonra “Avtomatika sistemlərinin istismarı” və “Avtomatika üzrə usta” ixtisasları əlavə edilmişdir.
-[^20]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030214 Avtomatlaşdırılmış texnologiyalar və istehsal” ixtisas qrupuna “Avtomatika üzrə usta” ixtisasından sonra “Robototexnika” ixtisası əlavə edilmişdir.
-[^21]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030217 Gəmiçilik xidməti” ixtisas qrupunda “Növbətçi köməkçisi” ixtisası “Növbətçi” ixtisası ilə əvəz edilmişdir.
-[^22]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupunun “Kompyuterlərin təmiri və xidməti üzrə texnik” ixtisasında “Kompyuterlərin” sözü “Kompüterlərin” sözü ilə, “Telekommunikasiyada kompyuter texnikasının istismarı üzrə operator” ixtisasında “kompyuter” sözü “kompüter” sözü ilə və “Kompyuter operatoru” ixtisasında “Kompyuter” sözü “Kompüter” sözü ilə əvəz edilmişdir.
-[^23]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupunun “İnformasiya texnologiyaları üzrə texniki dəstək mütəxəssisi” ixtisasından sonra “Sistem və şəbəkə xidməti üzrə texnik”, “Veb-dizayner və proqram təminatçısı”, “Kompüter sistem inzibatçısı”, “Kibertəhlükəsizlik”, “Kompüter sistemlərində proqramlaşdırma”, “Veb-dizayn və proqram təminatı”, “İnformasiya-kommunikasiya texnologiyaları üzrə texnik”, “Kompüter sistemlərində proqram təminatı”, “Kompüter şəbəkələri və şəbəkə inzibatçılığı” və “Kompüter ustası” ixtisasları əlavə edilmişdir.
-[^24]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupuna “Kompüter ustası” ixtisasından sonra “Veb proqram tərtibatçısı” ixtisası əlavə edilmişdir.
-[^25]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupuna “Kompüter operatoru” ixtisasından sonra “Qrafik dizayner”, “Kompüter şəbəkə inzibatçısı”, “İnformasiya texnologiyaları üzrə texniki dəstək mütəxəssisi” ixtisasları və həmin ixtisas qrupundan sonra yeni məzmunda “030220 Kosmetologiya” ixtisas qrupu əlavə edilmişdir.
-[^26]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinə yeni məzmunda “030221 Mühafizə işi”, “030222 Mehmanxana işi” və “030223 Kinoloji xidmət” ixtisas qruplar ı əlavə edilmişdir.
-[^27]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030301 Bitkiçilik” ixtisas qrupuna “Baramaçı” ixtisasından sonra “Bitkiçilik mütəxəssisi”, “İntensiv bağçılıq üzrə işçi”, “İstixana operatoru” və “Meyvə ustası” ixtisasları əlavə edilmişdir.
-[^28]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030301 Bitkiçilik” ixtisas qrupuna “Meyvə ustası” ixtisasından sonra “Bağçılıq və tərəvəzçilik” və “Aqronomluq” ixtisasları əlavə edilmişdir.
-[^29]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030302 Kənd təsərrüfatı nəqliyyatı və elektrik avadanlığına xidmət” ixtisas qrupunun “Dizel mühərrikinin motorçusu” ixtisası ləğv edilmişdir.
-[^30]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030302 Kənd təsərrüfatı nəqliyyatı və elektrik avadanlığına xidmət” ixtisas qrupunun “Kəndin elektrikləşdirilməsi və rabitəsi üzrə elektrik montyoru, avtomobil sürücüsü” ixtisasından sonra “Kənd təsərrüfatı məhsullarının istehsalı üzrə fermer” və “Kənd təsərrüfatı və inşaat texnikasının (maşınlarının) istismarı” ixtisasları əlavə edilmişdir.
-[^31]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030302 Kənd təsərrüfatı nəqliyyatı və elektrik avadanlığına xidmət” ixtisas qrupuna “Kənd təsərrüfatı və inşaat texnikasının (maşınlarının) istismarı” ixtisasından sonra “Aqrar (fermer) təsərrüfatının təşkili” ixtisası əlavə edilmişdir.
-[^32]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030303 Maşın-traktor parkına texniki xidmət” ixtisas qrupuna “Kənd təsərrüfatı maşın və avadanlıqlarının təmiri üzrə çilingər” ixtisasından sonra “Avtomobil və traktorların elektrik avadanlıqlarının təmiri üzrə çilingər-elektrik” və “Aqroservis mütəxəssisi” ixtisasları əlavə edilmişdir.
-[^33]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030304 Heyvandarlıq üzrə mütəxəssis” ixtisas qrupuna “Quşçuluq fabriklərinin və mexanikləşdirilmiş fermaların operatoru” ixtisasından sonra “Baytar texniki”, “Baytarlıq və heyvandarlıq işi” və “Heyvandarlıq mütəxəssisi” ixtisasları əlavə edilmişdir.
-[^34]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030307 Meliorasiya və çilingər işləri” ixtisas qrupuna “Suvarma maşınları və nasos qurğuları maşinisti” ixtisasından sonra “Suvarma sistemlərinin operatoru” ixtisası əlavə edilmişdir.
-[^35]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030307 Meliorasiya və çilingər işləri” ixtisas qrupuna “Suvarma sistemlərinin operatoru” ixtisasından sonra “Su təsərrüfatı qurğularının istismarı” ixtisası əlavə edilmişdir.
-[^36]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030309 Yeraltı mədən işləri” ixtisas qrupuna “Qatılaşdırıcıların aparatçısı” ixtisasından sonra “Dağ-mədən işləri üzrə mütəxəssis” ixtisası əlavə edilmişdir.
-[^37]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030312 Quyuların təmiri” ixtisas qrupunda “Quyuların əsaslı təmiri üzrə qazmaçının köməkçisi” ixtisası “Quyuların əsaslı təmiri üzrə qazmaçı” ixtisası ilə əvəz edilmişdir.
-[^38]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030313 İstismar və kəşfiyyat quyularının qazılması” ixtisas qrupunda “İstismar və kəşfiyyat quyularının qazılmasında qazmaçı köməkçisi” ixtisası “İstismar və kəşfiyyat quyularının qazılmasında qazmaçı” ixtisası ilə və “İstismar və kəşfiyyat quyularının elektrik üsulu ilə qazmaçı köməkçisi” ixtisası “İstismar və kəşfiyyat quyularının elektrik üsulu ilə qazmaçısı” ixtisası ilə əvəz edilmişdir.
-[^39]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030317 Quyuların dəniz qazması” ixtisas qrupunda “Dənizdə üzən qazma aqreqatının qazmaçı köməkçisi” ixtisası “Dənizdə üzən qazma aqreqatının qazmaçısı” ixtisası ilə əvəz edilmişdir.
-[^40]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030319 Bağ-park və landşaft sahələrinə nəzarət” ixtisas qrupuna “Yaşıl təsərrüfat fəhləsi” ixtisasından sonra “Bağban-dekorator” ixtisası əlavə edilmişdir.
-[^41]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030320 Kibrit hazırlanmasında avtomat və yarımavtomat xətlər, kibrit istehsalı avadanlıqlarının işlədilməsi” ixtisas qrupunda “Qutudoldurma dəzgahının operatoru” ixtisası ləğv edilmişdir.
-[^42]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030321 Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması” ixtisas qrupuna “Kağızhazırlayan (kartonhazırlayan) maşınların quruducusu” ixtisasından sonra “Mebel ustası” ixtisası əlavə edilmişdir.
-[^43]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030321 Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması” ixtisas qrupuna “Mebel ustası” ixtisasından sonra “Üzlükçü dizayner” ixtisası əlavə edilmişdir.
-[^44]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030321 Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması” ixtisas qrupuna “Üzlükçü dizayner” ixtisasından sonra “Mebel dizayneri” ixtisası əlavə edilmişdir.
-[^45]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinə yeni məzmunda “030322 Balıqçılıq” ixtisas qrupu əlavə edilmişdir.
-[^46]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030403 Elektrik stansiyalarının və şəbəkələrinin avadanlıqlarına xidmət və təmiri” ixtisas qrupuna “Kabel xətlərinin quraşdırılması və təmiri üzrə elektrik montyoru” ixtisasından sonra “Elektrik xətlərinin quraşdırılması və təmiri üzrə mütəxəssis” ixtisası əlavə edilmişdir.
-[^47]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030409 Elektrik avadanlıqlarına xidmət və təmiri (sahələr üzrə)” ixtisas qrupuna “Elektrik avadanlıqlarına xidmət və təmir üzrə elektrik montyoru” ixtisasından sonra “Sənaye və mülki binalarda elektrik avadanlıqlarının quraşdırılması və istismarı” ixtisası əlavə edilmişdir.
-[^48]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030420 Elektron avadanlıqlarına xidmət” ixtisas qrupuna “Yarımkeçirici cihazların yığıcısı” ixtisasından sonra “Elektronika və kommunikasiya sistemlərinin istismarı” və “Elektronika ustası” ixtisasları əlavə edilmişdir.
-[^49]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030431 Rabitə” ixtisas qrupuna “Telefonçu” ixtisasından sonra “Çağrı mərkəzi operatoru” ixtisası əlavə edilmişdir.
-[^50]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin yeni məzmunda “030432 Alternativ və bərpa olunan enerji mənbələri sistemlərinə xidmət” ixtisas qrupu əlavə edilmişdir.
-[^51]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəyə yeni məzmunda “030433 Geomatika” ixtisas qrupu əlavə edilmişdir.
-[^52]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030503 Poladəritmə (istehsalın növlərinə görə)” ixtisas qrupunda “Marten sobası poladəridicisinin köməkçisi” ixtisası “Marten sobası poladəridicisi”, “Elektrik sobası poladəridicisinin köməkçisi” ixtisası “Elektrik sobası poladəridicisi”, “Elektroşlak yenidənəritmə qurğusunun poladəridicisinin köməkçisi” ixtisası “Elektroşlak yenidənəritmə qurğusunun poladəridicisi” ixtisası ilə əvəz edilmişdir.
-[^53]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030514 Qaynaq (elektrik qaynağı və qaz qaynağı işləri)” ixtisas qrupuna “Əl elektrik qaynaqçısı” ixtisasından sonra “Sənayedə avadanlıqların quraşdırılması və texniki istismarı” və “Sənayedə quraşdırma işləri üzrə usta” ixtisasları əlavə edilmişdir.
-[^54]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030518 Ağac tədarükü və daşıma” ixtisas qrupunda “Qırılacaq meşə sahəsinin hazırlanmasında, ağacın daşınmasında və çıxarılmasında traktorçu” ixtisası ləğv edilmişdir.
-[^55]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030524 Soyuducu qurğulara xidmət” ixtisas qrupuna “Soyuducu qurğuların maşinisti” ixtisasından sonra “Soyuducu qurğularda məhsulların saxlanması və anbarlanması üzrə operator” ixtisası əlavə edilmişdir.
-[^56]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030526 Mexaniki emalda dəzgah və avadanlıqların sazlanması” ixtisas qrupuna “Genişprofilli dəzgahçı” ixtisasından sonra “Proqramla idarə edilən sənaye avadanlıqlarının texniki istismarı” ixtisası əlavə edilmişdir.
-[^57]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030527 Torna və frezer dəzgahı” ixtisas qrupunda “Rəqəmli idarə olunan dəzgahların kompyuter operatoru (CAD/CAM/ CAE)” ixtisasında “kompyuter” sözü “kompüter” sözü ilə əvəz edilmişdir və həmin ixtisasdan sonra “Torna və frezer dəzgahlarının operatoru” ixtisası əlavə edilmişdir.
-[^58]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030601 Uçan aparatların planer və sistemlərinin təmiri və istismarı” ixtisas qrupunda “Uçan aparatların hidropnevmatik sistemləri üzrə mexanik” ixtisası ləğv edilmişdir.
-[^59]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənin “030601 Uçan aparatların planer və sistemlərinin təmiri və istismarı” ixtisas qrupuna “Aviasiya yanacaq-sürtkü materiallarının texnoloji avadanlıqları üzrə mexanik” ixtisasından sonra “Dronların texniki xidməti və təmiri üzrə texnik” ixtisası əlavə edilmişdir.
-[^60]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030609 Gəmi xidməti” ixtisas qrupunun “Şkiper köməkçisi” ixtisası ləğv edilmişdir.
-[^61]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030609 Gəmi xidməti” ixtisas qrupunun “Kapitan (starşina, şkiper)” ixtisasından sonra “Növbə matrosu” ixtisası əlavə edilmişdir.
-[^62]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030612 Bosman” ixtisas qrupunda “Matros” ixtisası ləğv edilmişdir.
-[^63]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030616 Hərəkət tərkibinin təmiri və xidməti” ixtisas qrupuna “Elektrik avadanlıqlarının təmiri və xidməti elektrik montyoru” ixtisasından sonra “Dəmiryol stansiyası və keçidi növbətçisi” ixtisası əlavə edilmişdir.
-[^64]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənin “030616 Hərəkət tərkibinin təmiri və xidməti” ixtisas qrupuna “Dəmiryol stansiyası və keçidi növbətçisi” ixtisasından sonra “Qatar elektromexaniki” ixtisası əlavə edilmişdir.
-[^65]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030622 Nəqliyyat terminalına xidmət” ixtisas qrupuna “Avtomobil (dəniz, çay) nəqliyyatında hərəkət və yükləmə-boşaltma işləri dispetçer məntəqəsinin operatoru” ixtisasından sonra “Avtoyükləyici operator” və “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları üzrə operator” ixtisasları əlavə edilmişdir.
-[^66]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupunun “Dizel mühərriklərində yanacaq aparatlarının çilingəri” ixtisası ləğv edilmişdir.
-[^67]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupuna “Avtomobil sürücüsü” ixtisasından sonra “Avtomobil diaqnostikası və təmiri ustası” ixtisası əlavə edilmişdir.
-[^68]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupunun “Avtomobil diaqnostikası və təmiri ustası” ixtisasından sonra “Avtomobil rəngsazı”, “Avtomobil üzrə dəmirçi” və “Avtomobil mexatronikası üzrə texnik” ixtisasları əlavə edilmişdir.
-[^69]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupuna “Avtomobil mexatronikası üzrə texnik” ixtisasından sonra “Elektrik və hibrid avtomobillərin texniki qulluğu və təmiri üzrə texnik” ixtisası əlavə edilmişdir.
-[^70]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030625 Avtomotonəqliyyat vasitələrinin texniki vəziyyəti” ixtisas qrupuna “Avtomotonəqliyyat vasitələrinin texniki vəziyyətinin yoxlayıcısı” ixtisasından sonra “Nəqliyyat vasitələrinin texniki istismarı (avtomobil üzrə)” ixtisası əlavə edilmişdir.
-[^71]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030630 İnşaat maşınına xidmət” ixtisas qrupuna “Traktor və yol inşaatı maşınlarının təmiri üzrə çilingər” ixtisasından sonra “Ekskavator maşinisti” ixtisası əlavə edilmişdir.
-[^72]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030634 Gəmi yolu xidməti” ixtisas qrupunda “Sahil fəhləsi” ixtisası “Stividor” ixtisası ilə əvəz edilmişdir.
-[^73]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənə yeni məzmunda “030635 Hava nəqliyyatı vasitələrinin texniki vəziyyəti” ixtisas qrupu əlavə edilmişdir.
-[^74]: 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nda . “VIII. “İLKİN TƏLƏBAT VƏ ƏRZAQ MALLARININ TEXNOLOGİYASI” PEŞƏ İSTİQAMƏTİ ÜZRƏ” hissəsinin adında “ƏRZAQ MALLARININ” sözləri “QİDA MƏHSULLARININ” sözləri ilə, “030808 Pivəçəkmə”, “030811 Bitki və marqarin yağı istehsalı”, “030812 Yeyinti məhsulları istehsalı avadanlıqları” ixtisas qruplarında “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
-[^75]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və qida məhsullarının texnologiyası” peşə istiqaməti üzrə” hissənin “030802 Çörək məmulatlarının hazırlanması” ixtisas qrupuna “Xəmir qəlibçisi” ixtisasından sonra “Çörək və unlu qənnadı məmulatlarının texnologiyası” ixtisası əlavə edilmişdir.
-[^76]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030805 Şəkər istehsalı aparatı” ixtisas qrupunda “Diffuz şirəsinin defeksaturasiya aparatçısı” ixtisası ləğv edilmişdir.
-[^77]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030806 Dondurma istehsalı” ixtisas qrupunda “Dondurmanın möhkəmləndiricisi” ixtisası ləğv edilmişdir.
-[^78]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030809 Ət və ət məhsulları istehsalı” ixtisas qrupunun “Quş və dovşan cəmdəklərinin çeşidləyicisi” və “Qiymə tərtibatçısı” ixtisasları ləğv edilmişdir.
-[^79]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030809 Ət və ət məhsulları istehsalı” ixtisas qrupunun “Əti sümükdən ayıran” ixtisası “Ət kəsimi və satışı işçisi, qəssab” ixtisası ilə əvəz edilmişdir.
-[^80]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030812 Yeyinti məhsulları istehsalı avadanlıqları” ixtisas qrupuna “Tomat və tərəvəz konservləri hazırlayan usta” ixtisasından sonra “Üzümçülük və şərab ustası” ixtisası əlavə edilmişdir.
-[^81]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030819 Modelçilik və dizayner” ixtisas qrupuna “Geyim üzrə dizayner” ixtisasından sonra “Moda dizaynı” və “Səhnə kostyumları üzrə dərzi” ixtisasları əlavə edilmişdir.
-[^82]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030824 Elektron yığma və səhifələmə” ixtisas qrupunda “Kompyuter üzrə operator, dizayner” ixtisasında “Kompyuter” sözü “Kompüter” sözü ilə əvəz edilmişdir.
-[^83]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030905 Mənzil-kommunal təsərrüfatı” ixtisas qrupuna “İşıqlandırma şəbəkəsinin elektrik quraşdırıcısı” ixtisasından sonra “Mənzil təsərrüfatı xidməti üzrə mütəxəssis” ixtisası əlavə edilmişdir.
-[^84]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030907 Bəzək tamamlama işləri” ixtisas qrupuna “Suvaqçı” ixtisasından sonra “Rəngsaz və suvaq ustası” ixtisası əlavə edilmişdir.
-[^85]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030908 Ümumi inşaat işləri” ixtisas qrupuna “Çatmaçı” ixtisasından sonra “İnşaat ustası”, “Binaların tikintisi və istismarı”, “İnteryer dizayn” və “Quru inşaat işləri ustası” ixtisasları əlavə edilmişdir.
-[^86]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030910 İnşaatda quraşdırma işləri” ixtisas qrupuna “İnşaat elektrik çilingəri” ixtisasından sonra “Dəmirbənd və taxtabənd quraşdırıcısı” və “Plastik qapı və pəncərə ustası” ixtisasları əlavə edilmişdir.
-[^87]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030913 İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları” ixtisas qrupuna “Texnoloji boru kəmərlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər” ixtisasından sonra “İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı” ixtisası əlavə edilmişdir.
-[^88]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030913 İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları” ixtisas qrupuna “İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı” ixtisasından sonra “Plastik boru qaynaqçısı”, “Kombi və kondisioner ustası” və “İsitmə və soyutma sistemlərinə xidmət üzrə mütəxəssis” ixtisasları əlavə edilmişdir.
-[^89]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İlk peşə-ixtisas təhsili üzrə ixtisasların Təsnifatı”nda “Qeydlər”in 1-ci hissəsində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+[^11]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030204 Kommersiya” ixtisas qrupuna “Tədbirlərin təşkilatçısı” ixtisasından sonra “Tədbirlərin planlaşdırılması və təşkili”, “Satış və marketinq” və “Satınalmaların təşkili” ixtisasları əlavə edilmişdir.
+[^12]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030206 Qaz avadanlıqlarının təmiri və istismarı” ixtisas qrupuna “Yeraltı qaz kəmərlərinin təmiri və istismarı üzrə çilingər” ixtisasından sonra “Qaz təsərrüfatı qurğularının istismarı” ixtisası əlavə edilmişdir.
+[^13]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030207 Kino-video nümayişi” ixtisas qrupuna “Video çəkilişi üzrə operator” ixtisasından sonra “İşıq operatoru”, “Media və audiovizual texnologiyaların istismarı”, “Kinomontajçı” və “Səs operatoru” ixtisasları əlavə edilmişdir.
+[^14]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030208 İaşə xidməti” ixtisas qrupuna “Barmen-ofisiant” ixtisasından sonra “Turizm sahəsində iaşə üzrə mütəxəssis”, “Somelye” və “Barista” ixtisasları əlavə edilmişdir.
+[^15]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030208 İaşə xidməti” ixtisas qrupuna “Barista” ixtisasından sonra “Qida və içki üzrə nəzarətçi” ixtisası əlavə edilmişdir.
+[^16]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030209 Kimyəvi təmizləmə aparatçısı” ixtisas qrupuna “Ləkəçıxaran” ixtisasından sonra “Kimyəvi və quru təmizləmə işləri üzrə operator” ixtisası əlavə edilmişdir.
+[^17]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030210 Bərbərlik” ixtisas qrupuna “Bərbər-vizajist” ixtisasından sonra “Qrimçi-pastijor”, “Lazer epilyasiyası və depilyasiya texniki”, “Makiyaj ustası” və “Saç kəsimi və gözəllik xidmətlərinin təşkili” ixtisasları əlavə edilmişdir.
+[^18]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030213 Bələdçilik” ixtisas qrupuna “Yerli bələdçi” ixtisasından sonra “Turizm təşkilatçısı” ixtisası əlavə edilmişdir.
+[^19]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030213 Bələdçilik” ixtisas qrupuna “Turizm təşkilatçısı” ixtisasından sonra “Turizm bələdçiliyi” ixtisası əlavə edilmişdir.
+[^20]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030214 Avtomatlaşdırılmış texnologiyalar və istehsal” ixtisas qrupuna “Avtomatlaşdırılmış texnologiyalar və istehsal üzrə operator” ixtisasından sonra “Avtomatika sistemlərinin istismarı” və “Avtomatika üzrə usta” ixtisasları əlavə edilmişdir.
+[^21]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030214 Avtomatlaşdırılmış texnologiyalar və istehsal” ixtisas qrupuna “Avtomatika üzrə usta” ixtisasından sonra “Robototexnika” ixtisası əlavə edilmişdir.
+[^22]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030214 Avtomatlaşdırılmış texnologiyalar və istehsal” ixtisas qrupuna “Robototexnika” ixtisasından sonra “Mexatronika” və “İstehsalata rəqəmsal nəzarət sistemləri” ixtisasları əlavə edilmişdir.
+[^23]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030217 Gəmiçilik xidməti” ixtisas qrupunda “Növbətçi köməkçisi” ixtisası “Növbətçi” ixtisası ilə əvəz edilmişdir.
+[^24]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupunun “Kompyuterlərin təmiri və xidməti üzrə texnik” ixtisasında “Kompyuterlərin” sözü “Kompüterlərin” sözü ilə, “Telekommunikasiyada kompyuter texnikasının istismarı üzrə operator” ixtisasında “kompyuter” sözü “kompüter” sözü ilə və “Kompyuter operatoru” ixtisasında “Kompyuter” sözü “Kompüter” sözü ilə əvəz edilmişdir.
+[^25]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupunun “İnformasiya texnologiyaları üzrə texniki dəstək mütəxəssisi” ixtisasından sonra “Sistem və şəbəkə xidməti üzrə texnik”, “Veb-dizayner və proqram təminatçısı”, “Kompüter sistem inzibatçısı”, “Kibertəhlükəsizlik”, “Kompüter sistemlərində proqramlaşdırma”, “Veb-dizayn və proqram təminatı”, “İnformasiya-kommunikasiya texnologiyaları üzrə texnik”, “Kompüter sistemlərində proqram təminatı”, “Kompüter şəbəkələri və şəbəkə inzibatçılığı” və “Kompüter ustası” ixtisasları əlavə edilmişdir.
+[^26]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissənin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupuna “Kompüter ustası” ixtisasından sonra “Veb proqram tərtibatçısı” ixtisası əlavə edilmişdir.
+[^27]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupuna “Veb proqram tərtibatçısı” ixtisasından sonra “Rəqəmsal məzmun idarəçiliyi” və “3D rəqəmsal oyun dizayneri” ixtisasları əlavə edilmişdir.
+[^28]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupuna “Kompüter operatoru” ixtisasından sonra “Qrafik dizayner”, “Kompüter şəbəkə inzibatçısı”, “İnformasiya texnologiyaları üzrə texniki dəstək mütəxəssisi” ixtisasları və həmin ixtisas qrupundan sonra yeni məzmunda “030220 Kosmetologiya” ixtisas qrupu əlavə edilmişdir.
+[^29]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinə yeni məzmunda “030221 Mühafizə işi”, “030222 Mehmanxana işi” və “030223 Kinoloji xidmət” ixtisas qruplar ı əlavə edilmişdir.
+[^30]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030301 Bitkiçilik” ixtisas qrupuna “Baramaçı” ixtisasından sonra “Bitkiçilik mütəxəssisi”, “İntensiv bağçılıq üzrə işçi”, “İstixana operatoru” və “Meyvə ustası” ixtisasları əlavə edilmişdir.
+[^31]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030301 Bitkiçilik” ixtisas qrupuna “Meyvə ustası” ixtisasından sonra “Bağçılıq və tərəvəzçilik” və “Aqronomluq” ixtisasları əlavə edilmişdir.
+[^32]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030301 Bitkiçilik” ixtisas qrupuna “Aqronomluq” ixtisasından sonra “Bitki mühafizəsi və fumiqasiya işləri üzrə texnik” ixtisası əlavə edilmişdir.
+[^33]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030302 Kənd təsərrüfatı nəqliyyatı və elektrik avadanlığına xidmət” ixtisas qrupunun “Dizel mühərrikinin motorçusu” ixtisası ləğv edilmişdir.
+[^34]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030302 Kənd təsərrüfatı nəqliyyatı və elektrik avadanlığına xidmət” ixtisas qrupunun “Kəndin elektrikləşdirilməsi və rabitəsi üzrə elektrik montyoru, avtomobil sürücüsü” ixtisasından sonra “Kənd təsərrüfatı məhsullarının istehsalı üzrə fermer” və “Kənd təsərrüfatı və inşaat texnikasının (maşınlarının) istismarı” ixtisasları əlavə edilmişdir.
+[^35]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030302 Kənd təsərrüfatı nəqliyyatı və elektrik avadanlığına xidmət” ixtisas qrupuna “Kənd təsərrüfatı və inşaat texnikasının (maşınlarının) istismarı” ixtisasından sonra “Aqrar (fermer) təsərrüfatının təşkili” ixtisası əlavə edilmişdir.
+[^36]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030303 Maşın-traktor parkına texniki xidmət” ixtisas qrupuna “Kənd təsərrüfatı maşın və avadanlıqlarının təmiri üzrə çilingər” ixtisasından sonra “Avtomobil və traktorların elektrik avadanlıqlarının təmiri üzrə çilingər-elektrik” və “Aqroservis mütəxəssisi” ixtisasları əlavə edilmişdir.
+[^37]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030304 Heyvandarlıq üzrə mütəxəssis” ixtisas qrupuna “Quşçuluq fabriklərinin və mexanikləşdirilmiş fermaların operatoru” ixtisasından sonra “Baytar texniki”, “Baytarlıq və heyvandarlıq işi” və “Heyvandarlıq mütəxəssisi” ixtisasları əlavə edilmişdir.
+[^38]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030307 Meliorasiya və çilingər işləri” ixtisas qrupuna “Suvarma maşınları və nasos qurğuları maşinisti” ixtisasından sonra “Suvarma sistemlərinin operatoru” ixtisası əlavə edilmişdir.
+[^39]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030307 Meliorasiya və çilingər işləri” ixtisas qrupuna “Suvarma sistemlərinin operatoru” ixtisasından sonra “Su təsərrüfatı qurğularının istismarı” ixtisası əlavə edilmişdir.
+[^40]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030309 Yeraltı mədən işləri” ixtisas qrupuna “Qatılaşdırıcıların aparatçısı” ixtisasından sonra “Dağ-mədən işləri üzrə mütəxəssis” ixtisası əlavə edilmişdir.
+[^41]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030312 Quyuların təmiri” ixtisas qrupunda “Quyuların əsaslı təmiri üzrə qazmaçının köməkçisi” ixtisası “Quyuların əsaslı təmiri üzrə qazmaçı” ixtisası ilə əvəz edilmişdir.
+[^42]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030313 İstismar və kəşfiyyat quyularının qazılması” ixtisas qrupunda “İstismar və kəşfiyyat quyularının qazılmasında qazmaçı köməkçisi” ixtisası “İstismar və kəşfiyyat quyularının qazılmasında qazmaçı” ixtisası ilə və “İstismar və kəşfiyyat quyularının elektrik üsulu ilə qazmaçı köməkçisi” ixtisası “İstismar və kəşfiyyat quyularının elektrik üsulu ilə qazmaçısı” ixtisası ilə əvəz edilmişdir.
+[^43]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030317 Quyuların dəniz qazması” ixtisas qrupunda “Dənizdə üzən qazma aqreqatının qazmaçı köməkçisi” ixtisası “Dənizdə üzən qazma aqreqatının qazmaçısı” ixtisası ilə əvəz edilmişdir.
+[^44]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030319 Bağ-park və landşaft sahələrinə nəzarət” ixtisas qrupuna “Yaşıl təsərrüfat fəhləsi” ixtisasından sonra “Bağban-dekorator” ixtisası əlavə edilmişdir.
+[^45]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030320 Kibrit hazırlanmasında avtomat və yarımavtomat xətlər, kibrit istehsalı avadanlıqlarının işlədilməsi” ixtisas qrupunda “Qutudoldurma dəzgahının operatoru” ixtisası ləğv edilmişdir.
+[^46]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030321 Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması” ixtisas qrupuna “Kağızhazırlayan (kartonhazırlayan) maşınların quruducusu” ixtisasından sonra “Mebel ustası” ixtisası əlavə edilmişdir.
+[^47]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030321 Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması” ixtisas qrupuna “Mebel ustası” ixtisasından sonra “Üzlükçü dizayner” ixtisası əlavə edilmişdir.
+[^48]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissənin “030321 Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması” ixtisas qrupuna “Üzlükçü dizayner” ixtisasından sonra “Mebel dizayneri” ixtisası əlavə edilmişdir.
+[^49]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinə yeni məzmunda “030322 Balıqçılıq” ixtisas qrupu əlavə edilmişdir.
+[^50]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030403 Elektrik stansiyalarının və şəbəkələrinin avadanlıqlarına xidmət və təmiri” ixtisas qrupuna “Kabel xətlərinin quraşdırılması və təmiri üzrə elektrik montyoru” ixtisasından sonra “Elektrik xətlərinin quraşdırılması və təmiri üzrə mütəxəssis” ixtisası əlavə edilmişdir.
+[^51]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030409 Elektrik avadanlıqlarına xidmət və təmiri (sahələr üzrə)” ixtisas qrupuna “Elektrik avadanlıqlarına xidmət və təmir üzrə elektrik montyoru” ixtisasından sonra “Sənaye və mülki binalarda elektrik avadanlıqlarının quraşdırılması və istismarı” ixtisası əlavə edilmişdir.
+[^52]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030420 Elektron avadanlıqlarına xidmət” ixtisas qrupuna “Yarımkeçirici cihazların yığıcısı” ixtisasından sonra “Elektronika və kommunikasiya sistemlərinin istismarı” və “Elektronika ustası” ixtisasları əlavə edilmişdir.
+[^53]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin “030431 Rabitə” ixtisas qrupuna “Telefonçu” ixtisasından sonra “Çağrı mərkəzi operatoru” ixtisası əlavə edilmişdir.
+[^54]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəsinin yeni məzmunda “030432 Alternativ və bərpa olunan enerji mənbələri sistemlərinə xidmət” ixtisas qrupu əlavə edilmişdir.
+[^55]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissəyə yeni məzmunda “030433 Geomatika” ixtisas qrupu əlavə edilmişdir.
+[^56]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IV. “Energetika, elektrotexnika, cihazqayırma və optik texnika, radiotexnika, rabitə və informasiya texnologiyaları” peşə istiqaməti üzrə” hissənin “030433 Geomatika” ixtisas qrupuna “Kartoqrafiya üzrə mütəxəssis” ixtisasından sonra “Geodeziya və kartoqrafiya” ixtisası əlavə edilmişdir.
+[^57]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030503 Poladəritmə (istehsalın növlərinə görə)” ixtisas qrupunda “Marten sobası poladəridicisinin köməkçisi” ixtisası “Marten sobası poladəridicisi”, “Elektrik sobası poladəridicisinin köməkçisi” ixtisası “Elektrik sobası poladəridicisi”, “Elektroşlak yenidənəritmə qurğusunun poladəridicisinin köməkçisi” ixtisası “Elektroşlak yenidənəritmə qurğusunun poladəridicisi” ixtisası ilə əvəz edilmişdir.
+[^58]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030514 Qaynaq (elektrik qaynağı və qaz qaynağı işləri)” ixtisas qrupuna “Əl elektrik qaynaqçısı” ixtisasından sonra “Sənayedə avadanlıqların quraşdırılması və texniki istismarı” və “Sənayedə quraşdırma işləri üzrə usta” ixtisasları əlavə edilmişdir.
+[^59]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030518 Ağac tədarükü və daşıma” ixtisas qrupunda “Qırılacaq meşə sahəsinin hazırlanmasında, ağacın daşınmasında və çıxarılmasında traktorçu” ixtisası ləğv edilmişdir.
+[^60]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030524 Soyuducu qurğulara xidmət” ixtisas qrupuna “Soyuducu qurğuların maşinisti” ixtisasından sonra “Soyuducu qurğularda məhsulların saxlanması və anbarlanması üzrə operator” ixtisası əlavə edilmişdir.
+[^61]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030526 Mexaniki emalda dəzgah və avadanlıqların sazlanması” ixtisas qrupuna “Genişprofilli dəzgahçı” ixtisasından sonra “Proqramla idarə edilən sənaye avadanlıqlarının texniki istismarı” ixtisası əlavə edilmişdir.
+[^62]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “V. “Metallurgiya, maşınqayırma və metal emalı” peşə istiqaməti üzrə” hissəsinin “030527 Torna və frezer dəzgahı” ixtisas qrupunda “Rəqəmli idarə olunan dəzgahların kompyuter operatoru (CAD/CAM/ CAE)” ixtisasında “kompyuter” sözü “kompüter” sözü ilə əvəz edilmişdir və həmin ixtisasdan sonra “Torna və frezer dəzgahlarının operatoru” ixtisası əlavə edilmişdir.
+[^63]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030601 Uçan aparatların planer və sistemlərinin təmiri və istismarı” ixtisas qrupunda “Uçan aparatların hidropnevmatik sistemləri üzrə mexanik” ixtisası ləğv edilmişdir.
+[^64]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənin “030601 Uçan aparatların planer və sistemlərinin təmiri və istismarı” ixtisas qrupuna “Aviasiya yanacaq-sürtkü materiallarının texnoloji avadanlıqları üzrə mexanik” ixtisasından sonra “Dronların texniki xidməti və təmiri üzrə texnik” ixtisası əlavə edilmişdir.
+[^65]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030609 Gəmi xidməti” ixtisas qrupunun “Şkiper köməkçisi” ixtisası ləğv edilmişdir.
+[^66]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030609 Gəmi xidməti” ixtisas qrupunun “Kapitan (starşina, şkiper)” ixtisasından sonra “Növbə matrosu” ixtisası əlavə edilmişdir.
+[^67]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030612 Bosman” ixtisas qrupunda “Matros” ixtisası ləğv edilmişdir.
+[^68]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030616 Hərəkət tərkibinin təmiri və xidməti” ixtisas qrupuna “Elektrik avadanlıqlarının təmiri və xidməti elektrik montyoru” ixtisasından sonra “Dəmiryol stansiyası və keçidi növbətçisi” ixtisası əlavə edilmişdir.
+[^69]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənin “030616 Hərəkət tərkibinin təmiri və xidməti” ixtisas qrupuna “Dəmiryol stansiyası və keçidi növbətçisi” ixtisasından sonra “Qatar elektromexaniki” ixtisası əlavə edilmişdir.
+[^70]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030622 Nəqliyyat terminalına xidmət” ixtisas qrupuna “Avtomobil (dəniz, çay) nəqliyyatında hərəkət və yükləmə-boşaltma işləri dispetçer məntəqəsinin operatoru” ixtisasından sonra “Avtoyükləyici operator” və “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları üzrə operator” ixtisasları əlavə edilmişdir.
+[^71]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupunun “Dizel mühərriklərində yanacaq aparatlarının çilingəri” ixtisası ləğv edilmişdir.
+[^72]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupuna “Avtomobil sürücüsü” ixtisasından sonra “Avtomobil diaqnostikası və təmiri ustası” ixtisası əlavə edilmişdir.
+[^73]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupunun “Avtomobil diaqnostikası və təmiri ustası” ixtisasından sonra “Avtomobil rəngsazı”, “Avtomobil üzrə dəmirçi” və “Avtomobil mexatronikası üzrə texnik” ixtisasları əlavə edilmişdir.
+[^74]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupuna “Avtomobil mexatronikası üzrə texnik” ixtisasından sonra “Elektrik və hibrid avtomobillərin texniki qulluğu və təmiri üzrə texnik” ixtisası əlavə edilmişdir.
+[^75]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030625 Avtomotonəqliyyat vasitələrinin texniki vəziyyəti” ixtisas qrupuna “Avtomotonəqliyyat vasitələrinin texniki vəziyyətinin yoxlayıcısı” ixtisasından sonra “Nəqliyyat vasitələrinin texniki istismarı (avtomobil üzrə)” ixtisası əlavə edilmişdir.
+[^76]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030630 İnşaat maşınına xidmət” ixtisas qrupuna “Traktor və yol inşaatı maşınlarının təmiri üzrə çilingər” ixtisasından sonra “Ekskavator maşinisti” ixtisası əlavə edilmişdir.
+[^77]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinnin “030634 Gəmi yolu xidməti” ixtisas qrupunda “Sahil fəhləsi” ixtisası “Stividor” ixtisası ilə əvəz edilmişdir.
+[^78]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissənə yeni məzmunda “030635 Hava nəqliyyatı vasitələrinin texniki vəziyyəti” ixtisas qrupu əlavə edilmişdir.
+[^79]: 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nda . “VIII. “İLKİN TƏLƏBAT VƏ ƏRZAQ MALLARININ TEXNOLOGİYASI” PEŞƏ İSTİQAMƏTİ ÜZRƏ” hissəsinin adında “ƏRZAQ MALLARININ” sözləri “QİDA MƏHSULLARININ” sözləri ilə, “030808 Pivəçəkmə”, “030811 Bitki və marqarin yağı istehsalı”, “030812 Yeyinti məhsulları istehsalı avadanlıqları” ixtisas qruplarında “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^80]: 8 oktyabr 2024-cü il tarixli 447 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və qida məhsullarının texnologiyası” peşə istiqaməti üzrə” hissənin “030802 Çörək məmulatlarının hazırlanması” ixtisas qrupuna “Xəmir qəlibçisi” ixtisasından sonra “Çörək və unlu qənnadı məmulatlarının texnologiyası” ixtisası əlavə edilmişdir.
+[^81]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030805 Şəkər istehsalı aparatı” ixtisas qrupunda “Diffuz şirəsinin defeksaturasiya aparatçısı” ixtisası ləğv edilmişdir.
+[^82]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030806 Dondurma istehsalı” ixtisas qrupunda “Dondurmanın möhkəmləndiricisi” ixtisası ləğv edilmişdir.
+[^83]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030809 Ət və ət məhsulları istehsalı” ixtisas qrupunun “Quş və dovşan cəmdəklərinin çeşidləyicisi” və “Qiymə tərtibatçısı” ixtisasları ləğv edilmişdir.
+[^84]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030809 Ət və ət məhsulları istehsalı” ixtisas qrupunun “Əti sümükdən ayıran” ixtisası “Ət kəsimi və satışı işçisi, qəssab” ixtisası ilə əvəz edilmişdir.
+[^85]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və qida məhsullarının texnologiyası” peşə istiqaməti üzrə” hissənin “030811 Bitki və marqarin yağı istehsalı” ixtisas qrupuna “Yağ özüllərinin tamperasiyaçısı” ixtisasından sonra “Qida emalı texnologiyaları” ixtisası əlavə edilmişdir.
+[^86]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030812 Yeyinti məhsulları istehsalı avadanlıqları” ixtisas qrupuna “Tomat və tərəvəz konservləri hazırlayan usta” ixtisasından sonra “Üzümçülük və şərab ustası” ixtisası əlavə edilmişdir.
+[^87]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030819 Modelçilik və dizayner” ixtisas qrupuna “Geyim üzrə dizayner” ixtisasından sonra “Moda dizaynı” və “Səhnə kostyumları üzrə dərzi” ixtisasları əlavə edilmişdir.
+[^88]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030824 Elektron yığma və səhifələmə” ixtisas qrupunda “Kompyuter üzrə operator, dizayner” ixtisasında “Kompyuter” sözü “Kompüter” sözü ilə əvəz edilmişdir.
+[^89]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030905 Mənzil-kommunal təsərrüfatı” ixtisas qrupuna “İşıqlandırma şəbəkəsinin elektrik quraşdırıcısı” ixtisasından sonra “Mənzil təsərrüfatı xidməti üzrə mütəxəssis” ixtisası əlavə edilmişdir.
+[^90]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030907 Bəzək tamamlama işləri” ixtisas qrupuna “Suvaqçı” ixtisasından sonra “Rəngsaz və suvaq ustası” ixtisası əlavə edilmişdir.
+[^91]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030908 Ümumi inşaat işləri” ixtisas qrupuna “Çatmaçı” ixtisasından sonra “İnşaat ustası”, “Binaların tikintisi və istismarı”, “İnteryer dizayn” və “Quru inşaat işləri ustası” ixtisasları əlavə edilmişdir.
+[^92]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissənin “030908 Ümumi inşaat işləri” ixtisas qrupuna “Quru inşaat işləri ustası” ixtisasından sonra “Rəqəmsal inşaat üzrə mütəxəssis” ixtisası əlavə edilmişdir.
+[^93]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030910 İnşaatda quraşdırma işləri” ixtisas qrupuna “İnşaat elektrik çilingəri” ixtisasından sonra “Dəmirbənd və taxtabənd quraşdırıcısı” və “Plastik qapı və pəncərə ustası” ixtisasları əlavə edilmişdir.
+[^94]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030913 İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları” ixtisas qrupuna “Texnoloji boru kəmərlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər” ixtisasından sonra “İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı” ixtisası əlavə edilmişdir.
+[^95]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030913 İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları” ixtisas qrupuna “İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı” ixtisasından sonra “Plastik boru qaynaqçısı”, “Kombi və kondisioner ustası” və “İsitmə və soyutma sistemlərinə xidmət üzrə mütəxəssis” ixtisasları əlavə edilmişdir.
+[^96]: 30 iyun 2026-cı il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissənin “030918 Elektrik avadanlıqları və elektrik şəbəkələrinin elektroquraşdırılması” ixtisas qrupuna “Elektroquraşdırıcı-sazlayıcı” ixtisasından sonra “Elektrik sayğacları texniki” ixtisası əlavə edilmişdir.
+[^97]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İlk peşə-ixtisas təhsili üzrə ixtisasların Təsnifatı”nda “Qeydlər”in 1-ci hissəsində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
     21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nda “Qeydlər”in 1-ci və 2-ci hissələrində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^90]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “Qeydlər”ə yeni məzmunda 3-cü hissə əlavə edilmişdir.
+[^98]: 7 sentyabr 2023-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “Qeydlər”ə yeni məzmunda 3-cü hissə əlavə edilmişdir.
