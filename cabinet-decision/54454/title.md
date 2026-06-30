@@ -27,7 +27,7 @@ Sıra №-si | İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərcl
 13. | Mühasibat uçotu | 1 340
 14. | Sığorta işçisi | 1 570
 15. | Dayə | 1 090
-16. | Qida və qeyri-qida malları satıcısı, nəzarətçi-xəzinədar[^1] | 1 250
+16. | Qida və qeyri-qida məhsulları satıcısı, nəzarətçi-xəzinədar[^1] | 1 250
 17. | Kənd təsərrüfatı məhsullarının saxlanılması və anbarlanması üzrə logistika mütəxəssisi | 2 330
 18. | Logistika operatoru | 1 280
 19. | Tədbirlərin təşkilatçısı | 1 590
@@ -131,8 +131,8 @@ Sıra №-si | İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərcl
 117. | Elektrovoz maşinisti köməkçisi | 1 480
 118. | Teplovoz maşinisti | 2 336
 119. | Teplovoz maşinisti köməkçisi | 1 740
-120. | Dəmiryolu stansiyası və keçidinin növbətçisi | 1 500
-121. | Dəmiryolu stansiyasının növbətçisi | 1 740
+120. | Dəmiryol stansiyası və keçidi növbətçisi [^2] | 1 500
+121. | Dəmiryol stansiyasının növbətçisi [^3] | 1 740
 122. | Vaqon baxıcısı-təmirçisi | 2 600
 123. | Texniki xidmət məntəqələrində lokomotivlərin baxıcısı və təmiri çilingəri | 3 130
 124. | Kontakt şəbəkəsinin elektrik montyoru | 2 710
@@ -162,7 +162,7 @@ Sıra №-si | İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərcl
 148. | Tikiş avadanlıqlarının operatoru, tikişçi | 1 490
 149. | Geyim üzrə dizayner | 2 060
 150. | Moda dizaynı | 2 160
-151. | Kostyum ustası və dərzi | 1 960
+151. | Səhnə kostyumları üzrə dərzi [^4] | 1 960
 152. | Poliqrafiya üzrə dizayner | 2 300
 153. | Kompüter üzrə operator, dizayner | 2 100
 154. | Çilingər-santexnik | 2 070
@@ -180,6 +180,31 @@ Sıra №-si | İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərcl
 166. | Kombi və kondisioner ustası | 2 710
 167. | Plastik boru qaynaqçısı | 1 780
 168. | Yolun və süni qurğuların cari təmiri və saxlanması üzrə briqadir | 2 336
+169. [^5] | 3D rəqəmsal oyun dizayneri | 1 860
+170. | Alternativ enerji qurğu və avadanlıqlarının istismarı | 2 470
+171. | Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları üzrə operator | 1 280
+172. | Bədii tikmə ustası | 1 930
+173. | Daş memarlıq abidələrinin bərpaçısı | 1 650
+174. | Dronların texniki xidməti və təmiri üzrə texnik | 2 390
+175. | Elektrik sayğacları texniki | 2 580
+176. | Elektrik və hibrid avtomobillərinin texniki qulluğu və təmiri üzrə texnik | 2 710
+177. | Günəş panelləri quraşdırıcısı və təmirçisi | 2 580
+178. | İstehsalata rəqəmsal nəzarət sistemləri | 2 180
+179. | Kargüzarlıq və ofis xidmətləri üzrə mütəxəssis | 1 340
+180. | Mexatronika | 2 710
+181. | Musiqi alətlərinin ustası | 2 336
+182. | Qida və içki üzrə nəzarətçi | 2 210
+183. | Rəqəmsal inşaat üzrə mütəxəssis | 1 880
+184. | Rəqəmsal məzmun idarəçiliyi | 1 860
+185. | Satış və marketinq | 1 360
+186. | Suvarma maşınları və nasos qurğuları maşinisti | 2 388
+187. | Tədbirlərin planlaşdırılması və təşkili | 1 590
+188. | Yeraltı qaz kəmərlərinin təmiri və istismarı üzrə çilingər | 2 570
+189. | Kompüter sistem inzibatçısı | 1 440
+190. | Geodeziya və kartoqrafiya | 1 650
+191. | Satınalmaların təşkili | 1 340
+192. | Qida emalı texnologiyaları | 2 210
+193. | Bitki mühafizəsi və fumiqasiya işləri üzrə texnik | 2 200
 Qeyd. Peşə təhsili müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki illik xərc təsdiq edilmiş illik təhsil xərcinin miqdarından artıq olduğu halda, çatışmayan vəsait həmin təhsil müəssisəsi və ya onun tabe olduğu qurum tərəfindən digər mənbələr hesabına ödənilir.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 14 iyun tarixli 192 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 Yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə peşə təhsili müəssisələrində kadr hazırlığının maliyyələşdirilməsi və hər bir təhsilalana düşən illik təhsil xərclərinin miqdarına artım əmsalının tətbiq edilməsi
@@ -335,6 +360,12 @@ Bir tərəfdən peşə təhsili müəssisəsi və digər tərəfdən dövlət si
 Təhsil müəssisəsi ___________________________________ (səlahiyyətli şəxsin vəzifəsi, soyadı, adı və atasının adı) ___________________________________ İmza ________________________________ | Təhsilalan ____________________________________ (soyadı, adı, atasının adı) Yaşadığı yer: Azərbaycan Respublikası _____________________________________ ünvan: ____________ küçəsi, ev № ______ mənzil № __________, tel: _____________ pasport (şəxsiyyət vəsiqəsi) _____________ seriya ________________________________ İmza _________________________________
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 75)
+2. 30 iyun 2026-cı il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2026-cı il, “Xalq” qəzeti, 16 iyul 2026-cı il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 595)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ayrı-ayrı ixtisaslar üzrə peşə təhsili müəssisələrində dövlət sifarişi ilə hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı”nın cədvəlinin 16-cı hissəsinin “İxtisaslar” sütununda “Ərzaq” sözü “Qida” sözü ilə və “qeyri-ərzaq” sözü “qeyri-qida” sözü ilə əvəz edilmişdir.
+    30 iyun 2026-cı il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Ayrı-ayrı ixtisaslar üzrə peşə təhsili müəssisələrində dövlət sifarişi ilə hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı”nın 16-cı hissənin “İxtisaslar” sütununda “malları” sözü “məhsulları” sözü ilə əvəz edilmişdir.
+[^2]: 30 iyun 2026-cı il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Ayrı-ayrı ixtisaslar üzrə peşə təhsili müəssisələrində dövlət sifarişi ilə hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı”nın 120-ci hissənin “İxtisaslar” sütununda “Dəmiryolu” sözü “Dəmiryol” sözü ilə, “keçidinin” sözü “keçidi” sözü ilə əvəz edilmişdir.
+[^3]: 30 iyun 2026-cı il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Ayrı-ayrı ixtisaslar üzrə peşə təhsili müəssisələrində dövlət sifarişi ilə hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı”nın 121-ci hissənin “İxtisaslar” sütununda “Dəmiryolu” sözü “Dəmiryol” sözü ilə əvəz edilmişdir.
+[^4]: 30 iyun 2026-cı il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Ayrı-ayrı ixtisaslar üzrə peşə təhsili müəssisələrində dövlət sifarişi ilə hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı”nın 151-ci hissənin “İxtisaslar” sütununda “Kostyum ustası və dərzi” sözləri “Səhnə kostyumları üzrə dərzi” sözləri ilə əvəz edilmişdir.
+[^5]: 30 iyun 2026-cı il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Ayrı-ayrı ixtisaslar üzrə peşə təhsili müəssisələrində dövlət sifarişi ilə hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı”na yeni məzmunda 169-193-cü hissələr əlavə edilmişdir.
