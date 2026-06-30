@@ -1,7 +1,7 @@
 Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyindəki publik hüquqi şəxslərin fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin fəaliyyətinin təmin edilməsi ilə bağlı bir sıra tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 17 noyabr tarixli 2356 nömrəli Fərmanının 8.1.4-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Regional Su Meliorasiya Xidmətinin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə).
+1. “Regional Su Meliorasiya Xidmətinin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə). [^1]
 2. “İri Şəhərlərin Birləşmiş Su Təchizatı Xidmətinin Nizamnaməsi” təsdiq edilsin (2 nömrəli əlavə).
 3. “Su və Meliorasiya Elmi Tədqiqat İnstitutunun Nizamnaməsi” təsdiq edilsin (3 nömrəli əlavə).
 4. “Tikilməkdə Olan Obyektlərin Müdiriyyətinin Nizamnaməsi” təsdiq edilsin (4 nömrəli əlavə).
@@ -15,7 +15,7 @@ Bakı şəhəri, 26 aprel 2024-cü il
 “Regional Su Meliorasiya Xidməti” publik hüquqi şəxsin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Regional Su Meliorasiya Xidməti (bundan sonra – Xidmət) meliorasiya və irriqasiya sahəsində xidmətlər göstərən, dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin istismarını və mühafizəsini, balansında (istifadəsində) olan su təsərrüfatı obyektlərinin (su anbarlarının, kanalların, boru xətlərinin və s.) istismarını həyata keçirən, həmçinin Azərbaycan Respublikasının rayon və şəhərlərində (Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərləri (bundan sonra – iri şəhərlər) istisna olmaqla) istehlakçıların məişət (təsərrüfat) – içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir; [^1]
+1.1. Regional Su Meliorasiya Xidməti (bundan sonra – Xidmət) meliorasiya və irriqasiya sahəsində xidmətlər göstərən, dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin istismarını və mühafizəsini, balansında (istifadəsində) olan su təsərrüfatı obyektlərinin (su anbarlarının, kanalların, boru xətlərinin və s.) istismarını həyata keçirən, həmçinin Azərbaycan Respublikasının rayon və şəhərlərində (Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərləri (bundan sonra – iri şəhərlər) istisna olmaqla) istehlakçıların məişət (təsərrüfat) – içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir; [^2]
 1.2. Xidmət Azərbaycan Dövlət Su Ehtiyatları Agentliyinin (bundan sonra – Agentlik) tabeliyində fəaliyyət göstərir.
 1.3. Xidmət öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, bu Nizamnaməni, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarlarını, həmçinin sərəncamlarını, digər normativ hüquqi aktları və Agentliyin sədrinin əmr və sərəncamlarını rəhbər tutur.
 1.4. Xidmət öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünü-idarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
@@ -193,7 +193,7 @@ Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezi
 “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxsin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti (bundan sonra – Xidmət) Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərlərində (bundan sonra – iri şəhərlər) istehlakçıların məişət (təsərrüfat) - içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir. [^2]
+1.1. İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti (bundan sonra – Xidmət) Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərlərində (bundan sonra – iri şəhərlər) istehlakçıların məişət (təsərrüfat) - içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir. [^3]
 1.2. Xidmət Azərbaycan Dövlət Su Ehtiyatları Agentliyinin (bundan sonra – Agentlik) tabeliyində fəaliyyət göstərir.
 1.3. Xidmət öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, bu Nizamnaməni, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarlarını, həmçinin sərəncamlarını, digər normativ hüquqi aktlarını və Agentliyin sədrinin əmr və sərəncamlarını rəhbər tutur.
 1.4. Xidmət öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünü-idarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
@@ -773,8 +773,11 @@ NİZAMNAMƏSİ
 8. İnstitutun ləğvi və yenidən təşkili
 İnstitutun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2025-ci il, “Xalq” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 398)
+1. 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2025-ci il, “Xalq” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 398)
+2. 19 iyun 2026-cı il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 578)
+5 oktyabr 2026-cı il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 oktyabr 2026-cı il, “Azərbaycan” qəzeti, 7 oktyabr 2026-cı il, № 183) (Bu Qərar “Bir sıra dövlət qurumlarının fəaliyyətinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 20 fevral tarixli 599 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq büdcə təşkilatlarının əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Regional Su Meliorasiya Xidməti” publik hüquqi şəxsin Nizamnaməsi”nin 1.1-ci bəndinə “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
-[^2]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxsin Nizamnaməsi”nin 1.1-ci bəndinə “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
+[^1]: 19 iyun 2026-cı il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci və 2-ci hissələri ləğv edilmişdir.
+[^2]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Regional Su Meliorasiya Xidməti” publik hüquqi şəxsin Nizamnaməsi”nin 1.1-ci bəndinə “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
+[^3]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxsin Nizamnaməsi”nin 1.1-ci bəndinə “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
