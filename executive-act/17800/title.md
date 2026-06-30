@@ -12,7 +12,7 @@ Q A Y D A L A R I
 1.2. Şəxslərin fiziki hazırlığının yoxlanılması onların Penitensiar xidmətdə qulluğa yararlılığının müəyyən edilməsi məqsədilə aparılır.
 2. Şəxslərin fiziki hazırlığının yoxlanılması.
 2.1. Şəxslərin fiziki hazırlığının yoxlanılması onların güc, sürət, dözümlülük kimi fiziki keyfiyyətlərinin müəyyən edilməsindən ibarətdir.
-2.2. Şəxslərin fiziki hazırlığı onların sağlamlıq vəziyyəti yoxlanıldıqdan və Penitensiar xidmətdə qulluğa yararlı olduqları müəyyən edildikdən sonra, Penitensiar xidmətin kadr qurumu tərəfindən verilmiş göndəriş əsasında yoxlanır.
+2.2. Şəxslərin fiziki hazırlığı onlar tərəfindən yaşadıqları ərazi üzrə dövlət tibb müəssisəsindən alınmış sağlamlıq vəziyyəti haqqında tibbi arayış təqdim edildikdən sonra Penitensiar xidmətin insan resursları qurumu tərəfindən verilmiş göndəriş əsasında yoxlanır.[^1]
 2.3. Şəxslərin fiziki hazırlığının yoxlanılması Azərbaycan Respublikası ədliyyə nazirinin müavini, Penitensiar xidmətin rəisinin əmri ilə yaradılmış Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidmətinə qulluğa qəbul edilən şəxslərin fiziki hazırlığının yoxlanılması üzrə komissiya tərəfindən həyata keçirilir.
 2.4. Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidmətinə qulluğa qəbul edilən şəxslərin fiziki hazırlığının yoxlanılması üzrə komissiya şəxslərin güc, sürət, dözümlülük kimi keyfiyyətlərini aşağıdakı cədvələ müvafiq olaraq yoxlayır və alınan nəticələrə əsasən yekun qiymət müəyyən etməklə arayış tərtib edir (arayışın forması əlavə olunur).
 kişi | qadın
@@ -30,7 +30,14 @@ kafi | 8 | 14,5 | 3,50 | kafi | 31 | 19,0 | 5,10
 Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidmətinə qulluğa qəbul edilən şəxslərin fiziki hazırlığının yoxlanılması qaydalarına Əlavə Penitensiar xidmətə qulluğa qəbul edilən şəxslərin fiziki hazırlığının yoxlanılması haqqında A R A Y I Ş №___ _______________________________________________________________________________________ (fiziki hazırlığı yoxlanılmış şəxsin soyadı, adı, atasının adı, _______________________________________________________________________________________ təvəllüdü)
 fiziki hazırlığı yoxlanılarkən aşağıdakı göstəriciləri nümayiş etdirmişdir: / Güc keyfiyyəti Sürət keyfiyyəti Dözümlülük keyfiyyəti Yekun qiymət / Komissiyanın qərarı:
 Fiziki hazırlıq vəziyyətinə görə Penitensiar xidmətdə qulluğa | ____________________________ (yaralıdır/yararlı deyil)
-Komissiyanın sədri ____________________________________________________________
-(xüsusi rütbəsi, soyadı, adı, atasının adı, imzası) Komissiyanın üzvləri _________________________________________________________
-(xüsusi rütbələri, soyadları, adları, atalarının adları, imzaları) Komissiyanın məsul katibi __________________________________________________________
+Komissiyanın sədri ___________________________________________________________
+(xüsusi rütbəsi, soyadı, adı, atasının adı, imzası) Komissiyanın üzvləri ________________________________________________________
+(xüsusi rütbələri, soyadları, adları, atalarının adları, imzaları) Komissiyanın məsul katibi _________________________________________________________
 (xüsusi rütbəsi, soyadı, adı, atasının adı, imzası) tarix
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 iyun 2026-cı il tarixli 3-16/1-KQ/10/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202606290010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyun 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyun 2026-cı il tarixli 3-16/1-KQ/10/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202606290010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyun 2026-cı il) ilə “Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidmətinə qulluğa qəbul edilən şəxslərin fiziki hazırlığının yoxlanılması Qaydaları”nın 2.2-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.2. Şəxslərin fiziki hazırlığı onların sağlamlıq vəziyyəti yoxlanıldıqdan və Penitensiar xidmətdə qulluğa yararlı olduqları müəyyən edildikdən sonra, Penitensiar xidmətin kadr qurumu tərəfindən verilmiş göndəriş əsasında yoxlanır.
