@@ -5,9 +5,11 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1.1. Baş nazir 17160 manat
 1.2. Baş nazirin birinci müavini 15950 manat
 1.3. Baş nazirin müavini 14850 manat
+1.3-1. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsi 14850 manat[^1]
 1.4. nazir 13750 manat
 1.5. digər mərkəzi icra hakimiyyəti orqanının və mərkəzi icra hakimiyyəti orqanına bərabər tutulan orqanın rəhbəri 13200 manat
 1.6. nazirin birinci müavini 12650 manat
+1.6-1. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsinin müavini 12650 manat[^2]
 1.7. nazirin müavini, digər mərkəzi icra hakimiyyəti orqanının və mərkəzi icra hakimiyyəti orqanına bərabər tutulan orqanın rəhbərinin birinci müavini 12100 manat
 1.8. digər mərkəzi icra hakimiyyəti orqanının və mərkəzi icra hakimiyyəti orqanına bərabər tutulan orqanın rəhbərinin müavini 11550 manat
 2. Yerli icra hakimiyyəti başçılarının aylıq vəzifə maaşları beşinci ödəniş pilləsi üzrə aşağıdakı məbləğlərdə müəyyən edilsin:
@@ -24,3 +26,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 mart 2026-cı il
 № 625
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 523)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.3-1-ci bənd əlavə edilmişdir.
+[^2]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.6-1-ci bənd əlavə edilmişdir.

@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə aylıq vəzifə maaşının minimum məbləğləri, əməyin ödəniş səviyyələri üzrə vəzifələr, səviyyə və pillələr üzrə artım faizləri və aylıq vəzifə maaşlarının məbləğlərinin müəyyən edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 33-3.5-ci maddəsinə əsasən qərara alıram:
@@ -29,7 +30,7 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.4.1. Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin aparatlarının rəhbərləri;
 1.4.2. Azərbaycan Respublikası Prezidentinin Administrasiyasında şöbə müdiri;
 1.4.3. Azərbaycan Respublikası Prezidentinin Mətbuat katibi;
-1.4.4. Azərbaycan Respublikası Prezidentinin xüsusi tapşırıqlar üzrə nümayəndəsi, Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsi, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsi, Azərbaycan Respublikası Prezidentinin iqlim məsələləri üzrə nümayəndəsi;
+1.4.4. Azərbaycan Respublikası Prezidentinin xüsusi tapşırıqlar üzrə nümayəndəsi, Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsi, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsi, Azərbaycan Respublikası Prezidentinin iqlim məsələləri üzrə nümayəndəsi; [^1]
 1.4.5. Azərbaycan Respublikası Birinci vitse-prezidentinin Katibliyi rəisinin müavini;
 1.4.6. Azərbaycan Respublikası Birinci vitse-prezidentinin köməkçisi;
 1.4.7. Azərbaycan Respublikası Prezidentinin İşlər müdirinin, Azərbaycan Respublikası Xüsusi Tibb Xidməti rəisinin, Azərbaycan Respublikası Prezidentinin Protokol Xidməti rəisinin birinci müavinləri;
@@ -37,7 +38,7 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.5.1. Azərbaycan Respublikası vitse-prezidentinin köməkçisi;
 1.5.2. Azərbaycan Respublikası Prezidentinin İşlər müdirinin, Azərbaycan Respublikası Xüsusi Tibb Xidməti rəisinin, Azərbaycan Respublikası Prezidentinin Protokol Xidməti rəisinin müavinləri, Azərbaycan Respublikası Təhlükəsizlik Şurası katibinin müavini;
 1.5.3. Azərbaycan Respublikası Prezidentinin Administrasiyasında şöbə müdirinin müavini;
-1.5.4. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsinin müavini, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsinin müavini;
+1.5.4. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsinin müavini, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsinin müavini; [^2]
 1.5.5. Azərbaycan Respublikası Baş nazirinin Katibliyinin rəisi, Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin aparatları rəhbərlərinin müavinləri;
 1.6. altıncı ödəniş səviyyəsi:
 1.6.1. Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin aparatlarında şöbə müdiri;
@@ -51,7 +52,7 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.6.9. Bakı Şəhər İcra Hakimiyyəti başçısının birinci müavini;
 1.7. yeddinci ödəniş səviyyəsi:
 1.7.1. Azərbaycan Respublikası Prezidentinin Administrasiyasında sektor müdiri;
-1.7.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində sektor müdiri;
+1.7.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində sektor müdiri; [^3]
 1.7.3. Azərbaycan Respublikası Prezidentinin İşlər İdarəsində, Azərbaycan Respublikasının Xüsusi Tibb Xidmətində, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində şöbə müdirinin müavini;
 1.7.4. Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin və Azərbaycan Respublikası Ali Məhkəməsinin aparatlarında şöbə müdirinin müavini;
 1.7.5. Azərbaycan Respublikası Nazirlər Kabinetinin Mətbuat xidməti rəhbərinin müavini;
@@ -72,17 +73,17 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.7.20. Azərbaycan Respublikasının nazirlikləri yanında yaradılan dövlət agentlikləri və dövlət xidmətlərinin rəhbərləri;
 1.8. səkkizinci ödəniş səviyyəsi:
 1.8.1. Azərbaycan Respublikası Prezidentinin Administrasiyasında baş məsləhətçi;
-1.8.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində baş məsləhətçi;
+1.8.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində baş məsləhətçi; [^4]
 1.8.3. Azərbaycan Respublikası Prezidentinin İşlər İdarəsində, Azərbaycan Respublikasının Xüsusi Tibb Xidmətində, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində və Azərbaycan Respublikası Prezidenti İşlər İdarəsinin Prezident Sarayının təminatı şöbəsində sektor müdiri, baş mühasib;
 1.8.4. Azərbaycan Respublikası Prezidentinin İşlər İdarəsinin tabeliyində olan, dövlət büdcəsindən maliyyələşdirilən və Azərbaycan Respublikası Prezidentinin İşlər İdarəsinin şöbəsi statusuna malik olan təşkilatın rəhbəri;
 1.8.5. Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin İşlər İdarəsində şöbə müdiri;
 1.8.6. Azərbaycan Respublikası Baş nazirinin müavininin köməkçisi;
 1.8.7. Azərbaycan Respublikası Milli Məclisi sədrinin müavininin köməkçisi;
-1.8.8. Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman), Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin aparatlarında şöbə müdiri;
+1.8.8. Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman), Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin aparatlarında, Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində şöbə müdiri; [^5]
 1.8.9. Azərbaycan Respublikası nazirliklərinin aparatlarında şöbə müdiri;
 1.9. doqquzuncu ödəniş səviyyəsi:
 1.9.1. Azərbaycan Respublikası Prezidentinin Administrasiyasında böyük məsləhətçi;
-1.9.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində böyük məsləhətçi;
+1.9.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində böyük məsləhətçi; [^6]
 1.9.3. Azərbaycan Respublikası Təhlükəsizlik Şurası katibinin xidmətində, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində, Azərbaycan Respublikasının Xüsusi Tibb Xidmətində, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində, Azərbaycan Respublikası Prezidenti İşlər İdarəsinin Prezident Sarayının təminatı şöbəsində baş məsləhətçi;
 1.9.4. Azərbaycan Respublikası Prezidenti İşlər İdarəsinin tabeliyində olan, dövlət büdcəsindən maliyyələşdirilən və Azərbaycan Respublikası Prezidenti İşlər İdarəsinin şöbəsi statusuna malik olan təşkilatın rəhbərinin müavini;
 1.9.5. Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin aparatlarında sektor müdiri;
@@ -96,7 +97,7 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.9.13. Azərbaycan Respublikasının nazirlikləri yanında yaradılan dövlət agentlikləri və dövlət xidmətləri rəhbərinin müavini;
 1.10. onuncu ödəniş səviyyəsi:
 1.10.1. Azərbaycan Respublikası Prezidentinin Administrasiyasında aparıcı məsləhətçi;
-1.10.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində aparıcı məsləhətçi;
+1.10.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində aparıcı məsləhətçi; [^7]
 1.10.3. Azərbaycan Respublikası Prezidentinin İşlər İdarəsində, Azərbaycan Respublikasının Xüsusi Tibb Xidmətində, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində, Azərbaycan Respublikası Təhlükəsizlik Şurası katibinin xidmətində, Azərbaycan Respublikası Prezidenti İşlər İdarəsinin Prezident Sarayının təminatı şöbəsində böyük məsləhətçi;
 1.10.4. Azərbaycan Respublikası Prezidentinin İşlər müdirinin köməkçisi;
 1.10.5. Azərbaycan Respublikasının Xüsusi Tibb Xidməti rəisinin köməkçisi;
@@ -111,15 +112,16 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.10.14. Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) köməkçisi, müşaviri;
 1.10.15. Naxçıvan Muxtar Respublikası Baş nazirinin müşaviri, köməkçisi;
 1.10.16. Naxçıvan Muxtar Respublikası Ali Məclisi sədrinin müşaviri, köməkçisi;
+1.10.17. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsinin köməkçisi;[^8]
 1.11. on birinci ödəniş səviyyəsi:
 1.11.1. Azərbaycan Respublikası Prezidentinin Administrasiyasında məsləhətçi;
-1.11.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində məsləhətçi;
+1.11.2. Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəliyində məsləhətçi; [^9]
 1.11.3. Azərbaycan Respublikası Prezidentinin İşlər İdarəsində, Azərbaycan Respublikasının Xüsusi Tibb Xidmətində, Azərbaycan Respublikası Prezidentinin Protokol Xidmətində, Azərbaycan Respublikası Təhlükəsizlik Şurası katibinin xidmətində, Azərbaycan Respublikası Prezidenti İşlər İdarəsinin Prezident Sarayının təminatı şöbəsində aparıcı məsləhətçi;
 1.11.4. Azərbaycan Respublikası Prezidentinin İşlər İdarəsinin tabeliyində olan, dövlət büdcəsindən maliyyələşdirilən və Azərbaycan Respublikası Prezidentinin İşlər İdarəsinin şöbəsi statusuna malik olan təşkilatda baş məsləhətçi;
 1.11.5. Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin aparatlarında böyük məsləhətçi;
 1.11.6. Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Konstitusiya Məhkəməsinin, Azərbaycan Respublikası Ali Məhkəməsinin işlər idarələrində baş məsləhətçi;
 1.11.7. Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında, Azərbaycan Respublikasının Baş Prokurorluğunda şöbə müdirinin müavini;
-1.11.8. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında şöbə müdirinin müavini;
+1.11.8. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində şöbə müdirinin müavini; [^10]
 1.11.9. Azərbaycan Respublikası nazirliklərinin aparatlarında şöbə müdirinin müavini;
 1.11.10. Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları yanında yaradılan, rəhbəri və rəhbərinin müavinləri Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən dövlət agentlikləri və dövlət xidmətləri aparatlarının rəhbərləri;
 1.11.11. Bakı Şəhər İcra Hakimiyyətinin başçısı Aparatının rəhbəri;
@@ -149,7 +151,7 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.14.6. Azərbaycan Respublikasının Hərbi Prokurorluğunda şöbə müdiri;
 1.15. on beşinci ödəniş səviyyəsi:
 1.15.1. Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında, Azərbaycan Respublikasının Baş Prokurorluğunda sektor müdiri, baş mühasib;
-1.15.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında sektor müdiri, baş mühasib;
+1.15.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində sektor müdiri, baş mühasib; [^11]
 1.15.3. Azərbaycan Respublikası nazirliklərinin aparatlarında sektor müdiri, baş mühasib;
 1.15.4. Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları yanında yaradılan, rəhbəri və rəhbərinin müavinləri Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən dövlət agentlikləri və dövlət xidmətlərinin aparatlarında şöbə müdiri;
 1.15.5. Naxçıvan Muxtar Respublikası Ali Məhkəməsinin, Naxçıvan Muxtar Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında şöbə müdirinin müavini;
@@ -162,14 +164,14 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.15.12. Gəncə və Sumqayıt şəhərlərində icra hakimiyyətləri başçısının birinci müavini;
 1.16. on altıncı ödəniş səviyyəsi:
 1.16.1. Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında, Azərbaycan Respublikasının Baş Prokurorluğunda baş məsləhətçi;
-1.16.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında baş məsləhətçi;
+1.16.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində baş məsləhətçi; [^12]
 1.16.3. Azərbaycan Respublikası nazirliklərinin aparatlarında baş məsləhətçi;
 1.16.4. Azərbaycan Respublikasının nazirlikləri yanında yaradılan dövlət agentlikləri və dövlət xidmətlərinin aparatlarında şöbə müdiri;
 1.16.5. Gəncə və Sumqayıt şəhərlərində icra hakimiyyətləri başçısının müavini;
 1.16.6. yerli icra hakimiyyəti (Bakı, Gəncə və Sumqayıt şəhərlərində icra hakimiyyətləri istisna olmaqla) başçısının birinci müavini;
 1.17. on yeddinci ödəniş səviyyəsi:
 1.17.1. Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında, Azərbaycan Respublikasının Baş Prokurorluğunda böyük məsləhətçi;
-1.17.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında böyük məsləhətçi;
+1.17.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində böyük məsləhətçi; [^13]
 1.17.3. Azərbaycan Respublikası nazirliklərinin aparatlarında böyük məsləhətçi;
 1.17.4. Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları yanında yaradılan, rəhbəri və rəhbərinin müavinləri Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən dövlət agentlikləri və dövlət xidmətlərinin aparatlarında şöbə müdirinin müavini, rəhbərin müşaviri, köməkçisi;
 1.17.5. Bakı Şəhər İcra Hakimiyyəti başçısının Aparatında şöbə müdirinin müavini, başçının müşaviri, köməkçisi;
@@ -177,12 +179,12 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 1.17.7. yerli icra hakimiyyəti (Bakı, Gəncə və Sumqayıt şəhərlərində icra hakimiyyətləri istisna olmaqla) başçısının müavini;
 1.18. on səkkizinci ödəniş səviyyəsi:
 1.18.1. Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında, Azərbaycan Respublikasının Baş Prokurorluğunda aparıcı məsləhətçi;
-1.18.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında aparıcı məsləhətçi;
+1.18.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində aparıcı məsləhətçi; [^14]
 1.18.3. Azərbaycan Respublikası nazirliklərinin aparatlarında aparıcı məsləhətçi;
 1.18.4. Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) regional mərkəzlərinin rəhbərləri;
 1.19. on doqquzuncu ödəniş səviyyəsi:
 1.19.1. Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında, Azərbaycan Respublikasının Baş Prokurorluğunda məsləhətçi;
-1.19.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında məsləhətçi;
+1.19.2. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində məsləhətçi; [^15]
 1.19.3. Azərbaycan Respublikası nazirliklərinin aparatlarında məsləhətçi;
 1.19.4. Naxçıvan Muxtar Respublikası Ali Məhkəməsinin, Naxçıvan Muxtar Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında sektor müdiri, baş mühasib;
 1.19.5. Azərbaycan Respublikası apellyasiya məhkəmələrinin aparatlarında sektor müdiri, baş mühasib;
@@ -383,19 +385,19 @@ Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin öd�
 2.6. altıncı ödəniş səviyyəsi:
 2.6.1. Azərbaycan Respublikası Hesablama Palatasının Aparatında, Naxçıvan Muxtar Respublikası Ali Məclisinin Aparatında, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının Aparatında, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) Aparatında, Azərbaycan Respublikasının Baş Prokurorluğunda baş mütəxəssis (böyük inspektor, korrektor, stenoqrafçı, arxiv qeydiyyatçısı, montajçı, sürücü, fotoqraf, videooperator, kinooperator, qrup rəhbəri və s.);
 2.6.2. Azərbaycan Respublikası nazirliklərinin aparatlarında baş mütəxəssis (rəhbərin katibi, arxiv müdiri, böyük inspektor, böyük statistik, böyük arxivçi, məsul növbətçi, sürücü və s.);
-2.6.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında baş mütəxəssis (rəhbərin katibi, arxiv müdiri, böyük inspektor, böyük statistik, böyük arxivçi, məsul növbətçi, sürücü və s.);
+2.6.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində baş mütəxəssis (rəhbərin katibi, arxiv müdiri, böyük inspektor, böyük statistik, böyük arxivçi, məsul növbətçi, sürücü və s.); [^16]
 2.7. yeddinci ödəniş səviyyəsi:
 2.7.1. Azərbaycan Respublikası Hesablama Palatasının Aparatında, Naxçıvan Muxtar Respublikası Ali Məclisinin Aparatında, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının Aparatında, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) Aparatında, Azərbaycan Respublikasının Baş Prokurorluğunda böyük mütəxəssis (makinaçı, operator, inspektor, kitabxanaçı, xəzinədar, komendant, anbar müdiri və s.);
 2.7.2. Azərbaycan Respublikası nazirliklərinin aparatlarında böyük mütəxəssis (inspektor, statistik, ekspedisiya, dəftərxana, təsərrüfat, anbar müdiri, komendant, texnik, stenoqrafçı, katibə-stenoqrafçı, makinaçı, operator və s.);
-2.7.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında böyük mütəxəssis (inspektor, statistik, ekspedisiya, dəftərxana, təsərrüfat, anbar müdiri, komendant, texnik, stenoqrafçı, katibə-stenoqrafçı, makinaçı, operator və s.);
+2.7.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində böyük mütəxəssis (inspektor, statistik, ekspedisiya, dəftərxana, təsərrüfat, anbar müdiri, komendant, texnik, stenoqrafçı, katibə-stenoqrafçı, makinaçı, operator və s.); [^17]
 2.8. səkkizinci ödəniş səviyyəsi:
 2.8.1. Azərbaycan Respublikası Hesablama Palatasının Aparatında, Naxçıvan Muxtar Respublikası Ali Məclisinin Aparatında, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının Aparatında, Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkilinin (ombudsman) Aparatında, Azərbaycan Respublikasının Baş Prokurorluğunda aparıcı mütəxəssis (kargüzar, katibə, ekspeditor, baş dispetçer və s.);
 2.8.2. Azərbaycan Respublikası nazirliklərinin aparatlarında aparıcı mütəxəssis (kargüzar, arxivçi, ekspeditor, katibə-makinaçı və s.);
-2.8.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında aparıcı mütəxəssis (kargüzar, arxivçi, ekspeditor, katibə-makinaçı və s.);
+2.8.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində aparıcı mütəxəssis (kargüzar, arxivçi, ekspeditor, katibə-makinaçı və s.); [^18]
 2.9. doqquzuncu ödəniş səviyyəsi:
 2.9.1. Azərbaycan Respublikası Hesablama Palatasının, Naxçıvan Muxtar Respublikası Ali Məclisinin, Azərbaycan Respublikası Məhkəmə-Hüquq Şurasının, Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkilinin (ombudsman) aparatlarında, Azərbaycan Respublikasının Baş Prokurorluğunda mütəxəssis (kuryer, dispetçer, ixtisas dərəcəsi olan fəhlə və s.);
 2.9.2. Azərbaycan Respublikası nazirliklərinin aparatlarında mütəxəssis (kuryer, ixtisas dərəcəsi olan fəhlə və s.);
-2.9.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında mütəxəssis (kuryer, ixtisas dərəcəsi olan fəhlə və s.);
+2.9.3. Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Aparatında və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində mütəxəssis (kuryer, ixtisas dərəcəsi olan fəhlə və s.); [^19]
 2.10. onuncu ödəniş səviyyəsi:
 2.10.1. Naxçıvan Muxtar Respublikası Ali Məhkəməsinin, Naxçıvan Muxtar Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman), Azərbaycan Respublikası apellyasiya məhkəmələrinin aparatlarında, Bakı Şəhər İcra Hakimiyyəti başçısının Aparatında, ağır cinayətlər məhkəmələrinin, inzibati məhkəmələrin, kommersiya məhkəmələrinin və hərbi məhkəmələrin aparatlarında, Naxçıvan Muxtar Respublikası Mərkəzi Seçki Komissiyasının Aparatında, Azərbaycan Respublikası İnsan hüquqları üzrə müvəkkilinin (ombudsman) regional mərkəzlərində, Azərbaycan Respublikası mərkəzi icra hakimiyyəti orqanları yanında yaradılan dövlət agentlikləri və dövlət xidmətlərinin aparatlarında, Naxçıvan Muxtar Respublikasının Bakı şəhərində Daimi Nümayəndəliyində, Naxçıvan Muxtar Respublikası mərkəzi icra hakimiyyəti orqanlarının aparatlarında, Azərbaycan Respublikasının Hərbi Prokurorluğunda, Naxçıvan Muxtar Respublikasının Prokurorluğunda, Bakı Şəhər Prokurorluğunda baş mütəxəssis (rəhbərin katibi, arxiv müdiri, böyük inspektor, böyük statistik, böyük arxivçi, məsul növbətçi, sürücü və s.);
 2.10.2. Azərbaycan Respublikası Mərkəzi Seçki Komissiyasının Katibliyində, Azərbaycan Respublikasının nazirlikləri istisna olmaqla, Azərbaycan Respublikasının digər mərkəzi icra hakimiyyəti orqanlarının və mərkəzi icra hakimiyyəti orqanlarına bərabər tutulan orqanların, Audiovizual Şuranın aparatlarında baş mütəxəssis (rəhbərin katibi, arxiv müdiri, böyük inspektor, böyük statistik, böyük arxivçi, məsul növbətçi, sürücü və s.);
@@ -541,3 +543,26 @@ I | II | III | IV | V | VI | VII
 16 | 780 | 800 | 820 | 840 | 860 | 880 | 900
 17 | 760 | 780 | 800 | 815 | 835 | 855 | 875
 Qeyd: Aylıq vəzifə maaşlarının məbləğləri tam ədədə (sonuncu rəqəmi “0” və ya “5” olmaqla) yuvarlaqlaşdırılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyun 2026-cı il, “Azərbaycan” qəzeti, 30 iyun 2026-cı il, № 112)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.4.4-cü yarımbəndindən “Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsi,” sözləri çıxarılmışdır.
+[^2]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.5.4-cü yarımbəndindən “Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsinin müavini,” sözləri çıxarılmışdır.
+[^3]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.7.2-ci yarımbəndindən “Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində,” sözləri çıxarılmışdır.
+[^4]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.8.2-ci yarımbəndindən “Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində,” sözləri çıxarılmışdır.
+[^5]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.8.8-ci yarımbəndinə “aparatlarında” sözündən sonra “, Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^6]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.9.2-ci yarımbəndindən “Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində,” sözləri çıxarılmışdır.
+[^7]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.10.2-ci yarımbəndindən “Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində,” sözləri çıxarılmışdır.
+[^8]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”nə yeni məzmunda 1.10.17-ci yarımbənd əlavə edilmişdir.
+[^9]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.11.2-ci yarımbəndindən “Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində,” sözləri çıxarılmışdır.
+[^10]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.11.8-ci yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^11]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.15.2-ci yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^12]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.16.2-ci yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^13]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.17.2-ci yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^14]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.18.2-ci yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^15]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 1.19.2-ci yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^16]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 2.6.3-cü yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^17]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 2.7.3-cü yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^18]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 2.8.3-cü yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
+[^19]: 29 iyun 2026-cı il tarixli 702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə əməyin ödəniş səviyyələri”n 2.9.3-cü yarımbəndinə “Aparatında” sözündən sonra “və Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəliyində” sözləri əlavə edilmişdir.
