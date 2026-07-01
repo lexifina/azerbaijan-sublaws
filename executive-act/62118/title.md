@@ -1,0 +1,20 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 3-34/3-2-19/2026
+Bakı şəhəri 11 iyun 2026-cı il
+“Tibbi-Sosial Ekspert Komissiyasının fəaliyyəti haqqında” 1-TSEK №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2014-cü il 3 dekabr tarixli 38/09 nömrəli qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 24 oktyabr tarixli 275-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 7 noyabr tarixli 524 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 17 noyabr tarixli 702s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. “Tibbi-Sosial Ekspert Komissiyasının fəaliyyəti haqqında” 1-TSEK №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2014-cü il 3 dekabr tarixli 38/09 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+1.1. həmin qərarla təsdiq edilmiş “Tibbi-Sosial Ekspert Komissiyasının fəaliyyəti haqqında” 1-TSEK №-li illik rəsmi statistika hesabatı formasının “IV. İşçilərin əmək zədəsi, yaxud peşə xəstəliyi nəticəsində, peşə əmək qabiliyyətinin itirilmə faizi və əlavə sosial yardımlara olan ehtiyaclarının müəyyən edilməsi üçün ilkin və təkrar qiymətləndirmələrin nəticələri” cədvəlinin adında “itirilmə faizi” sözləri “itirilməsi dərəcəsinin” sözləri ilə, A sütununun 02-ci sətrində “itirilmə faizi” sözləri “itirilməsi dərəcəsi” sözləri ilə, “təyin” sözü “müəyyən” sözü ilə əvəz edilsin;
+1.2. həmin qərarla təsdiq edilmiş “Tibbi-Sosial Ekspert Komissiyasının fəaliyyəti haqqında” 1-TSEK №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” üzrə:
+1.2.1. “III bölmə. İlkin qiymətləndirmələrin nəticələri.”nin birinci hissəsinin ikinci cümləsində “sütunda” sözü “sətirdə” sözü ilə, “faizinin təyin edilməsi” sözləri “dərəcəsinin” sözü ilə əvəz edilsin;
+1.2.2. “IV bölmə. İşçilərin əmək zədəsi, yaxud peşə xəstəliyi nəticəsində peşə əmək qabiliyyətinin itirilmə faizi və əlavə sosial yardımlara olan ehtiyaclarının müəyyən edilməsi üçün ilkin və təkrar qiymətləndirmələrin nəticələri.” üzrə:
+1.2.2.1. adında “itirilmə faizi” sözləri “itirilməsi dərəcəsinin” sözləri ilə əvəz edilsin;
+1.2.2.2. birinci cümlədə “edilməməklə peşə üzrə iş qabiliyyətinin itirilməsini faizlə” sözləri “edilmədən peşə əmək qabiliyyətinin itirilməsi dərəcəsini” sözləri ilə, ikinci cümləsində “qabiliyyətini itirilmə faizi müəyyən edilərsə” sözləri “qabiliyyətinin itirilməsi dərəcəsi” sözləri ilə əvəz edilsin;
+1.2.3. “VI bölmə. Əlilliyi olan şəxslərlə bağlı təkrar qiymətləndirilmələrin nəticələri.”nin birinci hissəsinin ikinci cümləsindən “, əmək zəmanətlərini dəqiqləşdirmək” sözləri çıxarılsın.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edildikdən sonra 72 saat müddətində rəsmi dərc edilməsi üçün zəruri tədbirlər görülsün.
+4. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədr | Azər Mursaqulov
