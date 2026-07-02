@@ -124,7 +124,7 @@ V. NAZİRLİYİN FƏALİYYƏTİNİN TƏŞKİLİ
 10. Nazirliyin aparatı və onun strukturuna daxil olan qurumlar və tabeliyində olan digər qurumlar (hüquqi şəxslər, təşkilatlar və sair), habelə Naxçıvan Muxtar Respublikasının Səhiyyə Nazirliyi Nazirliyin vahid sistemini təşkil edir. Nazirlik öz fəaliyyətini bilavasitə və həmin qurumlar vasitəsilə həyata keçirir.[^48]
 11. Nazirliyin strukturunun təsdiq edilməsi və aparatının işçilərinin say həddinin müəyyən edilməsi Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir. Nazirliyin strukturuna daxil olmayan tabeliyindəki qurumların (hüquqi şəxslərin, təşkilatların və sair) siyahısını Azərbaycan Respublikasının Nazirlər Kabineti təsdiq edir.[^49]
 12. Nazirliyin fəaliyyətinə Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən nazir rəhbərlik edir. Nazir Nazirliyə həvalə olunmuş vəzifələrin yerinə yetirilməsi və hüquqların həyata keçirilməsi üçün şəxsən məsuliyyət daşıyır.
-13. Nazirin Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən üç müavini vardır.[^50]
+13. Nazirin Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən dörd müavini vardır.[^50]
 Nazirin müavinləri onlara nazir tərəfindən həvalə edilmiş vəzifələri yerinə yetirir və bunun üçün şəxsən məsuliyyət daşıyırlar.
 14. Nazir:
 14.1. Nazirliyin fəaliyyətini təşkil edir və ona rəhbərlik edir;
@@ -209,6 +209,7 @@ Respublika Sanitariya-Karantin Müfəttişliyi
 41. 24 dekabr 2024-cü il tarixli 263 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 dekabr 2024-cü il, “Xalq” qəzeti, 25 dekabr 2024-cü il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1369)
 42. 22 may 2025-ci il tarixli 396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 23 may 2025-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 458)
 43. 11 iyul 2025-ci il tarixli 438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2025-ci il, “Azərbaycan” qəzeti, 12 iyul 2025-ci il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 641)
+44. 2 iyul 2026-cı il tarixli 707 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 iyul 2026-cı il, “Xalq” qəzeti, 3 iyul 2026-cı il, № 115, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 629)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 aprel 2021-ci il tarixli 1322 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “87” rəqəmləri “88” rəqəmləri ilə əvəz edilmişdir.
@@ -296,6 +297,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^50]: 5 mart 2020-ci il tarixli 952 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnaməmin 13-cü bəndinin birinci abzasında “üç” sözü “dörd” sözü ilə əvəz edilmişdir.
     23 aprel 2021-ci il tarixli 1322 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 13-cü bəndinin birinci abzasına “azad edilən” sözlərindən sonra “birinci müavini və” sözləri əlavə edilmişdir.
     27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 13-cü bəndin birinci abzasında “birinci müavini və dörd” sözləri “üç” sözü ilə əvəz edilmişdir.
+    2 iyul 2026-cı il tarixli 707 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 13-cü bəndinin birinci abzasında “üç” sözü “dörd” sözü ilə əvəz edilmişdir.
 [^51]: 27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”yə yeni məzmunda 14.1-1-ci və 14.1-2-ci yarımbəndlər əlavə edilmişdir.
 [^52]: 11 noyabr 2008-ci il tarixli 14 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə «Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə»yə 14.2-ci bənddə «strukturuna daxil olan qurumların» sözləri «qurumlarının» sözü ilə əvəz edilmişdir və «əsasnamələrini» sözündən sonra «(nizamnamələrini)» sözü əlavə edilmişdir.
     21 dekabr 2009-cu il tarixli 195 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə «Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə»nin 14.2-ci bənd yeni redaksiyada verilmişdir.
