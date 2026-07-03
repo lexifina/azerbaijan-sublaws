@@ -24,7 +24,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.12. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 7-ci maddəsinin 3-cü və 4-cü hissələrində, 18-ci maddəsinin 4-cü hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 2.13. həmin Qanunun 7-ci maddəsinin 3-cü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Energetika Nazirliyi (yeraltı qaz anbarlarına münasibətdə Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin iştirakı ilə) nəzərdə tutulur;
 2.14. həmin Qanunun 7-ci maddəsinin 4-cü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Energetika Nazirliyi nəzərdə tutulur;
-2.15. həmin Qanunun 18-ci maddəsinin 4-cü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur;
+2.15. həmin Qanunun 18-ci maddəsinin 4-cü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur;[^4]
 2.16. “Energetika haqqında” Azərbaycan Respublikası Qanununun 9-cu maddəsinin 3-cü hissəsinin onuncu abzasında və 5-ci hissəsində, 10-cu maddəsinin 1-ci hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 2.17. həmin Qanunun 9-cu maddəsinin 3-cü hissəsinin onuncu abzasında “orqan (qurum)” dedikdə fəaliyyət istiqamətlərinə uyğun olaraq Azərbaycan Respublikasının Energetika Nazirliyi və Azərbaycan Respublikasının Dövlət Neft Şirkəti (ətraf mühitə təsirə münasibətdə Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin iştirakı ilə) nəzərdə tutulur;
 2.18. həmin Qanunun 9-cu maddəsinin 5-ci hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur;
@@ -36,8 +36,10 @@ Bakı şəhəri, 29 noyabr 2019-cu il
 № 865
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 may 2021-ci il tarixli 1349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 may 2021-ci il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 456)
+2. 3 iyul 2026-cı il tarixli 708 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyul 2026-cı il, “Xalq” qəzeti, 4 iyul 2026-cı il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 630)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 may 2021-ci il tarixli 1349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.1-1-ci bənd əlavə edilmişdir.
 [^2]: 29 may 2021-ci il tarixli 1349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddən “13-cü maddəsinin 2-ci (birinci halda) hissəsində,” sözləri çıxarılmışdır.
 [^3]: 29 may 2021-ci il tarixli 1349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bənddə “1-ci və 2-ci (ikinci halda) hissələrində” sözləri “1-ci hissəsində və 2-ci hissəsinin ikinci (ikinci halda) cümləsində (qiymətli və əlvan (o cümlədən nəcib) metallara, qiymətli daş yataqlarına və təzahürlərinə münasibətdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyinin iştirakı ilə)” sözləri ilə əvəz edilmişdir.
+[^4]: 3 iyul 2026-cı il tarixli 708 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.12 – 2.15-ci bəndlər ləğv edilmişdir.
