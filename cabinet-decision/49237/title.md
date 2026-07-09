@@ -17,7 +17,7 @@ Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının İqtisa
 2.1. aşağıdakı məzmunda 1-1-ci hissə əlavə edilsin:
 “1-1. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 2.2. həmin Qərarla təsdiq edilmiş “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəsinin on birinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilsin.
-3. “Qazdan istifadə Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 12 may tarixli 80 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 5, maddə 452; 2012, № 2, maddə 184; 2013, № 6, maddə 744; 2014, № 1, maddə 69; 2016, № 4, maddə 834; 2017, № 6, maddə 1228, № 10, maddə 1876; 2018, № 6, maddə 1379, № 8, maddə 1817, № 11, maddə 2461; Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 16 fevral tarixli 44 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin:
+3. “Qazdan istifadə Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 12 may tarixli 80 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 5, maddə 452; 2012, № 2, maddə 184; 2013, № 6, maddə 744; 2014, № 1, maddə 69; 2016, № 4, maddə 834; 2017, № 6, maddə 1228, № 10, maddə 1876; 2018, № 6, maddə 1379, № 8, maddə 1817, № 11, maddə 2461; Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 16 fevral tarixli 44 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin: [^1]
 3.1. aşağıdakı məzmunda 1-1-ci hissə əlavə edilsin:
 “1-1. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 3.2. həmin Qərarla təsdiq edilmiş “Qazdan istifadə Qaydaları” üzrə:
@@ -36,3 +36,8 @@ Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının İqtisa
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 26 fevral 2022-ci il
 № 64
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 iyul 2026-cı il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyul 2026-cı il, “Xalq” qəzeti, 22 iyul 2026-cı il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 722)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 iyul 2026-cı il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

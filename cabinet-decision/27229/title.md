@@ -35,7 +35,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 21.3. həmin qərarla təsdiq edilmiş “İxrac məqsədli neft-qaz fəaliyyəti üçün podratçılara və subpodratçılara xüsusi iqtisadi rejimin tətbiqi haqqında Şəhadətnamənin forması“nın mətnində “Sənaye və Energetika“ sözləri “Energetika“ sözü ilə əvəz edilsin;
 21.4. həmin qərarla təsdiq edilmiş “İxrac məqsədli neft-qaz fəaliyyətinin həyata keçirilməsi ilə bağlı podratçılara və subpodratçılara xüsusi iqtisadi rejimin tətbiqi haqqında şəhadətnamənin verilməsi, müddətinin uzadılması və ləğv edilməsi Qaydaları“nın 1.2-ci, 1.3-cü, 2.1-ci, 2.4-cü, 2.14-cü-2.17-ci, 3.1-ci, 4.1-ci, 4.3-cü, 5.1-ci və 5.3-cü bəndlərində “Sənaye və Energetika“ sözləri “Energetika“ sözü ilə əvəz edilsin.
 22. “Azərbaycan Respublikasının ərazisində dövriyyəyə buraxılan (idxal və Azərbaycan Respublikasında istehsal edilən) avtonəqliyyat vasitələrindən atmosfer havasına atılan zərərli maddələrə dair tələblərin Avropa standartlarına uyğunlaşdırılması tədbirləri barədə“ Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 6 mart tarixli 45 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 3, maddə 256) 3-cü hissəsində “Sənaye və Energetika“ sözləri “Energetika“ sözü ilə əvəz edilsin.
-23. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 12 may tarixli 80 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 5, maddə 452; 2012, № 2, maddə 184; 2013, № 6, maddə 744) ilə təsdiq edilmiş “Qazdan istifadə Qaydaları“nda aşağıdakı dəyişikliklər edilsin:
+23. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 12 may tarixli 80 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 5, maddə 452; 2012, № 2, maddə 184; 2013, № 6, maddə 744) ilə təsdiq edilmiş “Qazdan istifadə Qaydaları“nda aşağıdakı dəyişikliklər edilsin: [^1]
 23.1. 1.6-cı bənddə “Sənaye və Energetika“ sözləri “Energetika“ sözü ilə əvəz edilsin;
 23.2. 1.6-cı, 2.2-ci, 2.4-cü, 2.7-ci və 4.10-cu bəndlərdə “SEN“ abreviaturası “EN“ abreviaturası ilə əvəz edilsin;
 23.3. həmin Qaydalara 2 nömrəli əlavə — “Qaz paylayıcısı ilə fiziki şəxs olan istehlakçı arasında qazın alqı-satqısı barədə Müqavilə“nin 2.3.5-ci və 2.4.4-cü yarımbəndlərində “Sənaye və Energetika“ sözləri “Energetika“ sözü ilə əvəz edilsin;
@@ -48,3 +48,5 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 24 yanvar 2014-cü il
 № 20
+
+[^1]: 9 iyul 2026-cı il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 23-cü bənd ləğv edilmişdir.
