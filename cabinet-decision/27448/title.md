@@ -77,7 +77,7 @@ Pul vəsaitlərinin hərəkəti haqqında hesabatın məzmunu[^10]
 5.1. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri üzrə illik maliyyə hesabatları hesabat dövrü başa çatdıqdan sonra növbəti ilin aprel ayının 1-dən gec olmayaraq, aşağıdakı qaydada Azərbaycan Respublikasının Maliyyə Nazirliyinə “e-mühasibat” informasiya sistemi vasitəsilə elektron qaydada təqdim edilməlidir:[^19]
 5.1.1. hesabat dövrü ərzində maliyyə fəaliyyəti olmayan qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən maliyyə vəziyyəti haqqında hesabat üzrə mövcud qalıqların istifadəsinin və maliyyə fəaliyyətinin nəticələri haqqında hesabat üzrə dəyişikliyin olmaması barədə arayış (Forma № 5);
 5.1.2. hesabat dövrü ərzində maliyyə fəaliyyəti olan qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən maliyyə vəziyyəti haqqında hesabat, maliyyə fəaliyyətinin nəticələri haqqında hesabat və əhəmiyyətli uçot siyasəti və izahlı qeydlər.
-5.1-1. Qeyri-hökumət təşkilatı, o cümlədən xarici dövlətlərin qeyri-hökumət təşkilatlarının Azərbaycan Respublikasındakı filial və ya nümayəndəliyi qrant və ianələr, həmçinin onlardan istifadə üzrə təfsilatlı illik maliyyə hesabatını bu Qayda ilə müəyyən edilmiş formalara uyğun tərtib etməli (6 və 7 nömrəli formalar) və hər il aprel ayının 1-dən gec olmayaraq Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim etməlidir.[^20]
+5.1-1. Qeyri-hökumət təşkilatı, o cümlədən xarici dövlətlərin qeyri-hökumət təşkilatlarının Azərbaycan Respublikasındakı filial və ya nümayəndəliyi əmlakının pul və ya digər şəkildə formalaşdırılma mənbələri, həmçinin onlardan istifadə üzrə təfsilatlı illik maliyyə hesabatını bu Qayda ilə müəyyən edilmiş formaya uyğun tərtib etməli (8 nömrəli forma) və hər il aprel ayının 1-dən gec olmayaraq Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim etməlidir.[^20]
 5.2. Qeyri-hökumət təşkilatı, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri illik maliyyə hesabatını müəyyən edilmiş müddətdə təqdim etmədikdə, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Ədliyyə Nazirliyi həmin təşkilata yazılı surətdə xəbərdarlıq etməklə müvafiq hesabatın 30 (otuz) gün müddətində təqdim edilməsinə dair göstəriş verir. Bu müddətdə hesabat təqdim etməyən qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən məsuliyyət daşıyırlar.[^21]
 5.3. Azərbaycan Respublikasının Maliyyə Nazirliyi “Qeyri-hökumət təşkilatları (ictimai birliklər və fondlar) haqqında” Azərbaycan Respublikası Qanununun 29.4-cü maddəsində müəyyən edilmiş müddətdə illik maliyyə hesabatlarını təqdim etməyən və yazılı surətdə xəbərdarlıq edilmiş və ya inzibati məsuliyyətə cəlb olunmuş qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri barədə Azərbaycan Respublikasının Ədliyyə Nazirliyinə hər il avqustun 1-dək məlumat verir. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Qaydanın 5.1.1-ci yarımbəndinə uyğun olaraq təqdim edilmiş arayışlara əsasən hesabat dövrü ərzində maliyyə fəaliyyəti olmayan qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri barədə məlumatları hər il iyunun 1-dək Azərbaycan Respublikasının Ədliyyə Nazirliyinə və Azərbaycan Respublikasının Vergilər Nazirliyinə təqdim etməlidir. Azərbaycan Respublikasının Maliyyə Nazirliyi təqdim olunmuş arayışlara əsasən fəaliyyətini dayandırmış və bərpa etmiş qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri barədə məlumat əldə etdiyi təqdirdə, həmin məlumatları hər il iyunun 1-dək Azərbaycan Respublikasının Ədliyyə Nazirliyinə və Azərbaycan Respublikasının Vergilər Nazirliyinə təqdim etməlidir.[^22]
 5.4. Azərbaycan Respublikasının Maliyyə Nazirliyi qeyri-hökumət təşkilatı, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən təqdim olunan illik maliyyə hesabatlarında cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasının və terrorçuluğun maliyyələşdirilməsinin qarşısının alınması haqqında qanunvericiliyin tələblərinin pozulduğu hallarda, bu barədə Azərbaycan Respublikasının Ədliyyə Nazirliyinə məlumat verir.[^23]
@@ -253,7 +253,7 @@ Sıra №-si | Maddələrin adı | Məbləğ (manatla) | Qeyd
 12.9. | digər əsas vəsaitlərin alınması
 12.10. | digər iş və xidmətlər haqqının ödənilməsi
 Rəhbər Mühasib “___” ___________ 20 __ il
- |  | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 6 nömrəli əlavə
+ |  | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 6 nömrəli əlavə[^30]
 İanə və ondan istifadə haqqında hesabat 31 dekabr 20 ____ il tarixinə Forma № 7
 VÖEN: ___________________________________________________________________
 Təşkilatın adı: ____________________________________________________________
@@ -311,6 +311,86 @@ Sıra №-si | Maddələrin adı | Məbləğ (manatla) | Qeyd
 12.9. | digər əsas vəsaitlərin alınması
 12.10. | digər iş və xidmətlərin haqqının ödənilməsi
 Rəhbər Mühasib “___” __________ 20 ___ il
+ | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 7 nömrəli əlavə[^31]
+Əmlakının pul və ya digər şəkildə formalaşdırılma mənbələri və onlardan istifadə haqqında hesabat
+31 dekabr 20____ il tarixinə
+ | Forma № 8
+VÖEN | /
+Təşkilatın adı: _____________________________________________________________ Sahə (fəaliyyət növü): ______________________________________________________ Ünvan: ___________________________________________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi: ___________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi: ______________________________ (manatla)
+Sıra №-si | Göstəricilərin adı | Hesabat dövrü üzrə | Əvvəlki hesabat dövrü üzrə | Qeyd
+1 | 2 | 3 | 4 | 5
+1. | Pul vəsaitləri üzrə hesabat dövrünün əvvəlinə qalıq:
+1.1. | Qrant üzrə qalıq vəsait
+1.2. | İanə üzrə qalıq vəsait
+1.3. | Qrant və ianə istisna olmaqla digər mənbələrdən daxil olmuş pul vəsaitləri üzrə qalıq
+2. | Pul vəsaitləri üzrə cəmi daxilolmalar:
+2.1. | Təsisçilərin və ya ictimai birliklərin üzvlərinin müntəzəm və ya birdəfəlik üzvlük haqlarından daxilolmalar
+2.2. | Qrantlar üzrə daxilolmalar
+2.3. | İanələr üzrə daxilolmalar
+2.3.1. | qeyri-dövlət yerli donorlar tərəfindən verilmiş ianələr
+2.3.2. | digər ianələr
+2.4. | Malların satışından, xidmətlərin göstərilməsindən və işlərin görülməsindən daxilolmalar
+2.4.1. | xarici maliyyə vəsaitləri hesabına xidmətlər göstərilməsindən və işlərin görülməsindən daxilolmalar
+2.5. | Əmlak haqlarından (əmlakın icarəyə verilməsindən və ya royaltidən) və onun satılmasından daxilolmalar
+2.6. | Səhmlər, istiqrazlar, başqa qiymətli kağızlardan və əmanətlərdən alınan dividendlər, gəlirlər üzrə daxilolmalar
+2.7. | Dövlət büdcəsindən verilmiş maliyyə yardımları
+2.8. | Qanunvericilikdə qadağan olunmayan digər daxilolmalar
+3. | Cəmi natura şəklində daxilolmalar:
+3.1. | Mallar üzrə natura şəklində daxilolmalar:
+3.2. | İşlər və xidmətlər üzrə natura şəklində daxilolmalar
+4. | Pul vəsaitləri üzrə cəmi xaricolmalar:
+4.1. | Qrantlar üzrə pul vəsaitlərinin xaricolmaları
+4.4.1. | xarici ölkə vətəndaşları və ya xarici ölkədə təsis edilmiş hüquqi şəxslərə verilmiş qrantlar
+4.4.2. | digər qrantlar
+4.2. | İanələr üzrə pul vəsaitlərinin xaricolmaları
+4.3. | Xarici ölkələrə köçürmə yolu ilə, habelə xarici ölkə vətəndaşları və ya xarici ölkədə təsis edilmiş hüquqi şəxslərə pul formasında verilmiş yardımlar
+4.4. | Digər daxilolmalar üzrə pul vəsaitlərinin xaricolmaları
+5. | O cümlədən, pul vəsaitləri üzrə xaricolmaların təfsilatlı açıqlanması:
+5.1. | Əməyin ödənişi üzrə xaricolmalar
+5.1.1. | əməkhaqqı üzrə xaricolmalar
+5.1.2. | əməyin ödənişi ilə bağlı digər pul ödənişləri (mükafat, bonus və s.)
+5.2. | Əməkhaqqına görə ayırmalar
+5.2.1. | məcburi dövlət sosial sığorta haqqı
+5.2.2. | işsizlikdən sığorta haqqı
+5.2.3. | icbari tibbi sığorta haqqı
+5.3. | İcarə haqları üzrə pul vəsaitlərinin xaricolmaları
+5.3.1. | daşınmaz əmlak üzrə icarə haqlarına görə pul vəsaitlərinin xaricolmaları
+5.3.2. | daşınar əmlak üzrə icarə haqlarına görə pul vəsaitlərinin xaricolmaları
+5.4. | Kommunal xidmətlər haqqının ödənilməsi üzrə pul vəsaitlərinin xaricolmaları
+5.4.1. | elektrik enerjisi haqqının ödənilməsi
+5.4.2. | qaz haqqının ödənilməsi
+5.4.3. | su haqqının ödənilməsi
+5.4.4. | istilik enerjisi (yanacaq) haqqının ödənilməsi
+5.5. | Ezamiyyələr üzrə pul vəsaitlərinin xaricolmaları
+5.5.1. | ölkədaxili ezamiyyətlər
+5.5.2. | xarici ezamiyyətlər
+5.6. | Rabitə xidmətləri haqqının ödənilməsi, o cümlədən:
+5.6.1. | telefon danışıq haqlarının ödənilməsi
+5.6.2. | poçt rabitəsi xidmətləri haqqının ödənilməsi
+5.6.3. | internet xidməti haqqının ödənilməsi
+5.7. | Yanacaq alınması ilə əlaqədar pul vəsaitlərinin xaricolmaları
+5.7.1. | nəqliyyat vasitələrinə yanacaq alınması üzrə pul vəsaitlərinin xaricolmaları
+5.7.2. | nəqliyyat vasitələri istisna olmaqla, yanacaq alınması üzrə pul vəsaitlərinin xaricolmaları
+5.8. | Nəqliyyat xərclərinin ödənilməsi üzrə pul vəsaitlərinin xaricolmaları
+5.9. | Mühafizə xərclərinin ödənilməsi üzrə pul vəsaitlərinin xaricolmaları
+5.10. | Bank xidməti xərclərinin ödənilməsi üzrə pul vəsaitlərinin xaricolmaları
+5.11. | Reklam, təşviqat və marketinq xərclərinin ödənilməsi üzrə pul vəsaitlərinin xaricolmaları
+5.12. | Digər malların (işlərin və xidmətin) alınması ilə əlaqədar pul vəsaitlərinin xaricolmaları
+5.12.1. | əsas fondların (qeyri-maddi aktivlər istisna olmaqla) alınması üzrə pul vəsaitlərinin xaricolmaları
+5.12.2. | qeyri-maddi aktivlərin (elektron imza sertifikatlarının və digər qeyri-maddi aktivlərin) alınması ilə əlaqədar pul vəsaitlərinin xaricolmaları
+5.12.3. | dəftərxana ləvazimatlarının və təsərrüfat məhsullarının alınması üzrə pul vəsaitlərinin xaricolmaları
+5.12.4. | mətbəə məhsullarının alınması üzrə pul vəsaitlərinin xaricolmaları
+5.12.5. | qida məhsullarının alınması və təminatı üzrə pul vəsaitlərinin xaricolmaları
+5.12.6. | cari, əsaslı təmir və tikinti işləri ilə əlaqədar pul vəsaitlərinin xaricolmaları
+5.12.7. | məsləhət xidmətlərinin və hüquqi yardım göstərilməsi ilə əlaqədar pul vəsaitlərinin xaricolmaları
+5.12.8. | qrant verilməsi ilə əlaqədar pul vəsaitlərinin xaricolmaları
+5.12.9. | digər malların alınması üzrə pul vəsaitlərinin xaricolmaları
+5.12.10. | digər işlər və xidmətlər haqqının ödənilməsi üzrə pul vəsaitlərinin xaricolmaları
+6. | Pul vəsaitləri üzrə hesabat dövrünün sonuna qalıq (Sətir1+sətir2-sətir4)
+6.1. | Qrant üzrə qalıq vəsait
+6.2. | İanə üzrə qalıq vəsait
+6.3. | Qrant və ianə istisna olmaqla digər fəaliyyətlərdən daxil olmuş pul vəsaitləri üzrə qalıq
+Rəhbər: Baş mühasib: “_____” __________ 20____ il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 iyun 2010-cu il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 6, maddə 548)
 2. 25 iyun 2013-cü il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 06, maddə 771)
@@ -323,6 +403,7 @@ Rəhbər Mühasib “___” __________ 20 ___ il
 9. 28 avqust 2023-cü il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 avqust 2023-cü il, “Xalq” qəzeti, 30 avqust 2023-cü il, № 185, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1273)
 10. 17 iyul 2024-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 iyul 2024-cü il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 904)
 11. 28 oktyabr 2025-ci il tarixli 320 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 oktyabr 2025-ci il, “Xalq” qəzeti, 6 noyabr 2025-ci il, № 237, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 997)
+12. 10 iyul 2026-cı il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 iyul 2026-cı il, “Xalq” qəzeti, 16 iyul 2026-cı il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 729)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 06 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"nın 1.1-ci, 1.2-ci (birinci halda) və 3.1-ci bəndlərə, 3.1.5-ci yarımbəndin ikinci abzasına, 4.1-ci bəndə, 4.3.3-cü yarımbəndə, 4.6-cı bəndə, 4.6.1-ci və 4.6.6-cı yarımbəndlərə, 5.1-ci bəndə, 5.3-cü bəndə (ikinci halda), 5.5-ci bəndə, 6.1.1-ci - 6.1.3-cü yarımbəndlərə ismin müvafiq hallarında “qeyri-hökumət təşkilatları” sözlərindən sonra ismin müvafiq hallarında “, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri” sözləri, 5.2-ci bəndə “Qeyri-hökumət təşkilatı” sözlərindən sonra və 5.4-cü bəndə “qeyri-hökumət təşkilatı” sözlərindən sonra “, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri” sözləri əlavə edilmişdir.
@@ -373,6 +454,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     5.1. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri üzrə illik maliyyə hesabatları hesabat dövrü başa çatdıqdan sonra növbəti ilin aprel ayının 1-dən gec olmayaraq, Azərbaycan Respublikası Maliyyə Nazirliyinə təqdim edilməlidir.
     28 oktyabr 2025-ci il tarixli 320 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 5.1-ci bəndinə “Maliyyə Nazirliyinə” sözlərindən sonra “e-mühasibat” informasiya sistemi vasitəsilə elektron qaydada” sözləri əlavə edilmişdir.
 [^20]: 17 iyul 2024-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na yeni məzmunda 5.1-1-ci bənd əlavə edilmişdir.
+    10 iyul 2026-cı il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 5.1-1-ci bəndində “qrant və ianələr” sözləri “əmlakının pul və ya digər şəkildə formalaşdırılma mənbələri” sözləri ilə, “formalara” sözü “formaya” sözü ilə, “6 və 7 nömrəli formalar” sözləri “8 nömrəli forma” sözləri ilə əvəz edilmişdir.
 [^21]: 06 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"nın 5.2-ci bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.
     17 iyul 2024-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 5.2-ci bəndin birinci cümləsinə “Nazirliyi” sözündən sonra “və Azərbaycan Respublikasının Ədliyyə Nazirliyi” sözləri əlavə edilmişdir.
 [^22]: 3 iyun 2010-cu il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"nın 5.3-cü bənddə "29.5-ci" sözləri "29.4-cü" sözləri ilə əvəz edilmişdir.
@@ -388,3 +470,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^27]: 13 iyul 2018-ci il tarixli 301 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 2 nömrəli əlavəsi - “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”a yeni məzmunda 2.8-1-ci bənd əlavə edilmişdir.
 [^28]: 16 mart 2022-ci il tarixli 94 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 2-1 nömrəli əlavə - “Maliyyə fəaliyyətinin olmaması barədə arayış”ın cədvəl hissəsinin 3-cü sətrində “DSMF-yə ayırmalar, dövlət büdcəsinə vergilər və digər məcburi ödəmələr” sözləri “dövlət büdcəsinə vergilər, büdcədənkənar dövlət fondlarına məcburi dövlət sosial sığorta haqları, işsizlikdən sığorta haqları, icbari tibbi sığorta fonduna icbari tibbi sığorta haqları” sözləri ilə əvəz edilmişdir.
 [^29]: 17 iyul 2024-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na yeni məzmunda 5 və 6 nömrəli əlavələr edilmişdir.
+    10 iyul 2026-cı il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 5 nömrəli əlavəsi ləğv edilmişdir.
+[^30]: 10 iyul 2026-cı il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 6 nömrəli əlavəsi ləğv edilmişdir.
+[^31]: 10 iyul 2026-cı il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na yeni məzmunda 7 nömrəli əlavə əlavə edilmişdir.
