@@ -16,6 +16,7 @@ Bakı şəhəri, 1 iyul 2021-ci il
 1.4. Qoruq Qoruqları İdarəetmə Mərkəzi ilə razılaşdırılmış fəaliyyət planlarına əsasən yarımillik və illik hesabatları Qoruqları İdarəetmə Mərkəzi vasitəsilə Azərbaycan Respublikasının Dövlət Turizm Agentliyinə təqdim edir.
 1.5. Qoruğun ərazisində yerləşən abidələrin, təbiət və landşaftın təhlükəsizliyini, onların funksional təyinatını, memarlıq-estetik görünüşünü və uzunömürlülüyünü təmin etmək məqsədilə Azərbaycan Respublikası Dövlət Turizm Agentliyinin təklifi əsasında Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən Qoruğun sərhədləri və mühafizə zonası təsdiq edilir.
 1.6. Qoruğun ərazisində yerli əhəmiyyətli daşınmaz tarix və mədəniyyət abidələri yerləşir. “Mədəniyyət haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq dünya təbii və mədəni irs siyahısına daxil edilmiş, həmçinin milli mədəni və təbii irsə aid dövlət mülkiyyətində olan abidələrin və mühəndis kommunikasiyalarının, müdafiə obyektlərinin, şəhərsalma, dini və xatirə abidələrinin, hidrotexniki qurğuların (yerli əhəmiyyətli memarlıq abidəsi kimi qeydə alınan yaşayış binaları, onların ayrı-ayrı hissələri istisna olmaqla) özəlləşdirilməsinə yol verilmir. Xüsusi mülkiyyətdə olan abidələr dövlət tərəfindən qeydə alınır və onlar satılarkən mülkiyyətçi bu barədə Qoruğa məlumat verməlidir.
+1.7. Qoruğun ərazisində yerləşən abidələr və təbii landşaft Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən olunmuş qaydada qabaqlayıcı, konservasiya, bərpa və xüsusi mühafizə dərəcələri tətbiq edilməklə dövlət tərəfindən qorunur. Qoruğun ərazisində yerləşən abidələrin korlanması və ya məhv edilməsi, Azərbaycan Respublikasının Dövlət Turizm Agentliyi ilə razılaşdırılmadan başqa yerə köçürülməsi, eləcə də onların toxunulmazlığını pozan və onlar üçün təhlükə yaradacaq tikinti-quraşdırma, bərpa, rekonstruksiya, konservasiya işlərinin və ya abadlaşdırma tədbirlərinin aparılması qadağandır.[^1]
 2. Qoruğun vəzifələri və fəaliyyət istiqamətləri
 2.1. Qoruq bu Əsasnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq aşağıdakı vəzifələri yerinə yetirir:
 2.1.1. Qoruq ərazisində dövlət nəzarətini həyata keçirir;
@@ -65,3 +66,8 @@ Bakı şəhəri, 1 iyul 2021-ci il
 5.6. Qoruğun strukturu və işçilərinin say həddi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırılmaqla, Azərbaycan Respublikasının Dövlət Turizm Agentliyi tərəfindən təsdiq edilir.
 6. Qoruğun fəaliyyətinin dayandırılması və ya ləğvi
 6.1. Qoruğun fəaliyyəti Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq dayandırıla və ya yenidən təşkil edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyul 2026-cı il, “Azərbaycan” qəzeti, 14 iyul 2026-cı il, № 122)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beşbarmaq dağı” Dövlət Tarix-Mədəniyyət və Təbiət Qoruğunun Əsasnaməsi”nə yeni məzmunda 1.7-ci bənd əlavə edilmişdir.

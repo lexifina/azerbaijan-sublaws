@@ -12,9 +12,9 @@ Bakı şəhəri, 23 aprel 2025-ci il
 “Pir Hüseyn Xanəgahı” Tarix-Memarlıq Qoruğunun
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
-1.1. “Pir Hüseyn Xanəgahı” Tarix-Memarlıq Qoruğu (bundan sonra - Qoruq) ərazisində yerləşən tarixi və mədəni irsə aid elementlərin, daşınar və daşınmaz abidələrin elmi, tarixi və mədəni cəhətdən öyrənilməsini, təbliğini, məqsədyönlü istifadəsini, qorunub saxlanılmasını və inkişafını təmin edən elmi tədqiqat müəssisəsi statusuna malik dövlət təşkilatıdır.
+1.1. “Pir Hüseyn Xanəgahı” Tarix-Memarlıq Qoruğu (bundan sonra – Qoruq) ərazisində yerləşən tarixi və mədəni irsə aid elementlərin, daşınar və daşınmaz abidələrin elmi, tarixi və mədəni cəhətdən öyrənilməsini, təbliğini, məqsədyönlü istifadəsini, qorunub saxlanılmasını və inkişafını təmin edən elmi tədqiqat müəssisəsi statusuna malik dövlət təşkilatıdır.
 1.2. Qoruq Azərbaycan Respublikası Mədəniyyət Nazirliyinin (bundan sonra – Nazirlik) tabeliyində fəaliyyət göstərir.
-1.3. Qoruq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, qüvvədə olan digər normativ hüquqi aktları, Azərbaycan Respublikası Mədəniyyət Nazirliyinin normativ hüquqi aktlarını, həmçinin digər aktlarını, Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinin (bundan sonra - Dövlət Xidməti) əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
+1.3. Qoruq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, qüvvədə olan digər normativ hüquqi aktları, Azərbaycan Respublikası Mədəniyyət Nazirliyinin normativ hüquqi aktlarını, həmçinin digər aktlarını, Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinin (bundan sonra – Dövlət Xidməti) əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
 1.4. Qoruq dövlət büdcəsindən maliyyələşən təşkilatdır, xəzinə hesabına, Nazirliyin və öz adı həkk olunmuş möhürə, müvafiq künc ştamplarına və blanklara malikdir. Qoruğun öz emblemi ola bilər.
 1.5. Qoruq Dövlət Xidməti ilə razılaşdırılmış iş planlarına uyğun fəaliyyətinə dair yarımillik və illik hesabatı Dövlət Xidməti vasitəsilə Nazirliyə təqdim edir.
 1.6. Qoruğun ərazisində yerləşən abidələrin, təbiət və landşaftın təhlükəsizliyini, onların funksional təyinatını, memarlıq-estetik görünüşünü və uzunömürlülüyünü təmin etmək məqsədilə Nazirliyin təklifi əsasında Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən Qoruğun sərhədləri və mühafizə zonası təsdiq edilir.
@@ -41,11 +41,11 @@ Bakı şəhəri, 23 aprel 2025-ci il
 2.2. Elmi tədqiqatların aparılması metodlarının Qoruğun xüsusi rejiminin tələblərinə zidd olmaması şərtilə hazırlanmış təkliflər Qoruqda tətbiq edilə bilər.
 3. Qoruğun xüsusi mühafizə rejiminin xüsusiyyətləri və ərazisində yerləşən abidələrdən istifadə qaydaları
 3.1. Qoruğun ərazisində yerləşən tarix-mədəniyyət abidələrindən Azərbaycan Respublikasının qanunvericiliyində nəzərdə tutulmuş qaydada istifadə oluna bilər.
-3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft dövlət tərəfindən qorunur. Onların bədii estetik görkəminin dəyişdirilməsi və onlar üçün təhlükə yarada biləcək hər hansı işlərin aparılması qadağandır.
+3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən olunmuş qaydada qabaqlayıcı, konservasiya, bərpa və xüsusi mühafizə dərəcələri tətbiq edilməklə dövlət tərəfindən qorunur.[^1]
 3.3. Qoruğun ərazisində yerləşən abidələrdən və torpaqdan istifadə edən hüquqi və fiziki şəxslərlə abidələrin və istifadə etdikləri ərazinin qorunması üçün müəyyən olunmuş qaydada mühafizə müqavilələri bağlanılır.
 3.4. Qoruq ərazisindəki rekreasiya zonalarını, yaşıllaşdırma sahələrini və nəqliyyatın hərəkətini müvafiq qaydada təşkil edir, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində boru kəmərlərinin, elektrik xətlərinin və digər kommunikasiyaların, eləcə də nəqliyyat vasitələrinin hərəkəti abidələrin qorunması üçün təhlükə yaratdıqda onların məhdudlaşdırılması və ya qadağan edilməsi üçün qanunvericiliyə uyğun qaydada tədbirlər görür.
 3.5. Qoruğun ərazisində aşağıdakılar qadağandır:
-3.5.1. tarix və mədəniyyət abidələrində konservasiya, inşaat-möhkəmləndirmə, abadlıq, bərpa, rekonstruksiya, regenerasiya işlərinin səviyyəsinin artırılması və onların istifadəyə uyğunlaşdırılması üzrə layihəsi Dövlət Xidməti tərəfindən təsdiq edilmiş bərpa və təmir işləri istisna olmaqla hər hansı tikinti işlərinin aparılması;
+3.5.1. tarix və mədəniyyət abidələrinin korlanması və ya məhv edilməsi, Nazirliklə razılaşdırılmadan başqa yerə köçürülməsi, eləcə də onların toxunulmazlığını pozan və onlar üçün təhlükə yaradacaq tikinti-quraşdırma, bərpa, rekonstruksiya, konservasiya işlərinin və ya abadlaşdırma tədbirlərinin aparılması;[^2]
 3.5.2. tarix-mədəniyyət abidələrinə və təbii landşafta təhlükə yaradan hər bir fəaliyyət;
 3.5.3. geoloji kəşfiyyat və faydalı qazıntı işlərinin aparılması;
 3.5.4. xüsusi ekoloji təhlükə yaradan kimya sənayesi, metallurgiya, nüvə energetikası və digər müəssisələrin fəaliyyəti;
@@ -89,9 +89,9 @@ Qoruğun fəaliyyəti Azərbaycan Respublikasının qanunvericiliyinə uyğun ol
 Zaqatala Tarix-Mədəniyyət Qoruğunun
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
-1.1. Zaqatala Tarix-Mədəniyyət Qoruğu (bundan sonra - Qoruq) Azərbaycan SSR Nazirlər Sovetinin 1984-cü il 24 yanvar tarixli 22 nömrəli Qərarı ilə yaradılmışdır və ərazisində yerləşən tarixi və mədəni irsə aid elementlərin, daşınar və daşınmaz abidələrin elmi, tarixi və mədəni cəhətdən öyrənilməsini, təbliğini, məqsədyönlü istifadəsini, qorunub saxlanılmasını və inkişafını təmin edən elmi tədqiqat müəssisəsi statusuna malik dövlət təşkilatıdır.
+1.1. Zaqatala Tarix-Mədəniyyət Qoruğu (bundan sonra – Qoruq) Azərbaycan SSR Nazirlər Sovetinin 1984-cü il 24 yanvar tarixli 22 nömrəli Qərarı ilə yaradılmışdır və ərazisində yerləşən tarixi və mədəni irsə aid elementlərin, daşınar və daşınmaz abidələrin elmi, tarixi və mədəni cəhətdən öyrənilməsini, təbliğini, məqsədyönlü istifadəsini, qorunub saxlanılmasını və inkişafını təmin edən elmi tədqiqat müəssisəsi statusuna malik dövlət təşkilatıdır.
 1.2. Qoruq Azərbaycan Respublikası Mədəniyyət Nazirliyinin (bundan sonra – Nazirlik) tabeliyində fəaliyyət göstərir.
-1.3. Qoruq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, qüvvədə olan digər normativ hüquqi aktları, Azərbaycan Respublikası Mədəniyyət Nazirliyinin normativ hüquqi aktlarını, həmçinin digər aktlarını, Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinin (bundan sonra - Dövlət Xidməti) əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
+1.3. Qoruq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, qüvvədə olan digər normativ hüquqi aktları, Azərbaycan Respublikası Mədəniyyət Nazirliyinin normativ hüquqi aktlarını, həmçinin digər aktlarını, Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinin (bundan sonra – Dövlət Xidməti) əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
 1.4. Qoruq dövlət büdcəsindən maliyyələşən təşkilatdır, xəzinə hesabına, Nazirliyin və öz adı həkk olunmuş möhürə, müvafiq künc ştamplarına və blanklara malikdir. Qoruğun öz emblemi ola bilər.
 1.5. Qoruq Dövlət Xidməti ilə razılaşdırılmış iş planlarına uyğun fəaliyyətinə dair yarımillik və illik hesabatı Dövlət Xidməti vasitəsilə Nazirliyə təqdim edir.
 1.6. Qoruğun ərazisində yerləşən abidələrin, təbiət və landşaftın təhlükəsizliyini, onların funksional təyinatını, memarlıq-estetik görünüşünü və uzunömürlülüyünü təmin etmək məqsədilə Nazirliyin təklifi əsasında Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən Qoruğun sərhədləri və mühafizə zonası təsdiq edilir.
@@ -118,11 +118,11 @@ Zaqatala Tarix-Mədəniyyət Qoruğunun
 2.2. Elmi tədqiqatların aparılması metodlarının Qoruğun xüsusi rejiminin tələblərinə zidd olmaması şərtilə hazırlanmış təkliflər Qoruqda tətbiq edilə bilər.
 3. Qoruğun xüsusi mühafizə rejiminin xüsusiyyətləri və ərazisində yerləşən abidələrdən istifadə qaydaları
 3.1. Qoruğun ərazisində yerləşən tarix-mədəniyyət abidələrindən Azərbaycan Respublikasının qanunvericiliyində nəzərdə tutulmuş qaydada istifadə oluna bilər.
-3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft dövlət tərəfindən qorunur. Onların bədii estetik görkəminin dəyişdirilməsi və onlar üçün təhlükə yarada biləcək hər hansı işlərin aparılması qadağandır.
+3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən olunmuş qaydada qabaqlayıcı, konservasiya, bərpa və xüsusi mühafizə dərəcələri tətbiq edilməklə dövlət tərəfindən qorunur.[^3]
 3.3. Qoruğun ərazisində yerləşən abidələrdən və torpaqdan istifadə edən hüquqi və fiziki şəxslərlə abidələrin və istifadə etdikləri ərazinin qorunması üçün müəyyən olunmuş qaydada mühafizə müqavilələri bağlanılır.
 3.4. Qoruq ərazisindəki rekreasiya zonalarını, yaşıllaşdırma sahələrini və nəqliyyatın hərəkətini müvafiq qaydada təşkil edir, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində boru kəmərlərinin, elektrik xətlərinin və digər kommunikasiyaların, eləcə də nəqliyyat vasitələrinin hərəkəti abidələrin qorunması üçün təhlükə yaratdıqda onların məhdudlaşdırılması və ya qadağan edilməsi üçün qanunvericiliyə uyğun qaydada tədbirlər görür.
 3.5. Qoruğun ərazisində aşağıdakılar qadağandır:
-3.5.1. tarix və mədəniyyət abidələrində konservasiya, inşaat-möhkəmləndirmə, abadlıq, bərpa, rekonstruksiya, regenerasiya işlərinin səviyyəsinin artırılması və onların istifadəyə uyğunlaşdırılması üzrə layihəsi Dövlət Xidməti tərəfindən təsdiq edilmiş bərpa və təmir işləri istisna olmaqla hər hansı tikinti işlərinin aparılması;
+3.5.1. tarix və mədəniyyət abidələrinin korlanması və ya məhv edilməsi, Nazirliklə razılaşdırılmadan başqa yerə köçürülməsi, eləcə də onların toxunulmazlığını pozan və onlar üçün təhlükə yaradacaq tikinti-quraşdırma, bərpa, rekonstruksiya, konservasiya işlərinin və ya abadlaşdırma tədbirlərinin aparılması;[^4]
 3.5.2. tarix-mədəniyyət abidələrinə və təbii landşafta təhlükə yaradan hər bir fəaliyyət;
 3.5.3. geoloji kəşfiyyat və faydalı qazıntı işlərinin aparılması;
 3.5.4. xüsusi ekoloji təhlükə yaradan kimya sənayesi, metallurgiya, nüvə energetikası və digər müəssisələrin fəaliyyəti;
@@ -162,3 +162,19 @@ Zaqatala Tarix-Mədəniyyət Qoruğunun
 6.6. Qoruğun strukturu və işçilərinin say həddi qanunvericiliklə müəyyən olunmuş qaydada Nazirlik tərəfindən təsdiq edilir.
 7. Qoruğun fəaliyyətinin dayandırılması və ya ləğvi
 Qoruğun fəaliyyəti Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq dayandırıla və ya yenidən təşkil edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyul 2026-cı il, “Azərbaycan” qəzeti, 14 iyul 2026-cı il, № 122)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pir Hüseyn Xanəgahı” Tarix-Memarlıq Qoruğunun Əsasnaməsi”nin 3.2-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft dövlət tərəfindən qorunur. Onların bədii estetik görkəminin dəyişdirilməsi və onlar üçün təhlükə yarada biləcək hər hansı işlərin aparılması qadağandır.
+[^2]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pir Hüseyn Xanəgahı” Tarix-Memarlıq Qoruğunun Əsasnaməsi”nin 3.5.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.5.1. tarix və mədəniyyət abidələrində konservasiya, inşaat-möhkəmləndirmə, abadlıq, bərpa, rekonstruksiya, regenerasiya işlərinin səviyyəsinin artırılması və onların istifadəyə uyğunlaşdırılması üzrə layihəsi Dövlət Xidməti tərəfindən təsdiq edilmiş bərpa və təmir işləri istisna olmaqla hər hansı tikinti işlərinin aparılması;
+[^3]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Zaqatala Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nin 3.2-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft dövlət tərəfindən qorunur. Onların bədii estetik görkəminin dəyişdirilməsi və onlar üçün təhlükə yarada biləcək hər hansı işlərin aparılması qadağandır.
+[^4]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Zaqatala Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nin 3.5.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.5.1. tarix və mədəniyyət abidələrində konservasiya, inşaat-möhkəmləndirmə, abadlıq, bərpa, rekonstruksiya, regenerasiya işlərinin səviyyəsinin artırılması və onların istifadəyə uyğunlaşdırılması üzrə layihəsi Dövlət Xidməti tərəfindən təsdiq edilmiş bərpa və təmir işləri istisna olmaqla hər hansı tikinti işlərinin aparılması;

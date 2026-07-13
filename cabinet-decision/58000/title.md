@@ -10,9 +10,9 @@ Bakı şəhəri, 20 sentyabr 2024-cü il
 “Tuğ” Dövlət Tarix-Memarlıq və Təbiət Qoruğunun
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
-1.1. “Tuğ” Dövlət Tarix-Memarlıq və Təbiət Qoruğu (bundan sonra - Qoruq) Azərbaycan Respublikası Prezidentinin 2023-cü il 16 iyun tarixli 3920 nömrəli Sərəncamı ilə yaradılmışdır.
+1.1. “Tuğ” Dövlət Tarix-Memarlıq və Təbiət Qoruğu (bundan sonra – Qoruq) Azərbaycan Respublikası Prezidentinin 2023-cü il 16 iyun tarixli 3920 nömrəli Sərəncamı ilə yaradılmışdır.
 Qoruq Qafqaz Albaniyasının qədim irsinə aid mədəniyyət abidələrinin mövcud olduğu və Qarabağ bölgəsinin ənənəvi memarlıq üslubuna xas dekorativ elementlərlə işlənilmiş yaşayış evləri, bulaqüstü tikililər, sənduqə tipli qəbirlər və məbədlərin yerləşdiyi, eyni zamanda zəngin təbii potensiala, iqtisadi və ekoloji resurslara malik olan, dövlət tərəfindən mühafizə edilən ərazidir.
-1.2. Qoruq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, qüvvədə olan digər normativ hüquqi aktları, Azərbaycan Respublikası Dövlət Turizm Agentliyinin (bundan sonra - Agentlik) normativ hüquqi aktlarını, həmçinin digər aktlarını, Agentliyin Qoruqları İdarəetmə Mərkəzinin (bundan sonra - Mərkəz) Nizamnaməsini, qərarlarını, əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
+1.2. Qoruq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, qüvvədə olan digər normativ hüquqi aktları, Azərbaycan Respublikası Dövlət Turizm Agentliyinin (bundan sonra – Agentlik) normativ hüquqi aktlarını, həmçinin digər aktlarını, Agentliyin Qoruqları İdarəetmə Mərkəzinin (bundan sonra – Mərkəz) Nizamnaməsini, qərarlarını, əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
 1.3. Qoruq dövlət büdcəsindən maliyyələşən təşkilatdır, xəzinə hesabına, Agentliyin adı və öz adı həkk olunmuş möhürə, müvafiq künc ştamplarına və blanklara malikdir. Qoruğun öz emblemi ola bilər.
 1.4. Qoruq Mərkəzlə razılaşdırılmış fəaliyyət planlarına dair yarımillik və illik hesabatları Mərkəz vasitəsilə Agentliyə təqdim edir.
 1.5. Qoruğun ərazisində yerləşən abidələrin, təbiət və landşaftın mühafizəsini, abidələrin funksional təyinatını, memarlıq-estetik görünüşünü və uzunömürlülüyünü təmin etmək məqsədilə Agentliyin təklifi əsasında Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən Qoruğun sərhədləri və mühafizə zonası təsdiq edilir.
@@ -37,11 +37,11 @@ Qoruq Qafqaz Albaniyasının qədim irsinə aid mədəniyyət abidələrinin mö
 2.2. Qoruğun ərazisində və mühafizə zonasında yalnız Qoruğun xüsusi rejiminin tələblərinə uyğun elmi tədqiqat metodları tətbiq edilə bilər.
 3. Qoruğun xüsusi mühafizə rejiminin xüsusiyyətləri və ərazisində yerləşən abidələrdən istifadə qaydaları
 3.1. Qoruğun ərazisində yerləşən tarix-mədəniyyət abidələrindən Azərbaycan Respublikasının qanunvericiliyində nəzərdə tutulmuş qaydada istifadə oluna bilər.
-3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft dövlət tərəfindən qorunur. Onların bədii estetik görkəminin dəyişdirilməsi və onlar üçün təhlükə yarada biləcək hər hansı işlərin aparılması qadağandır.
+3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən olunmuş qaydada qabaqlayıcı, konservasiya, bərpa və xüsusi mühafizə dərəcələri tətbiq edilməklə dövlət tərəfindən qorunur.[^1]
 3.3. Qoruğun ərazisində yerləşən abidələrdən və torpaqdan istifadə edən hüquqi və fiziki şəxslərlə abidələrin və istifadə etdikləri ərazinin qorunması üçün müəyyən olunmuş qaydada mühafizə müqavilələri bağlanılır.
 3.4. Qoruq ərazisindəki rekreasiya zonalarını, yaşıllaşdırma sahələrini və nəqliyyat hərəkətini müvafiq qaydada təşkil edir, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində boru kəmərlərinin, elektrik xətlərinin və digər kommunikasiyaların, eləcə də nəqliyyat vasitələrinin hərəkəti abidələrin qorunması üçün təhlükə yaratdıqda onların məhdudlaşdırılması və ya qadağan edilməsi üçün Agentliyin qərarına uyğun qaydada tədbirlər görür.
 3.5. Qoruğun ərazisində aşağıdakılar qadağandır:
-3.5.1. tarix və mədəniyyət abidələrində konservasiya, inşaat-möhkəmləndirmə, abadlıq, bərpa, rekonstruksiya, regenerasiya işlərinin səviyyəsinin artırılması və onların istifadəyə uyğunlaşdırılması üzrə layihəsi Agentlik tərəfindən təsdiq edilmiş bərpa və təmir işləri istisna olmaqla, Agentlik tərəfindən razılıq verilməmiş hər hansı tikinti işlərinin aparılması;
+3.5.1. tarix və mədəniyyət abidələrinin korlanması və ya məhv edilməsi, Agentliklə razılaşdırılmadan başqa yerə köçürülməsi, eləcə də onların toxunulmazlığını pozan və onlar üçün təhlükə yaradacaq tikinti-quraşdırma, bərpa, rekonstruksiya, konservasiya işlərinin və ya abadlaşdırma tədbirlərinin aparılması;[^2]
 3.5.2. tarix-mədəniyyət abidələrinə və təbii landşafta təhlükə yaradan hər bir fəaliyyət;
 3.5.3. geoloji-kəşfiyyat və faydalı qazıntı işlərinin aparılması;
 3.5.4. xüsusi ekoloji təhlükə yaradan kimya sənayesi, metallurgiya, nüvə energetikası və digər müəssisələrin fəaliyyəti;
@@ -78,3 +78,13 @@ Qoruq Qafqaz Albaniyasının qədim irsinə aid mədəniyyət abidələrinin mö
 6.6. Qoruğun strukturu və işçilərinin say həddi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırılmaqla Agentlik tərəfindən təsdiq edilir.
 7. Qoruğun fəaliyyətinin dayandırılması və ləğv edilməsi
 Qoruğun fəaliyyəti Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq dayandırıla, ləğv edilə və yenidən təşkil edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyul 2026-cı il, “Azərbaycan” qəzeti, 14 iyul 2026-cı il, № 122)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tuğ” Dövlət Tarix-Memarlıq və Təbiət Qoruğunun Əsasnaməsi”nin 3.2-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.2. Qoruğun ərazisində yerləşən elmi, tarixi, mədəniyyət əhəmiyyəti olan abidələr və təbii landşaft dövlət tərəfindən qorunur. Onların bədii estetik görkəminin dəyişdirilməsi və onlar üçün təhlükə yarada biləcək hər hansı işlərin aparılması qadağandır.
+[^2]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tuğ” Dövlət Tarix-Memarlıq və Təbiət Qoruğunun Əsasnaməsi”nin 3.5.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.5.1. tarix və mədəniyyət abidələrində konservasiya, inşaat-möhkəmləndirmə, abadlıq, bərpa, rekonstruksiya, regenerasiya işlərinin səviyyəsinin artırılması və onların istifadəyə uyğunlaşdırılması üzrə layihəsi Agentlik tərəfindən təsdiq edilmiş bərpa və təmir işləri istisna olmaqla, Agentlik tərəfindən razılıq verilməmiş hər hansı tikinti işlərinin aparılması;

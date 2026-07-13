@@ -25,7 +25,7 @@ QAYDASI
 5.1.2. mədəni sərvətlərin toplandığı yerlər;
 5.1.3. daşınmaz mədəni irs abidələrinin Azərbaycan Respublikasının milli mədəniyyət əmlakının Dövlət Siyahısına və mədəni sərvətlərin mühafizə siyahısına daxil edilməsi, çıxarılması;
 5.1.4. dövlətin, bələdiyyələrin, hüquqi və fiziki şəxslərin, qeyri-hökumət təşkilatlarının, o cümlədən ictimai və yaradıcılıq birliklərinin mülkiyyətində və ya istifadəsində olan mədəni sərvətlərin vəziyyəti, saxlanılması, istifadə proqramına riayət olunması və mühafizəsi;
-5.1.5. mühafizə məqsədi ilə mədəni sərvətlərə qabaqlayıcı, konservasiya, bərpa və xüsusi mühafizə dərəcələrinin tətbiq edilməsi;
+5.1.5. mədəni sərvətlərə qabaqlayıcı, konservasiya, bərpa və xüsusi mühafizə dərəcələrinin tətbiq edilməsi yolu ilə onların dövlət tərəfindən qorunmasının təmin olunması;[^4]
 5.1.6. “Mədəniyyət haqqında” Azərbaycan Respublikası Qanununun 43.0.7-ci və 43.0.8-ci maddələrinin tələblərinə riayət olunması.
 6. Mədəniyyət sənayesinin vəziyyətinin müşahidəsi
 6.1. Mədəniyyət sənayesinin vəziyyətinin müşahidəsi zamanı aşağıdakı hallar qiymətləndirilir:
@@ -61,16 +61,16 @@ QAYDASI
 10.1.6. mədəniyyət sahəsində ümumi estetik tərbiyənin, təhsilin, o cümlədən əlavə təhsilin gücləndirilməsi məqsədi ilə müvafiq layihələrin həyata keçirilməsi;
 10.1.7. tədris prosesinin təşkilinin keyfiyyət göstəriciləri və tədris prosesinin təkmilləşdirilməsi sahəsində təşəbbüskarlıq.
 11. Mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi
-11.1. Dövlət qurumları tərəfindən növbəti ilin başlanmasına ən geci 3(üç) ay qalmış bu Qaydanın 4-10-cu hissələrində nəzərdə tutulan müşahidələrdən birinin və ya bir neçəsinin aparılması barədə mədəniyyət sahəsində dövlət monitorinqinin növbəti il üçün tədbirlər planı hazırlanıb təsdiq edilir.[^4]
+11.1. Dövlət qurumları tərəfindən növbəti ilin başlanmasına ən geci 3(üç) ay qalmış bu Qaydanın 4-10-cu hissələrində nəzərdə tutulan müşahidələrdən birinin və ya bir neçəsinin aparılması barədə mədəniyyət sahəsində dövlət monitorinqinin növbəti il üçün tədbirlər planı hazırlanıb təsdiq edilir.[^5]
 11.2. Təsdiq edilmiş tədbirlər planına uyğun olaraq bu Qaydanın 3.2-ci bəndində göstərilən komissiya yaradılır.
 11.3. Tədbirlər planında aşağıdakı məlumatlar qeyd edilir:
-11.3.1. tədbirlər planını təsdiq edən dövlət qurumunun adı;[^5]
+11.3.1. tədbirlər planını təsdiq edən dövlət qurumunun adı;[^6]
 11.3.2. tədbirlər planı üzrə növbəti il üçün həyata keçiriləcək bu Qaydanın 4-10-cu hissələrində nəzərdə tutulan müşahidələrdən biri və ya bir neçəsi;
 11.3.3. mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsinin başlanma və bitmə tarixləri;
 11.3.4. müşahidələr zamanı aparılmalı olan qiymətləndirmələr;
 11.3.5. müşahidələrin həyata keçirilmə üsulları;
 11.3.6. müşahidələrin aparılması məqsədi ilə yaradılacaq komissiyanın tərkibi.
-11.4. Tədbirlər planı təsdiq edildikdən sonra növbəti ilin başlanmasına ən geci 2(iki) ay qalmış ictimaiyyətin etiraz və təklifləri üçün dövlət qurumlarının internet saytlarında yerləşdirilir, rəsmi dövlət qəzetlərində dərc etdirilir.[^6]
+11.4. Tədbirlər planı təsdiq edildikdən sonra növbəti ilin başlanmasına ən geci 2(iki) ay qalmış ictimaiyyətin etiraz və təklifləri üçün dövlət qurumlarının internet saytlarında yerləşdirilir, rəsmi dövlət qəzetlərində dərc etdirilir.[^7]
 12. Mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilmə müddəti
 12.1. Mədəniyyət sahəsində dövlət monitorinqi planlı (növbəti) və plandankənar (növbədənkənar) qaydada həyata keçirilir.
 12.2. Mədəniyyət sahəsində dövlət monitorinqi planlı (növbəti) qaydada həyata keçirildikdə, bu Qaydanın 11-ci hissəsinə uyğun olaraq tədbirlər planı hazırlanıb təsdiq edilməlidir.
@@ -84,7 +84,7 @@ QAYDASI
 13.1.3. mədəniyyət nümunələrinin ekspertizasının həyata keçirilməsi.
 13.2. Bu Qaydanın 3.2-ci bəndinə əsasən yaradılmış komissiya mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi üçün müvafiq sahə üzrə dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq hüququna malikdirlər.
 13.3. Bu Qaydanın 3.2-ci bəndinə əsasən yaradılmış komissiya mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi və müşahidələrin aparılması məqsədi ilə bütün ərazilərdə, tikililərdə və digər yerlərdə “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 20-ci maddəsinə uyğun olaraq yoxlama aparmaq hüququna malikdir.
-13.4. Bu Qaydanın 3.2-ci bəndinə əsasən yaradılmış komissiya tərəfindən mədəniyyət nümunələrinin Azərbaycan Respublikasında milli mədəni sərvətlərə aid edilməsi zərurəti müəyyən edildikdə, həmin nümunələr Azərbaycan Respublikasının Mədəniyyət Nazirliyinə ekspertiza üçün təqdim edilir.[^7]
+13.4. Bu Qaydanın 3.2-ci bəndinə əsasən yaradılmış komissiya tərəfindən mədəniyyət nümunələrinin Azərbaycan Respublikasında milli mədəni sərvətlərə aid edilməsi zərurəti müəyyən edildikdə, həmin nümunələr Azərbaycan Respublikasının Mədəniyyət Nazirliyinə ekspertiza üçün təqdim edilir.[^8]
 14. Mədəniyyət sahəsində dövlət monitorinqinin elektron məlumat sistemi
 14.1. Mədəniyyət sahəsində dövlət monitorinqinin aparılması məqsədi ilə Azərbaycan Respublikasının Mədəniyyət Nazirliyi tərəfindən mədəniyyət sahəsində elektron məlumat sistemi yaradılır.
 14.2. Elektron məlumat sistemində aşağıdakı məlumatlar qeyd edilir:
@@ -95,12 +95,13 @@ QAYDASI
 14.3. Elektron məlumat sistemində göstərilən məlumatlar ictimaiyyətin irad və təklifləri üçün açıq olmalıdır.
 15. Mədəniyyət sahəsində həyata keçirilmiş dövlət monitorinqinin nəticələri
 15.1. Mədəniyyət sahəsində həyata keçirilən dövlət monitorinqinin nəticələri əsasında komissiya tərəfindən hesabat tərtib olunur.
-15.2. Tərtib olunmuş hesabat komissiya tərəfindən aidiyyəti üzrə dövlət qurumlarına müvafiq tədbirlərin görülməsi üçün təqdim edilir.[^8]
-15.3. Təqdim olunmuş hesabat əsasında hər hansı bir dəyişiklik aparılmasına ehtiyac olarsa, o zaman dövlət qurumları tərəfindən təkliflər hazırlanaraq ictimaiyyətin rəy və təklifləri nəzərə alınmaqla, eləcə də aidiyyəti dövlət orqanları ilə razılaşdırılmaqla, müvafiq qərar qəbul olunması üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.[^9]
+15.2. Tərtib olunmuş hesabat komissiya tərəfindən aidiyyəti üzrə dövlət qurumlarına müvafiq tədbirlərin görülməsi üçün təqdim edilir.[^9]
+15.3. Təqdim olunmuş hesabat əsasında hər hansı bir dəyişiklik aparılmasına ehtiyac olarsa, o zaman dövlət qurumları tərəfindən təkliflər hazırlanaraq ictimaiyyətin rəy və təklifləri nəzərə alınmaqla, eləcə də aidiyyəti dövlət orqanları ilə razılaşdırılmaqla, müvafiq qərar qəbul olunması üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.[^10]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 dekabr 2017-ci il, № 271, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №12, II kitab, maddə 2477)
 2. 26 oktyabr 2020-ci il tarixli 424 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №10, maddə 1312)
 3. 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 noyabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1346)
+4. 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyul 2026-cı il, “Azərbaycan” qəzeti, 14 iyul 2026-cı il, № 122)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”na yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
@@ -111,12 +112,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 3.2-ci bəndinin birinci cümləsi yeni redaksiyada verilmişdir və ikinci və üçüncü cümlələri çıxarılmışdır.
     Əvvəlki redaksiyada deyilirdi:
     Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi məqsədi ilə Nazirliyin əməkdaşlarından ibarət daimi fəaliyyət göstərən komissiyalar yaradılır.
-[^4]: 26 oktyabr 2020-ci il tarixli 424 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 11.1-ci bəndə “Nazirlik,” sözündən sonra “tabeliyindəki dövlət qoruqlarının ərazilərində Agentlik,” sözləri əlavə edilmişdir.
+[^4]: 10 iyul 2026-cı il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 5.1.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    5.1.5. mühafizə məqsədi ilə mədəni sərvətlərə qabaqlayıcı, konservasiya, bərpa və xüsusi mühafizə dərəcələrinin tətbiq edilməsi;
+[^5]: 26 oktyabr 2020-ci il tarixli 424 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 11.1-ci bəndə “Nazirlik,” sözündən sonra “tabeliyindəki dövlət qoruqlarının ərazilərində Agentlik,” sözləri əlavə edilmişdir.
     5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 11.1-ci bəndində “Nazirlik, tabeliyindəki dövlət qoruqlarının ərazilərində Agentlik, “İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqları ərazilərində isə İdarə” sözləri “Dövlət qurumları” sözləri ilə əvəz edilmişdir.
-[^5]: 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 11.3.1-ci yarımbəndində “orqanının” sözü “qurumunun” sözü ilə əvəz edilmişdir.
-[^6]: 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 11.4-cü bəndində “bu Qaydanın 3.1-ci bəndində göstərilən orqanların” sözləri “dövlət qurumlarının” sözləri ilə əvəz edilmişdir.
-[^7]: 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 13.4-cü və 14.1-ci bəndlərində ismin müvafiq hallarında “Nazirlik” sözü ismin müvafiq hallarında “Azərbaycan Respublikasının Mədəniyyət Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^8]: 26 oktyabr 2020-ci il tarixli 424 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 15.2-ci bəndə “Nazirliyə,” sözündən sonra “Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyindəki dövlət qoruqlarının ərazilərində Agentliyə,” sözləri əlavə edilmişdir.
+[^6]: 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 11.3.1-ci yarımbəndində “orqanının” sözü “qurumunun” sözü ilə əvəz edilmişdir.
+[^7]: 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 11.4-cü bəndində “bu Qaydanın 3.1-ci bəndində göstərilən orqanların” sözləri “dövlət qurumlarının” sözləri ilə əvəz edilmişdir.
+[^8]: 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 13.4-cü və 14.1-ci bəndlərində ismin müvafiq hallarında “Nazirlik” sözü ismin müvafiq hallarında “Azərbaycan Respublikasının Mədəniyyət Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^9]: 26 oktyabr 2020-ci il tarixli 424 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 15.2-ci bəndə “Nazirliyə,” sözündən sonra “Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyindəki dövlət qoruqlarının ərazilərində Agentliyə,” sözləri əlavə edilmişdir.
     5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 15.2-ci bəndində “Nazirliyə, Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyindəki dövlət qoruqlarının ərazilərində Agentliyə, “İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqları ərazilərində İdarəyə” sözləri “aidiyyəti üzrə dövlət qurumlarına” sözləri ilə əvəz edilmişdir.
-[^9]: 26 oktyabr 2020-ci il tarixli 424 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 15.3-cü bəndə (hər iki halda) ismin müvafiq hallarında “Nazirlik” sözündən sonra ismin müvafiq hallarında “, Agentlik” sözü əlavə edilmişdir.
+[^10]: 26 oktyabr 2020-ci il tarixli 424 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 15.3-cü bəndə (hər iki halda) ismin müvafiq hallarında “Nazirlik” sözündən sonra ismin müvafiq hallarında “, Agentlik” sözü əlavə edilmişdir.
     5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mədəniyyət sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 15.3-cü bəndində “Nazirliyə, Agentliyə və İdarəyə təqdim” sözləri “Təqdim” sözü ilə, “Nazirlik, Agentlik və İdarə” sözləri “dövlət qurumları” sözləri ilə əvəz edilmişdir.
