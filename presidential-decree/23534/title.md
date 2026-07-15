@@ -138,20 +138,24 @@ QAYDASI
 2.8.11. valideynlərini itirmiş və valideyn himayəsindən məhrum olan uşaqların bir təhsil müəssisəsindən digərinə keçirilməsinə, ümumi orta təhsil alana qədər təhsilalma formasının dəyişdirilməsinə, istənilən təhsil müəssisəsindən kənar edilməsinə razılıq verir;
 2.8.12. Azərbaycan Respublikasının Mülki Məcəlləsinə və “Valideyn himayəsindən məhrum olmuş uşaqların sosial müdafiəsi haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, valideynlərini itirmiş və valideyn himayəsindən məhrum olan uşaqların əmlak hüquqlarının qorunmasını təmin edir; [^44]
 2.8.13. sosial xidmət müəssisələrində yerləşdirilən valideyn himayəsindən məhrum olan uşaqların saxlanmasına, tərbiyə və təhsilinə daim nəzarət edir, həmin müəssisələrin məzunlarının hüquqlarının qorunmasını təmin edir;[^45]
-2.8.14. valideynlərini itirmiş və valideyn himayəsindən məhrum olan yetkinlik yaşına çatmayanlar barəsində fərdi profilaktik işin aparılmasında iştirak edir. [^46]
+2.8.14. valideynlərini itirmiş və valideyn himayəsindən məhrum olan yetkinlik yaşına çatmayanlar barəsində fərdi profilaktik işin aparılmasında iştirak edir.[^46]
+2.9. Prokurorluq orqanı:[^47]
+2.9.1. Qanunla müəyyən edilmiş hallarda uşaqların hüquqlarını və qanuni mənafelərini məhkəmədə müdafiə edir, dövlət qurumlarına müraciət edir, məhkəmədə iddia qaldırır;
+2.9.2. uşaqlarla bağlı cinayət işləri və inzibati xəta haqqında işlər üzrə qanunla müəyyən edilmiş hallarda və qaydada qanunların icrasına nəzarəti həyata keçirir;
+2.9.3. Azərbaycan Respublikası Ailə Məcəlləsinin 72.2-ci və 116-1.5-ci maddələrinin birinci cümlələrinə uyğun olaraq, uşağın sağlamlığının və ya həyatının birbaşa təhlükədə olması ilə bağlı qəyyumluq və himayəçilik orqanlarının və Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məlumatlarına baxır və qanunda nəzərdə tutulmuş tədbirləri görür.
 3. Dövlət nəzarəti üzrə ümumi vəzifələr
-3.1. Bu Qaydanın 1.3-cü bəndində nəzərdə tutulmuş dövlət orqanlarının (qurumlarının) dövlət nəzarəti üzrə ümumi vəzifələri aşağıdakılardır:[^47]
+3.1. Bu Qaydanın 1.3-cü bəndində nəzərdə tutulmuş dövlət orqanlarının (qurumlarının) dövlət nəzarəti üzrə ümumi vəzifələri aşağıdakılardır:[^48]
 3.1.1. hər bir uşağın zəruri maddi və məişət şəraitində tərbiyə olunmasının, layiqli vətəndaş kimi formalaşmasının təmin edilməsinə yönələn dövlət siyasətini həyata keçirmək;
 3.1.2. Azərbaycan Respublikası qanunlarının uşaqların hüquqlarını qorumağa dair tələblərinin yerinə yetirilməsinə nəzarət etmək;
 3.1.3. uşaqların mənafeyinin üstün tutulmasına nəzarət etmək;
 3.1.4. uşaq hüquqlarının təmin edilməsində ayrı-seçkiliyin yolverilməzliyinə nəzarət etmək;
 3.1.5. uşaqların müraciət etmək hüququnun təmin edilməsinə nəzarət etmək;
 3.1.6. uşaqların normal şəraitdə fiziki, əqli və mənəvi cəhətdən inkişaf etməsi üçün sağlam və təhlükəsiz mühit yaradılması istiqamətində tədbirlər görmək;
-3.1.7. uşaq hüquqlarının təmin edilməsi vəziyyətinə dair illik məlumatlar hazırlamaq;[^48]
+3.1.7. uşaq hüquqlarının təmin edilməsi vəziyyətinə dair illik məlumatlar hazırlamaq;[^49]
 3.1.8. uşaq hüquqlarının təmin edilməsi vəziyyətinin araşdırılmasına dair monitorinqlər aparılmasında iştirak etmək;
 3.1.9. uşaq problemlərinin həlli istiqamətində təhlillər, tədqiqatlar aparmaq.
 4. Uşaq hüquqlarının həyata keçirilməsinə ümumi dövlət nəzarəti və onun formaları
-4.1. Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarətinin səmərəliliyi, nəzarətin mərkəzləşdirilməsi və nəzarətedici dövlət orqanlarının (qurumlarının) fəaliyyətinin əlaqələndirilməsi məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti yanında uşaq hüquqlarının müdafiəsi üzrə komissiya (bundan sonra – Komissiya):[^49]
+4.1. Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarətinin səmərəliliyi, nəzarətin mərkəzləşdirilməsi və nəzarətedici dövlət orqanlarının (qurumlarının) fəaliyyətinin əlaqələndirilməsi məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti yanında uşaq hüquqlarının müdafiəsi üzrə komissiya (bundan sonra – Komissiya):[^50]
 4.1.1. uşaq hüquqlarının təmin edilməsi vəziyyətinə dair ölkə üzrə illik hesabatı təhlil edir, nəticələrini qiymətləndirir;
 4.1.2. uşaqların vəziyyətinə dair müzakirələr keçirir;
 4.1.3. uşaq hüquqlarının təmin edilməsi sahəsində hazırlanmış dövlət proqramlarına, milli fəaliyyət planlarına, irihəcmli layihələrə dair rəy bildirir;
@@ -160,10 +164,10 @@ QAYDASI
 4.2. Uşaq hüquqlarının həyata keçirilməsinə ümumi dövlət nəzarəti aşağıdakı formalarda həyata keçirilir:
 4.2.1. uşaq hüquqlarının həyata keçirilməsinə nəzarət edən dövlət orqanlarının (qurumlarının) fəaliyyətinin qiymətləndirilməsi;
 4.2.2. monitorinqlərin keçirilməsi.
-5. Uşaq hüquqlarının həyata keçirilməsinin bütün sahələrdə təmin edilməsi vəziyyətinin monitorinqi[^50]
+5. Uşaq hüquqlarının həyata keçirilməsinin bütün sahələrdə təmin edilməsi vəziyyətinin monitorinqi[^51]
 5.1. Uşaq hüquqlarının həyata keçirilməsinin bütün sahələrdə təmin edilməsi vəziyyətinin monitorinqi məqsədilə bu Qaydanın 1.3-cü bəndində nəzərdə tutulmuş dövlət orqanları (qurumları), həmçinin bu Qaydanın 5.2-ci bəndində göstərilmiş meyarlarda nəzərdə tutulan digər dövlət orqanları (qurumları) fəaliyyət istiqamətləri üzrə həmin meyarlara uyğun olaraq, cari il üçün uşaq hüquqlarının təmin edilməsi vəziyyətinə dair illik məlumatları (göstəricilər əvvəlki illə müqayisəli şəkildə olmaqla) növbəti il yanvarın 15-dək Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsinə təqdim edirlər.
 5.2. Uşaq hüquqlarının həyata keçirilməsinin bütün sahələrdə təmin edilməsi vəziyyətinin monitorinqi üzrə meyarlar Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən olunur.
-5.3. Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi bu Qaydanın 5.1-ci bəndinə uyğun olaraq təqdim edilmiş məlumatları ümumiləşdirərək, uşaq hüquqlarının təmin edilməsi vəziyyətinə dair ölkə üzrə illik hesabatın hazırlanmasını təmin edir.[^51]
+5.3. Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi bu Qaydanın 5.1-ci bəndinə uyğun olaraq təqdim edilmiş məlumatları ümumiləşdirərək, uşaq hüquqlarının təmin edilməsi vəziyyətinə dair ölkə üzrə illik hesabatın hazırlanmasını təmin edir.[^52]
 5.4. Uşaq hüquqlarının təmin edilməsi vəziyyətinə dair ölkə üzrə illik hesabat Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi tərəfindən Komissiyanın sədrinə təqdim edilir. Hesabata, həmçinin Komissiyanın keçirdiyi monitorinqlər və onların nəticələri barədə məlumat daxil edilir.
 5.5. Komissiyanın iclasında uşaq hüquqlarının təmin edilməsi vəziyyətinə dair ölkə üzrə illik hesabat barədə Komissiya sədrinin məruzəsi dinlənilir.
 5.6. Uşaq hüquqlarının təmin olunması vəziyyətinə dair ölkə üzrə illik hesabat Komissiyanın iclasında təhlil edilir və Komissiyanın Əsasnaməsində müəyyən edilmiş səsvermə proseduruna uyğun olaraq həmin hesabat barədə yekun rəy qəbul edilir. Yekun rəydə həmin il üzrə uşaq hüquqlarının təmin edilməsi vəziyyəti qiymətləndirilir və növbəti ildə görülməsi zəruri hesab edilən tədbirlər nəzərdə tutulur.
@@ -171,25 +175,25 @@ QAYDASI
 5.8. Uşaq hüquqlarının təmin edilməsi vəziyyətinə dair ölkə üzrə illik hesabat və həmin hesabat barədə Komissiyanın yekun rəyi Komissiyanın sədri tərəfindən Azərbaycan Respublikasının Prezidentinə təqdim edilir.
 6. Monitorinqlərin keçirilmə qaydası
 6.1. Monitorinqlər aşağıdakı müəssisələrdə, bu Qaydaya uyğun olaraq, Komissiyanın qərarı əsasında keçirilir:
-6.1.1. sosial xidmət müəssisələrində;[^52]
+6.1.1. sosial xidmət müəssisələrində;[^53]
 6.1.2. təhsil müəssisələrində;
 6.1.3. açıq və qapalı tipli xüsusi təlim-tərbiyə müəssisələrində;
 6.1.4. yetkinlik yaşına çatmayanların tərbiyə müəssisələrində;
-6.1.5. tibb müəssisələrində;[^53]
+6.1.5. tibb müəssisələrində;[^54]
 6.1.6. yetkinlik yaşına çatmayanlar üçün müvəqqəti təcridetmə mərkəzlərində;
-6.1.7. digər dövlət və qeyri-dövlət uşaq müəssisələrində.[^54]
+6.1.7. digər dövlət və qeyri-dövlət uşaq müəssisələrində.[^55]
 6.2. Monitorinqlər dövri və növbədənkənar keçirilir.
 6.3. Dövri monitorinqlər ildə bir dəfə keçirilir. Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi hər il növbəti il üzrə monitorinqlərin keçiriləcəyi müəssisə və təşkilatların siyahısını və keçirilmə rejimini baxılmaq və təsdiq olunmaq üçün Komissiyaya təqdim edir. Komissiya məsələ ilə bağlı müvafiq qərar qəbul edir.
 6.4. Növbədənkənar monitorinqlər Komissiyaya bu Qaydanın 6.1-ci bəndində göstərilmiş hər hansı bir müəssisə və ya təşkilatda uşaq hüquqlarının ciddi və ya müntəzəm pozulması halları haqqında əsaslandırılmış məlumat daxil olduqda və ya bu Qaydanın 5.7-ci bəndində nəzərdə tutulmuş hallarda keçirilir. Komissiyaya bu Qaydanın 6.1-ci bəndində göstərilmiş hər hansı bir müəssisə və ya təşkilatda uşaq hüquqlarının ciddi və ya müntəzəm pozulması halları haqqında əsaslandırılmış məlumat daxil olduqda, Komissiyanın növbədənkənar iclası keçirilir və məlumatın etibarlılığı təsdiq edildikdə, növbədənkənar monitorinqin keçirilməsi haqqında qərar qəbul edilir.
-6.5. Hər il yanvar ayının 15-dək Komissiya həmin il üçün monitorinqlərin keçirilməsi üzrə tərkibi 10 nəfərdən çox olmamaq şərti ilə ekspertlər qrupu təşkil edir. Monitorinqlərin keçirilməsi üzrə ekspertlər qrupunun tərkibinə Komissiyada təmsil olunan dövlət orqanlarının (qurumlarının) nümayəndələri, müstəqil ekspertlər, hüquq müdafiəçiləri, qeyri-hökumət təşkilatlarının nümayəndələri daxil edilirlər. Monitorinqlərin keçirilməsi barədə Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkilinə (ombudsmana) məlumat verilir. Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkilinin (ombudsmanın) nümayəndələri monitorinqlərin keçirilməsində iştirak edə bilərlər.[^55]
+6.5. Hər il yanvar ayının 15-dək Komissiya həmin il üçün monitorinqlərin keçirilməsi üzrə tərkibi 10 nəfərdən çox olmamaq şərti ilə ekspertlər qrupu təşkil edir. Monitorinqlərin keçirilməsi üzrə ekspertlər qrupunun tərkibinə Komissiyada təmsil olunan dövlət orqanlarının (qurumlarının) nümayəndələri, müstəqil ekspertlər, hüquq müdafiəçiləri, qeyri-hökumət təşkilatlarının nümayəndələri daxil edilirlər. Monitorinqlərin keçirilməsi barədə Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkilinə (ombudsmana) məlumat verilir. Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkilinin (ombudsmanın) nümayəndələri monitorinqlərin keçirilməsində iştirak edə bilərlər.[^56]
 6.6. Növbədənkənar monitorinqin keçirilməsi tarixinə üç iş günü qalmış Komissiyanın qərarının surəti, dövri monitorinqin keçirilməsi tarixinə üç iş günü qalmış Komissiyanın bu Qaydanın 6.3-cü bəndində nəzərdə tutulmuş qərarından monitorinq keçiriləcək müəssisə və ya təşkilata dair çıxarış monitorinq keçiriləcək müəssisə və ya təşkilata və onun tabe olduğu quruma göndərilir.
-6.6-1. Monitorinqlər keçirilərkən Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələblər nəzərə alınır.[^56]
+6.6-1. Monitorinqlər keçirilərkən Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələblər nəzərə alınır.[^57]
 6.7. Monitorinqin nəticələri monitorinqlərin keçirilməsi üzrə ekspertlər qrupunun üzvləri və monitorinq keçirilmiş müəssisə və ya təşkilatın rəhbəri tərəfindən iki nüsxədə imzalanan aktla rəsmiləşdirilir. Aktın bir nüsxəsi müəssisə və ya təşkilatın rəhbərinə, digər nüsxəsi Komissiyaya təqdim edilir.
 6.8. Keçirilmiş monitorinqlər nəticəsində uşaq hüquqlarının pozulması halları aşkar edildikdə, Komissiya:
-6.8.1. aşkar edilmiş nöqsanların aradan qaldırılması ilə bağlı müvafiq tədbirlər görülməsinə dair əlaqədar dövlət orqanlarına (qurumlarına) tövsiyələr verilməsi və (və ya);[^57]
+6.8.1. aşkar edilmiş nöqsanların aradan qaldırılması ilə bağlı müvafiq tədbirlər görülməsinə dair əlaqədar dövlət orqanlarına (qurumlarına) tövsiyələr verilməsi və (və ya);[^58]
 6.8.2. aşkar edilmiş hallar barədə hüquq mühafizə orqanlarına məlumat təqdim edilməsi barəsində qərar qəbul edir.
 7. Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı
-7.1. Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti və dövlət orqanları (qurumları) tərəfindən uşaq problemlərinin əlaqəli şəkildə çevik həllinin təşkili məqsədi ilə uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı fəaliyyət göstərir.[^58]
+7.1. Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti və dövlət orqanları (qurumları) tərəfindən uşaq problemlərinin əlaqəli şəkildə çevik həllinin təşkili məqsədi ilə uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı fəaliyyət göstərir.[^59]
 7.2. Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı bu Qaydanın 1.3-cü bəndində nəzərdə tutulmuş dövlət orqanlarının (qurumlarının) istifadəçisi olduğu xüsusi proqramla təchiz edilmiş sistemdir.
 7.3. Bu Qaydanın 1.3-cü bəndində nəzərdə tutulmuş dövlət orqanları (qurumları) uşaqlara dair hər bir müraciətin və müraciət üzrə aparılan icraat prosesinin müraciətin qəbul edildiyi və icraatın başlandığı gün bu Qaydanın 7.2-ci bəndində nəzərdə tutulmuş sistemdə qeyd edilməsini təmin etməyə borcludurlar.
 7.4. Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi tərəfindən təşkil edilir.
@@ -212,7 +216,8 @@ QAYDASI
 15. 25 aprel 2025-ci il tarixli 378 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Azərbaycan” qəzeti, 27 aprel 2025-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 345)
 16. 28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 noyabr 2025-ci il, “Azərbaycan” qəzeti, 29 noyabr 2025-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1036)
 17. 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2026-cı il, “Azərbaycan” qəzeti, 10 yanvar 2026-cı il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 24)
-18. 15 aprel 2026-cı il tarixli 644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 aprel 2026-cı il, “Azərbaycan” qəzeti, 16 aprel 2026-cı il, № 64)
+18. 15 aprel 2026-cı il tarixli 644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 aprel 2026-cı il, “Azərbaycan” qəzeti, 16 aprel 2026-cı il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 308)
+19. 15 iyul 2026-cı il tarixli 721 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2026-cı il, “Xalq” qəzeti, 16 iyul 2026-cı il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 643)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 1.3-cü bəndinə “İdman Nazirliyi,” sözlərindən sonra “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi, İcbari Tibbi Sığorta üzrə Dövlət Agentliyi,” sözləri əlavə edilmişdir.
@@ -289,28 +294,29 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^44]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 2.8.12-ci yarımbəndində “Valideynlərini itirmiş və valideyn” sözləri “Valideyn” sözü ilə əvəz edilmişdir və həmin yarımbəndindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
 [^45]: 13 iyun 2022-ci il tarixli 1715 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 2.8.13-cü yarımbəndində “tərbiyə, müalicə və əhalinin sosial müdafiəsi müəssisələrində və digər analoji müəssisələrdə” sözləri “sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
 [^46]: 9 yanvar 2026-cı il tarixli 575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 2.8.14-cü yarımbəndindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.
-[^47]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 3.1-ci bəndinin birinci abzasına “orqanlarının” sözündən sonra “(qurumlarının)” sözü əlavə edilmişdir.
-[^48]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 3.1.7-ci yarımbəndində “hesabatlar” sözü “məlumatlar” sözü ilə əvəz edilmişdir.
-[^49]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 4.1-ci bəndinin birinci abzasına və 4.2.1-ci yarımbəndinə “orqanlarının” sözündən sonra “(qurumlarının)” sözü əlavə edilmişdir.
+[^47]: 15 iyul 2026-cı il tarixli 721 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 2-ci hissəsinə yeni məzmunda 2.9-cu bənd əlavə edilmişdir.
+[^48]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 3.1-ci bəndinin birinci abzasına “orqanlarının” sözündən sonra “(qurumlarının)” sözü əlavə edilmişdir.
+[^49]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 3.1.7-ci yarımbəndində “hesabatlar” sözü “məlumatlar” sözü ilə əvəz edilmişdir.
+[^50]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 4.1-ci bəndinin birinci abzasına və 4.2.1-ci yarımbəndinə “orqanlarının” sözündən sonra “(qurumlarının)” sözü əlavə edilmişdir.
     28 noyabr 2025-ci il tarixli 538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 4.1-ci bəndin birinci abzasında “Yetkinlik Yaşına Çatmayanların İşləri və Hüquqlarının Müdafiəsi üzrə Komissiya” sözləri “uşaq hüquqlarının müdafiəsi üzrə komissiya” sözləri ilə əvəz edilmişdir.
-[^50]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 5-ci hissəsinin adı, 5.1-ci və 5.2-ci bəndləri yeni redaksiyada verilmişdir.
+[^51]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 5-ci hissəsinin adı, 5.1-ci və 5.2-ci bəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5. Uşaq hüquqlarının həyata keçirilməsinə nəzarət edən dövlət orqanlarının fəaliyyətinin qiymətləndirilməsi
     5.1. Komissiyada təmsil olunan dövlət orqanları həmin dövlət orqanlarının Azərbaycan Respublikasının qanunları əsasında müəyyən olunmuş fəaliyyət istiqamətləri üzrə cari il üçün uşaq hüquqlarının təmin edilməsi vəziyyətinə dair illik hesabat hazırlayır və növbəti il yanvar ayının 15-dək Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsinə təqdim edirlər.
     5.2. Bu Qaydanın 5.1-ci bəndində nəzərdə tutulmuş illik hesabatda uşaq hüquqlarının pozulmasına dair müraciətlər barədə ətraflı məlumat verilir, pozuntu halları və onların statistikası göstərilir.
-[^51]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 5.3-cü bəndində “hesabatları” sözü “məlumatları” sözü ilə əvəz edilmişdir.
-[^52]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.1.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^52]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 5.3-cü bəndində “hesabatları” sözü “məlumatları” sözü ilə əvəz edilmişdir.
+[^53]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.1.1-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     6.1.1. uşaq evlərində və internat-məktəblərdə;
-[^53]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.1.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^54]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.1.5-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     6.1.5. yetkinlik yaşına çatmayanlar üçün ixtisaslaşdırılmış sosial reabilitasiya müəssisələrində, habelə yetkinlik yaşına çatmayanlara və onların ailələrinə sosial xidmət göstərən digər müəssisə və xidmətlərdə;
-[^54]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.1.7-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^55]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.1.7-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
     24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.1.7-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     6.1.7. yetkinlik yaşına çatmayanlar üçün tibb müəssisələrində.
-[^55]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.5-ci bəndinin ikinci cümləsinə “orqanlarının” sözündən sonra “(qurumlarının)” sözü əlavə edilmişdir.
+[^56]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.5-ci bəndinin ikinci cümləsinə “orqanlarının” sözündən sonra “(qurumlarının)” sözü əlavə edilmişdir.
     15 aprel 2026-cı il tarixli 644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.5-ci bəndinə yeni məzmunda üçüncü və dördüncü cümlələr əlavə edilmişdir.
-[^56]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”na yeni məzmunda 6.6-1-ci bənd əlavə edilmişdir.
-[^57]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.8.1-ci yarımbəndinə “orqanlarına” sözündən sonra “(qurumlarına)” sözü əlavə edilmişdir.
-[^58]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 7.1–7.3-cü bəndlərinə ismin müvafiq hallarında “orqanları” sözündən sonra ismin müvafiq hallarında “(qurumları)” sözü əlavə edilmişdir.
+[^57]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”na yeni məzmunda 6.6-1-ci bənd əlavə edilmişdir.
+[^58]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 6.8.1-ci yarımbəndinə “orqanlarına” sözündən sonra “(qurumlarına)” sözü əlavə edilmişdir.
+[^59]: 24 dekabr 2024-cü il tarixli 264 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 7.1–7.3-cü bəndlərinə ismin müvafiq hallarında “orqanları” sözündən sonra ismin müvafiq hallarında “(qurumları)” sözü əlavə edilmişdir.

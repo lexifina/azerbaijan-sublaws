@@ -1,0 +1,12 @@
+Azərbaycan Respublikası Prezidentinin 2012-ci il 8 may tarixli 626 nömrəli Fərmanı ilə təsdiq edilmiş “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Uşaq hüquqları haqqında” Azərbaycan Respublikasının 2026-cı il 3 mart tarixli 371-VIIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın təsdiq edilməsi haqqında” 2012-ci il 8 may tarixli 626 nömrəli Fərmanında və “Azərbaycan Respublikasının Uşaqlara dair 2020–2030-cu illər üçün Strategiyası”nın təsdiq edilməsi haqqında” 2020-ci il 2 iyun tarixli 2073 nömrəli Sərəncamında dəyişiklik edilməsi və “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1998-ci il 24 avqust tarixli 761 nömrəli Fərmanının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 15 aprel tarixli 644 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2012-ci il 8 may tarixli 626 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 5, maddə 419 (Cild I); 2024, № 1, maddə 21, № 4, maddə 393, № 6 (I kitab), maddə 667, № 12 (II kitab), maddə 1370; 2025, № 4 (I kitab), maddə 345, № 11, maddə 1036; 2026, № 1, maddə 24, № 4, maddə 308) ilə təsdiq edilmiş “Uşaq hüquqlarının həyata keçirilməsinə dövlət nəzarəti Qaydası”nın 2-ci hissəsinə aşağıdakı məzmunda 2.9-cu bənd əlavə edilsin:
+“2.9. Prokurorluq orqanı:
+2.9.1. Qanunla müəyyən edilmiş hallarda uşaqların hüquqlarını və qanuni mənafelərini məhkəmədə müdafiə edir, dövlət qurumlarına müraciət edir, məhkəmədə iddia qaldırır;
+2.9.2. uşaqlarla bağlı cinayət işləri və inzibati xəta haqqında işlər üzrə qanunla müəyyən edilmiş hallarda və qaydada qanunların icrasına nəzarəti həyata keçirir;
+2.9.3. Azərbaycan Respublikası Ailə Məcəlləsinin 72.2-ci və 116-1.5-ci maddələrinin birinci cümlələrinə uyğun olaraq, uşağın sağlamlığının və ya həyatının birbaşa təhlükədə olması ilə bağlı qəyyumluq və himayəçilik orqanlarının və Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məlumatlarına baxır və qanunda nəzərdə tutulmuş tədbirləri görür.”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 15 iyul 2026-cı il
+№ 721
