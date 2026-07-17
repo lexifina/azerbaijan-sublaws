@@ -11610,17 +11610,17 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 1 | 2 | 3 | 4
  | AYAQQABI, GETRLƏR VƏ ANALOJİ MƏMULATLAR; ONLARIN DETALLARI
 6401 | Atlığı və üstü rezindən və ya plastmasdan olan, üstü altlığa sapla, şpilka, mıxla, vintlə, pərçimlə, hər hansı bir digər analoji üsulla bərkidilməmiş və birləşdirilməmiş su keçirməyən ayaqqabı:[^678]
-6401 10 000 0 | – qoruyucu metal burunaltılı ayaqqabı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^679]
+6401 10 000 0 | – qoruyucu metal burunaltılı ayaqqabı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^679]
  | – digər ayaqqabı:
 6401 92 | – – topuğu örtən, lakin dizi örtməyən:
 6401 92 100[^680] | – – – üstü rezindən olan
-6401 92 100 1 | – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6401 92 100 1 | – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6401 92 100 9 | – – – – digər | cüt | 15
 6401 92 900[^681] | – – – üstü plastmasdan olan
-6401 92 900 1 | – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6401 92 900 1 | – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6401 92 900 9 | – – – – digər | cüt | 15
 6401 99 000[^682] | – – digər
-6401 99 000 1 | – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6401 99 000 1 | – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6401 99 000 9 | – – – digər | cüt | 15
 6402 | Altlığı və üstü rezindən və ya plastmasdan olan digər ayaqqabı:
  | – idman ayaqqabısı:
@@ -11631,28 +11631,28 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 6402 20 000 0 | – kəmərçiklərdən və ya zolaqlardan olan üstü altlığa pərçimlərlə bərkidilmiş ayaqqabı | cüt | 15
  | – digər ayaqqabı:
 6402 91 | – – topuğu örtən:
-6402 91 100 0 | – – – qoruyucu metal burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^683]
+6402 91 100 0 | – – – qoruyucu metal burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^683]
 6402 91 900[^684] | – – – digər
-6402 91 900 1 | – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6402 91 900 1 | – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6402 91 900 9 | – – – – digər | cüt | 15
 6402 99 | – – digər:
-6402 99 050 0 | – – – qoruyucu metal burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^685]
+6402 99 050 0 | – – – qoruyucu metal burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^685]
  | – – – digər:
 6402 99 100[^686] | – – – – üstü rezindən olan
-6402 99 100 1 | – – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6402 99 100 1 | – – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6402 99 100 9 | – – – – – digər | cüt | 15
  | – – – – üstü plastmasdan olan:
  | – – – – – üzü kəmərciklərdən ibarət olan və ya üzündə bir və ya bir neçə dəlik olan ayaqqabı:
 6402 99 310 0 | – – – – – – altlığın və dabanın hündürlüyü 3 sm-dən çox olan | cüt | 15
 6402 99 390[^687] | – – – – – – digər
-6402 99 390 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6402 99 390 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6402 99 390 9 | – – – – – – – digər | cüt | 15
 6402 99 500 0 | – – – – – otaq tufliləri və digər ev ayaqqabısı | cüt | 15
  | – – – – – digər, içliyinin uzunluğu:
 6402 99 910 0 | – – – – – – 24 sm-dən az olan | cüt | 15
  | – – – – – – 24 sm və ya çox olan:
 6402 99 930[^688] | – – – – – – – qadın və ya kişi ayaqqabısı kimi eyniləşdirilməsi mümkün olmayan ayaqqabı
-6402 99 930 1 | – – – – – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6402 99 930 1 | – – – – – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6402 99 930 9 | – – – – – – – – digər | cüt | 15
  | – – – – – – – digər:
 6402 99 960 0 | – – – – – – – – kişilər üçün | cüt | 15
@@ -11662,7 +11662,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 6403 12 000 0 | – – xizək çəkmələri, qaçış xizək çəkmələri və snoubord üçün çəkmələr | cüt | 15
 6403 19 000 0 | – – digər | cüt | 15
 6403 20 000 0 | – altlığı təbii dəridən və üstü ayağın üst tərəfindən keçərək pəncənin baş barmağını sarıyan təbii dəri kəmərciklərindən olan ayaqqabı | cüt | 15
-6403 40 000 0 | – qoruyucu metal burunaltlılı digər ayaqqabı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^689]
+6403 40 000 0 | – qoruyucu metal burunaltlılı digər ayaqqabı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)[^689]
  | – altlığı təbii dəridən olan digər ayaqqabı:
 6403 51 | – – topuğu örtən:
 6403 51 050 0 | – – – taxta altlıqlı və ya platformalı, daxili içliksiz | cüt | 15
@@ -11701,7 +11701,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 6403 91 110 0 | – – – – – 24 sm-dən az olan | cüt | 15
  | – – – – – 24 sm və ya çox olan:
 6403 91 130[^690] | – – – – – – qadın və ya kişi ayaqqabısı kimi eyniləşdirilməsi mümkün olmayan ayaqqabı
-6403 91 130 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6403 91 130 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6403 91 130 9 | – – – – – – – digər | cüt | 15
  | – – – – – – digər:
 6403 91 160 0 | – – – – – – – kişilər üçün | cüt | 15
@@ -11710,7 +11710,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 6403 91 910 0 | – – – – – 24 sm-dən az olan | cüt | 15
  | – – – – – 24 sm və ya çox olan:
 6403 91 930[^691] | – – – – – – qadın və ya kişi ayaqqabısı kimi eyniləşdirilməsi mümkün olmayan ayaqqabı
-6403 91 930 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6403 91 930 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6403 91 930 9 | – – – – – – – digər | cüt | 15
  | – – – – – – digər:
 6403 91 960 0 | – – – – – – – kişilər üçün | cüt | 15
@@ -11724,7 +11724,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 6403 99 310 0 | – – – – – – 24 sm-dən az olan | cüt | 15
  | – – – – – – 24 sm və ya çox olan:
 6403 99 330[^692] | – – – – – – – qadın və ya kişi ayaqqabısı kimi eyniləşdirilməsi mümkün olmayan ayaqqabı
-6403 99 330 1 | – – – – – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6403 99 330 1 | – – – – – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6403 99 330 9 | – – – – – – – – digər | cüt | 15
  | – – – – – – – digər:
 6403 99 360 0 | – – – – – – – – kişilər üçün | cüt | 15
@@ -11734,7 +11734,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 6403 99 910 0 | – – – – – 24 sm-dən az olan | cüt | 15
  | – – – – – 24sm və ya çox olan:
 6403 99 930[^693] | – – – – – – qadın və ya kişi ayaqqabısı kimi eyniləşdirilməsi mümkün olmayan ayaqqabı
-6403 99 930 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)
+6403 99 930 1 | – – – – – – – qoruyucu burunaltılı | cüt | 15 (31.07.2028-ci il tarixinədək 1 cüt üçün 9 ABŞ dolları)
 6403 99 930 9 | – – – – – – – digər | cüt | 15
  | – – – – – – digər:
 6403 99 960 0 | – – – – – – – kişilər üçün | cüt | 15
@@ -19718,6 +19718,7 @@ Kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (g
 77. 27 aprel 2026-cı il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 aprel 2026-cı il, “Xalq” qəzeti, 29 aprel 2026-cı il, № 73)
 78. 1 may 2026-cı il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 may 2026-cı il, “Xalq” qəzeti, 14 may 2026-cı il, № 84)
 79. 12 may 2026-cı il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2026-cı il, “Xalq” qəzeti, 16 may 2026-cı il, № 86)
+80. 15 iyul 2026-cı il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 iyul 2026-cı il, “Xalq” qəzeti, 22 iyul 2026-cı il, № 128)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 noyabr 2018-ci il tarixli 476 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 0207 11 100 0, 0207 11 300 0, 0207 11 900 0, 0207 12 100 0, 0207 12 900 0, 0207 13 100 0, 0207 13 200 0, 0207 13 300 0, 0207 13 400 0, 0207 13 500 0, 0207 13 600 0, 0207 13 700 0, 0207 13 910 0, 0207 13 990 0, 0207 14 100 0, 0207 14 200 0, 0207 14 300 0, 0207 14 400 0, 0207 14 500 0, 0207 14 600 0, 0207 14 700 0, 0207 14 910 0, 0207 14 990 0, 0407 21 000 0, 0407 90 100 0, 0407 90 900 0, 0702 00 000 0, 0703 10 190 0, 0703 10 900 0, 0707 00 050 0, 0707 00 900 0, 0802 21 000 0, 0802 22 000 0, 0806 10 100 0, 0806 10 900 0, 0808 10 100 0, 0808 10 800 0, 0808 30 100 0, 0808 30 900 0, 0810 70 000 0, 2009 12 000 0, 2009 21 000 0, 2009 31 110 0, 2009 31 190 0, 2009 31 510 0, 2009 31 590 0, 2009 31 910 0, 2009 31 990 0, 2009 41 920 0, 2009 41 990 0, 2009 50 100 0, 2009 50 900 0, 2009 61 100 0, 2009 61 900 0, 2009 71 200 0, 2009 71 990 0, 2202 99 190 1, 2508 10 000 0, 2520 10 000 0, 2523 10 000 0, 2523 29 000 0, 2523 30 000 0, 2523 90 000 0, 6809 11 000 0, 6809 19 000 0, 6810 11 100 0, 6810 11 900 0, 6810 19 000 0, 6901 00 000 0, 6902 10 000 0, 6902 20 100 0, 6902 20 910 0, 6902 20 990 0, 6902 90 000 0, 6904 10 000 0 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “01.11.2018-ci il” sözləri “15.12.2019-cu il” sözləri ilə, 0407 11 000 0 alt yarımmövqeyinə aid sətrin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “0” rəqəmi “0 (15.12.2019-cu il tarixinədək 1000 ədəd 100 ABŞ dolları)” sözləri ilə, 6907 21 900 0, 6907 22 900 0, 6907 23 900 0, 6907 30 900 0, 6907 40 900 0 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “15 (01.11.2018-ci il tarixinədək 1m² 2 ABŞ dolları)” sözləri “15 (15.12.2019-cu il tarixinədək 15 faiz, lakin 1m²-ə 2 ABŞ dollarından az olmamaqla)” sözləri ilə və 6907 21 100 0, 6907 22 100 0, 6907 23 100 0, 6907 30 100 0, 6907 40 100 0 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “15” rəqəmi “15 (15.12.2019-cu il tarixinədək 15 faiz, lakin 1m²-ə 2 ABŞ dollarından az olmamaqla)” sözləri ilə əvəz edilmişdir.
@@ -20833,6 +20834,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     6 fevral 2026-cı il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 6307 90 980 9 alt yarımmövqeyinə aid sətrin ikinci sütununda “- - - - digərləri” sözü “- - - - - digərləri” sözü ilə əvəz edilmişdir.
 [^678]: 6 fevral 2026-cı il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 6401 mal mövqeyinə aid sətrin ikinci sütununda “birləşdirilməniş” sözü “birləşdirilməmiş” sözü ilə əvəz edilmişdir.
 [^679]: 15 oktyabr 2024-cü il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 6401 10 000 0 alt yarımmövqelərinə aid sətirin “Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “15” rəqəmləri “15 (30.06.2026-cı il tarixinədək 1 cüt üçün 9 ABŞ dolları)” sözləri ilə əvəz edilmişdir.
+    15 iyul 2026-cı il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 6401 10 000 0, 6401 92 100 1, 6401 92 900 1, 6401 99 000 1, 6402 91 100 0, 6402 91 900 1, 6402 99 050 0, 6402 99 100 1, 6402 99 390 1, 6402 99 930 1, 6403 40 000 0, 6403 91 130 1, 6403 91 930 1, 6403 99 330 1 və 6403 99 930 1 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “30.06.2026-cı il” sözləri “31.07.2028-ci il” sözləri ilə əvəz edilmişdir.
 [^680]: 7 oktyabr 2025-ci il tarixli 293 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 6401 92 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     6401 92 100 0 | – – – üstü rezindən olan | cüt | 15
