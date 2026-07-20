@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin kollegiyasının tərkibi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2005-ci il 20 aprel tarixli 226 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi haqqında Əsasnamə”nin 20-ci hissəsinə uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin kollegiya üzvlərinin sayı 13 (on üç) nəfərdən ibarət müəyyənləşdirilsin və aşağıdakı tərkibdə təsdiq edilsin:[^1]
+1. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin kollegiya üzvlərinin sayı 14 (on dörd) nəfərdən ibarət müəyyənləşdirilsin və aşağıdakı tərkibdə təsdiq edilsin:[^1]
 Kollegiyanın sədri
 Azərbaycan Respublikasının kənd təsərrüfatı naziri
 Kollegiyanın üzvləri:[^2]
@@ -30,6 +30,7 @@ Bakı şəhəri, 5 oktyabr 2015-ci il
 5. 25 dekabr 2019-cu il tarixli 496 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 dekabr 2019-cu il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cı il, № 12, maddə 2077)
 6. 7 may 2021-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 514)
 7. 27 yanvar 2023-cü il tarixli 25 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 28 yanvar 2023-cü il, “Xalq” qəzeti, 31 yanvar 2023-cü il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 144)
+8. 20 iyul 2026-cı il tarixli 219 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyul 2026-cı il, “Xalq” qəzeti, 24 iyul 2026-cı il, № 130)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 iyul 2018-ci il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Kollegiyanın üzvləri” bölməsində “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Baş Dövlət Texniki Nəzarət Müfəttişliyinin” sözləri “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidmətinin” sözləri ilə əvəz edilmişdir.
@@ -52,6 +53,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Cümşüdov İmran Məhəmmədəli oğlu | - | Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin bitkiçilik şöbəsinin müdiri
     Əbdüləliyev Qalib Hümmət oğlu | - | Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin heyvandarlığın inkişafı şöbəsinin müdiri
     23 may 2019-cu il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin birinci abzasında “15 (on beş)” sözləri “13 (on üç)” sözləri ilə əvəz edilmişdir.
+    20 iyul 2026-cı il tarixli 219 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin birinci abzasında “13 (on üç)” sözləri “14 (on dörd)” sözləri ilə əvəz edilmişdir.
 [^2]: 23 may 2019-cu il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Kollegiyanın üzvləri” bölməsində “Dövlət Fitosanitar Xidmətinin” sözləri “Aqrar Xidmətlər Agentliyinin” sözləri ilə və “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Baytarlıq Xidmətinin rəisi” sözləri “Aqrar Elm və İnnovasiya Mərkəzinin direktoru” sözləri ilə əvəz edilmişdir və “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidmətinin rəisi” və “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidmətinin rəisi” sözləri çıxarılmışdır.
 [^3]: 25 dekabr 2019-cu il tarixli 496 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Kollegiyanın üzvləri” bölməsində “rəisi” sözü “sədri” sözü ilə əvəz edilmişdir.
 [^4]: 7 may 2021-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “Kollegiyanın üzvləri” bölməsindən “Elm və” sözləri çıxarılmışdır.
