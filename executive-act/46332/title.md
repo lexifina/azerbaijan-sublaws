@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=blue style='tab-interval:35.4pt'>
 AZƏRBAYCAN RESPUBLİKASININ ƏDLİYYƏ NAZİRLİYİ
 KOLLEGİYA QƏRARI
 № 19-N
@@ -20,8 +21,8 @@ QAYDASI
 1.3. İcbari təlimdə özəl məhkəmə eksperti olmaq istəyən ali təhsilli şəxslər iştirak edə bilərlər.
 2. Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslərlə icbari təlimin keçirilməsi qaydası
 2.1. Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslərin icbari təlimi (bundan sonra – icbari təlim) Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyası (bundan sonra – Ədliyyə Akademiyası) tərəfindən bu Qaydaya uyğun olaraq il ərzində iki dəfədən az olmayaraq internet informasiya ehtiyatı vasitəsilə təşkil olunur.
-2.2. İcbari təlimin keçiriləcəyi vaxt barədə mediada, o cümlədən Azərbaycan Respublikası Ədliyyə Nazirliyinin (www.justice.gov.az) və Ədliyyə Akademiyasının (www.academy-justice.gov.az) rəsmi internet saytlarında təlimin başlanılmasına azı 10 (on) gün qalmış elan verilir. [^1]
-2.3. Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslər icbari təlimdə iştirak etmək üçün Ədliyyə Akademiyasının internet portalında (bundan sonra – portal) yerləşdirilmiş ərizə formasını (1 nömrəli Əlavə) doldururlar. Ərizəyə aşağıdakılar əlavə olunmalıdır:
+2.2. İcbari təlimin keçiriləcəyi vaxt barədə mediada, o cümlədən Azərbaycan Respublikası Ədliyyə Nazirliyinin (www.justice.gov.az) və Ədliyyə Akademiyasının (www.academy-justice.gov.az) rəsmi internet informasiya ehtiyatlarında təlimin başlanılmasına azı 10 (on) gün qalmış elan verilir. [^1]
+2.3. Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslər icbari təlimdə iştirak etmək üçün Ədliyyə Nazirliyinin və ya Ədliyyə Akademiyasının internet portalında (bundan sonra – portal) yerləşdirilmiş ərizə formasını (1 nömrəli Əlavə) doldururlar. Ərizəyə aşağıdakılar əlavə olunmalıdır: [^2]
 2.3.1. şəxsiyyəti təsdiq edən sənədin skan edilmiş surəti;
 2.3.2. ali təhsil haqqında sənədin notarial qaydada təsdiq olunan skan edilmiş surəti;
 2.3.3. 1 ədəd fotoşəklin (3x4 sm ölçüsündə) skan edilmiş surəti.
@@ -32,7 +33,7 @@ QAYDASI
 2.8. İcbari təlim aşağıda göstərilən şəxslər tərəfindən həyata keçirilir:
 2.8.1. dövlət məhkəmə ekspertizası idarələrinin azı 10 (on) il qulluq stajına malik olan ekspertləri;
 2.8.2. Ədliyyə Akademiyasının daimi heyətinin azı 5 (beş) il iş stajına malik olan elmi-pedaqoji işçiləri.
-2.9. Təlim qrupunda iştirak edən şəxslərin (təlimçilər istisna olmaqla) sayı 10 nəfərdən çox olmamalıdır.
+2.9. Təlim qrupunda iştirak edən şəxslərin (təlimçilər istisna olmaqla) sayı 10 nəfərdən çox olmamalıdır. [^3]
 2.10. Tədris prosesində tövsiyə olunan qanunvericilik, elmi, metodiki ədəbiyyat və informasiya materialları portalda yerləşdirilir.
 2.11. İcbari təlim interaktiv rejimdə elektron, telekommunikasiya, proqram-texniki vasitələr əsasında distant formada həyata keçirilir.
 2.12. İcbari təlim elektron tədris resurslarından (elektron dərsliklər, video dərsliklər, elektron tapşırıqlar) istifadə edilməklə sinxron (onlayn) və ansinxron (oflayn) rejimdə keçirilir.
@@ -51,6 +52,10 @@ Mən özəl məhkəmə ekspertizası fəaliyyəti ilə məşğul olmaq məqsədi
 İcbari təlimdə iştirak barədə S E R T İ F İ K A T № _______________ “____” “_________”“_____”-ci il ____________________________________________________________________________ (icbari təlimdə iştirak etmiş şəxsin soyadı, adı, atasının adı) Özəl məhkəmə eksperti qismində fəaliyyət göstərmək məqsədilə məhkəmə ekspertizası fəaliyyətinə dair qanunvericiliyin ümumi tələbləri, ekspert rəyinin tərtib edilməsi qaydaları və etik davranış kodeksinin müddəalarına dair _____ tarixdən _____ tarixədək Ədliyyə Akademiyasında icbari təlim kursunu bitirmişdir. Ədliyyə Akademiyasının rektoru _______________________________ (adı və soyadı)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 oktyabr 2023-cü il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310130010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 oktyabr 2023-cü il)
+2. 20 iyul 2026-cı il tarixli 3-16/1-KQ/11/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202607200011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 iyul 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 oktyabr 2023-cü il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310130010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 oktyabr 2023-cü il) ilə “Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslərlə icbari təlimin keçirilməsi Qaydası”nın 2.2-ci bəndində “kütləvi informasiya vasitələrində” və “səhifələrində” sözləri müvafiq olaraq “mediada” sözü və “saytlarında” sözləri ilə əvəz edilmişdir.
+    20 iyul 2026-cı il tarixli 3-16/1-KQ/11/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202607200011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 iyul 2026-cı il) ilə “Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslərlə icbari təlimin keçirilməsi Qaydası”nın 2.2-ci bəndində “saytlarında” sözü “informasiya ehtiyatlarında” sözləri ilə əvəz edilmişdir.
+[^2]: 20 iyul 2026-cı il tarixli 3-16/1-KQ/11/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202607200011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 iyul 2026-cı il) ilə “Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslərlə icbari təlimin keçirilməsi Qaydası”nın 2.3-cü bəndin birinci cümləsinə “üçün” sözündən sonra “Ədliyyə Nazirliyinin və ya” sözləri əlavə edilmişdir.
+[^3]: 20 iyul 2026-cı il tarixli 3-16/1-KQ/11/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202607200011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 iyul 2026-cı il) ilə “Özəl məhkəmə eksperti qismində fəaliyyət göstərmək istəyən şəxslərlə icbari təlimin keçirilməsi Qaydası”nın 2.9-cu bəndi ləğv edilmişdir.
