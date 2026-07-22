@@ -2,7 +2,7 @@ Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi am
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Yeni növ koronavirus (COVID-19) infeksiyası ilə mübarizə tədbirlərində iştirak edən tibb işçilərinin sosial müdafiəsinin gücləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 18 mart tarixli 1947 nömrəli Sərəncamına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi ambulator tibb məntəqələrində yeni növ koronavirus (COVID-19) infeksiyasına yoluxmuş xəstələrə ambulator-poliklinik yardım göstərən tibb işçilərinin əməkhaqlarına aylıq vəzifə (tarif) maaşının 3 misli məbləğində müddətli əlavə müəyyən edilsin.
-2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2026-cı il iyulun 1-dək olan müddət üçün ödənilir.[^1]
+2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2026-cı il oktyabrın 1-dək olan müddət üçün ödənilir.[^1]
 3. Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi Tibbi Ərazi Bölmələrini İdarəetmə Birliyi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə birlikdə bu Qərardan irəli gələn digər məsələləri həll etsinlər.[^2]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
@@ -37,7 +37,8 @@ Bakı şəhəri, 23 iyul 2020-ci il
 26. 21 iyul 2025-ci il tarixli 220 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 iyul 2025-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 724)
 27. 21 oktyabr 2025-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 oktyabr 2025-ci il, “Xalq” qəzeti, 23 oktyabr 2025-ci il, № 227, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 984)
 28. 19 yanvar 2026-cı il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 yanvar 2026-cı il, “Xalq” qəzeti, 23 yanvar 2026-cı il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 89)
-29. 6 may 2026-cı il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 may 2026-cı il, “Xalq” qəzeti, 8 may 2026-cı il, № 80)
+29. 6 may 2026-cı il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 may 2026-cı il, “Xalq” qəzeti, 8 may 2026-cı il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 455)
+30. 22 iyul 2026-cı il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 iyul 2026-cı il, “Xalq” qəzeti, 28 iyul 2026-cı il, № 132)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 noyabr 2020-ci il tarixli 461 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “oktyabrın 1-dək” sözləri “2021-ci il yanvarın 1-dək” sözləri ilə əvəz edilmişdir.
@@ -68,4 +69,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     21 oktyabr 2025-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “2025-ci il oktyabrın” sözləri “2026-cı il yanvarın” sözləri ilə əvəz edilmişdir.
     19 yanvar 2026-cı il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “yanvarın” sözü “aprelin” sözü ilə əvəz edilmişdir.
     6 may 2026-cı il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “aprelin” sözü “iyulun” sözü ilə əvəz edilmişdir.
+    22 iyul 2026-cı il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “iyulun” sözü “oktyabrın” sözü ilə əvəz edilmişdir.
 [^2]: 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissəsində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözlərindən sonra “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri əlavə edilmişdir.
