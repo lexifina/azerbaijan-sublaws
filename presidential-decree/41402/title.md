@@ -18,8 +18,10 @@ Bakı şəhəri, 8 fevral 2019-cu il
 № 525
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 11 fevral 2019-cu il tarixli 526 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 fevral 2019-cu il, № 34, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №2, maddə 225)
+22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 iyul 2026-cı il, “Xalq” qəzeti, 23 iyul 2026-cı il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 652)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 fevral 2019-cu il tarixli 526 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2. Müəyyən edilsin ki, Sosial Tədqiqatlar Mərkəzi (bundan sonra – Mərkəz) ictimai münasibətlərin inkişaf dinamikasını sistemli təhlil edən, bu sahədə mövcud tendensiyaları müəyyənləşdirən və dəyişiklikləri proqnozlaşdıran, həmin dəyişikliklərin cəmiyyətə mümkün təsirlərini araşdıran, müasir informasiya texnologiyaları və elmi yanaşmalar tətbiq edilməklə ictimai fikrin öyrənilməsini və sosial tədqiqatlar aparılmasını təmin edən, həyata keçirdiyi elmi-analitik təhlilin nəticələrini dövlət orqanlarına təqdim edən publik hüquqi şəxsdir.
+    22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.

@@ -18,8 +18,10 @@ Bakı şəhəri, 6 fevral 2019-cu il
 № 515
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 fevral 2019-cu il tarixli 530 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 20 fevral 2019-cu il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №2, maddə 229)
+2. 22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 iyul 2026-cı il, “Xalq” qəzeti, 23 iyul 2026-cı il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 652)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 fevral 2019-cu il tarixli 530 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2. Müəyyən edilsin ki, Beynəlxalq Münasibətlərin Təhlili Mərkəzi (bundan sonra – Mərkəz) dünyada və regionda baş verən prosesləri təhlil edən, Ermənistan–Azərbaycan Dağlıq Qarabağ münaqişəsinin müxtəlif aspektləri, beynəlxalq münasibətlər və təhlükəsizlik məsələləri ilə bağlı fundamental araşdırmalar aparan, bu məsələlərə dair ölkəmizin mövqeyinin beynəlxalq ictimai, siyasi və akademik dairələrə çatdırılmasında iştirak edən, Azərbaycanın dövlət orqanlarını həyata keçirdiyi elmi-analitik təhlilin nəticələri ilə təmin edən publik hüquqi şəxsdir.
+    22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.

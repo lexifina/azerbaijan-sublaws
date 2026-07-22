@@ -174,6 +174,7 @@ Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 1. 31 yanvar 2020-ci il tarixli 920 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 1 fevral 2020-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №1, maddə 9)
 2. 24 aprel 2020-ci il tarixli 1002 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 25 aprel 2020-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 419)
 3. 9 avqust 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 avqust 2024-cü il, “Xalq” qəzeti, 11 avqust 2024-cü il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 941)
+4. 22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 iyul 2026-cı il, “Xalq” qəzeti, 23 iyul 2026-cı il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 652)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 9 avqust 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd yeni redaksiyada verilmişdir.
@@ -187,6 +188,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 9 avqust 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.2-ci yarımbənd yeni redaksiyada verilmişdir..
     Əvvəlki redaksiyada deyilirdi:
     2.3.2. strukturunun Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq edilməsi.
+    22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci və 2-ci hissələri ləğv edilmidir.
 [^4]: 9 avqust 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial Tədqiqatlar Mərkəzinin Nizamnaməsi”ndə 2-ci hissənin adından “məqsədi və” sözləri çıxarılmışdır.
 [^5]: 9 avqust 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial Tədqiqatlar Mərkəzinin Nizamnaməsi”nin 2.1-ci bəndi ləğv edilmişdir.
 [^6]: 31 yanvar 2020-ci il tarixli 920 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial Tədqiqatlar Mərkəzinin Nizamnaməsi”nin 2.2.5-ci və 3.1.17-ci yarımbəndlərinə “institutları” sözündən sonra “və hüquqi şəxslər” sözləri əlavə edilmişdir.

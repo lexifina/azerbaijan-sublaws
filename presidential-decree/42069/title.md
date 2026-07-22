@@ -1,7 +1,7 @@
 Beynəlxalq Münasibətlərin Təhlili Mərkəzinin fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Beynəlxalq Münasibətlərin Təhlili Mərkəzinin fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
-1. “Beynəlxalq Münasibətlərin Təhlili Mərkəzinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+1. “Beynəlxalq Münasibətlərin Təhlili Mərkəzinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).[^1]
 2. Beynəlxalq Münasibətlərin Təhlili Mərkəzində (bundan sonra – Mərkəz) təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 2.1. Azərbaycan Respublikasının Prezidentinə:
 2.1.1. Mərkəzin nizamnaməsinin təsdiqi;
@@ -141,7 +141,7 @@ NİZAMNAMƏSİ
 4.9.5. İdarə Heyətinin qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.10. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməli, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Mərkəzin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
-5.1. Mərkəzin nizamnamə fondu 4870743 (dörd milyon səkkiz yüz yetmiş min yeddi yüz qırx üç) manatdır.[^1]
+5.1. Mərkəzin nizamnamə fondu 4870743 (dörd milyon səkkiz yüz yetmiş min yeddi yüz qırx üç) manatdır.[^2]
 5.2. Mərkəzin əmlakı nizamnamə fondundan, təsisçinin verdiyi digər əmlakdan, dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə etdiyi gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanuna uyğun əldə etdiyi digər vəsaitdən formalaşır.
 5.3. Mərkəz öz əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Mərkəz balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Mərkəz qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra özünün, idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin fəaliyyətindən əldə edilmiş mənfəəti üzərində müstəqil sərəncam vermək hüququna malikdir.
@@ -158,6 +158,8 @@ NİZAMNAMƏSİ
 Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 noyabr 2019-ci il tarixli 859 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-ci il, № 11, maddə 1707)
+2. 22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 iyul 2026-cı il, “Xalq” qəzeti, 23 iyul 2026-cı il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 652)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 16 noyabr 2019-ci il tarixli 859 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili Mərkəzinin Nizamnaməsi”nin 5.1-ci bəndində “ilkin nizamnamə fondu 100 000 (bir yüz min)” rəqəm və sözləri “nizamnamə fondu 4870743 (dörd milyon səkkiz yüz yetmiş min yeddi yüz qırx üç)” rəqəm və sözləri ilə əvəz edilmişdir.
+[^1]: 22 iyul 2026-cı il tarixli 730 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci və 2-ci hissələri ləğv edilmişdir.
+[^2]: 16 noyabr 2019-ci il tarixli 859 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili Mərkəzinin Nizamnaməsi”nin 5.1-ci bəndində “ilkin nizamnamə fondu 100 000 (bir yüz min)” rəqəm və sözləri “nizamnamə fondu 4870743 (dörd milyon səkkiz yüz yetmiş min yeddi yüz qırx üç)” rəqəm və sözləri ilə əvəz edilmişdir.
