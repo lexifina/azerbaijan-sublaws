@@ -1,0 +1,11 @@
+AZƏRBAYCAN RESPUBLİKASI MALİYYƏ NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-23/3-4-7/2026
+Bakı şəhəri 6 iyul 2026-cı il
+Azərbaycan Respublikası Maliyyə Nazirliyinin 2012-ci il 18 yanvar tarixli Q-01 nömrəli Qərarı ilə təsdiq edilmiş “İşçilərin Ezamiyyə Qaydaları”nda dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyi haqqında Əsasnamə”nin 7.10-cu bəndini və 21-1-ci hissəsini rəhbər tutaraq, Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikası Maliyyə Nazirliyinin 2012-ci il 18 yanvar tarixli Q-01 nömrəli Qərarı ilə təsdiq edilmiş “İşçilərin Ezamiyyə Qaydaları”nın I hissəsinin 4-cü bəndinin birinci abzasına “bilməz” sözündən sonra “(mühafizə olunan şəxslərin səfərləri zamanı təhlükəsizliyi təmin edən Azərbaycan Respublikası Dövlət Mühafizə Xidmətinin və Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin əməkdaşları istisna olmaqla)” sözləri əlavə edilsin.
+2. Azərbaycan Respublikası Maliyyə Nazirliyinin Aparatının Uçot siyasəti şöbəsinə tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
+3. Azərbaycan Respublikası Maliyyə Nazirliyinin Aparatının İctimaiyyətlə əlaqələr və kommunikasiya şöbəsinə tapşırılsın ki, bu Qərarın Hüquqi Aktların Dövlət Reyestrinə daxil edildikdən (Azərbaycan Respublikası Prezidentinin 2023-cü il 06 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 5.5-ci bəndi nəzərə alınmaqla) sonra 72 saat müddətində rəsmi dövri mətbu nəşrdə dərc edilməsi və Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) informasiya ehtiyatında, eləcə də qüvvəyə mindiyi gündən Azərbaycan Respublikası Maliyyə Nazirliyinin internet informasiya ehtiyatında yerləşdirilməsi üçün zəruri tədbirlərin görülməsini təmin etsin.
+Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Sahil Babayev
