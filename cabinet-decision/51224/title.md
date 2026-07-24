@@ -35,7 +35,7 @@ Enerji menecment sisteminə dair Tələblər
 3.1. Enerji effektivliyi üzrə tədbirlərin həyata keçirilməsi məqsədilə təsərrüfat subyektində EMS yaradılır, tətbiq edilir, işlək vəziyyətdə saxlanılır və daim təkmilləşdirilir.
 3.2. EMS-in yaradılması, tətbiqi, işlək vəziyyətdə saxlanılması və daim təkmilləşdirilməsi İSO 50001 “Enerji menecment sistemləri. Tələblər və istifadə üzrə rəhbəredici göstərişlər” standartının əsasında qəbul edilmiş dövlət standartına uyğun həyata keçirilir.
 3.3. EMS-in yaradılması ilə bağlı sertifikatlaşdırma “Uyğunluğun qiymətləndirilməsi sahəsində akkreditasiya haqqında” Azərbaycan Respublikasının Qanununa əsasən uyğunluğu qiymətləndirilmiş qurum tərəfindən həyata keçirilir.
-3.4. Qanunun 7.3-cü maddəsinə əsasən Qanunun 6.4-cü maddəsinin tələbləri şamil olunmayan təsərrüfat subyektləri sertifikatlaşdırılma ilə bağlı məlumatı Energetika Nazirliyinə təqdim edir.
+3.4. Qanunun 7.3-cü maddəsinə əsasən Qanunun 6.4-cü maddəsinin tələbləri şamil olunmayan təsərrüfat subyektləri sertifikatlaşdırılma ilə bağlı məlumatı enerji effektivliyi informasiya sistemi (bundan sonra – EEİS) vasitəsilə Energetika Nazirliyinə təqdim edir.[^1]
 3.5. Enerji effektivliyi, enerjidən istifadə və enerji istehlakı üzrə göstəricilər, habelə EMS üzrə müsbət nəticələrin əldə edilməsi məqsədilə təsərrüfat subyektinin rəhbəri tərəfindən aşağıdakı tədbirlərin həyata keçirilməsi təmin edilir:
 3.5.1. enerji siyasətinin, o cümlədən enerji məqsədləri və hədəflərinin müəyyən edilməsi, habelə onların təsərrüfat subyektinin inkişaf strategiyası ilə uyğunlaşdırılması;
 3.5.2. EMS-in tətbiqi sahələrinin (hüdudlarının) müəyyən edilməsi;
@@ -70,9 +70,9 @@ Enerji menecment sisteminə dair Tələblər
 3.7.4. təsərrüfat subyekti enerji siyasəti, məqsəd və hədəflərlə, habelə tədbirlər planı ilə uyğunluğun təmin edilməsi məqsədilə enerji istehlakında xüsusi payı olan sahələr üzrə müvafiq tədbirləri həyata keçirir;
 3.7.5. təsərrüfat subyektinin enerji istehlakı göstəricilərinə təsir edə biləcək bina, qurğu, avadanlıq, sistem, o cümlədən texnoloji proseslərin modifikasiya, rekonstruksiya və ya tikintisi məqsədilə aparılan layihələndirmələr zamanı enerji effektivliyinin artırılması imkanları nəzərə alınır;
 3.7.6. təsərrüfat subyektinin enerji effektivliyi, enerjidən istifadə və enerji istehlakı göstəricilərinə təsir edə biləcək enerji istehlak edən malların (işlərin və xidmətlərin) satın alınması məqsədilə təsərrüfat subyekti, həmin malların (işlərin və xidmətlərin) enerji istehlakı göstəricilərinin qiymətləndirilməsi meyarlarını müəyyən və tətbiq edir;
-3.7.7. satınalma prosedurunda enerji istehlakı göstəricilərinin təkliflərin qiymətləndirməsi meyarlarından biri olması barədə təchizatçılara məlumat verilir;[^1]
+3.7.7. satınalma prosedurunda enerji istehlakı göstəricilərinin təkliflərin qiymətləndirməsi meyarlarından biri olması barədə təchizatçılara məlumat verilir;[^2]
 3.7.8. tətbiq olunan EMS və onun nəticəsində əldə edilən nailiyyətlərin izlənməsi, EMS-in işlək vəziyyətdə saxlanması və daim təkmilləşdirilməsi məqsədilə təsərrüfat subyekti tərəfindən daim sənədləşdirmə aparılır, dövri və illik hesabatlar hazırlanır;
-3.7.9. təsərrüfat subyektində tətbiq olunan EMS və bu sahədə əldə edilmiş nəticələrə dair illik hesabatlar sorğu edildiyi təqdirdə hər hesabat ilindən sonra gələn növbəti ilin yanvar ayının sonuna qədər Azərbaycan Respublikasının Energetika Nazirliyinə təqdim edilir.
+3.7.9. təsərrüfat subyektində tətbiq olunan EMS və bu sahədə əldə edilmiş nəticələrə dair illik hesabatlar sorğu edildiyi təqdirdə hər hesabat ilindən sonra gələn növbəti ilin yanvar ayının sonuna qədər EEİS vasitəsilə Azərbaycan Respublikasının Energetika Nazirliyinə təqdim edilir.[^3]
 3.8. EMS-in tətbiqi ilə bağlı fəaliyyətin qiymətləndirilməsinə dair aşağıdakılar həyata keçirilir:
 3.8.1. təsərrüfat subyekti enerji səmərəliliyi və EMS üzrə nəticələrin monitorinqini və qiymətləndirilməsini planlaşdırılmış müddətdə aparır və bu məqsədlə aşağıdakıları həyata keçirir:
 1. monitorinq və ölçmə aparılacaq sahələrin müəyyən edilməsi;
@@ -89,6 +89,9 @@ Enerji menecment sisteminə dair Tələblər
 3.10. Təsərrüfat subyekti EMS-in uyğunluğunu təmin edir, səmərəliliyini daim artırır və enerji effektivliyi, enerjidən istifadə və enerji istehlakı göstəricilərinin daim yaxşılaşdığını nümayiş etdirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2024-cü il, “Xalq” qəzeti, 24 yanvar 2024-ci il, № 14, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 105)
+2. 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2026-cı il, “Xalq” qəzeti, 30 iyul 2026-cı il, № 134, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 748)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji menecment sisteminə dair Tələblər”in 3.7.7-ci yarımbəndində “malgöndərənlərə (podratçılara)” sözləri “təchizatçılara” sözü ilə əvəz edilmişdir.
+[^1]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji menecment sisteminə dair Tələblər”in 3.4-cü bəndinə “məlumatı” sözündən sonra “enerji effektivliyi informasiya sistemi (bundan sonra – EEİS) vasitəsilə” sözləri əlavə edilmişdir.
+[^2]: 23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji menecment sisteminə dair Tələblər”in 3.7.7-ci yarımbəndində “malgöndərənlərə (podratçılara)” sözləri “təchizatçılara” sözü ilə əvəz edilmişdir.
+[^3]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji menecment sisteminə dair Tələblər”in 3.7.9-cu yarımbəndinə “qədər” sözündən sonra “EEİS vasitəsilə” sözləri əlavə edilmişdir.

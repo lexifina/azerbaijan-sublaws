@@ -1,5 +1,5 @@
 “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydasının və qiymətləndirmə meyarları”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Enerji resurslarından səmərəli istifadə və enerji effektivliyi haqqında” Azərbaycan Respublikasının 2021-ci il 9 iyul tarixli 359-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2021-ci il 20 avqust tarixli 1433 nömrəli Fərmanının 1.1.11-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları” təsdiq edilsin (əlavə olunur).
 Əli ƏSƏDOV
@@ -11,7 +11,7 @@ Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effekti
 1. Ümumi müddəalar
 1.1. “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları” (bundan sonra – Qayda) “Enerji resurslarından səmərəli istifadə və enerji effektivliyi haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 13.2-ci maddəsinə əsasən hazırlanmışdır, elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi (bundan sonra – effektivlik potensialının qiymətləndirilməsi) qaydasını və qiymətləndirmə meyarlarını müəyyən edir.
 1.2. Effektivlik potensialının qiymətləndirilməsinin məqsədi texniki cəhətdən mümkünlüyü və iqtisadi cəhətdən əlverişliliyi nəzərə alınmaqla, enerji resurslarından səmərəli istifadəyə yönəldilmiş enerji effektivliyi üzrə tədbirlərin hazırlanmasını və onların yerinə yetirilməsini, habelə qənaət oluna biləcək enerjinin miqdarının müəyyən edilməsini təmin etməkdən ibarətdir.
-1.3. Effektivlik potensialının qiymətləndirilməsi Azərbaycan Respublikasının Energetika Nazirliyi (bundan sonra – Nazirlik) tərəfindən, effektivlik potensialının qiymətləndirilməsi əsasında enerji effektivliyinin təmin edilməsi üçün tədbirlər isə Nazirliyin tabeliyində olan Enerji Məsələlərini Tənzimləmə Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.
+1.3. Effektivlik potensialının qiymətləndirilməsi enerji effektivliyi informasiya sistemi (bundan sonra – EEİS) vasitəsilə Azərbaycan Respublikasının Energetika Nazirliyi (bundan sonra – Nazirlik) tərəfindən, effektivlik potensialının qiymətləndirilməsi əsasında enerji effektivliyinin təmin edilməsi üçün tədbirlər isə Nazirliyin tabeliyində olan Enerji Məsələlərini Tənzimləmə Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.[^1]
 1.4. Bu Qayda “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq tətbiq edilir.
 1.5. Bu Qaydada istifadə olunan anlayışlar Qanunda və energetika sahəsində digər normativ hüquqi aktlarda nəzərdə tutulmuş mənaları ifadə edir.
 2. Effektivlik potensialının qiymətləndirilməsinin subyektləri və şərtləri
@@ -19,9 +19,9 @@ Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effekti
 2.2. Aşağıdakı tələblərə cavab verən təsərrüfat subyektləri üzrə effektivlik potensialının qiymətləndirilməsi həyata keçirilir:
 2.2.1. qoyuluş gücü 3 MVt-dan artıq olan və təbii qazdan və (və ya) digər yanacaq növlərindən istifadə etməklə elektrik və (və ya) istilik enerjisinin istehsalı fəaliyyətini həyata keçirən təsərrüfat subyektləri;
 2.2.2. emal həcmindən asılı olmayaraq təbii qazı emal edən təsərrüfat subyektləri.
-2.3. Effektivlik potensialının qiymətləndirilməsi məqsədilə təsərrüfat subyektləri hər hesabat ili üçün növbəti il 31 yanvaradək bu Qaydanın 3.1-ci və 3.2-ci bəndləri ilə müəyyən edilmiş qiymətləndirmə meyarlarına dair məlumatları özündə əks etdirən və bu Qaydaya əlavə olunmuş 1 və 2 nömrəli formalara uyğun hesabatları yazılı və ya elektron qaydada Nazirliyə təqdim edir.
-2.4. Effektivlik potensialının növbəti qiymətləndirilməsinin nəticələri bu Qaydanın 2.5-ci bəndi nəzərə alınmaqla, üç ildən bir qərarla rəsmiləşdirilir.
-2.5. Aşağıdakı hallarda effektivlik potensialının qiymətləndirilməsinin nəticələri növbədənkənar qaydada üç ildən tez qərarla rəsmiləşdirilir:
+2.3. Effektivlik potensialının qiymətləndirilməsi məqsədilə təsərrüfat subyektləri hər hesabat ili üçün növbəti il 31 yanvaradək bu Qaydanın 3.1-ci və 3.2-ci bəndləri ilə müəyyən edilmiş qiymətləndirmə meyarlarına dair məlumatları özündə əks etdirən və bu Qaydaya əlavə olunmuş 1 və 2 nömrəli formalara uyğun hesabatları EEİS vasitəsilə Nazirliyə təqdim edir.[^2]
+2.4. Effektivlik potensialının növbəti qiymətləndirilməsinin nəticələri bu Qaydanın 2.5-ci bəndi nəzərə alınmaqla, üç ildən bir qərarla rəsmiləşdirilir və qəbul edildiyi tarixdən 5 (beş) iş günü müddətində qərarın surəti həmin təsərrüfat subyektinin EEİS-dəki elektron kabinetində yerləşdirilir.[^3]
+2.5. Aşağıdakı hallarda effektivlik potensialının qiymətləndirilməsinin nəticələri növbədənkənar qaydada üç ildən tez qərarla rəsmiləşdirilir və qəbul edildiyi tarixdən 5 (beş) iş günü müddətində qərarın surəti həmin təsərrüfat subyektinin EEİS-dəki elektron kabinetində yerləşdirilir:[^4]
 2.5.1. istehsal/emal prosesində baş verən itkilər əvvəlki qiymətləndirilmədəki göstəricilərə nisbətən 10 faizdən çox artdıqda;
 2.5.2. istehsal prosesində faydalı iş əmsalı əvvəlki qiymətləndirilmədəki göstəricilərə nisbətən 10 faizdən çox azaldıqda;
 2.5.3. təsərrüfat subyektinin müraciəti olduqda.
@@ -29,7 +29,7 @@ Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effekti
 2.6.1. enerjiyə qənaət edən yeni texnoloji vasitələrin tətbiqi;
 2.6.2. səmərəliliyi artıran təmir və sazlamalar;
 2.6.3. iş rejimləri və texnoloji proseslərin optimallaşdırılması.
-2.7. Effektivlik potensialının qiymətləndirilməsi məqsədilə təsərrüfat subyektləri tərəfindən təqdim edilmiş hesabatlarda hər bir enerji effektivliyi üzrə tətbiq olunmuş tədbir bu Qaydanın 3.2-ci bəndi ilə müəyyən edilmiş iqtisadi qiymətləndirmə meyarları nəzərə alınmaqla əsaslandırılmalıdır. Bu Qaydanın 3.4-cü bəndinin tələbinə cavab verməyən enerji effektivliyi üzrə tədbirlərin həyata keçirilməsinə yol verilmir.
+2.7. Effektivlik potensialının qiymətləndirilməsi məqsədilə təsərrüfat subyektləri tərəfindən EEİS vasitəsilə təqdim edilmiş hesabatlarda hər bir enerji effektivliyi üzrə tətbiq olunmuş tədbir bu Qaydanın 3.2-ci bəndi ilə müəyyən edilmiş iqtisadi qiymətləndirmə meyarları nəzərə alınmaqla əsaslandırılmalıdır. Bu Qaydanın 3.4-cü bəndinin tələbinə cavab verməyən enerji effektivliyi üzrə tədbirlərin həyata keçirilməsinə yol verilmir.[^5]
 3. Effektivlik potensialının qiymətləndirmə meyarları
 3.1. Effektivlik potensialının texniki qiymətləndirmə meyarlarına aşağıdakılar aiddir:
 3.1.1. istehsal/emal həcmi;
@@ -71,17 +71,17 @@ Fb – enerji effektivliyi üzrə tədbirlərin əhatə etdiyi dövr üzrə proq
 İEp – enerji effektivliyi üzrə tədbirlərdən sonra proqnozlaşdırılan yanacağın xüsusi sərfi göstəricisi;
 Əp – istiliktörətmə qabiliyyəti nəzərə alınmaqla natural yanacağın konversiya əmsalı.
 5. Effektivlik potensialının qiymətləndirilməsinin nəticələrinin rəsmiləşdirilməsi
-5.1. Nazirlik enerji effektivliyi potensialının qiymətləndirilməsinin nəticələrini nəzərə almaqla, enerji istehsalçıları üçün enerji resurslarından səmərəli istifadəyə dair öhdəliklər müəyyən edir.
-5.2. Enerji resurslarından səmərəli istifadə və enerji effektivliyi sahəsində informasiya təminatı və maarifləndirmə tədbirləri Qanunun 18-ci maddəsinə uyğun olaraq Nazirlik tərəfindən həyata keçirilir.
+5.1. Nazirlik enerji effektivliyi potensialının qiymətləndirilməsinin nəticələrini nəzərə almaqla, enerji istehsalçıları üçün enerji resurslarından səmərəli istifadəyə dair öhdəliklər müəyyən edir və 5 (beş) iş günü müddətində həmin təsərrüfat subyektinin EEİS-dəki elektron kabinetində yerləşdirir.[^6]
+5.2. Enerji resurslarından səmərəli istifadə və enerji effektivliyi sahəsində informasiya təminatı və maarifləndirmə tədbirləri Qanunun 18-ci maddəsinə uyğun olaraq Nazirlik tərəfindən EEİS vasitəsilə həyata keçirilir.[^7]
 5.3. Agentlik tərəfindən effektivlik potensialının qiymətləndirilməsi əsasında enerji effektivliyinin təmin edilməsi üçün tədbirlərin həyata keçirilməsinə nəzarət Azərbaycan Respublikası Prezidentinin 2018-ci il 16 iyul tarixli 204 nömrəli Fərmanı ilə təsdiq edilmiş “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”na uyğun həyata keçirilir.
 5.4. Enerji effektivliyi potensialının qiymətləndirilməsi sahəsində Nazirliyin və Agentliyin qərarlarından inzibati qaydada və ya məhkəməyə şikayət verilə bilər.
  |  |  | “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydasına və qiymətləndirmə meyarları”na 1 nömrəli əlavə
  | Effektivlik potensialının texniki qiymətləndirmə meyarları haqqında
  |  | HESABAT
  |  | 31 dekabr 20____ il tarixinə
-Təsərrüfat subyektinin adı _____________________________________________________________________________
-Fəaliyyət növü _______________________________________________________________________________________
-Ünvan ______________________________________________________________________________________________
+Təsərrüfat subyektinin adı ___________________________________________________________________________________________
+Fəaliyyət növü _____________________________________________________________________________________________________
+Ünvan ____________________________________________________________________________________________________________
 Sıra №-si | Effektivlik potensialının texniki qiymətləndirmə meyarları | Ölçü vahidi | Hesabat tarixinə | Əvvəlki il üzrə | İzahlı qeydlər
 1. | İstehsal həcmi (elektrik enerjisi) | kVts
 2. | İstehsal həcmi (istilik enerjisi) | Qkal
@@ -100,12 +100,23 @@ Sıra №-si | Effektivlik potensialının texniki qiymətləndirmə meyarları 
  | Effektivlik potensialının iqtisadi qiymətləndirmə meyarları haqqında
  |  | HESABAT
  | 31 dekabr 20____ il tarixinə
-Təsərrüfat subyektinin adı _________________________________________________________________________
-Fəaliyyət növü ____________________________________________________________________________________
-Ünvan ___________________________________________________________________________________________
+Təsərrüfat subyektinin adı __________________________________________________________________________________________
+Fəaliyyət növü ____________________________________________________________________________________________________
+Ünvan ___________________________________________________________________________________________________________
 Sıra №-si | Effektivlik potensialının iqtisadi qiymətləndirmə meyarları | Ölçü vahidi | Hesabat tarixinə | İzahlı qeydlər
 1. | Enerji effektivliyi üzrə tədbirlərin həyata keçirilməsi üçün zəruri olan investisiya qoyuluşları | AZN
 2. | Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən açıqlanan rəsmi inflyasiya göstəricisi | %
 3. | Enerji effektivliyi üzrə tədbirlər hesabına əldə ediləcək ümumi qənaətdən yaranan xalis pul vəsaiti daxilolmalarının cəmi | AZN
 4. | Diskont dərəcəsi | %
 5. | Enerji effektivliyi üzrə tədbirlər hesabına əldə ediləcək ümumi qənaətdən yaranan, əsaslandırılmış enerji (enerji resursları) qiymətləri nəzərə alınmaqla xalis pul vəsaiti daxilolmalarının cari diskontlaşdırılmış dəyərinin cəmi | AZN
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2026-cı il, “Xalq” qəzeti, 30 iyul 2026-cı il, № 134, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 748)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları”nın 1.3-cü bəndinə (birinci halda) “qiymətləndirilməsi” sözündən sonra “enerji effektivliyi informasiya sistemi (bundan sonra – EEİS) vasitəsilə” sözləri əlavə edilmişdir.
+[^2]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları”nın 2.3-cü bəndində “yazılı və ya elektron qaydada” sözləri “EEİS vasitəsilə” sözləri ilə əvəz edilmişdir.
+[^3]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları”nın 2.4-cü bəndinə “rəsmiləşdirilir” sözündən sonra “və qəbul edildiyi tarixdən 5 (beş) iş günü müddətində qərarın surəti həmin təsərrüfat subyektinin EEİS-dəki elektron kabinetində yerləşdirilir” sözləri əlavə edilmişdir.
+[^4]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları”nın 2.5-ci bəndinə “rəsmiləşdirilir” sözündən sonra “və qəbul edildiyi tarixdən 5 (beş) iş günü müddətində qərarın surəti həmin təsərrüfat subyektinin EEİS-dəki elektron kabinetində yerləşdirilir” sözləri əlavə edilmişdir.
+[^5]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları”nın 2.7-ci bəndinin birinci cümləsinə “tərəfindən” sözündən sonra “EEİS vasitəsilə” sözləri əlavə edilmişdir.
+[^6]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları”nın 5.1-ci bəndinə “edir” sözündən sonra “və 5 (beş) iş günü müddətində həmin təsərrüfat subyektinin EEİS-dəki elektron kabinetində yerləşdirir” sözləri əlavə edilmişdir.
+[^7]: 23 iyul 2026-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi istehsalı və təbii qazın emalı üzrə effektivlik potensialının qiymətləndirilməsi qaydası və qiymətləndirmə meyarları”nın 5.2-ci bəndinə “tərəfindən” sözündən sonra “EEİS vasitəsilə” sözləri əlavə edilmişdir.
