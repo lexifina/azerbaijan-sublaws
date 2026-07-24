@@ -1,16 +1,16 @@
-“Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın təsdiq edilməsi haqqında
+“Xarici və birgə istehsal filmlərinin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının ərazisində kinematoqrafiya əsərlərinin və digər audiovizual əsərlərin istehsalı ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 29 may tarixli 610 nömrəli Sərəncamının 1-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-“Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları” təsdiq edilsin (əlavə olunur).
+“Xarici və birgə istehsal filmlərinin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları” təsdiq edilsin (əlavə olunur).[^2]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 4 iyul 2025-ci il
 № 196
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 4 iyul tarixli 196 nömrəli Qərarı ilə təsdiq edilmişdir.
-Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi
-QAYDALARI
+Xarici və birgə istehsal filmlərinin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi
+QAYDALARI[^3]
 1. Ümumi müddəalar
-1.1. Bu Qaydalar “Azərbaycan Respublikasının ərazisində kinematoqrafiya əsərlərinin və digər audiovizual əsərlərin istehsalı ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 29 may tarixli 610 nömrəli Sərəncamının 1-ci hissəsinin icrasını təmin etmək məqsədilə hazırlanmışdır və filmlərin və digər audiovizual əsərlərin istehsalı üçün çəkilmiş birbaşa məqbul xərclərin dövlət büdcəsindən Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kino Agentliyi” publik hüquqi şəxsə (bundan sonra – Agentlik) ayrılan vəsait hesabına qismən geri ödənilmə şəklində maliyyələşdirilməsi və qismən geri ödənilmə ilə bağlı müsabiqələrin (bundan sonra – Müsabiqə) təşkili və keçirilməsi qaydalarını müəyyən edir.
+1.1. Bu Qaydalar “Azərbaycan Respublikasının ərazisində kinematoqrafiya əsərlərinin və digər audiovizual əsərlərin istehsalı ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 29 may tarixli 610 nömrəli Sərəncamının 1-ci hissəsinin icrasını təmin etmək məqsədilə hazırlanmışdır və xarici və birgə istehsal filmlərinin və digər audiovizual əsərlərin istehsalı üçün çəkilmiş birbaşa məqbul xərclərin dövlət büdcəsindən Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kino Agentliyi” publik hüquqi şəxsə (bundan sonra – Agentlik) ayrılan vəsait hesabına qismən geri ödənilmə şəklində maliyyələşdirilməsi və qismən geri ödənilmə ilə bağlı müsabiqələrin (bundan sonra – Müsabiqə) təşkili və keçirilməsi qaydalarını müəyyən edir.[^4]
 1.2. Bu Qaydalara əsasən həyata keçirilən qismən geri ödənilmələr üçün zəruri vəsait hər ilin dövlət büdcəsində Azərbaycan Respublikası Mədəniyyət Nazirliyinin sifarişi əsasında Agentliyə ayrılır.
 1.3. Bu Qaydalarda istifadə olunan anlayışlar Azərbaycan Respublikasının normativ hüquqi aktları ilə müəyyən edilmiş mənaları ifadə edir.
 2. Qismən geri ödənilmənin şərtləri
@@ -19,15 +19,15 @@ QAYDALARI
 2.1.2. reklam;
 2.1.3. televiziya şouları (xarici ölkələrdə yayımlanacağı halda);
 2.1.4. internet video oyunları.
-2.2. Qismən geri ödənilmə film istehsalı zamanı filmin istehsalçısının birbaşa məqbul xərclərini əhatə edir. Bu Qaydaların məqsədləri üçün film istehsalı dedikdə, filmin çəkilişi (prodakşn) və filmin çəkilişinin tamamlanması (post-prodakşn) mərhələləri başa düşülür. Məqbul və qeyri-məqbul xərclərin siyahısı və xərc elementləri daxilində məhdudiyyətlər bu Qaydaların 1 nömrəli əlavəsi ilə müəyyən olunur.
+2.2. Qismən geri ödənilmə film istehsalı zamanı filmin prodüserinin birbaşa məqbul xərclərini əhatə edir. Bu Qaydaların məqsədləri üçün film istehsalı dedikdə, filmin çəkilişi (prodakşn) və filmin çəkilişinin tamamlanması (post-prodakşn) mərhələləri başa düşülür. Məqbul və qeyri-məqbul xərclərin siyahısı və xərc elementləri daxilində məhdudiyyətlər bu Qaydaların 1 nömrəli əlavəsi ilə müəyyən olunur.[^5]
 2.3. Bu Qaydalara əsasən filmlərin istehsalı üçün çəkilmiş xərclərin aşağıdakı hissəsi qismən geri ödənilmə qaydasında maliyyələşdirilə bilər:
-2.3.1. bu Qaydaların 2.7-ci bəndində nəzərdə tutulmuş əsas şərtlərə cavab verdikdə, filmin istehsalı üçün Azərbaycan Respublikasında mal, iş və xidmətlərin alınmasına xarici istehsalçı tərəfindən çəkilmiş xərclərin (bundan sonra - çəkilmiş xərclər) 25 faizi məbləğində;
+2.3.1. bu Qaydaların 2.7-ci bəndində nəzərdə tutulmuş əsas şərtlərə cavab verdikdə, filmin istehsalı üçün Azərbaycan Respublikasında mal, iş və xidmətlərin alınmasına xarici prodüser tərəfindən çəkilmiş xərclərin (bundan sonra – çəkilmiş xərclər) 25 faizi məbləğində;[^6]
 2.3.2. bu Qaydaların 2 nömrəli əlavəsi ilə müəyyən edilmiş əlavə mədəniyyət meyarlarının (bundan sonra - əlavə mədəniyyət meyarları) azı üçünə cavab verdikdə, çəkilmiş xərclərin 15 faizi məbləğində.
 2.4. Janrından və müddətindən asılı olmayaraq, bir film üzrə təqvim ili ərzində qismən geri ödənilə biləcək məbləğin maksimum həddi 1000000 (bir milyon) ABŞ dolları təşkil edir. Ödəniş ABŞ dollarının Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən müəyyən edilən rəsmi məzənnəyə uyğun olaraq manat ekvivalentində edilir.
-2.5. Qismən geri ödənilmə ilə bağlı müraciət edən şəxs xarici filmlər üçün - filmin xarici istehsalçısının Azərbaycan Respublikasında əməkdaşlıq etdiyi, Azərbaycan Respublikasında qeydiyyatdan keçmiş hüquqi şəxs və ya xarici film istehsalı xidməti göstərən hüquqi şəxslərin Azərbaycan Respublikasında qeydiyyatdan keçmiş filialları, birgə istehsal filmləri üçün isə – filmin yerli birgə istehsalçısı olmalıdır.
+2.5. Qismən geri ödənilmə ilə bağlı müraciət edən şəxs xarici filmlər üçün - filmin xarici prodüserinin Azərbaycan Respublikasında əməkdaşlıq etdiyi, Azərbaycan Respublikasında qeydiyyatdan keçmiş hüquqi şəxs və ya xarici film istehsalı xidməti göstərən hüquqi şəxslərin Azərbaycan Respublikasında qeydiyyatdan keçmiş filialları, birgə istehsal filmləri üçün isə – filmin yerli prodüseri olmalıdır.[^7]
 2.6. Barəsində qismən geri ödənilmə üçün müraciət edilən film Azərbaycan Respublikasının qanunvericiliyinə zidd olmamalıdır.
 2.7. Aşağıdakı əsas şərtlərin hər birinə cavab verən filmlərlə bağlı qismən geri ödənilmə üçün müraciət edilə bilər:
-2.7.1. filmin istehsalı mərhələsi üçün xarici filmin istehsalçısının (birgə istehsal filmləri üçün – xarici istehsalçının) müvafiq təqvim ili ərzində Azərbaycan Respublikasında çəkdiyi təsdiqlənmiş xərclərinin minimum məbləği aşağıdakı kimi olmalıdır:
+2.7.1. filmin istehsalı mərhələsi üçün xarici filmin prodüserinin (birgə istehsal filmləri üçün – xarici prodüserin) müvafiq təqvim ili ərzində Azərbaycan Respublikasında çəkdiyi təsdiqlənmiş xərclərinin minimum məbləği aşağıdakı kimi olmalıdır:[^8]
 1. bədii filmlər üçün - 200000 (iki yüz min) ABŞ dolları;
 2. sənədli filmlər üçün - 50000 (əlli min) ABŞ dolları;
 3. animasiya filmləri üçün - 100000 (yüz min) ABŞ dolları;
@@ -43,7 +43,7 @@ QAYDALARI
 2. reklam və internet video oyunlarına münasibətdə - bu Qaydaların 2.7.4-cü yarımbəndinin 1-ci abzasında sadalanan funksiyalara analoji əhəmiyyətli funksiyaları yerinə yetirən yaradıcı və texniki heyət üzvləri;
 2.7.5. ümumi büdcənin ən azı 40 faizi məbləğində vəsait çəkiliş heyətində iştirak edəcək Azərbaycan Respublikası vətəndaşlarının əməyinin və ya xidmətlərinin ödənilməsi ilə bağlı xərclənməlidir.
 2.8. Qismən geri ödənilmə şəklində maliyyələşmə illik müsabiqələr əsasında, “ilk müraciət edən ilk maliyyələşir” prinsipi əsasında, yəni təsdiqlənmiş müraciətlərin xronoloji ardıcıllığı ilə, müvafiq il üçün müəyyən olunmuş ümumi büdcə daxilində həyata keçirilir.
-2.9. Birgə film istehsalı zamanı xarici film istehsalçısının birgə istehsal filminin xərclərindəki iştirak payına mütənasib hissəsi nəzərə alınmaqla, Azərbaycan Respublikasında çəkilmiş xərclərin bu Qaydalara uyğun müəyyənləşdirilmiş hissəsi geri ödənilir.
+2.9. Birgə film istehsalı zamanı xarici prodüsernin birgə istehsal filminin xərclərindəki iştirak payına mütənasib hissəsi nəzərə alınmaqla, Azərbaycan Respublikasında çəkilmiş xərclərin bu Qaydalara uyğun müəyyənləşdirilmiş hissəsi geri ödənilir.
 2.10. Barəsində qismən geri ödənilmə şəklində maliyyələşdirmə üçün müraciət edilən film, vergi güzəştləri və azadolmaları istisna olmaqla, Azərbaycan Respublikası tərəfindən hər hansı təşviq mexanizmindən yararlanmamalı və ya digər qaydada maliyyələşdirilməməlidir.
 2.11. Bu Qaydaların 4.1-ci bəndində nəzərdə tutulmuş Film Komissiyası müsabiqə elanı zamanı tətbiq edilən təminatları əvvəlcədən müəyyənləşdirməli və elan etməlidir.
 2.12. Əlavə mədəniyyət meyarlarına əsasən barəsində qismən geri ödənilmə alınmış filmin yayımlanmasından əvvəl müvafiq bank zəmanəti təqdim edilməlidir.
@@ -51,17 +51,17 @@ QAYDALARI
 3.1. Qismən geri ödənilmə şəklində maliyyələşmə üçün müsabiqədə iştirak barədə Agentliyə müraciət aşağıdakılar (bundan sonra - ərizəçilər) tərəfindən edilə bilər:
 3.1.1. Azərbaycan Respublikasında hüquqi qeydiyyatı olan film istehsalı xidməti göstərən hüquqi şəxslər;
 3.1.2. xarici film istehsalı xidməti göstərən hüquqi şəxslərin Azərbaycan Respublikasında qeydiyyatdan keçmiş filialları.
-3.2. Xarici film istehsalçısına dair tələblər aşağıdakılardır:
+3.2. Xarici prodüserə dair tələblər aşağıdakılardır:[^9]
 3.2.1. istehsalı planlaşdırılan filmlə eyni növdən olan filmlərin çəkilişi ilə bağlı ən azı 3 (üç) il təcrübə;
 3.2.2. istehsalı planlaşdırılan filmə oxşar ən azı 2 (iki) filmin uğurlu istehsalı və yayımı.
 3.3. Yerli film istehsalı üzrə xidmət göstərən hüquqi şəxsə dair tələblər aşağıdakılardır:
 3.3.1. filmin istehsalında planlaşdırılan fəaliyyətlə bağlı ən azı 2 (iki) il təcrübə olması;
 3.3.2. filmin istehsalında planlaşdırılan fəaliyyətlə bağlı ən azı uğurlu 2 (iki) layihənin (film istehsalı və ya film istehsalı üzrə xidmətə dair) olması;
-3.3.3. yerli film istehsalı üzrə xidmət göstərən hüquqi şəxslərin xarici film istehsalçısı ilə birgə film istehsalı müqaviləsinin və ya film istehsalı xidməti üzrə müqaviləsinin olması.
+3.3.3. yerli film istehsalı üzrə xidmət göstərən hüquqi şəxslərin xarici prodüser ilə birgə film istehsalı müqaviləsinin və ya film istehsalı xidməti üzrə müqaviləsinin olması.
 3.4. Ərizəçinin hər təqvim ili yalnız bir ərizə təqdim etmək hüququ vardır. Bu Qaydalara əsasən maliyyələşmə almış ərizəçi müvafiq maliyyələşmə müqaviləsi ilə müəyyən olunmuş öhdəliklərini tam icra etdikdən sonra yenidən digər filmin maliyyələşdirilməsi üçün ərizə təqdim edə bilər.
 3.5. Ərizəçi ərizədə nəzərdə tutulmuş film layihəsinin və ya planlaşdırılan xərclərin icrasına başlama tarixindən ən azı 90 (doxsan) təqvim günü əvvəl Agentlik tərəfindən təşkil edilən elektron platforma vasitəsilə elektron qaydada müraciət etməlidir.
 3.6. Ərizədə aşağıdakı məlumatlar əksini tapmalıdır:
-3.6.1. ərizəçinin və xarici film istehsalçısının müvafiq sahədə təcrübəsi, əvvəlki layihələri, kadr və texniki imkanları barədə məlumatlar;
+3.6.1. ərizəçinin və xarici prodüsernin müvafiq sahədə təcrübəsi, əvvəlki layihələri, kadr və texniki imkanları barədə məlumatlar;
 3.6.2. filmin mahiyyəti barədə qısa məlumat;
 3.6.3. bu Qaydaların 2.7.4-cü və 2.7.5-ci yarımbəndlərində nəzərdə tutulan tələblərə uyğunluğu müəyyən etmək üçün zəruri məlumatlar;
 3.6.4. filmin ümumi büdcəsi;
@@ -107,10 +107,10 @@ QAYDALARI
 4.10.1. qərarın verildiyi tarixdən 30 (otuz) gün ərzində bu Qaydaların 5.8-ci bəndi ilə müəyyən olunmuş müqavilə bağlanılmadıqda;
 4.10.2. maliyyələşmə müqaviləsi ilə müəyyən olunmuş öhdəliklər kobud şəkildə pozulduqda;
 4.10.3. müraciətdə qeyd edilmiş məlumatlar yanlış olduqda, saxta sənəd təqdim edildikdə və digər oxşar sui-istifadə hallarına yol verildikdə;
-4.10.4. bu Qaydalarda nəzərdə tutulmuş müsabiqənin Azərbaycan Respublikasının qanunvericiliyinə zidd qaydada həyata keçirildiyi və ya bu və ya digər dövlət maliyyələşməsi zamanı ərizəçinin, habelə müsabiqədə onunla birlikdə iştirak edən digər film istehsalçısının və ya film istehsalı xidmətləri göstərən şəxsin əvvəlki öhdəliklərini yerinə yetirməməsi aşkar edildikdə.
+4.10.4. bu Qaydalarda nəzərdə tutulmuş müsabiqənin Azərbaycan Respublikasının qanunvericiliyinə zidd qaydada həyata keçirildiyi və ya bu və ya digər dövlət maliyyələşməsi zamanı ərizəçinin, habelə müsabiqədə onunla birlikdə iştirak edən digər film prodüserinin və ya film istehsalı xidmətləri göstərən şəxsin əvvəlki öhdəliklərini yerinə yetirməməsi aşkar edildikdə.
 4.11. Müsabiqə iştirakçıları nəticələr dərc edildiyi tarixdən 10 (on) iş günü müddətində müsabiqənin nəticəsindən Agentliyin bu məqsədlə yaradılmış Apellyasiya Şurasına şikayət verə bilərlər.
 5. Müqavilənin bağlanılması
-5.1. Qismən geri ödənilmə şəklində maliyyələşdirilməsi barədə qərar qəbul edilmiş filmlərlə bağlı Agentlik ilə ərizəçi arasında qərarın verildiyi tarixdən 30 (otuz) gün ərzində qismən geri ödənilmə şəklində maliyyələşmə müqaviləsi (bundan sonra - Müqavilə) bağlanılır. Müqavilə xarici film istehsalçısı tərəfindən ərizəçi ilə birlikdə təsdiq edilməlidir.
+5.1. Qismən geri ödənilmə şəklində maliyyələşdirilməsi barədə qərar qəbul edilmiş filmlərlə bağlı Agentlik ilə ərizəçi arasında qərarın verildiyi tarixdən 30 (otuz) gün ərzində qismən geri ödənilmə şəklində maliyyələşmə müqaviləsi (bundan sonra - Müqavilə) bağlanılır. Müqavilə xarici prodüser tərəfindən ərizəçi ilə birlikdə təsdiq edilməlidir.
 5.2. Müqavilədə tərəflərin hüquq və öhdəlikləri, maliyyə dəstəyi məbləği, habelə məqbul və qeyri-məqbul xərc elementləri və şərtləri bu Qaydaların 1 nömrəli əlavəsinə uyğun ətraflı şəkildə (alt təsnifatları ilə birlikdə) müəyyən olunur. Müraciətdə təqdim edilmiş və qiymətləndirmə zamanı əsas götürülmüş hallar (məlumatlar, şərtlər, öhdəliklər) Müqavilədə eyni qaydada əks etdirilməlidir.
 5.3. Müqavilə üzrə öhdəliklər yalnız Agentliyin yazılı razılığı əsasında dəyişdirilə bilər. Qiymətləndirmə zamanı əsas götürülmüş halların və buna müvafiq öhdəliklərin, habelə ümumi maliyyə dəstəyi məbləğinin sonradan dəyişdirilməsinə yol verilmir.
 5.4. Müqavilədə qismən geri ödənilmənin ərizəçiyə və birgə istehsal müqaviləsinin və ya istehsal xidməti müqaviləsinin tərəfi olan digər hüquqi şəxsə (hüquqi şəxslərə) ödəniləcəyi məbləği ayrılıqda qeyd edilir.
@@ -119,7 +119,7 @@ QAYDALARI
 5.5.2. ərizədə qeyd edilmiş və qiymətləndirməyə səbəb olan hallarda dəyişiklik edildikdə və ya bu halların fərqli olduğu məlum olduqda;
 5.5.3. Müqavilə bağlanılmışdırsa, Müqavilə ilə müəyyən olunmuş öhdəliklərini yerinə yetirə bilməyəcəyi məlum olduqda, habelə Müqavilədə nəzərdə tutulmuş digər hallarda.
 5.6. Müqavilənin icrası üzrə müvafiq təminatlar Müqavilə ilə müəyyən edilməlidir.
-5.7. Müqavilə bağlamış film istehsalçısı (film istehsalçıları) filmin titrlərində (çoxseriyalı filmdirsə - hər seriyanın titrlərində), filmin ilkin və yekun materiallarında, nüsxələrində, reklam və yayım məlumatlarında “Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikası Kino Agentliyinin maliyyə dəstəyi ilə istehsal edilmişdir” ifadəsini əlavə etməlidir.
+5.7. Müqavilə bağlamış film prodüseri (film prodüserləri) filmin titrlərində (çoxseriyalı filmdirsə - hər seriyanın titrlərində), filmin ilkin və yekun materiallarında, nüsxələrində, reklam və yayım məlumatlarında “Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikası Kino Agentliyinin maliyyə dəstəyi ilə istehsal edilmişdir” ifadəsini əlavə etməlidir.[^10]
 5.8. Müqavilənin nümunəvi forması bu Qaydaların 3 nömrəli əlavəsi ilə müəyyən edilir.
 6. Maliyyələşmənin həyata keçirilməsi
 6.1. Müqavilə bağlanıldıqdan sonra çəkilmiş xərclər Müqaviləyə və bu Qaydalara əsasən ödənilir.
@@ -131,14 +131,14 @@ QAYDALARI
 6.7. Ödənişin üçüncü şəxslərin bank hesablarına edilməsi, habelə Müqavilə üzrə hüquq və öhdəliklərin üçüncü şəxslərə ötürülməsi qadağandır.
 6.8. Müqavilənin tərəfləri Müqavilə ilə müəyyən edilmiş qismən geri ödənilmə məbləği daxilində xərc elementlərini 15 faizədək artırıb-azalda bilərlər.
 6.9. Filmin istehsalı və (və ya) müəyyən edilmiş film istehsalı xidməti göstərən hüquqi şəxsin və ya xarici film istehsalı xidməti göstərən hüquqi şəxslərin Azərbaycan Respublikasında qeydiyyatdan keçmiş filiallarının fəaliyyəti dayandıqda, ona xitam verildikdə, ləğv edildikdə və ya Müqavilə öhdəliklərinin qeyd edilən şəxslər tərəfindən icra edilməsinə əsaslı şübhələr yarandıqda, Film Komissiyasının rəyi əsasında Agentlik tərəfindən Müqaviləyə birtərəfli qaydada vaxtından əvvəl xitam verilə bilər.
-6.10. Müqaviləyə bu Qaydaların 6.9-cu bəndinə uyğun olaraq xitam verildikdə, filmin qismən geri ödənilmə şəklində maliyyələşdirilməsi barədə Film Komissiyasının qərarı qüvvədən düşmüş hesab edilir. Bu halda Müqavilənin tərəfi olmuş ərizəçi və xarici film istehsalçısı Agentliyə və Azərbaycan Respublikasına qarşı həmin tarixədək çəkdiyi birbaşa və ya dolayı xərcləri və zərəri ilə bağlı heç bir tələb, iddia irəli sürə bilməz.
+6.10. Müqaviləyə bu Qaydaların 6.9-cu bəndinə uyğun olaraq xitam verildikdə, filmin qismən geri ödənilmə şəklində maliyyələşdirilməsi barədə Film Komissiyasının qərarı qüvvədən düşmüş hesab edilir. Bu halda Müqavilənin tərəfi olmuş ərizəçi və xarici prodüser Agentliyə və Azərbaycan Respublikasına qarşı həmin tarixədək çəkdiyi birbaşa və ya dolayı xərcləri və zərəri ilə bağlı heç bir tələb, iddia irəli sürə bilməz.
 7. İcra və nəzarət
 7.1. Müqavilənin icrası müddətində Agentlik Müqavilənin tərəflərindən aylıq və digər aralıq hesabatlar tələb edə, Müqavilənin icrasına səbəb olan halları araşdıra və bu hallar barədə tərəflərə sorğu təqdim edə bilər. Belə hesabatlar və sorğu üzrə məlumatlar Agentlik tərəfindən müəyyən edilmiş müddətlərdə icra edilməlidir.
 7.2. Agentlik Azərbaycan Respublikasının ərazisində film çəkilişi, habelə çəkilişə hazırlıq və çəkilişin tamamlanması, bütövlükdə film istehsalı ilə bağlı istənilən fəaliyyəti yerində, qanunvericiliyin pozulması halları istisna olmaqla film istehsalı prosesinə müdaxilə etmədən müşahidə edə bilər. Həmin fəaliyyəti həyata keçirən subyektlər Agentliyin bu tələbini dərhal təmin etməli, çəkilişin və digər film istehsalı fəaliyyətinin aparıldığı sahələrə və ərazilərə maneəsiz girişini təmin etməlidirlər.
-7.3. Agentlik tərəfindən bu Qaydalara uyğun olaraq qismən geri ödənilmənin verilməsi, filmin çəkilişi ilə bağlı müvafiq müqavilələr Agentliyi filmin yaradıcısı və ya istehsalçısı etmir, habelə Azərbaycan Respublikasında və ya xarici dövlətdə filmin çəkilməsi və yayımlanması ilə bağlı olaraq hər hansı qanunvericiliyin pozulması üzrə, o cümlədən işçilərə, digər fiziki və ya hüquqi şəxslərə, hər hansı dövlətə dəymiş zərərə görə Agentlik məsuliyyət daşımır.
+7.3. Agentlik tərəfindən bu Qaydalara uyğun olaraq qismən geri ödənilmənin verilməsi, filmin çəkilişi ilə bağlı müvafiq müqavilələr Agentliyi filmin yaradıcısı və ya prodüseri etmir, habelə Azərbaycan Respublikasında və ya xarici dövlətdə filmin çəkilməsi və yayımlanması ilə bağlı olaraq hər hansı qanunvericiliyin pozulması üzrə, o cümlədən işçilərə, digər fiziki və ya hüquqi şəxslərə, hər hansı dövlətə dəymiş zərərə görə Agentlik məsuliyyət daşımır.
 7.4. Qismən geri ödənilmə həyata keçirildikdən sonra bu Qaydaların ciddi pozuntusu ilə müşayiət olunmuş hal aşkarlandığı təqdirdə, Agentlik işin xüsusiyyətlərini nəzərə alaraq həyata keçirilmiş ödənişin tamamilə və ya qismən geri qaytarılmasını tələb edə bilər. Bu tələb dərhal icra edilməlidir.
 7.5. Agentlik tərəfindən bu Qaydaların icrası, təqdim edilmiş ərizələrin təhlili, bağlanılmış Müqavilələrin icrası, illik ümumi büdcə, çəkilmiş xərclərin tərkibi və məbləği, çəkilmiş filmlərin yayımlanması mütəmadi monitorinq edilir və təkmilləşdirmə üçün illik qaydada müvafiq təkliflər Azərbaycan Respublikasının Mədəniyyət Nazirliyinə təqdim olunur.
- |  | “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 1 nömrəli əlavə
+ | “Xarici və birgə istehsal filmlərinin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 1 nömrəli əlavə[^11]
 Məqbul və qeyri-məqbul xərclərin siyahısı və məhdudiyyətlər
 Sıra №-si | Kateqoriya | Məqbul və qeyri-məqbul xərclər | Məhdudiyyətlər
 1. | Kamera, işıq avadanlıqları və film çəkilişi üçün digər texniki avadanlıqların icarəsi ilə bağlı xərclər | məqbul | ümumi büdcənin 10 faizindən az, 50 faizindən çox olmamalı
@@ -158,7 +158,7 @@ Sıra №-si | Kateqoriya | Məqbul və qeyri-məqbul xərclər | Məhdudiyyətl
 15. | Qeyri-rəsmi xərclər | qeyri-məqbul
 16. | Azərbaycanda və ya xaricdə çəkildiyi qeyri-müəyyən olan, habelə dəqiq bölünə bilinməyən xərclər | qeyri-məqbul
 17. | Bank faizləri və digər maliyyələşmə xərcləri | qeyri-məqbul
- |  | “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 2 nömrəli əlavə
+ |  | “Xarici və birgə istehsal filmlərinin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 2 nömrəli əlavə
 Əlavə mədəniyyət meyarları
 1. Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsinin maliyyələşdirilməsi üçün aşağıdakı əlavə mədəniyyət meyarları nəzərdə tutulur:
 1.1. çəkilmiş xərclərin 2%-i həcmində geri ödənilmə - Azərbaycan Respublikasının vətəndaşı filmin rejissoru (reklam və internet video oyunlarına münasibətdə - bu funksiyaya analoji əhəmiyyətli funksiyaları yerinə yetirən şəxs) kimi filmin çəkiliş qrupunda iştirak etdikdə;
@@ -186,12 +186,12 @@ Sıra №-si | Kateqoriya | Məqbul və qeyri-məqbul xərclər | Məhdudiyyətl
 1.12. çəkilmiş xərclərin 1%-i həcmində geri ödənilmə – Azərbaycan istehsalı olan məhsulların filmdə nümayiş etdirilməsi;
 1.13. çəkilmiş xərclərin 1%-i həcmində geri ödənilmə – Azərbaycan Respublikasının Mədəniyyət Nazirliyi ilə razılaşdırılmaqla, Azərbaycan Respublikasının mədəniyyətinə, tarixinə, coğrafiyasına, təbiətinə, elminə və digər sahələrə aid məlumatların filmdə nümayişi;
 1.14. çəkilmiş xərclərin 1,5%-i həcmində geri ödənilmə – ümumilikdə azı 10 dəqiqə (reklamda – ümumi reklam çarxının nümayiş etdirilən müddətinin azı ⅙ hissəsi qədər, video oyunda – azı 3 dəqiqə) ərzində ədəbi dildə mətnin səsləndirilməsi.
- |  | “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 3 nömrəli əlavə
+ |  | “Xarici və birgə istehsal filmlərinin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 3 nömrəli əlavə
 Dövlət büdcəsindən Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kino Agentliyi” publik hüquqi şəxsə ayrılan vəsait hesabına qismən geri ödənilmə şəklində Maliyyələşmə Müqaviləsi
 1. Tərəflər
-1.1. ________ şəxsində təmsil olunan Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikasının Kino Agentliyi (bundan sonra – Agentlik) bir tərəfdən, _______________ şəxsində təmsil olunan ___________ hüquqi şəxs və ________ şəxsində təmsil olunan xarici film istehsalçısı ___________________ (bundan sonra - Ərizəçi) digər tərəfdən, Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 4 iyul tarixli 196 nömrəli Qərarı ilə təsdiq edilmiş “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na (bundan sonra – Qaydalar) uyğun olaraq dövlət büdcəsi hesabına qismən maliyyələşmə haqqında bu müqaviləni (bundan sonra - Müqavilə) bağlayırlar.
+1.1. ________ şəxsində təmsil olunan Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikasının Kino Agentliyi (bundan sonra – Agentlik) bir tərəfdən, _______________ şəxsində təmsil olunan ___________ hüquqi şəxs və ________ şəxsində təmsil olunan xarici prodüser ___________________ (bundan sonra - Ərizəçi) digər tərəfdən, Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 4 iyul tarixli 196 nömrəli Qərarı ilə təsdiq edilmiş “Xarici və birgə istehsal filmlərinin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na (bundan sonra – Qaydalar) uyğun olaraq dövlət büdcəsi hesabına qismən maliyyələşmə haqqında bu müqaviləni (bundan sonra – Müqavilə) bağlayırlar.[^12]
 2. Müqavilənin predmeti
-2.1. Ərizəçi Qaydalar əsasında həyata keçirilmiş _____ il üzrə____ nömrəli müsabiqənin (bundan sonra - Müsabiqə) qalibi olaraq Müsabiqəyə təqdim etdiyi müraciətə uyğun film istehsal etməyi və Azərbaycan Respublikasında müəyyənləşdirilmiş xərcləri çəkməyi, bunun əvəzində Agentlik isə Qaydalara əsasən və bu Müqaviləyə uyğun Ərizəçinin çəkilmiş xərclərinin qaytarılmasını öhdəsinə götürür.
+2.1. Ərizəçi Qaydalar əsasında həyata keçirilmiş _____ il üzrə____ nömrəli müsabiqənin (bundan sonra – Müsabiqə) qalibi olaraq Müsabiqəyə təqdim etdiyi müraciətə uyğun film istehsal etməyi və Azərbaycan Respublikasında müəyyənləşdirilmiş xərcləri çəkməyi, bunun əvəzində Agentlik isə Qaydalara əsasən və bu Müqaviləyə uyğun Ərizəçinin çəkilmiş xərclərinin qaytarılmasını öhdəsinə götürür.
 2.2. Ərizəyə qoşma şəklində təqdim edilmiş aşağıdakı sənədlər bu Müqavilənin ayrılmaz tərkib hissəsi hesab edilir:
 2.2.1. Müsabiqəyə təqdim edilmiş müraciət;
 2.2.2. filmin annotasiya (sinopsisi) ssenarisi;
@@ -237,7 +237,7 @@ Dövlət büdcəsindən Azərbaycan Respublikası Mədəniyyət Nazirliyinin tab
 7.1.1. Müqavilə ilə müəyyən olunmuş öhdəliklər kobud şəkildə pozulduqda;
 7.1.2. müraciətdə qeyd edilmiş məlumatlar yanlış olduqda, saxta sənəd təqdim edildikdə və digər oxşar sui-istifadə hallarına yol verildikdə;
 7.1.3. Qaydalarla müəyyən olunmuş müsabiqənin Azərbaycan Respublikasının qanunvericiliyinə zidd qaydada həyata keçirildiyi aşkar edildikdə;
-7.1.4. filmin istehsalı və (və ya) müəyyən edilmiş film istehsalçısı və ya film istehsalı xidməti göstərən hüquqi şəxsin fəaliyyəti dayandıqda, xitam edildikdə və ya Müqavilə öhdəliklərinin qeyd edilən hüquqi şəxslər tərəfindən icra edilməsinə əsaslı şübhələr yarandıqda.
+7.1.4. filmin istehsalı və (və ya) müəyyən edilmiş film prodüseri və ya film istehsalı xidməti göstərən hüquqi şəxsin fəaliyyəti dayandıqda, xitam edildikdə və ya Müqavilə öhdəliklərinin qeyd edilən hüquqi şəxslər tərəfindən icra edilməsinə əsaslı şübhələr yarandıqda.[^13]
 7.2. Ərizəçinin Müqavilə öhdəliklərinin icrası ilə bağlı yol verdiyi hər hansı səbəbdən Müqavilə ləğv edilərsə, həyata keçirilmiş ödənişlər dərhal Agentliyə geri qaytarılmalıdır.
 7.3. Maliyyə dəstəyi həyata keçirildikdən sonra Qaydaların ciddi pozuntusu ilə müşayiət olunmuş hal aşkarlandığı təqdirdə, Agentlik işin xüsusiyyətlərini nəzərə alaraq həyata keçirilmiş ödənişin tamamilə və ya qismən geri qaytarılmasını tələb edə bilər. Bu tələb dərhal icra edilməlidir.
 8. Məlumatların məxfiliyi
@@ -258,10 +258,28 @@ Dövlət büdcəsindən Azərbaycan Respublikası Mədəniyyət Nazirliyinin tab
 9.4. Əgər fors-major hadisəsi 90 (doxsan) gün müddətində davam edərsə, hər hansı Tərəf yazılı bildirişlə Müqaviləni öhdəlik daşımadan ləğv edə bilər.
 10. Məsuliyyət və mübahisələrin həlli
 10.1. Agentlik heç bir halda bu Müqavilə ilə müəyyən edilmiş ödənişi etməkdən başqa hala görə, o cümlədən hər hansı zərərə, əldən çıxmış faydaya və ya üçüncü şəxslərə dəymiş zərərə görə məsuliyyət daşımır.
-10.2. Ərizəçi qismində olan hüquqi şəxslər Agentlik qarşısında birlikdə və (və ya) ayrı- ayrılıqda tam məsuliyyət daşıyırlar.
+10.2. Ərizəçi qismində olan hüquqi şəxslər Agentlik qarşısında birlikdə və (və ya) ayrı-ayrılıqda tam məsuliyyət daşıyırlar.
 10.3. Bu Müqavilənin icrası ilə bağlı mübahisələr müstəsna qaydada Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq, Azərbaycan Respublikasının müvafiq məhkəmə orqanları vasitəsilə həll edilir.
 11. Tərəflərin rekvizitləri və imzaları:
-Azərbaycan Respublikası Mədəniyyət | Ərizəçi: __________ yerli film istehsalçısı
-Nazirliyinin tabeliyində “Azərbaycan | şirkəti adından _____________________,
-Respublikasının Kino Agentliyi” publik | xarici film istehsalçısı şirkəti
-hüquqi şəxs adından ___________ | adından___________
+Azərbaycan Respublikası Mədəniyyət | Ərizəçi: __________ yerli prodüser
+Nazirliyinin tabeliyində “Azərbaycan | şirkəti adından ___________________,
+Respublikasının Kino Agentliyi” publik | xarici prodüser şirkəti
+hüquqi şəxs adından ___________ | adından___________[^14]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2026-cı il, “Xalq” qəzeti, 30 iyul 2026-cı il, № 134, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 751)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında “Filmlərin” sözü “Xarici və birgə istehsal filmlərinin” sözləri ilə əvəz edilmişdir.
+[^2]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın ikinci abzasında “Filmlərin” sözü “Xarici və birgə istehsal filmlərinin” sözləri ilə əvəz edilmişdir.
+[^3]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın adında “Filmlərin” sözü “Xarici və birgə istehsal filmlərinin” sözləri ilə əvəz edilmişdir.
+[^4]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 1.1-ci bəndində “filmlərin” sözü “xarici və birgə istehsal filmlərinin” sözləri ilə əvəz edilmişdir.
+[^5]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 2.2-ci bəndinin birinci cümləsində, 7.3-cü bəndində və 4.10.4-cü yarımbəndində ismin müvafiq hallarında “istehsalçısı” sözü ismin müvafiq hallarında “prodüseri” sözü ilə əvəz edilmişdir.
+[^6]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 2.3.1-ci yarımbənddə “istehsalçı” sözü “prodüser” sözü ilə əvəz edilmişdir.
+[^7]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 2.5-ci bəndində “istehsalçısının” sözü “prodüserinin” sözü ilə və “birgə istehsalçısı” sözləri “prodüseri” sözü ilə əvəz edilmişdir.
+[^8]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 2.7.1-ci yarımbəndində “istehsalçısının” sözü “prodüserinin” sözü ilə və “istehsalçının” sözü “prodüserin” sözü ilə əvəz edilmişdir.
+[^9]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 3.2-ci bəndində “Xarici film istehsalçısına” sözləri “Xarici prodüserə” sözləri ilə əvəz edilmişdir.
+[^10]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 5.7-ci bəndində “istehsalçısı” sözü “prodüseri” sözü ilə və “istehsalçıları” sözü “prodüserləri” sözü ilə əvəz edilmişdir.
+[^11]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”nın 1, 2 və 3 nömrəli əlavələrinin yuxarı sağ küncündə “Filmlərin” sözü “Xarici və birgə istehsal filmlərinin” sözləri ilə əvəz edilmişdir.
+[^12]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 3 nömrəli əlavəsinin 1.1-ci bəndində “xarici film istehsalçısı” sözləri “xarici prodüser” sözləri ilə və “Filmlərin” sözü “Xarici və birgə istehsal filmlərinin” sözləri ilə əvəz edilmişdir.
+[^13]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 3 nömrəli əlavəsinin 7.1.4-cü yarımbəndində “istehsalçısı” sözü “prodüseri” sözü ilə əvəz edilmişdir.
+[^14]: 24 iyul 2026-cı il tarixli 235 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Filmlərin istehsalı üçün çəkilmiş xərclərin qismən geri ödənilməsi Qaydaları”na 3 nömrəli əlavəsinin 11-ci hissəsində “yerli film istehsalçısı” sözləri “yerli prodüser” sözləri ilə, “xarici film istehsalçısı” sözləri “xarici prodüser” sözləri ilə əvəz edilmişdir.
