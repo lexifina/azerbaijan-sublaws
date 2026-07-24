@@ -1,7 +1,7 @@
 “Dövlət qulluqçularının reyestrinin aparılması ilə əlaqədar bir sıra məsələlərin tənzimlənməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 17 may tarixli 395 nömrəli Fərmanının icrası ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Dövlət qulluqçularının reyestrinin aparılması ilə əlaqədar bir sıra məsələlərin tənzimlənməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 17 may tarixli 395 nömrəli Fərmanının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın və “İnformasiya sistemlərinin və ehtiyatlarının, elektron xidmətlərin “Elektron hökumət” portalına qoşulması üçün Texniki Tələblər”in təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 1 may tarixli 118 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 5, maddə 547 (Cild I); 2024, № 1, maddə 87, № 4, maddə 470, № 11, maddə 1263; 2025, № 7, maddə 715) aşağıdakı dəyişikliklər edilsin:
+1. “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın və “İnformasiya sistemlərinin və ehtiyatlarının, elektron xidmətlərin “Elektron hökumət” portalına qoşulması üçün Texniki Tələblər”in təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 1 may tarixli 118 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 5, maddə 547 (Cild I); 2024, № 1, maddə 87, № 4, maddə 470, № 11, maddə 1263; 2025, № 7, maddə 715) aşağıdakı dəyişikliklər edilsin:[^1]
 1.1. aşağıdakı məzmunda 5-ci hissə əlavə edilsin:
 “5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.”;
 1.2. həmin Qərarla təsdiq edilmiş 1 nömrəli əlavə - “Elektron hökumət” portalına qoşulmalı olan informasiya sistemlərinin və ehtiyatlarının Siyahısı” üzrə:
@@ -22,3 +22,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 18 dekabr 2025-ci il
 № 403
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyul 2026-cı il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2026-cı il, “Xalq” qəzeti, 29 iyul 2026-cı il, № 133, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 749)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyul 2026-cı il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
