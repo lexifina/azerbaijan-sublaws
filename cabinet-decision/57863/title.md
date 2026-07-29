@@ -12,7 +12,7 @@ QAYDALARI
 1. Ümumi müddəalar
 1.1. Bu Qaydalar Azərbaycan Respublikasının ərazisində dəmiryol nəqliyyatı ilə yüklərin daşınmasının təşkilinə və yerinə yetirilməsinə dair tələbləri müəyyən edir, habelə yükgöndərənlə (yükalanla) daşıyıcı arasında yaranan qarşılıqlı münasibətləri tənzimləyir.
 1.2. Bu Qaydalarda istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
-1.2.1. daşıyıcı – haqq müqabilində daşıma sənədi (müqavilə) əsasında yükün olduğu yerdən təyinat yerinə daşınmasını həyata keçirən və mülkiyyət, icarə və ya istifadə hüququ ilə dəmiryol nəqliyyat vasitələrinə malik olan fiziki və ya hüquqi şəxs;
+1.2.1. daşıyıcı – yük daşınması müqaviləsi əsasında və haqq müqabilində yük daşımalarını yerinə yetirən, mülkiyyət, icarə və ya istifadə hüququ ilə dəmiryol nəqliyyat vasitələrinə malik olan hüquqi şəxs və ya fərdi sahibkar;[^1]
 1.2.2. daşıma sənədi – yükün, boş yük vaqonunun daşıma müqaviləsinin bağlanılmasını təsdiq edən dəmiryol nəqliyyatı qaiməsi (bundan sonra - qaimə);
 1.2.3. tarif – dəmiryol nəqliyyatı ilə daşımaların həyata keçirilməsi üçün müəyyən edilmiş haqq;
 1.2.4. yığım – dəmiryol stansiyaları ərazisində əməliyyatlara, xidmətlərə və ya işlərə görə tarifə (qiymətə) daxil edilməyən əlavə ödəmə;
@@ -29,7 +29,7 @@ QAYDALARI
 2.1. Yükün daşınması daşıyıcı tərəfindən həyata keçirilir.
 2.2. Dövlət sirrini təşkil edən məlumatların olduğu sifarişlər istisna olmaqla, dəmiryol nəqliyyatı ilə yük daşınmasının həyata keçirilməsi üçün yükgöndərən tərəfindən daşıyıcının internet informasiya ehtiyatı üzərindən daşıyıcıya yükdaşıma sifarişi təqdim edilir.
 2.3. Yükdaşıma sifarişi forması, habelə sifarişin təqdim edilməsi daşıyıcı tərəfindən onun internet saytında dərc edilir.
-2.4. Daşıyıcı (daşıyıcı eyni zamanda infrastruktur sahibi olduğu hallar istisna olmaqla), ona təqdim edilmiş yük daşıma sifarişinə 3 (üç) iş günü müddətində baxır və bu Qaydaların 2.5-ci bəndində nəzərdə tutulmuş hallardan hər hansı biri olmadıqda həmin sifarişi razılaşdırmaq üçün infrastruktur sahibinə onun elektron platforma üzərindən göndərir.
+2.4. Daşıyıcı bu Qaydaların 2.5-ci bəndində nəzərdə tutulmuş hallardan hər hansı biri olmadıqda Azərbaycan Respublikası Mülki Məcəlləsinin 851.2-ci maddəsi ilə müəyyən edilmiş müddətdə ona təqdim olunmuş yükdaşıma sifarişini infrastruktur sahibi ilə onun elektron platforması üzərindən razılaşdırmaqla (daşıyıcının eyni zamanda infrastruktur sahibi olduğu hal istisna olmaqla) sifarişçiyə məlumat verir.[^2]
 2.5. Daşıyıcı aşağıdakı hallarda yükün daşınması üçün sifarişi təsdiqləməkdən imtina etmək hüququna malikdir:
 2.5.1. yükün hərəkət marşrutu üzrə yüklərin yüklənilməsinin, daşınmasının dayandırılması və ya məhdudlaşdırılmasının tətbiq edilməsi;
 2.5.2. infrastruktur sahibinin yükün daşınması üçün sifarişin qəbul olunmasından imtina etməsi;
@@ -38,7 +38,8 @@ QAYDALARI
 2.5.5. yükgöndərənin, yükalanın və ekspeditorun əvvəlki sifarişlər üzrə borcunun olması;
 2.5.6. qanunvericilikdə nəzərdə tutulmuş digər hallarda.
 2.6. Daşıyıcı bu Qaydaların 2.5-ci bəndində nəzərdə tutulmuş hallarda imtina səbəblərini göstərməklə yükün daşınması üçün sifarişi geri qaytarır.
-2.7. İnfrastruktur sahibi daşıyıcı tərəfindən təqdim olunmuş (daşıyıcı eyni zamanda infrastruktur sahibi olduğu halda isə bu Qaydaların 2.2-ci bəndinə əsasən yükgöndərən tərəfindən təqdim olunmuş) yükdaşıma sifarişinə 10 (on) gün müddətində baxır, zərurət olduqda digər nəqliyyat növlərinin sahibləri, dəniz terminallarının operatorları ilə razılaşdırır və sifarişi razılaşdırmanın nəticələri barədə qeydlə öz elektron platforması üzərindən daşıyıcıya (infrastruktur sahibinin daşıyıcı olduğu halda yükgöndərənə) qaytarır.
+2.7. İnfrastruktur sahibi daşıyıcı tərəfindən təqdim olunmuş yükdaşıma sifarişinə bu Qaydaların 2.4-cü bəndi ilə müəyyən edilmiş müddətin yarısından çox olmayan müddətdə baxır, zəruri olduqda digər nəqliyyat növlərinin sahibləri, dəniz terminallarının operatorları ilə razılaşdırır və sifarişi razılaşdırmanın nəticələri barədə qeydlə öz elektron platforması üzərindən daşıyıcıya qaytarır.[^3]
+2.7-1. Daşıyıcı, eyni zamanda infrastruktur sahibi olduğu halda isə bu Qaydaların 2.2-ci bəndinə əsasən yükgöndərən tərəfindən təqdim olunmuş yükdaşıma sifarişinə Azərbaycan Respublikası Mülki Məcəlləsinin 851.2-ci maddəsi ilə müəyyən edilmiş müddətdə baxır, zərurət olduqda digər nəqliyyat növlərinin sahibləri, dəniz terminallarının operatorları ilə razılaşdırır və bu barədə sifarişçiyə məlumat verir.[^4]
 2.8. İnfrastrukturun sahibi aşağıdakı hallarda daşıyıcıya (daşıyıcı eyni zamanda infrastruktur sahibi olduğu halda yükgöndərənə) sifarişi razılaşdırmaqdan imtina edir:
 2.8.1. onların arasında (daşıyıcı eyni zamanda infrastruktur sahibi olduğu hallar istisna olmaqla) infrastrukturdan istifadəyə dair xidmətin göstərilməsi barədə müqavilə olmadıqda;
 2.8.2. digər nəqliyyat qurumları, o cümlədən xarici dövlətlərin dəmiryol administrasiyaları sifarişi razılaşdırmaqdan imtina etdikdə;
@@ -47,7 +48,7 @@ QAYDALARI
 2.8.5. daşıyıcı eyni zamanda infrastruktur sahibi olduğu halda sifarişdə göstərilən müddət üzrə daşımaların həyata keçirilməsi üçün daşıyıcıya məxsus lazım olan dəmiryol hərəkət tərkibi və konteynerlər olmadıqda;
 2.8.6. qanunvericilikdə nəzərdə tutulmuş digər hallarda.
 2.9. Bu Qaydaların 2.8-ci bəndində göstərilən halların ən azı biri mövcud olduqda infrastruktur sahibi imtina səbəbini göstərməklə sifarişi geri qaytarır.
-2.10. Sifariş bu Qaydalar ilə müəyyən edilmiş qaydada razılaşdırıldıqdan sonra daşıyıcı tərəfindən bu barədə yükgöndərənə 3 (üç) gün müddətində məlumat verilir.
+2.10. Sifariş bu Qaydalar ilə müəyyən edilmiş qaydada razılaşdırıldıqdan sonra daşıyıcı tərəfindən bu barədə yükgöndərənə 3 (üç) gün müddətində məlumat verilir. [^5]
 2.11. Yükgöndərənin müraciəti və infrastruktur sahibinin razılığı əsasında daşıyıcı yükün razılaşdırılmış sifarişində dəyişiklik edə bilər. Belə dəyişikliklərin edilməsi daşıyıcının elektron platforması üzərindən həyata keçirilir və tərəflər arasında digər razılaşma olmadıqda yükgöndərən daşıyıcıya qanunvericiliyə uyğun olaraq müəyyən edilmiş yığım ödəyir.
 2.12. Yükgöndərən dəyişikliklərin edilməsi barədə yükün daşınması üçün sifarişdə göstərilən vaqon sahibini xəbərdar edir.
 2.13. Yükün daşınmasına dair müqaviləyə uyğun olaraq daşıyıcı ona etibar edilən yükü daşınma şərtlərinə riayət etməklə təyinat dəmiryol stansiyasına çatdırmağı və yükalana verməyi, yükgöndərən isə yükün daşıma haqqını ödəməyi öhdəsinə götürür.
@@ -99,3 +100,18 @@ QAYDALARI
 11.1. Yükgöndərən, yükalan, daşıyıcı, infrastruktur sahibi, digər fiziki və hüquqi şəxslər daşıma prosesində onların təqsiri üzündən dəymiş zərərə görə məsuliyyət daşıyırlar.
 11.2. Yük daşınması müqaviləsinin tərəfləri yükün daşınması ilə bağlı məhkəmədə iddia qaldırmazdan əvvəl Azərbaycan Respublikasının Mülki Məcəlləsi ilə müəyyən edilmiş qaydada və müddətlərdə pretenziya verməlidirlər.
 11.3. Yükün daşınması ilə əlaqədar iddia müddətləri və iddianın verilməsi qaydası Azərbaycan Respublikasının Mülki Məcəlləsi ilə tənzimlənir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 iyul 2026-cı il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2026-cı il, “Xalq” qəzeti, 6 avqust 2026-cı il, № 139, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 761)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyul 2026-cı il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə yüklərin daşınması Qaydaları”nın 1.2.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    1.2.1. daşıyıcı – haqq müqabilində daşıma sənədi (müqavilə) əsasında yükün olduğu yerdən təyinat yerinə daşınmasını həyata keçirən və mülkiyyət, icarə və ya istifadə hüququ ilə dəmiryol nəqliyyat vasitələrinə malik olan fiziki və ya hüquqi şəxs;
+[^2]: 29 iyul 2026-cı il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə yüklərin daşınması Qaydaları”nın 2.4-cü bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.4. Daşıyıcı (daşıyıcı eyni zamanda infrastruktur sahibi olduğu hallar istisna olmaqla), ona təqdim edilmiş yük daşıma sifarişinə 3 (üç) iş günü müddətində baxır və bu Qaydaların 2.5-ci bəndində nəzərdə tutulmuş hallardan hər hansı biri olmadıqda həmin sifarişi razılaşdırmaq üçün infrastruktur sahibinə onun elektron platforma üzərindən göndərir.
+[^3]: 29 iyul 2026-cı il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə yüklərin daşınması Qaydaları”nın 2.7-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.7. İnfrastruktur sahibi daşıyıcı tərəfindən təqdim olunmuş (daşıyıcı eyni zamanda infrastruktur sahibi olduğu halda isə bu Qaydaların 2.2-ci bəndinə əsasən yükgöndərən tərəfindən təqdim olunmuş) yükdaşıma sifarişinə 10 (on) gün müddətində baxır, zərurət olduqda digər nəqliyyat növlərinin sahibləri, dəniz terminallarının operatorları ilə razılaşdırır və sifarişi razılaşdırmanın nəticələri barədə qeydlə öz elektron platforması üzərindən daşıyıcıya (infrastruktur sahibinin daşıyıcı olduğu halda yükgöndərənə) qaytarır.
+[^4]: 29 iyul 2026-cı il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə yüklərin daşınması Qaydaları”na yeni məzmunda 2.7-1-ci bənd əlavə edilmişdir.
+[^5]: 29 iyul 2026-cı il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə yüklərin daşınması Qaydaları”nın 2.10-cu bənd ləğv edilmişdir.
