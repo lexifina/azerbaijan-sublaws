@@ -20,8 +20,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.2.1. nizamnaməsinin təsdiqi və nizamnamə kapitalının miqdarının müəyyən olunması, onlarda dəyişiklik edilməsi;
 3.3. Agentliyə:
 3.3.1. xalis aktivlərinin dəyərinin 25 (iyirmi beş) faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin), eləcə də müstəqil auditorun rəyi ilə aidiyyəti şəxslə dəyəri aktivlərinin 5 (beş) faizini və daha çox hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul edilməsi;
-3.3.2. Müşahidə Şurası sədrinin Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsi;
-3.3.3. Müşahidə Şurasının digər üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi;
+3.3.2. Müşahidə Şurası sədrinin və digər üzvlərinin Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsi; [^1]
+3.3.3. Müşahidə Şurasının digər üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi; [^2]
 3.4. Müşahidə Şurasına:
 3.4.1. bu Fərmanın 3.1 – 3.3-cü bəndlərində qeyd edilənlər istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsi ilə səhmdarların ümumi yığıncağının səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -36,3 +36,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 fevral 2026-cı il
 № 600
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2026-cı il tarixli 747 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyul 2026-cı il, “Xalq” qəzeti, 31 iyul 2026-cı il, № 135, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 669)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2026-cı il tarixli 747 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3.2-ci yarımbəndə “sədrinin” sözündən sonra “və digər üzvlərinin” sözləri əlavə edilmişdir.
+[^2]: 30 iyul 2026-cı il tarixli 747 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3.3-cü yarımbənd ləğv edilmişdir.
