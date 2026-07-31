@@ -1,0 +1,18 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+QƏRAR
+№ 3-34/3-2-20/2026
+Bakı şəhəri | 14 iyul 2026-cı il
+“Sosial müavinətlər, kompensasiyalar və təqaüdlər haqqında” 4-MKT №-li (rüblük) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 21 dekabr tarixli 43/09 nömrəli qərarında dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Minatəmizləmə fəaliyyətini həyata keçirən zaman partlayıcı sursatların işə düşməsi nəticəsində baş verən bədbəxt hadisə ilə əlaqədar həlak olan və ya bu zaman aldığı xəsarətdən həyatını itirən minatəmizləyənlərin ailə üzvlərinə Azərbaycan Respublikası Prezidentinin təqaüdünün təsis edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 31 mart tarixli 634 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 6 aprel tarixli 202s nömrəli Sərəncamının 2-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. “Sosial müavinətlər, kompensasiyalar və təqaüdlər haqqında” 4-MKT №-li (rüblük) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 21 dekabr tarixli 43/09 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+1.1. həmin qərarla təsdiq edilmiş “Sosial müavinətlər, kompensasiyalar və təqaüdlər haqqında” 4-MKT №-li (rüblük) rəsmi statistika hesabatı fоrmаsı üzrə:
+1.1.1. “III bölmə. Azərbaycan Respublikası Prezidentinin təqaüdləri” cədvəlinə aşağıdakı məzmunda 10-1-ci sətir əlavə edilsin:
+Minatəmizləmə fəaliyyətini həyata keçirən zaman partlayıcı sursatların işə düşməsi nəticəsində baş verən bədbəxt hadisə ilə əlaqədar həlak olan və ya bu zaman aldığı xəsarətdən həyatını itirən minatəmizləyənlərin ailə üzvlərinə | 10-1
+1.1.2. “VI bölmə. İqtisadi rayonlar və inzibati ərazi vahidləri üzrə Azərbaycan Respublikası Prezidentinin təqaüdlərinə dair məlumatlar” cədvəlinə “təqaüd alan şəxslərin sayı, nəfər” adlı 18-1-ci və “təqaüdlərin bir nəfərə düşən orta aylıq məbləği, manat” adlı 18-2-ci altsütunlardan ibarət “Minatəmizləmə fəaliyyətini həyata keçirən zaman partlayıcı sursatların işə düşməsi nəticəsində baş verən bədbəxt hadisə ilə əlaqədar həlak olan və ya bu zaman aldığı xəsarətdən həyatını itirən minatəmizləyənlərin ailə üzvlərinə” məzmununda sütun əlavə edilsin;
+1.2. həmin qərarla təsdiq edilmiş “Sosial müavinətlər, kompensasiyalar və təqaüdlər haqqında” 4-MKT №-li (rüblük) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2.6. VI bölmə. İqtisadi rayonlar və inzibati ərazi vahidləri üzrə Azərbaycan Respublikası Prezidentinin təqaüdlərinə dair məlumatlar”ın 2.6.2-ci və 2.6.3-cü yarımbəndlərinə “17-ci,” sözlərindən sonra “18-1-ci,” sözləri əlavə edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edildikdən sonra 72 saat müddətində rəsmi dərc edilməsi üçün zəruri tədbirlər görülsün.
+4. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə edilsin.
+Sədr | Azər Mursaqulov
