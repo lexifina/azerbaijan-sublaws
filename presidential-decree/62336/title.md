@@ -1,0 +1,11 @@
+“Azərbaycan Respublikasının ərazi müdafiəsi haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2025-ci il 17 iyun tarixli 415 nömrəli Fərmanının icrası ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının ərazi müdafiəsi haqqında Əsasnamə’’nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2025-ci il 17 iyun tarixli 415 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 1, maddə 46 (Cild I); 2024, № 6 (I kitab), maddə 651; 2025, № 4 (I kitab), maddə 347) ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti haqqında Əsasnamə”də dəyişiklik təsdiq edilsin (əlavə olunur).
+2. Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 725 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 1, maddə 47 (Cild I); Azərbaycan Respublikası Prezidentinin 2026-cı il 2 iyun tarixli 677 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti haqqında Əsasnamə”də dəyişiklik təsdiq edilsin (əlavə olunur).
+3. Azərbaycan Respublikası Prezidentinin 2021-ci il 22 dekabr tarixli 1509 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021, № 12, maddə 1374 (Cild I); 2026, № 2, maddə 122) ilə təsdiq edilmiş “Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti haqqında Əsasnamə”də dəyişiklik təsdiq edilsin (əlavə olunur).
+4. Azərbaycan Respublikası Prezidentinin 2021-ci il 22 dekabr tarixli 1510 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021, № 12, maddə 1375 (Cild I); 2026, № 2, maddə 122; Azərbaycan Respublikası Prezidentinin 2026-cı il 25 may tarixli 672 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi haqqında Əsasnamə”də dəyişiklik təsdiq edilsin (əlavə olunur).
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 6 iyul 2026-cı il
+№ 712
