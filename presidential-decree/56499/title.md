@@ -19,7 +19,9 @@ Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Enerji resurslarından səmərəli istifadə və enerji effektivliyi haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 16.4-cü maddəsinə uyğun olaraq hazırlanmışdır və enerji effektivliyi fondunun (bundan sonra – Fond) vəsaitinin formalaşdırılması və həmin vəsaitdən istifadə ilə əlaqədar hüquqi və təşkilati məsələləri tənzimləyir.
-1.2. Fondun vəsaitindən Qanunun 15.2-ci maddəsində nəzərdə tutulan tədbirlərin və Fondun saxlanılması xərclərinin maliyyələşdirilməsi üçün istifadə olunur.[^1]
+1.2. Fondun vəsaitindən Qanunun 15.2-ci maddəsində nəzərdə tutulan tədbirlərin və Azərbaycan Respublikası Energetika Nazirliyinin aşağıdakı xərclərinin maliyyələşdirilməsi üçün istifadə olunur: [^1]
+1.2.1. enerji effektivliyi informasiya sisteminin tətbiqi, təkmilləşdirilməsi, saxlanılması, altsistemlərinin yaradılması, habelə fondun fəaliyyəti ilə bağlı əməliyyatların uçotunun aparılması məqsədilə proqram təminatının əldə edilməsi;
+1.2.2. Qanunun 18-ci maddəsində nəzərdə tutulan enerji resurslarından səmərəli istifadə və enerji effektivliyi sahəsində informasiya təminatı və maarifləndirmə tədbirlərinin həyata keçirilməsi.
 1.3. Bu Qaydada istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
 1.3.1. qrant – Qanunun 15.2-ci maddəsində nəzərdə tutulan istiqamətlər üzrə “Qrant haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq göstərilən yardım;
 1.3.2. subsidiya – Qanunun 15.2-ci maddəsində nəzərdə tutulan istiqamətlər üzrə maliyyələşdirmənin həyata keçirilməsi üçün əvəzsiz verilən maliyyə vəsaiti;
@@ -44,21 +46,23 @@ QAYDASI
 2.4.3. enerji menecmenti sisteminin tətbiqi;
 2.4.4. ağıllı sayğacların və sistemlərin tətbiqi;
 2.4.5. kogenerasiya və yüksək effektiv kogenerasiya qurğularının tətbiqi;
-2.4.6. bərpa olunan enerji mənbələrindən istifadə.
+2.4.6. bərpa olunan enerji mənbələrindən istifadə;
+2.4.7. bu Qaydanın 1.2.1-ci və 1.2.2-ci yarımbəndlərində nəzərdə tutulan xərclərin maliyyələşdirilməsi.[^4]
 2.5. Enerji effektivliyi üzrə tədbirlərin həyata keçirilməsini nəzərdə tutan layihələrin (bundan sonra – layihələr) həyata keçirilməsinin təşviqi məqsədilə Agentlik, Qanunun 15.1-ci maddəsinə uyğun olaraq, aşağıdakı stimullaşdırıcı tədbirləri həyata keçirir:
 2.5.1. qrant və subsidiyaların ayrılması;
 2.5.2. pilot layihələrin tətbiqi;
 2.5.3. güzəştli kreditlərin verilməsi.
 2.6. Layihələrin maliyyəşdirilməsinin yuxarı həddi bu Qaydanın 2.4-cü bəndində qeyd edilən hər bir tədbir üzrə hər il Agentlik tərəfindən müəyyən olunur.
+2.7. Bu Qaydanın 1.2.1-ci və 1.2.2-ci yarımbəndlərində nəzərdə tutulan xərclərin maliyyələşdirilməsinin yuxarı həddi müvafiq il ərzində Fondun vəsaitlərinin idarə edilməsindən əldə olunan gəlir məbləği həddində müəyyən olunur.[^5]
 3. Pilot layihələrin tətbiqi, subsidiya və qrantların verilməsi
 3.1. Agentlik fiziki və hüquqi şəxslər tərəfindən tətbiq ediləcək pilot layihələrin maliyyələşdirilməsini, həmçinin layihələr üzrə subsidiya və qrant ayrılmasını həyata keçirir.
 3.2. Fiziki və ya hüquqi şəxslər tərəfindən təqdim olunan layihələr Qanunun və bu Qaydanın müddəaları nəzərə alınmaqla Azərbaycan Respublikasının Energetika Nazirliyi (bundan sonra – Nazirlik) tərəfindən müəyyən edilən tələblərə uyğun hazırlanmalıdır.
-3.3. Fiziki və ya hüquqi şəxs pilot layihələrin maliyyələşdirilməsi, həmçinin subsidiya və qrant alınması üçün forması Nazirlik tərəfindən müəyyən edilən ərizəni, habelə layihəni və layihənin maliyyə əsaslandırılmasını enerji effektivliyi informasiya sistemi (bundan sonra – Sistem) vasitəsilə Agentliyə təqdim edir.[^4]
-3.4. Bu Qaydanın 3.3-cü bəndində nəzərdə tutulan sənədlərdə aradan qaldırılması mümkün olan çatışmazlıqlar aşkar edildikdə, “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.4-cü maddəsinə uyğun olaraq, müraciət edən şəxsə həmin çatışmazlıqların aradan qaldırılmasının zəruriliyi və formal tələblərə əməl olunmamasının hüquqi nəticələri izah edilir. Çatışmazlıqlar ən geci 10 (on) iş günü müddətində aradan qaldırılmadıqda, müraciətin baxılmamış saxlanılması haqqında qərar qəbul edilir və bu barədə məlumat müraciət edən şəxsə 3 (üç) iş günü müddətində Sistem vasitəsilə təqdim edilir, yaxud sifarişli poçt göndərişi və ya elektron poçt vasitəsilə göndərilir.[^5]
+3.3. Fiziki və ya hüquqi şəxs pilot layihələrin maliyyələşdirilməsi, həmçinin subsidiya və qrant alınması üçün forması Nazirlik tərəfindən müəyyən edilən ərizəni, habelə layihəni və layihənin maliyyə əsaslandırılmasını enerji effektivliyi informasiya sistemi (bundan sonra – Sistem) vasitəsilə Agentliyə təqdim edir.[^6]
+3.4. Bu Qaydanın 3.3-cü bəndində nəzərdə tutulan sənədlərdə aradan qaldırılması mümkün olan çatışmazlıqlar aşkar edildikdə, “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.4-cü maddəsinə uyğun olaraq, müraciət edən şəxsə həmin çatışmazlıqların aradan qaldırılmasının zəruriliyi və formal tələblərə əməl olunmamasının hüquqi nəticələri izah edilir. Çatışmazlıqlar ən geci 10 (on) iş günü müddətində aradan qaldırılmadıqda, müraciətin baxılmamış saxlanılması haqqında qərar qəbul edilir və bu barədə məlumat müraciət edən şəxsə 3 (üç) iş günü müddətində Sistem vasitəsilə təqdim edilir, yaxud sifarişli poçt göndərişi və ya elektron poçt vasitəsilə göndərilir.[^7]
 3.5. Fiziki və ya hüquqi şəxslər barədə məlumatlar “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinə əsasən əldə olunur və bu Qaydanın 5.2–5.4-cü bəndlərinə uyğun olaraq layihənin ekspertizası və qiymətləndirilməsi həyata keçirilir.
 3.6. Agentlik tərəfindən seçilmiş layihə Agentliklə fiziki və ya hüquqi şəxs arasında bağlanılmış müqavilə (qrant haqqında və ya subsidiyalara münasibətdə mülki qanunvericiliyə uyğun olaraq bağlanılmış müqavilə) əsasında maliyyələşdirilir.
 3.7. Bərpa olunan enerji mənbələrindən istifadə edilməsinə subsidiya bərpa olunan enerji mənbələrinə qoyulmuş investisiyanın geri qaytarılmasına və sahənin investor üçün cəlbediciliyinin təmin edilməsinə görə elektrik enerjisinin istehsalçıdan satın alınması müqavilələri əsasında tətbiq olunan zəmanətli tariflə elektrik enerjisinin topdansatış qiyməti (tarifi) arasındakı fərqin ödənilməsi məqsədilə yalnız zəmanətli alıcıya verilir.
-3.8. Agentliyin rəsmi internet səhifəsində, Sistemdə və mediada konfidensial məlumatların qorunması tələbinə riayət edilməklə, pilot layihənin nəticələri, həmçinin subsidiya və qrant ayrılması barədə ictimaiyyətə məlumat verilir.[^6]
+3.8. Agentliyin rəsmi internet səhifəsində, Sistemdə və mediada konfidensial məlumatların qorunması tələbinə riayət edilməklə, pilot layihənin nəticələri, həmçinin subsidiya və qrant ayrılması barədə ictimaiyyətə məlumat verilir.[^8]
 4. Güzəştli kreditlərin verilməsi və geri qaytarılması
 4.1. Agentlik güzəştli kreditləri Qanunun 15.2-ci maddəsində nəzərdə tutulan tədbirlərin həyata keçirilməsi üçün, müvəkkil kredit təşkilatları vasitəsilə verir.
 4.2. Hər bir layihə üzrə Fondun vəsaitindən aşağıdakı hədlərdə güzəştli kredit verilə bilər:
@@ -110,7 +114,7 @@ QAYDASI
 5.6.1. layihə və ona əlavə olunmuş sənədlər bu Qaydaya uyğun olaraq tərtib edilmədikdə;
 5.6.2. layihənin icrası tələb olunan büdcə ilə uyğunluq təşkil etmədikdə;
 5.6.3. eyniməzmunlu layihələr artıq Agentlik tərəfindən maliyyələşdirildiyi hallarda.
-5.7. Agentlik tərəfindən layihənin maliyyələşdirilməsi və ya maliyyələşdirilməsindən imtina edilməsi barədə qərarın surəti müraciət edən şəxsə 5 (beş) iş günü müddətində Sistem vasitəsilə təqdim edilir, yaxud sifarişli poçt göndərişi və ya elektron poçt vasitəsilə göndərilir.[^7]
+5.7. Agentlik tərəfindən layihənin maliyyələşdirilməsi və ya maliyyələşdirilməsindən imtina edilməsi barədə qərarın surəti müraciət edən şəxsə 5 (beş) iş günü müddətində Sistem vasitəsilə təqdim edilir, yaxud sifarişli poçt göndərişi və ya elektron poçt vasitəsilə göndərilir.[^9]
 5.8. Layihənin maliyyələşdirilməsindən imtina edilməsi barədə qərarda imtinanın səbəbləri qeyd edilir.
 5.9. Layihəni təqdim edən şəxs layihənin maliyyələşdirilməsindən imtina edilməsi barədə qərardan inzibati və (və ya) məhkəmə qaydasında şikayət vermək hüququna malikdir.
 5.10. Layihəni təqdim etmiş şəxs təqdim etdiyi, lakin maliyyələşdirilməsinə dair imtina qərarı qəbul edilmiş layihəni, imtinanın səbəblərini aradan qaldıraraq, yenidən təqdim edə bilər.
@@ -127,7 +131,7 @@ QAYDASI
 6.8. Vəsaitdən təyinatı üzrə istifadəyə nəzarət məqsədilə Agentlik güzəştli kredit götürən fiziki və ya hüquqi şəxsdə müstəqil monitorinq apara bilər. Agentliyin apardığı monitorinq zamanı güzəştli kredit vəsaitindən təyinatı üzrə istifadə edilməməsi halları aşkar olunduqda, müvəkkil kredit təşkilatı tərəfindən fiziki və ya hüquqi şəxsin onun qarşısında öhdəliklərini icra edib-etməməsindən asılı olmayaraq, kreditin təyinatı üzrə istifadə edilməmiş hissəsi və ona hesablanmış faiz borcu Fonda köçürülür. Agentliyin yazılı tələbindən sonra müvəkkil kredit təşkilatı vəsaitin 10 (on) iş günü müddətində köçürülməsini gecikdirərsə, bu Qaydanın 4.17-ci bəndinə uyğun olaraq Agentliyə cərimə ödəyir. Tələb edilən vəsaitin köçürülməsi 30 (otuz) iş gününü keçdiyi təqdirdə, Agentlik gecikdirilən məbləğin qaytarılması üçün tədbirlər görür.
 6.9. Agentliyin müəyyən etdiyi monitorinq keçirilməsi qaydasını müvəkkil kredit təşkilatı 3 (üç) dəfə pozduqda, həmin müvəkkil kredit təşkilatı üçün Agentliyin müəyyən etdiyi limitlər ləğv edilə və müvəkkil kredit təşkilatı kimi onun xidmətindən imtina edilə bilər.
  | “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”na Əlavə
-Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği[^8]
+Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği[^10]
 Sıra №-si | Enerji resursları | Köçürülən vəsaitin məbləği
 faizlə | manat/ton ilə
 1. | Elektrik enerjisi | 0,03 | -
@@ -142,18 +146,24 @@ faizlə | manat/ton ilə
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 yanvar 2025-ci il, “Azərbaycan” qəzeti, 29 yanvar 2025-ci il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 32)
 2. 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2026-cı il, “Azərbaycan” qəzeti, 17 yanvar 2026-cı il, № 10, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 30)
+3. 3 avqust 2026-cı il tarixli 748 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 avqust 2026-cı il, “Azərbaycan” qəzeti, 4 avqust 2026-cı il № 137, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 782)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 1.2-ci bəndindən “və Fondun saxlanılması xərclərinin” sözləri çıxarılmışdır.
+    3 avqust 2026-cı il tarixli 748 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 1.2-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    1.2. Fondun vəsaitindən Qanunun 15.2-ci maddəsində nəzərdə tutulan tədbirlərin və Fondun saxlanılması xərclərinin maliyyələşdirilməsi üçün istifadə olunur.
 [^2]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 2.1.1-ci yarımbəndində “tarif və qiymətlərində nəzərdə tutulan vəsait (enerji resurslarının satışından əldə olunan vəsait)” sözləri “satışından bu Qaydanın Əlavəsində müəyyən edilən məbləğdə Fonda köçürülən vəsait” sözləri ilə əvəz edilmişdir.
 [^3]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 2.2-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2. Bu Qaydanın 2.1.1-ci yarımbəndində nəzərdə tutulan vəsait bu Qaydanın Əlavəsinə uyğun olaraq, enerji resurslarının ölkədaxili istehsalçı tarifi ilə satışından daxil olan vəsaitdən həmin enerji resurslarının istehsalını həyata keçirən subyektlər (elektrik enerjisini bərpa olunan enerji mənbələri hesabına istehsal edən subyektlər istisna olmaqla) tərəfindən nağdsız formada hər rüb üçün növbəti rübün ilk ayının 15-dən gec olmayaraq Fonda köçürülür.
-[^4]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 3.3-cü bəndinə “əsaslandırılmasını” sözündən sonra “enerji effektivliyi informasiya sistemi (bundan sonra – Sistem) vasitəsilə” sözləri əlavə edilmişdir.
-[^5]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 3.4-cü bəndinin ikinci cümləsinə ikinci halda “müddətində” sözündən sonra “Sistem vasitəsilə” sözləri əlavə edilmişdir.
-[^6]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 3.8-ci bəndinə “səhifəsində” sözündən sonra “, Sistemdə” sözü əlavə edilmişdir.
-[^7]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 5.7-ci bəndinə “müddətində” sözündən sonra “Sistem vasitəsilə” sözləri əlavə edilmişdir.
-[^8]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”na Əlavə – “Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği (ƏDV-siz)” yeni redaksiyada verilmişdir.
+[^4]: 3 avqust 2026-cı il tarixli 748 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 2.4.6-cı yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.4.7-ci yarımbənd əlavə edilmişdir.
+[^5]: 3 avqust 2026-cı il tarixli 748 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”na yeni məzmunda 2.7-ci bənd əlavə edilmişdir.
+[^6]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 3.3-cü bəndinə “əsaslandırılmasını” sözündən sonra “enerji effektivliyi informasiya sistemi (bundan sonra – Sistem) vasitəsilə” sözləri əlavə edilmişdir.
+[^7]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 3.4-cü bəndinin ikinci cümləsinə ikinci halda “müddətində” sözündən sonra “Sistem vasitəsilə” sözləri əlavə edilmişdir.
+[^8]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 3.8-ci bəndinə “səhifəsində” sözündən sonra “, Sistemdə” sözü əlavə edilmişdir.
+[^9]: 15 yanvar 2026-cı il tarixli 582 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 5.7-ci bəndinə “müddətində” sözündən sonra “Sistem vasitəsilə” sözləri əlavə edilmişdir.
+[^10]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”na Əlavə – “Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği (ƏDV-siz)” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği (ƏDV-siz)
     Sıra №-si | Enerji resursları | Köçürülən vəsaitin məbləği (faizlə)
