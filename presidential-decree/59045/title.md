@@ -87,6 +87,7 @@ NİZAMNAMƏSİ
 3.1.26. “Aviasiya haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, şəhadətnamə, vəsiqə və ya sertifikatlar vermək, həmçinin xarici dövlətlərin səlahiyyətli orqanlarının verdikləri analoji sənədlərin müəyyən olunmuş qaydada tanınmasını həyata keçirmək;
 3.1.27. müvafiq sahədə yüklərin və poçtun, bort ehtiyatlarının, hava limanı tədarüklərinin aviasiya təhlükəsizliyini təmin etmək məqsədilə qeydiyyatdan keçmiş yük agentlərinə və məlum yükgöndərənlərə (tədarükçülərə) sertifikatlar və fərdi kod nömrəsi vermək, onların reyestrini aparmaq və verilmiş sertifikatların şərtlərinə riayət olunmasına nəzarəti həyata keçirmək;
 3.1.28. mülki pilotsuz uçuş aparatlarını məsafədən idarə edən pilotlara (operatorlara) şəhadətnamələr vermək;
+3.1.28-1. avtonom pilotsuz uçuş aparatının istismarına, eləcə də avtonom pilotsuz uçuş aparatının operatorları tərəfindən həmin aparatın avtomatlaşdırılmış idarəetmə sistemlərində olan məlumatların qeydiyyatı və saxlanılması tələblərinə əməl olunmasına nəzarət etmək, habelə həmin operatorlara şəhadətnamələr vermək;[^3]
 3.1.29. mülki hava gəmilərinin dövlət qeydiyyatını və reyestrini, aviasiya personalının şəhadətnamə, vəsiqə və sertifikatlarının, sertifikatlaşdırılmış mülki hava limanlarının, aerodromların və helikopter meydançalarının və mülki aviasiya sahəsində fəaliyyət göstərən subyektlərin reyestrlərini aparmaq;
 3.1.30. xidmət təminatçıları tərəfindən Azərbaycan Respublikasının hava məkanında uçuş qaydalarının tələblərinə riayət olunmasının təmin edilməsinə nəzarəti həyata keçirmək;
 3.1.31. mülki hava gəmisi istismarçılarının xüsusi şəraitlərdə uçuş əməliyyatlarının yerinə yetirilməsinə hazırlığını yoxlamaq və onlara müvafiq icazələr vermək;
@@ -251,9 +252,11 @@ NİZAMNAMƏSİ
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 oktyabr 2025-ci il tarixli 512 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 24 oktyabr 2025-ci il, № 228, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 909)
+2. 3 avqust 2026-cı il tarixli 750 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 avqust 2026-cı il, “Azərbaycan” qəzeti, 4 avqust 2026-cı il, № 137, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 784)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 oktyabr 2025-ci il tarixli 512 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
 [^2]: 23 oktyabr 2025-ci il tarixli 512 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.4-cü bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     5.4. Agentliyin 2025-ci ildə saxlanılması xərclərinin bu Fərmanın 1-ci hissəsində qeyd edilən qurumlar üçün cari ildə dövlət büdcəsində nəzərdə tutulmuş vəsait çərçivəsində maliyyələşdirilməsi, növbəti illərdə isə dövlət büdcəsinin mərkəzləşdirilmiş xərclərində ayrıca sətirlə nəzərdə tutulması ilə bağlı tədbirlər görsün;
+[^3]: 3 avqust 2026-cı il tarixli 750 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nə yeni məzmunda 3.1.28-1-ci yarımbənd əlavə edilmişdir.
