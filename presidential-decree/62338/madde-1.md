@@ -1,0 +1,5 @@
+Maddə 1
+1.1. Tərəflər qəbul edirlər ki, Azərbaycan Respublikası Azərbaycan Respublikasının Xarici İşlər Nazirliyi (bundan sonra - Nazirlik) vasitəsilə Fələstin Dövlətinin Azərbaycan Respublikasındakı Səfirliyinə (bundan sonra - Səfirlik) Sazişə əsasən davamlı maddi və logistik dəstək göstərir.
+1.2. Tərəflər vurğulayırlar ki, Sazişin 3-cü maddəsinə uyğun olaraq, Səfirlik Nazirlik tərəfindən Sazişə əsasən təmin edilən mənzillərin, minik maşınlarının, mebel və avadanlıqların saxlanılması və istifadəsi ilə əlaqədar meydana çıxacaq sığorta, təmir, xidmət, kommunal və digər xərcləri ödəməyə məsuldur.
+1.3. Sazişin 3-cü maddəsinə baxmayaraq, Tərəflər razılaşırlar ki, Nazirlik Səfirliyin öhdəliklərinin yerinə yetirilməsini asanlaşdırmaq məqsədilə bu Protokol ilə ayrılan maliyyə yardımı, həmçinin Nazirliyin Sazişdən irəli gələn öhdəlikləri də daxil olmaqla 2026-cı maliyyə ili üçün Səfirliyə ümumilikdə 511.800 AZN məbləğində maliyyə yardımı göstərir.
+1.4. Tərəflər müvafiq məbləğin köçürülməsi üçün zəruri olan bank hesabları məlumatlarını diplomatik kanallar vasitəsilə mübadilə edirlər.
