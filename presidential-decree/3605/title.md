@@ -31,6 +31,7 @@ Bakı şəhəri, 19 iyun 1998-ci il
 4. 5 iyul 2022-ci il tarixli 1738 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 6 iyul 2022-ci il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 727)
 5. 23 may 2023-cü il tarixli 2145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı 23 may 2023-cü il, “Azərbaycan” qəzeti, 24 may 2023-cü il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 649)
 6. 16 iyul 2024-cü il tarixli 149 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı 16 iyul 2024-cü il, “Azərbaycan” qəzeti, 17 iyul 2024-cü il, № 148, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 808)
+7. 5 avqust 2026-cı il tarixli 752 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2026-cı il, “Azərbaycan” qəzeti, 6 avqust 2026-cı il, № 139) (Bu Fərman 2027-ci il avqustun 5-dən qüvvəyə minir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyul 2022-ci il tarixli 1738 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd yeni redaksiyada verilmişdir.
