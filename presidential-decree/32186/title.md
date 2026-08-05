@@ -1,4 +1,3 @@
-body lang=AZ-LATIN link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun 2016-cı il martın 1-dən tətbiqini təmin etmək məqsədi ilə qərara alıram:
@@ -418,6 +417,7 @@ Bakı şəhəri, 15 fevral 2016-cı il
 156. 6 may 2026-cı il tarixli 660 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 may 2026-cı il, “Azərbaycan” qəzeti, 7 may 2026-cı il, № 79)
 157. 7 iyul 2026-cı il tarixli 715 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 iyul 2026-cı il, “Azərbaycan” qəzeti, 8 iyul 2026-cı il, № 118) (Bu Fərmanın 3.2.4-cü yarımbəndi “Maliyyə icarəsi haqqında” Azərbaycan Respublikasının 2026-cı il 26 may tarixli 412-VIIQ nömrəli Qanunu ilə eyni gündə qüvvəyə minir.)
 158. 15 iyul 2026-cı il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2026-cı il, “Xalq” qəzeti, 16 iyul 2026-cı il, № 124)
+159. 5 avqust 2026-cı il tarixli 752 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2026-cı il, “Azərbaycan” qəzeti, 6 avqust 2026-cı il, № 139) (Bu Fərman 2027-ci il avqustun 5-dən qüvvəyə minir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2.1-1.2.3-cü yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
