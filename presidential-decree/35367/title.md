@@ -515,6 +515,7 @@ Qeyd:
 103. 19 iyun 2026-cı il tarixli 686 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2026-cı il, “Xalq” qəzeti, 20 iyun 2026-cı il, № 107)
 104. 15 iyul 2026-cı il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2026-cı il, “Xalq” qəzeti, 16 iyul 2026-cı il, № 124)
 105. 28 iyul 2026-cı il tarixli 744 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2026-cı il, “Azərbaycan” qəzeti, 30 iyul 2026-cı il, № 134)
+106. 5 avqust 2026-cı il tarixli 752 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2026-cı il, “Azərbaycan” qəzeti, 6 avqust 2026-cı il, № 139) (Bu Fərman 2027-ci il avqustun 5-dən qüvvəyə minir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 iyun 2025-ci il tarixli 423 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adına və 1-ci hissəyə “məhkəmələrinin” sözündən sonra “və hərbi məhkəmələrin” sözləri əlavə edilmişdir.
