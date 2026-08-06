@@ -58,7 +58,7 @@ NİZAMNAMƏSİ
 3.1.9. dövlət müəssisələri arasında əməkdaşlığı, innovasiyaları, habelə bilik və resursların səmərəli yayılmasını təşviq etmək üçün mərkəzlər və təcrübə mübadiləsi mexanizmləri yaratmaq və onların maliyyələşdirilməsini təmin etmək;
 3.1.10. Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq, dövlət müəssisələri adından əqdlər bağlamaq, əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək;
 3.1.11. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla, dövlət müəssisələrinin Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq ali idarəetmə orqanının müstəsna səlahiyyətinə aid edilmiş məsələləri Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həll etmək;
-3.1.12. dövlət müəssisələrinin restrukturizasiyası ilə bağlı tədbirlər görmək;
+3.1.12. dövlət müəssisələrinin özəlləşdirməqabağı sağlamlaşdırılması və restrukturizasiyası ilə bağlı tədbirlər görmək;[^1]
 3.1.13. dövlət müəssisələrinin hesabatlarına dair tələbləri müəyyənləşdirmək, həmin hesabatların monitorinqini aparmaq və onları təsdiq etmək;
 3.1.14. dövlət müəssisələrinin idarə olunmasına dair korporativ idarəetmə standartlarını təsdiq etmək və onların fəaliyyətinin həmin standartlara uyğun təşkilinə nəzarət etmək;
 3.1.15. dövlət müəssisələrində əsas səmərəlilik göstəricilərini müəyyən etmək və onların icra vəziyyətinə nəzarət etmək, habelə həmin göstəricilərin təhlil və monitorinqinin nəticələri əsasında dövlət müəssisələrinin fəaliyyətini qiymətləndirmək;
@@ -209,3 +209,8 @@ NİZAMNAMƏSİ
 7.4. AZCON özünün və dövlət müəssisələrinin fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. AZCON-un ləğvi və yenidən təşkili
 AZCON-un ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 avqust 2026-cı il tarixli 754 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 avqust 2026-cı il, “Xalq” qəzeti, 7 avqust 2026-cı il, № 140, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 788)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 avqust 2026-cı il tarixli 754 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.12-ci yarımbəndinə “müəssisələrinin” sözündən sonra “özəlləşdirməqabağı sağlamlaşdırılması və” sözləri əlavə edilmişdir.
