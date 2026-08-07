@@ -5,11 +5,11 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Qlobal informasiya mühitinin müəyyənləşdirdiyi fəaliyyət prinsiplərinə uyğun olaraq modernləşmə, rasionallıq, qabaqcıl texnologiyaların geniş tətbiqi, aparıcı trendlərin izlənilməsi və digər mühüm şərtləri özündə birləşdirən innovativ təkamülün yaratdığı imkanlardan Azərbaycan mediasının daha çox bəhrələnməsi, onun şəffaflıq və vətəndaş məmnunluğu prinsiplərinə əsaslanan, cəmiyyətin obyektiv və peşəkar şəkildə məlumatlandırılmasına xidmət edən fəaliyyətinin stimullaşdırılması üçün bu sahədə əsaslı islahatlar aparılmasına zərurət yaranmışdır.
 Azərbaycan Respublikasında medianın inkişafının dəstəklənməsi, bu sahədə institusional quruculuq işlərinin davam etdirilməsi, yeni informasiya-kommunikasiya texnologiyalarının və innovasiyaların tətbiqinin stimullaşdırılması məqsədilə, Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondunun əsasında “Azərbaycan Respublikasının Medianın İnkişafı Agentliyi” publik hüquqi şəxs yaradılsın.
-2. “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+2. “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).[^1]
 3. Azərbaycan Respublikasının Medianın İnkişafı Agentliyi (bundan sonra – Agentlik) Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondunun hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Agentliyə keçir.
-4. Agentliyin nizamnamə fondu 285 405 (iki yüz səksən beş min dörd yüz beş) manat təşkil edir və dövlət büdcəsinin vəsaiti hesabına formalaşır.
+4. Agentliyin nizamnamə fondu 285 405 (iki yüz səksən beş min dörd yüz beş) manat təşkil edir və dövlət büdcəsinin vəsaiti hesabına formalaşır.[^2]
 5. Müəyyən edilsin ki:
-5.1. Agentliyin fəaliyyətinə ümumi rəhbərliyi və nəzarəti Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi sədr və 4 (dörd) üzvdən ibarət Müşahidə Şurası həyata keçirir;[^1]
+5.1. Agentliyin fəaliyyətinə ümumi rəhbərliyi və nəzarəti Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi sədr və 4 (dörd) üzvdən ibarət Müşahidə Şurası həyata keçirir;[^3]
 5.2. Agentliyin fəaliyyətinə cari rəhbərliyi Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi İcraçı direktor həyata keçirir;
 5.3. Agentliyin saxlanma xərcləri və fəaliyyəti dövlət büdcəsi və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşir.
 6. Agentliyin təsisçisinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
@@ -18,10 +18,10 @@ Azərbaycan Respublikasında medianın inkişafının dəstəklənməsi, bu sah�
 6.1.2. Agentliyin idarəetmə orqanlarının yaradılması, idarəetmə orqanlarının rəhbərlərinin (üzvlərinin) vəzifəyə təyin və vəzifədən azad edilməsi;
 6.1.3. Agentliyin ləğvi və yenidən təşkili;
 6.1.4. nizamnaməsində nəzərdə tutulmayan məqsədlər üçün Agentliyin mənfəətinin dövlət büdcəsinə köçürülməsi barədə qərar qəbul edilməsi;
-6.1.5. Agentliyin işçilərinin say həddinin və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinin təsdiqi; [^2]
+6.1.5. Agentliyin işçilərinin say həddinin və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinin təsdiqi; [^4]
 6.1.6. Agentliyin təsərrüfat cəmiyyətlərinin yaradılmasına və ya onlarda iştirak etməyə, idarə, filial və nümayəndəliklərin yaradılmasına razılıq verilməsi;
 6.2. Agentliyə:
-6.2.1. Agentliyin strukturunun, əməyin ödənişi fondunun, işçilərinin say həddinin və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinin Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiqi; [^3]
+6.2.1. Agentliyin strukturunun, əməyin ödənişi fondunun, işçilərinin say həddinin və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinin Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiqi; [^5]
 6.2.2. bu Fərmanın 6.1-ci bəndində qeyd edilənlər istisna olmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 7. Azərbaycan Respublikası Prezidentinin Administrasiyası:
 7.1. “Media haqqında” Azərbaycan Respublikası qanununun layihəsini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -40,7 +40,7 @@ Azərbaycan Respublikasında medianın inkişafının dəstəklənməsi, bu sah�
 9.4. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 10. Azərbaycan Respublikasının Maliyyə Nazirliyi:
 10.1. bu Fərmanın 4-cü hissəsində və 5.3-cü bəndində nəzərdə tutulan maliyyələşməni təmin etsin;
-10.2. Agentliyin saxlanılması və fəaliyyəti üçün tələb olunan vəsaiti hər il üçün dövlət büdcəsinin layihəsində nəzərdə tutsun.
+10.2. Agentliyin saxlanılması və fəaliyyəti üçün tələb olunan vəsaiti hər il üçün dövlət büdcəsinin layihəsində nəzərdə tutsun.[^6]
 11. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -86,7 +86,7 @@ NİZAMNAMƏSİ
 3.1.16. media subyeklərinin fəaliyyəti ilə bağlı təhlillər aparmaq, ictimai rəyin öyrənilməsini təşkil etmək;
 3.1.17. çap mediası məhsullarının abunə və satışının təşkilinə dəstək göstərilməsi istiqamətində tədbirlər görmək;
 3.1.18. onlayn mediada yayımlanan informasiya qanunla nəzərdə tutulan tələblərə cavab vermədikdə, bununla bağlı tədbir görülməsi məqsədilə aidiyyəti üzrə müraciət etmək;
-3.1.18-1. Azərbaycan Respublikasından kənarda yerləşən media subyektlərinin fəaliyyətində “Media haqqında” Azərbaycan Respublikası Qanununun tələblərinin pozulması halları aşkar edildikdə Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrdə və “Media haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş tədbirləri həyata keçirmək;[^4]
+3.1.18-1. Azərbaycan Respublikasından kənarda yerləşən media subyektlərinin fəaliyyətində “Media haqqında” Azərbaycan Respublikası Qanununun tələblərinin pozulması halları aşkar edildikdə Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrdə və “Media haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş tədbirləri həyata keçirmək;[^7]
 3.1.19. Azərbaycan Respublikasının beynəlxalq müqavilələri ilə tənzimlənən və Agentliyin səlahiyyətinə aid olan məsələlər üzrə Azərbaycan Respublikasının götürdüyü öhdəliklərin yerinə yetirilməsini təmin etmək;
 3.1.19-1. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrdə nəzərdə tutulmadıqda, redaksiyasının daimi yeri Azərbaycan Respublikasının hüdudlarından kənarda olan xarici çap mediası məhsulunun Azərbaycan Respublikasının ərazisində yayılması ilə bağlı məsələləri həll etmək;
 3.1.19-2. “Media haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş hallarda çap mediası və onlayn media subyektlərinə xəbərdarlıq etmək, habelə onların fəaliyyətinin və media məhsullarının yayımlanmasının dayandırılması, eləcə də həmin subyektlərin fəaliyyətinə xitam verilməsi barədə məhkəmə qarşısında iddia qaldırmaq;
@@ -133,14 +133,14 @@ NİZAMNAMƏSİ
 4.1. Agentlik öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. Agentliyin idarəetmə orqanları Müşahidə Şurası və İcraçı direktordur.
 4.3. Agentliyin Müşahidə Şurası (bundan sonra – Şura) Agentliyə ümumi rəhbərliyi və nəzarəti həyata keçirir.
-4.4. Şura Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi sədr və 4 (dörd) üzvdən ibarətdir.[^5]
+4.4. Şura Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi sədr və 4 (dörd) üzvdən ibarətdir.[^8]
 4.5. Şura ictimai (ödənişsiz) əsaslarla fəaliyyət göstərir.
 4.6. Şura qərar qəbul etməkdə müstəqildir.
 4.7. Şuranın vəzifələri aşağıdakılardır:
 4.7.1. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və müvafiq sənədlər (o cümlədən Agentliyin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.7.2. Agentliyin inkişaf istiqamətlərini, strateji məqsədlərini və planlarını müəyyən etmək;
 4.7.3. Agentliyin fəaliyyətinə nəzarət etmək;
-4.7.4. Agentliyin strukturunu, əməyin ödənişi fondunu, işçilərinin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən Agentliyin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^6]
+4.7.4. Agentliyin strukturunu, əməyin ödənişi fondunu, işçilərinin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən Agentliyin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^9]
 4.7.5. Azərbaycan Respublikası Prezidentinin razılığı ilə Agentliyin təsərrüfat cəmiyyətlərinin yaradılması və ya onlarda iştirak barədə, həmçinin Agentliyin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. Agentliyin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.7.7. Agentliyin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
@@ -177,9 +177,9 @@ NİZAMNAMƏSİ
 4.17.4. Şuranın səlahiyyətlərinə aid məsələlərə Şuranın iclaslarında baxmaq barədə təklif verirlər;
 4.17.5. Şuranın qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.18. Şura üzvləri Şuranın iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, Şura üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
-4.19. İcraçı direktor Agentliyin fəaliyyətinə cari rəhbərliyi həyata keçirir. İcraçı direktor Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilir. İcraçı direktorun onun təqdimatı əsasında Müşahidə Şurası tərəfindən vəzifəyə təyin və vəzifədən azad edilən bir müavini vardır.[^7]
-4.20. İcraçı direktor müvəqqəti olmadıqda onun səlahiyyətlərini müvafiq əmrlə onun müavini icra edir. [^8]
-4.21. İcraçı direktor və onun müavini adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər. [^9]
+4.19. İcraçı direktor Agentliyin fəaliyyətinə cari rəhbərliyi həyata keçirir. İcraçı direktor Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilir. İcraçı direktorun onun təqdimatı əsasında Müşahidə Şurası tərəfindən vəzifəyə təyin və vəzifədən azad edilən bir müavini vardır.[^10]
+4.20. İcraçı direktor müvəqqəti olmadıqda onun səlahiyyətlərini müvafiq əmrlə onun müavini icra edir. [^11]
+4.21. İcraçı direktor və onun müavini adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər. [^12]
 4.22. İcraçı direktorun vəzifələri aşağıdakılardır:
 4.22.1. Agentliyin fəaliyyətini təşkil etmək;
 4.22.2. bu Nizamnamə ilə müəyyən edilmiş vəzifələrin yerinə yetirilməsi üçün Şuraya təkliflər vermək və sənədlər təqdim etmək;
@@ -206,7 +206,7 @@ NİZAMNAMƏSİ
 5. Agentliyin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
 5.1. Agentliyin nizamnamə fondunun məbləği 285 405 (iki yüz səksən beş min dörd yüz beş) manatdır.
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
-5.2-1. Agentliyin Müşahidə Şurası formalaşanadək bu Fərmanın 2-ci hissəsi ilə təsdiq edilən Nizamnamənin 4.7.4-cü və 4.7.6-cı yarımbəndlərində nəzərdə tutulan vəzifələri Agentliyin İcraçı direktoru həyata keçirir.[^10]
+5.2-1. Agentliyin Müşahidə Şurası formalaşanadək bu Fərmanın 2-ci hissəsi ilə təsdiq edilən Nizamnamənin 4.7.4-cü və 4.7.6-cı yarımbəndlərində nəzərdə tutulan vəzifələri Agentliyin İcraçı direktoru həyata keçirir.[^13]
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir, balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Prezidentinin qərarı ilə dövlət büdcəsinə köçürülür.
@@ -225,15 +225,19 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 1. 30 mart 2021-ci il tarixli 1307 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 231)
 2. 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 oktyabr 2021-ci il, № 226, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, №10, maddə 1112)
 3. 8 fevral 2022-ci il tarixli 1590 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 9 fevral 2022-ci il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 101)
+4. 7 avqust 2026-cı il tarixli 757 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 avqust 2026-cı il, “Azərbaycan” qəzeti, 8 avqust 2026-cı il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 791)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bənddə “6 (altı)” sözləri “4 (dörd)” sözləri ilə əvəz edilmişdir.
-[^2]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.1.5-ci yarımbənd ləğv edilmişdir.
-[^3]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.2.1-ci yarımbənd 6.2.2-ci yarımbənd hesab olunmuşdur və yeni məzmunda 6.2.1-ci yarımbənd əlavə edilmişdir.
-[^4]: 8 fevral 2022-ci il tarixli 1590 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.1.18-1-ci, 3.1.19-1-ci, 3.1.19-2-ci, 3.1.22-1–3.1.22-3-cü, 3.1.25-1–3.1.25-3-cü və 3.2.5-1-ci yarımbəndlər əlavə edilmişdir.
-[^5]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.4-cü bənddə “6 (altı)” sözləri “4 (dörd)” sözləri ilə əvəz edilmişdir.
-[^6]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.7.4-сü yarımbənddə “və əməyin ödənişi fondunu təsdiq etmək, işçilərinin say həddinə və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinə dair təkliflər vermək” sözləri “, əməyin ödənişi fondunu, işçilərinin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək” sözləri ilə əvəz edilmişdir.
-[^7]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.19-cu bəndin üçüncü cümləsində “iki” sözü “bir” sözü ilə əvəz edilmişdir.
-[^8]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.20-ci bənddə “, müvafiq əmrlə onun müavinlərindən biri onu əvəz” sözləri “onun səlahiyyətlərini müvafiq əmrlə onun müavini icra” sözləri ilə əvəz edilmişdir.
-[^9]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.21-ci bənddə “müavinləri” sözü “müavini” sözü ilə əvəz edilmişdir.
-[^10]: 30 mart 2021-ci il tarixli 1307 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 5.2-1-ci bənd əlavə edilmişdir.
+[^1]: 7 avqust 2026-cı il tarixli 757 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 7 avqust 2026-cı il tarixli 757 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4–6-cı hissələr ləğv edilmişdir.
+[^3]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bənddə “6 (altı)” sözləri “4 (dörd)” sözləri ilə əvəz edilmişdir.
+[^4]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.1.5-ci yarımbənd ləğv edilmişdir.
+[^5]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.2.1-ci yarımbənd 6.2.2-ci yarımbənd hesab olunmuşdur və yeni məzmunda 6.2.1-ci yarımbənd əlavə edilmişdir.
+[^6]: 7 avqust 2026-cı il tarixli 757 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 10.2-ci bənd ləğv edilmişdir.
+[^7]: 8 fevral 2022-ci il tarixli 1590 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.1.18-1-ci, 3.1.19-1-ci, 3.1.19-2-ci, 3.1.22-1–3.1.22-3-cü, 3.1.25-1–3.1.25-3-cü və 3.2.5-1-ci yarımbəndlər əlavə edilmişdir.
+[^8]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.4-cü bənddə “6 (altı)” sözləri “4 (dörd)” sözləri ilə əvəz edilmişdir.
+[^9]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.7.4-сü yarımbənddə “və əməyin ödənişi fondunu təsdiq etmək, işçilərinin say həddinə və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinə dair təkliflər vermək” sözləri “, əməyin ödənişi fondunu, işçilərinin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək” sözləri ilə əvəz edilmişdir.
+[^10]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.19-cu bəndin üçüncü cümləsində “iki” sözü “bir” sözü ilə əvəz edilmişdir.
+[^11]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.20-ci bənddə “, müvafiq əmrlə onun müavinlərindən biri onu əvəz” sözləri “onun səlahiyyətlərini müvafiq əmrlə onun müavini icra” sözləri ilə əvəz edilmişdir.
+[^12]: 19 oktyabr 2021-ci il tarixli 1468 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin Nizamnaməsi”nin 4.21-ci bənddə “müavinləri” sözü “müavini” sözü ilə əvəz edilmişdir.
+[^13]: 30 mart 2021-ci il tarixli 1307 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 5.2-1-ci bənd əlavə edilmişdir.
