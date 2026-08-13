@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Prezidentinin “Toxumçuluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1997-ci il 7 aprel tarixli 569 nömrəli, “Toxumçuluq haqqında” Azərbaycan Respublikasının Qanununa dəyişiklik və əlavə edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” 2007-ci il 12 mart tarixli 546 nömrəli, “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyi haqqında Əsasnamənin təsdiq edilməsi haqqında” 2015-ci il 23 iyul tarixli 571 nömrəli və “Azərbaycan Respublikasında şəkər çuğunduru istehsalının stimullaşdırılması haqqında” 2017-ci il 4 aprel tarixli 1314 nömrəli fərmanlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Aqrar sahədə yeni subsidiya mexanizminin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 27 iyun tarixli 759 nömrəli Fərmanının icrasını təmin etmək məqsədilə qərara alıram:
-1. “Toxumçuluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 7 aprel tarixli 569 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997, № 5, maddə 355; 2003, № 10, maddə 546; 2006, № 12, maddə 1049) aşağıdakı dəyişikliklər edilsin:
+1. “Toxumçuluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 7 aprel tarixli 569 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997, № 5, maddə 355; 2003, № 10, maddə 546; 2006, № 12, maddə 1049) aşağıdakı dəyişikliklər edilsin:[^1]
 1.1. 3-cü hissə üzrə:
 1.1.1. aşağıdakı məzmunda ikinci abzas əlavə edilsin:
 “Toxumçuluq haqqında” Azərbaycan Respublikası Qanununun 28-ci maddəsinin beşinci hissəsinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;”;
@@ -20,4 +20,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 may 2020-ci il
-№1009
+№ 1009
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+13 avqust 2026-cı il tarixli 763 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 avqust 2026-cı il, “Azərbaycan” qəzeti, 14 avqust 2026-cı il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 797)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 avqust 2026-cı il tarixli 763 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
