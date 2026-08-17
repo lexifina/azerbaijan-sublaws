@@ -698,6 +698,7 @@ NİZAMNAMƏSİ
 3.1.21. qabaqcıl beynəlxalq təcrübəni nəzərə almaqla, müvafiq sahədə elmi-texniki nailiyyətlərin tətbiqini təmin etmək;
 3.1.22. Azərbaycan Respublikasının ərazisində müvafiq sahənin inkişafı üçün yerli və xarici müəssisələr, dövlət, qeyri-hökumət təşkilatları və özəl təşkilatlar ilə əməkdaşlıq etmək;
 3.1.23. müvafiq sahədə elektron xidmətləri “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq təşkil etmək;[^57]
+3.1.23-1. “Rəqəmsal ekologiya” informasiya sisteminin operatoru funksiyalarını həyata keçirmək, sistemin dayanıqlı və fasiləsiz fəaliyyətinin, informasiya təhlükəsizliyinin təmin edilməsi, sistemin idarə olunması, təkmilləşdirilməsi və funksional imkanlarının artırılması istiqamətində normativ hüquqi aktlara uyğun olaraq tədbirlər görmək;[^58]
 3.1.24. Agentliyin fəaliyyəti ilə bağlı daxil olan müraciətlərə “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” və “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq baxmaq və qanunla müəyyən edilmiş qaydada tədbirlər görmək;
 3.1.25. kargüzarlığı və vətəndaşların qəbulunu müvafiq normativ hüquqi aktların tələblərinə uyğun təşkil etmək, Agentliyin əməkdaşlarının əlavə təhsili və peşəkarlığının yüksəldilməsi üçün tədbirlər görmək;
 3.1.26. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və daim yenilənməsini təmin etmək;
@@ -732,15 +733,15 @@ NİZAMNAMƏSİ
 4.1. Agentlik öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. Agentliyin idarəetmə orqanı İdarə Heyətidir.
 4.3. İdarə Heyəti Agentliyə ümumi rəhbərliyi və nəzarəti həyata keçirir. İdarə Heyəti Azərbaycan Respublikasının ekologiya və təbii sərvətlər naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyətinin sədri və onun müavini daxil olmaqla 3 (üç) üzvdən ibarətdir.
-4.4. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavini icra edir.[^58]
+4.4. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavini icra edir.[^59]
 4.5. İdarə Heyətinin vəzifələri aşağıdakılardır:
 4.5.1. Agentliyin fəaliyyətinə nəzarət etmək;
 4.5.2. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Nazirliyə təkliflər vermək və sənədlər (o cümlədən Agentliyin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.5.3. Agentliyin strateji məqsəd və planlarını müəyyən etmək, inkişaf istiqamətlərinin müəyyənləşdirilməsi məqsədilə Nazirliyə təkliflər vermək;
 4.5.4. Agentliyin maliyyə planlaşdırmasını və büdcəsini Nazirliklə razılaşdırmaqla təsdiq etmək;
-4.5.5. Agentliyin fəaliyyətinə nəzarət etmək;[^59]
+4.5.5. Agentliyin fəaliyyətinə nəzarət etmək;[^60]
 4.5.6. Agentliyin fəaliyyətini təşkil etmək;
-4.5.7. Agentliyin strukturunun, əməyin ödənişi fondunun, işçilərin say həddinin və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinin təsdiq edilməsi, o cümlədən Agentliyin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sisteminin müəyyənləşdirilməsi məqsədilə Nazirliyə təkliflər vermək;[^60]
+4.5.7. Agentliyin strukturunun, əməyin ödənişi fondunun, işçilərin say həddinin və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğinin təsdiq edilməsi, o cümlədən Agentliyin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sisteminin müəyyənləşdirilməsi məqsədilə Nazirliyə təkliflər vermək;[^61]
 4.5.8. Nazirliyin razılığı ilə Agentliyin təsərrüfat cəmiyyətlərinin yaradılması və ya onlarda iştirakı, həmçinin Agentliyin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.5.9. Agentliyin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
 4.5.10. Agentliyin fəaliyyətinə dair illik hesabatı dinləmək;
@@ -756,10 +757,10 @@ NİZAMNAMƏSİ
 4.5.20. bu Nizamnamənin 3.1.1-ci və 3.2.1-ci yarımbəndlərində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görmək;
 4.5.21. İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar vermək;
 4.5.22. Agentliyin Nizamnaməsi ilə müəyyən edilmiş digər vəzifələri həyata keçirmək.
-4.6. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslərin sayı bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.[^61]
+4.6. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslərin sayı bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.[^62]
 4.6-1. İdarə Heyətinin üzvlərinə və İdarə Heyətinin iclaslarına dəvət olunan şəxslərə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.
 4.6-2. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ daxil edilərsə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir.
-4.6-3. İclasın gündəliyinə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.[^62]
+4.6-3. İclasın gündəliyinə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.[^63]
 4.7. İdarə Heyətinin sədri:
 4.7.1. Agentliyin cari fəaliyyətinə rəhbərlik edir və onu təmsil edir;
 4.7.2. İdarə Heyətinin fəaliyyətini təşkil edir, iclaslarının gündəliyini müəyyənləşdirir və iclaslara sədrlik edir;
@@ -767,9 +768,9 @@ NİZAMNAMƏSİ
 4.7.4. öz təşəbbüsü ilə, habelə İdarə Heyətinin hər hansı bir üzvünün xahişi əsasında digər şəxsləri İdarə Heyətinin iclasında iştirak etməyə dəvət edir;
 4.7.5. Agentliyin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan sərəncam və əmrlər verir;
 4.7.6. Agentliyin fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
-4.7.7. Özünün və Agentliyin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^63]
-4.7.8. Nazirliyin müəyyən etdiyi struktur, əməyin ödənişi fondu və işçilərin say həddi daxilində Agentliyin Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;[^64]
-4.7.9. Agentliyin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^65]
+4.7.7. Özünün və Agentliyin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^64]
+4.7.8. Nazirliyin müəyyən etdiyi struktur, əməyin ödənişi fondu və işçilərin say həddi daxilində Agentliyin Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;[^65]
+4.7.9. Agentliyin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^66]
 4.7.10. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla, Agentliyin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;
 4.7.11. Agentliyin əmlakından bu Nizamnamədə nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
 4.7.12. bu Nizamnamə ilə müəyyən edilmiş səlahiyyətlər çərçivəsində Agentliyin adından əməliyyatlar aparır, müqavilələr bağlayır və onların yerinə yetirilməsini təmin edir;
@@ -788,8 +789,8 @@ NİZAMNAMƏSİ
 5.1. Agentliyin ilkin nizamnamə fondu 2 000000 (iki milyon) manatdır.
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, dövlət ekoloji ekspertizasına görə ödənilən haqdan, Ətraf Mühitin Mühafizəsi üzrə Dövlət Fondunun vəsaitindən, Agentliyin fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
-5.4. Qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində Agentliyin müstəqil sərəncam vermək hüququ vardır. Agentliyin sərəncamında qalan vəsaitdən Nazirlik əməkdaşlarının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^66]
-5.4-1. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Nazirliyin qərarı ilə dövlət büdcəsinə köçürülür.[^67]
+5.4. Qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində Agentliyin müstəqil sərəncam vermək hüququ vardır. Agentliyin sərəncamında qalan vəsaitdən Nazirlik əməkdaşlarının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^67]
+5.4-1. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Nazirliyin qərarı ilə dövlət büdcəsinə köçürülür.[^68]
 5.5. Agentliyin məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənən qiymətlərə (tariflərə) aid deyildir.
 6. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Agentliyin fəaliyyətinə nəzarəti Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -817,6 +818,7 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 13. 14 oktyabr 2025-ci il tarixli 503 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 oktyabr 2025-ci il, “Xalq” qəzeti, 15 oktyabr 2025-ci il, № 221, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 900)
 14. 23 fevral 2026-cı il tarixli 604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 123)
 15. 8 aprel 2026-cı il tarixli 640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2026-cı il, “Xalq” qəzeti, 9 aprel 2026-cı il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 4, maddə 304)
+16. 17 avqust 2026-cı il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 avqust 2026-cı il, “Xalq” qəzeti, 18 avqust 2026-cı il, № 147) (Bu Fərman müvafiq büdcə təşkilatlarının əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən qüvvəyə minir.)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 dekabr 2024-cü il tarixli 253 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi haqqında Əsasnamə”nin 1.1-ci bəndində “(o cümlədən balıq və digər su bioloji resursları)” sözləri “(balıq və digər su bioresursları istisna olmaqla)” sözləri ilə əvəz edilmişdir.
@@ -884,20 +886,21 @@ FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^57]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 3.1.23-cü yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.1.23. müvafiq sahədə elektron xidmətləri “Dövlət orqanlarının və Azərbaycan Respublikasının Prezidenti tərəfindən yaradılan publik hüquqi şəxslərin elektron xidmətlər göstərməsinin təşkili sahəsində bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 23 may tarixli 429 nömrəli Fərmanına uyğun olaraq təşkil etmək;
-[^58]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.3-cü və 4.4-cü bəndlər yeni redaksiyada verilmişdir.
+[^58]: 17 avqust 2026-cı il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.1.23-1-ci yarımbənd əlavə edilmişdir.
+[^59]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.3-cü və 4.4-cü bəndlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.3. Agentliyin İdarə Heyəti (bundan sonra – İdarə Heyəti) Agentliyə ümumi rəhbərliyi və nəzarəti həyata keçirir. İdarə Heyətinin tərkibi üç nəfərdən – Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyətinin sədrindən və digər iki müavindən ibarətdir.
     4.4. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti üzvləri arasından sədrin müəyyən etdiyi şəxs icra edir.
-[^59]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.5.5-ci yarımbənd ləğv edilmişdir.
-[^60]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.5.7-ci yarımbənd yeni redaksiyada verilmişdir.
+[^60]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.5.5-ci yarımbənd ləğv edilmişdir.
+[^61]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.5.7-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.5.7. Agentliyin strukturu, əməkhaqqı fondu və işçilərinin say həddinin təsdiq edilməsi üçün Nazirliyə təkliflər vermək, Agentliyin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
-[^61]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.6-cı bənd yeni redaksiyada verilmişdir.
+[^62]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.6-cı bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiayada deyilirdi:
     4.6. İdarə Heyətinin iclası ayda bir dəfədən az olmayaraq çağırılır. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında, hər üzvün bir səsi olmaqla, qərarlar açıq səsvermə yolu ilə sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir. İdarə Heyəti üzvlərinə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ çıxarıldıqda, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan qabaq təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.
-[^62]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nə yeni məzmunda 4.6-1 – 4.6-3-cü bəndlər əlavə edilmişdir.
-[^63]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.7.7-ci yarımbənddə “Agentliyin” sözü “Özünün və Agentliyin struktur bölmələrinin” sözləri ilə əvəz edilmişdr.
-[^64]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.7.8-ci yarımbənddə “əməkhaqqı fondu” sözləri “əməyin ödənişi fondu” sözləri ilə, “ştat cədvəlini, habelə” sözləri “strukturunu, ştat cədvəlini və” sözləri ilə əvəz edilmişdir.
-[^65]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.7.9-cu yarımbənddə “əməkhaqqı fondu” sözləri “əməyin ödənişi fondu” sözləri ilə əvəz edilmişdir..
-[^66]: 13 mart 2024-cü il tarixli 19 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 5.4-cü bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
-[^67]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin yeni məzmunda 5.4-1-ci bənd əlavə edilmişdir.
+[^63]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nə yeni məzmunda 4.6-1 – 4.6-3-cü bəndlər əlavə edilmişdir.
+[^64]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.7.7-ci yarımbənddə “Agentliyin” sözü “Özünün və Agentliyin struktur bölmələrinin” sözləri ilə əvəz edilmişdr.
+[^65]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.7.8-ci yarımbənddə “əməkhaqqı fondu” sözləri “əməyin ödənişi fondu” sözləri ilə, “ştat cədvəlini, habelə” sözləri “strukturunu, ştat cədvəlini və” sözləri ilə əvəz edilmişdir.
+[^66]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 4.7.9-cu yarımbənddə “əməkhaqqı fondu” sözləri “əməyin ödənişi fondu” sözləri ilə əvəz edilmişdir..
+[^67]: 13 mart 2024-cü il tarixli 19 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin 5.4-cü bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^68]: 23 avqust 2022-ci il tarixli 1825 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Ekoloji Ekspertiza Agentliyinin Nizamnaməsi”nin yeni məzmunda 5.4-1-ci bənd əlavə edilmişdir.

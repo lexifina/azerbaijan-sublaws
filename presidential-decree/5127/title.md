@@ -21,14 +21,13 @@ Yerin təkindən istifadənin dövlət tənzimlənməsini və “Yerin təki haq
 bu Fərmanın 3-cü bəndində göstərilən fəaliyyət növlərinə xüsusi razılıq (lisenziya) verilməsi qaydalarını bir ay müddətində hazırlayıb təsdiq etsin;
 bu Fərmanın icrasını təmin edən digər məsələləri həll etsin.
 5. Bu Fərman dərc olunduğu gündən qüvvəyə minir.
-Azərbaycan Respublikasının Prezidenti
-Heydər ƏLİYEV
+Azərbaycan Respublikasının Prezidenti Heydər ƏLİYEV
 Bakı şəhəri, 13 fevral 1999-cu il
 № 102
  | Azərbaycan Respublikası Prezidentinin 1999-cu il 13 fevral tarixli 102 nömrəli fərmanı ilə TƏSDİQ EDİLMİŞDİR
 İstifadəyə verilən yer təki sahələri haqqında geoloji informasiyanın və faydalı qazıntı ehtiyatlarının dövlət geoloji ekspertizasının keçirilməsi
-Qaydaları
-I. Ümumİ müddəalar
+QAYDALARI
+I. ÜMUMİ MÜDDƏALAR
 1.1. Bu Qaydalar “Yerin təki haqqında” Azərbaycan Respublikasının Qanununa, “Yerin təki haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 27 aprel tarixli 701 nömrəli Fərmanına əsasən hazırlanmış və Azərbaycan Respublikasında faydalı qazıntıların çıxarılması ilə əlaqədar olmayan, yeraltı qurğuların tikintisi və istismarı üçün yararlı olan yerin təki sahələri haqqında geoloji informasiyanın, kəşfiyyatı aparılmış faydalı qazıntı yataqları ehtiyatlarının və mineral xammal üçün kondisiyaların dövlət ekspertizasının (bundan sonra “dövlət geoloji ekspertizası” adlandırılacaq) aparılması və təsdiq edilməsi qaydalarını və əsas tələblərini müəyyən edir.
 1.2. Dövlət geoloji ekspertizası ekspertizaya təqdim olunmuş sənədlərin dəqiqliyi, dolğunluğu, tərkibi, ekspertiza təyinatı, dövlətin yerin təkindən istifadə məsələlərində həyata keçirdiyi texniki siyasət, mineral xammalın mövcud konyunkturu və elmi-texniki tərəqqinin nailiyyətləri nəzərə alınmaqla keçirilir.
 1.3. Faydalı qazıntıların çıxarılmasına, yeraltı qurğuların tikintisi və istismarı məqsədi ilə yer təki sahələrinin ayrılmasına həmin faydalı qazıntı ehtiyatlarının və yer təki sahələrinin müvafiq xüsusiyyətləri haqqında geoloji informasiyanın dövlət geoloji ekspertizası keçirildikdən və təsdiq edildikdən sonra icazə verilir.
@@ -119,7 +118,7 @@ V. Dövlət geolojİ ekspertİzasının aparılması
 5.4. Ekspert rəyi maraqlı təşkilat və şəxslərin iştirakı ilə Agentlikdə baxılır və Agentliyin qərarı ilə təsdiq edilir (rəsmiləşdirilir). Ekspert rəyi qərarın ayrılmaz hissəsini təşkil edir.[^15]
 5.5. Agentliynın müsbət qərarı faydalı qazıntı ehtiyatlarının dövlət balansında uçota alınmasına, istismara cəlb edilməsinə, eləcə də faydalı qazıntıların çıxarılması ilə əlaqədar olmayan məqsədlər üçün yerin təkinin müvafiq sahələrinin istifadəyə cəlb edilməsinə əsas verir.
 5.6. Agentlik təqdim olunmuş geoloji sənədlərin dövlət geoloji ekspertizasını, sənədlərin daxil olduğu gündən iki ay müddətində aparılmasını təmin edir.
-5.7. Agentliyin qərarı ekspert rəyi ilə birlikdə sənədləri ekspertizaya təqdim etmiş təşkilata və Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Dövlət geoloji informasiya fonduna göndərilir. Sənədlər bu Qaydaların 1.6-cı bəndində nəzərdə tutulduğu hallarda, həmçinin məlumat üçün Azərbaycan Respublikasının Energetika Nazirliyinə göndərilir. [^16]
+5.7. Agentliyin qərarı ekspert rəyi ilə birlikdə sənədləri ekspertizaya təqdim etmiş təşkilata və Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Dövlət geoloji informasiya fonduna göndərilir. Sənədlər bu Qaydaların 1.6-cı bəndində nəzərdə tutulduğu hallarda, həmçinin məlumat üçün Azərbaycan Respublikasının Energetika Nazirliyinə göndərilir.[^16]
 5.8. Dövlət geoloji ekspertizası Azərbaycan Respublikasının dövlət büdcəsi və ekspertizanın sifarişçisinin vəsaiti hesabına maliyyələşdirilir.
 5.9. Ekspertizanın aparılması üçün ayrılan vəsait əməkdaşların və ekspertlərin əmək haqqının, onların ezamiyyət xərclərinin, ekspertiza materiallarının tərtibatına, eləcə də ekspert işlərinin təşkilatı və informasiya təminatına çəkilən xərclərin ödənilməsinə sərf olunur.
 5.10. Dövlət geoloji ekspertizasının aparılmasına cəlb olunan ekspertlərin əmək haqqının ödənilməsi Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən müəyyən edilmiş normalar və qiymətlər üzrə həyata keçirilir. [^17]
@@ -139,6 +138,7 @@ VII. Məsulİyyət
 7. 10 fevral 2014-cü il tarixli 105 nömrəli Azərbaycan Respublikasının Fərmanı (“Respublika” qəzeti, 12 fevral 2014-cü il, № 30, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 2, maddə 112)
 8. 23 aprel 2020-ci il tarixli 999 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Xalq” qəzeti, 24 aprel 2020-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 416)
 9. 13 iyul 2021-ci il tarixli 1393 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 14 iyul 2021-ci il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 727)
+10. 17 avqust 2026-cı il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 avqust 2026-cı il, “Xalq” qəzeti, 18 avqust 2026-cı il, № 147, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 804) (Bu Fərman müvafiq büdcə təşkilatlarının əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən qüvvəyə minir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 iyul 2021-ci il tarixli 1393 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
@@ -172,6 +172,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^16]: 23 oktyabr 2003-cü il tarixli 941 nömrəli Azərbaycan Respublikasının Prezidentinin Fərman ilə "İstifadəyə verilən yer təki sahələri haqqında geoloji informasiyanın və faydalı qazıntı ehtiyatlarının dövlət geoloji ekspertizasının keçirilməsi qaydaları"nın 5.7 bəndində "Dövlət Geologiya və Mineral Ehtiyatlar Komitəsi" sözləri "Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
     16 avqust 2007-ci il tarixli 621 nömrəli Azərbaycan Respublikasının Fərmanı ilə 5.7-ci bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.
     23 aprel 2020-ci il tarixli 999 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə “İstifadəyə verilən yer təki sahələri haqqında geoloji informasiyanın və faydalı qazıntı ehtiyatlarının dövlət geoloji ekspertizasının keçirilməsi Qaydaları”nın 5.7-ci bəndin birinci cümləsində “Faydalı qazıntı ehtiyatları üzrə komissiyanın protokolu” sözləri “Agentliyin qərarı” sözləri ilə əvəz edilmişdir.
+    17 avqust 2026-cı il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İstifadəyə verilən yer təki sahələri haqqında geoloji informasiyanın və faydalı qazıntı ehtiyatlarının dövlət geoloji ekspertizasının keçirilməsi Qaydaları”nın 5.7-ci bəndinin birinci cümləsindən “və Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Dövlət geoloji informasiya fonduna” sözləri çıxarılmışdır.
 [^17]: 23 oktyabr 2003-cü il tarixli 941 nömrəli Azərbaycan Respublikasının Prezidentinin Fərman ilə "İstifadəyə verilən yer təki sahələri haqqında geoloji informasiyanın və faydalı qazıntı ehtiyatlarının dövlət geoloji ekspertizasının keçirilməsi qaydaları"nın 5.10 bəndində "Dövlət Geologiya və Mineral Ehtiyatlar Komitəsi" sözləri "Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
 [^18]: 23 aprel 2020-ci il tarixli 999 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə “İstifadəyə verilən yer təki sahələri haqqında geoloji informasiyanın və faydalı qazıntı ehtiyatlarının dövlət geoloji ekspertizasının keçirilməsi Qaydaları”nın 6.1-ci bəndinin birinci cümlədə “ekoloji” sözü “geoloji” sözü ilə, “Faydalı qazıntı ehtiyatları üzrə komissiya” sözləri “Agentlik” sözü ilə, “komissiya iclasının protokoluna” sözləri isə “Agentliyin qərarına” sözləri ilə əvəz edilmişdir və ikinci cümlədə “Komissiyanın” sözü “Agentliyin” sözü ilə əvəz edilmişdir.
 [^19]: 23 oktyabr 2003-cü il tarixli 941 nömrəli Azərbaycan Respublikasının Prezidentinin Fərman ilə "İstifadəyə verilən yer təki sahələri haqqında geoloji informasiyanın və faydalı qazıntı ehtiyatlarının dövlət geoloji ekspertizasının keçirilməsi qaydaları"nın 6.3-cü bəndində "Dövlət Geologiya və Mineral Ehtiyatlar Komitəsi" sözləri "Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
