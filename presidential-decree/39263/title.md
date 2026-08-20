@@ -400,6 +400,7 @@ Sıra №-si | Dövlət orqanının (qurumunun) adı[^18] | Göstərdiyi xidmət
 48. 14 noyabr 2025-ci il tarixli 527 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 noyabr 2025-ci il, “Xalq” qəzeti, 15 noyabr 2025-ci il, № 243, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1025)
 49. 29 dekabr 2025-ci il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2025-ci il, “Xalq” qəzeti, 30 dekabr 2025-ci il, № 274, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, I kitab, maddə 1152)
 50. 17 avqust 2026-cı il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 avqust 2026-cı il, “Xalq” qəzeti, 18 avqust 2026-cı il, № 147) (Bu Fərman müvafiq büdcə təşkilatlarının əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən qüvvəyə minir.)
+51. 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 avqust 2026-cı il, “Xalq” qəzeti, 21 avqust 2026-cı il, № 150) (Bu Fərman 2026-cı il oktyabrın 1-dən qüvvəyə minir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 dekabr 2019-cu il tarixli 878 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.2-ci bənd ləğv edilmişdir.
