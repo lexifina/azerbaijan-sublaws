@@ -1,0 +1,5 @@
+Maddə 5
+Texniki icra mexanizmi
+5.1. İdxal edən dövlətin Tərəfi ixrac edən dövlətin Tərəfindən ixrac edən subyektlərin qida təhlükəsizliyinin norma və qaydalarının tələblərinə uyğun fəaliyyət göstərdiyini təsdiq edən müvafiq sənədləri tələb etmək hüququna malikdir. Tərəflər idxal edilən qida məhsullarının istehsal prosesi, habelə minimum keyfiyyətə və təhlükəsizliyə nəzarətlə bağlı həyata keçirilən tədbirlərlə yerində tanış olmaq üçün yüksək riskli qida obyektlərinə (patogen mikroorqanizmlərin inkişafı üçün əlverişli şərait yarada bilən qida məhsullarının ilkin istehsalı, istehsalı və emalı ilə məşğul olan obyektlər) səfərlər etmək hüququna malikdirlər. İxrac edən dövlətin Tərəfi belə səfərləri əlaqələndirir.
+5.2. İdxal edən dövlətin Tərəfi zəruri hallarda öz dövlətinin milli qanunvericilik aktlarına uyğun olaraq idxal olunmuş bütün yükləri yoxlamaq hüququnu özündə saxlayır. Bura sənədlərin yoxlanılması, fiziki yoxlama, nümunələrin götürülməsi, müvəqqəti saxlama və digər tədbirlər daxildir.
+5.3. İdxal zamanı idxal edən dövlətin Tərəfinin tələblərinə əməl edilmədiyi halda, Tərəflər yüklərin qəbulundan imtina etmək hüququnu özündə saxlayırlar.
