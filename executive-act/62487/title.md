@@ -1,0 +1,16 @@
+AZƏRBAYCAN RESPUBLİKASININ DAXİLİ İŞLƏR NAZİRLİYİNİN KOLLEGİYASI
+Q Ə R A R
+№ 3-13/Q22/2026
+Bakı şəhəri | 12 avqust 2026-cı il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının bəzi qərarlarında dəyişiklik edilməsi barədə
+“Xüsusi icra məmurları haqqında” Azərbaycan Respublikasının 2025-ci il 14 iyul tarixli 248-VIIQ nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında və Sərəncamında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2025-ci il 13 avqust tarixli 478 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 9 sentyabr tarixli 555s nömrəli və “Azərbaycan Respublikasının Mülki Prosessual Məcəlləsində, Azərbaycan Respublikasının Mülki Məcəlləsində, Azərbaycan Respublikasının Vergi Məcəlləsində, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində, Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində, Azərbaycan Respublikasının Rəqabət Məcəlləsində, “Sosial sığorta haqqında”, “Polis haqqında”, “Tibbi sığorta haqqında”, “Notariat haqqında”, “İcra məmurları haqqında”, “İcra haqqında”, “Narkotik vasitələrin, psixotrop maddələrin və onların prekursorlarının dövriyyəsi haqqında”, “İnzibati icraat haqqında”, “Ədliyyə orqanlarında qulluq keçmə haqqında”, “Nağdsız hesablaşmalar haqqında” və “Siyasi partiyalar haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 14 iyul tarixli 249-VIIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 9 sentyabr tarixli 556s nömrəli sərəncamlarının 2-ci hissələrinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.6-cı bəndini rəhbər tutub, Kollegiya
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2013-cü il 14 yanvar tarixli Q1-001-13 nömrəli Qərarı ilə təsdiq edilmiş “Polis orqanlarının müvəqqəti saxlama yerlərində saxlanılan şəxslərin mühafizəsi və müşayiəti qaydalarına dair Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. 9.8-ci bəndə hər iki halda “icra” sözündən əvvəl “dövlət” sözü əlavə edilsin;
+1.2. 9.9-cu bənddə “İcra məmurları” sözləri “Dövlət icra məmurları” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2019-cu il 16 yanvar tarixli Q11-001-19 nömrəli Qərarı ilə təsdiq edilmiş “Cinayət törətməkdə şübhəli və ya təqsirləndirilən, məhkum olunmuş, habelə inzibati qaydada həbs edilmiş şəxslərin mərkəzləşdirilmiş fərdi uçotlarının təşkili və aparılmasına dair Təlimat”ın 5.1.10-cu yarımbəndinə “icra” sözündən əvvəl “dövlət” sözü əlavə edilsin.
+3. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+4. Daxili İşlər Nazirliyinin Mətbuat Xidmətinə tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edildikdən sonra 72 saat müddətində rəsmi dərc edilməsi üçün zəruri tədbirlər görülsün.
+5. Qərar respublika daxili işlər orqanlarında elan edilsin.
+Kollegiyanın sədri
+general-polkovnik | Vilayət Eyvazov
