@@ -1,7 +1,9 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Respublikasında balıqçılığın və akvakulturanın inkişafı ilə bağlı əlavə tədbirlər və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında və sərəncamlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, ölkədə balıqçılıq və akvakultura sahələrinin inkişaf etdirilməsi, o cümlədən məhsuldarlığın yüksəldilməsi, bu sahədə idarəetmə və nəzarət sisteminin təkmilləşdirilməsi, ətraf mühitə təsiri nəzərə alınmaqla balıq resurslarının formalaşdırılması, habelə balıq ovunun və akvakultura təsərrüfatlarının müasir tələblərə uyğun təşkili və tənzimlənməsi məqsədilə qərara alıram:
 1. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində “Balıqçılıq və Akvakultura Mərkəzi” (bundan sonra – Mərkəz) publik hüquqi şəxs yaradılsın.
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 2–3-cü hissələrinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 2. Müəyyən edilsin ki:
 2.1. Mərkəz balıqçılığın, o cümlədən akvakulturanın təşkili, idarə edilməsi, balıq və digər su bioresurslarının artırılması, istifadəsi, mühafizəsi və onlara nəzarət sahəsində fəaliyyət göstərən publik hüquqi şəxsdir;
 2.2. Mərkəzin nizamnamə fondu 1.000.000,0 (bir milyon) manatdır və dövlət büdcəsinin vəsaiti hesabına formalaşır.
@@ -27,6 +29,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 6.2. Mərkəz dövlət qeydiyyatına alındığı günədək bu Fərmanın 2.1-ci bəndindən irəli gələn hüquq və vəzifələrin həyata keçirilməsini davam etdirsin.
 7. Azərbaycan Respublikasının Maliyyə Nazirliyi:
 7.1. bu Fərmanın 2.2-ci bəndi nəzərə alınmaqla, bu Fərmanın 1-ci hissəsi ilə yaradılan publik hüquqi şəxsin fəaliyyətinin təşkili üçün zəruri maliyyələşməni təmin etsin və hər il dövlət büdcəsinin layihəsində nəzərdə tutsun;
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 7.1-ci bəndinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 7.2. bu Fərmanın 5.2-ci bəndində nəzərdə tutulan tədbirlərin maliyyələşdirilməsini təmin etsin.
 8. “Azərbaycan Respublikasının 1997-ci il 26 dekabr tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikası Su Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 mart tarixli 685 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 3, maddə 169 (Cild I) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
 8.1. 2.12-ci bənddə “Səhiyyə Nazirliyi” sözləri “Azərbaycan Respublikasının Səhiyyə Nazirliyi, balıq və digər su bioresurslarının ovuna münasibətdə isə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi” sözləri ilə əvəz edilsin;
@@ -100,6 +103,7 @@ Bakı şəhəri, 19 dekabr 2024-cü il
 № 253
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 avqust 2026-cı il, “Azərbaycan” qəzeti, 28 avqust 2026-cı il, № 155)
+2. 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191) (Bu Fərman “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 9-cu bənd ləğv edilmişdir.
