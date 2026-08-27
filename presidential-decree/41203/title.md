@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.1.2. kənd təsərrüfatı texnikasının qeydiyyatını, texnikaya nəzarət fəaliyyətini və bu sahədə dövlət xidmətlərini DAİM vasitəsilə həyata keçirir;
 2.1.3. aqrokimya, toxum və bioloji laboratoriyalar, sort sınaq məntəqələri, toxum sertifikatlaşma mərkəzlərində xidmətlərin təşkili və göstərilməsinə nəzarət edir;
 2.1.4. bu Fərmanın 1-ci hissəsində nəzərdə tutulan dövlət xidmətlərinin digər hüquq və vəzifələrini həyata keçirir;
-2.2. Agentliyin Aparatının işçilərinin say həddi 85 nəfərdir.
+2.2. Agentliyin Aparatının işçilərinin say həddi 95 nəfərdir.[^1]
 3. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Baş Dövlət Texniki Nəzarət Xidmətinin regional bölmələrinin işçilərinin say həddində ştat vahidləri DAİM-ə verilsin.
 4. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi:
 4.1. Agentliyin əsasnaməsinin layihəsini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -27,3 +27,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 yanvar 2019-cu il
 № 467
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 avqust 2026-cı il, “Azərbaycan” qəzeti, 28 avqust 2026-cı il, № 155)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “85” rəqəmləri “95” rəqəmləri ilə əvəz edilmişdir.

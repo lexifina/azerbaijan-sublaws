@@ -31,7 +31,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 8. “Azərbaycan Respublikasının 1997-ci il 26 dekabr tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikası Su Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 mart tarixli 685 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 3, maddə 169 (Cild I) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
 8.1. 2.12-ci bənddə “Səhiyyə Nazirliyi” sözləri “Azərbaycan Respublikasının Səhiyyə Nazirliyi, balıq və digər su bioresurslarının ovuna münasibətdə isə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi” sözləri ilə əvəz edilsin;
 8.2. 2.17-ci bənddə “Ekologiya və Təbii Sərvətlər” sözləri “Kənd Təsərrüfatı” sözləri ilə əvəz edilsin.
-9. “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 722 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 383 (Cild I) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+9. “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 722 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 383 (Cild I) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:[^1]
 9.1. 2.3-cü bənddən “, 28-ci maddəsinin birinci hissəsində” sözləri çıxarılsın və həmin bənddə “Ekologiya və Təbii Sərvətlər” sözləri “Kənd Təsərrüfatı” sözləri ilə əvəz edilsin;
 9.2. 2.4–2.6-cı bəndlərdə “Ekologiya və Təbii Sərvətlər” sözləri “Kənd Təsərrüfatı” sözləri ilə əvəz edilsin;
 9.3. aşağıdakı məzmunda 2.6-1-ci bənd əlavə edilsin:
@@ -98,3 +98,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 dekabr 2024-cü il
 № 253
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 avqust 2026-cı il, “Azərbaycan” qəzeti, 28 avqust 2026-cı il, № 155)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 9-cu bənd ləğv edilmişdir.

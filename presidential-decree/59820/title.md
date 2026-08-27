@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin fəaliyyətinin təmin edilməsi ilə bağlı bir sıra tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 17 noyabr tarixli 2356 nömrəli Fərmanının icrası ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi və Fərmanının ləğv edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin fəaliyyətinin təmin edilməsi ilə bağlı bir sıra tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 17 noyabr tarixli 2356 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
@@ -29,7 +28,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.17. 2.25-ci bənddə “Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi və Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti” sözləri “Regional Su Meliorasiya Xidməti qismində Azərbaycan Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilsin;
 2.18. 2.26-cı bənddə “Azərsu” Açıq Səhmdar Cəmiyyəti” sözləri “fəaliyyət istiqamətlərinə uyğun olaraq Regional Su Meliorasiya Xidməti və İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti qismində Azərbaycan Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilsin;
 2.19. 2.28-ci bəndə “Nazirliyi” sözündən sonra “və Azərbaycan Dövlət Su Ehtiyatları Agentliyi” sözləri əlavə edilsin.
-3. “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 722 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 383 (Cild I); 2024, № 12, maddə 1359) 2.6-cı bəndində “Meliorasiya və Su Təsərrüfatı” Açıq Səhmdar Cəmiyyəti” sözləri “Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilsin.
+3. “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 722 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 383 (Cild I); 2024, № 12, maddə 1359) 2.6-cı bəndində “Meliorasiya və Su Təsərrüfatı” Açıq Səhmdar Cəmiyyəti” sözləri “Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilsin.[^1]
 4. “Tullantılar haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 26 oktyabr tarixli 3 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 10, maddə 611 (Cild I) 2.8-ci bəndindən “, əsasnamələrinə və nizamnaməsinə uyğun olaraq,” sözləri çıxarılsın və həmin bənddə “Meliorasiya və Su Təsərrüfatı” Açıq Səhmdar Cəmiyyəti” sözləri “Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilsin.
 5. “Hidrometeorologiya fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 13 fevral tarixli 103 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 2, maddə 86 (Cild I) aşağıdakı dəyişikliklər edilsin:
 5.1. 2-ci hissə üzrə:
@@ -124,3 +123,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 iyun 2025-ci il
 № 403
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 avqust 2026-cı il, “Azərbaycan” qəzeti, 28 avqust 2026-cı il, № 155)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
