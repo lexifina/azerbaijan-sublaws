@@ -4,13 +4,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1996-cı il 14 sentyabr tarixli 492 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997, № 3, maddə 170; 2007, № 2, maddə 87, № 11, maddə 1112; 2018, № 1, maddə 60) aşağıdakı məzmunda 2-1-ci və 4-1-ci hissələr əlavə edilsin:
 “2-1. Müəyyən edilsin ki, “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikası Qanununun 18-ci maddəsinin üçüncü hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir.”;
 “4-1. Müəyyən edilsin ki, “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikası Qanununun 18-ci maddəsinin üçüncü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur.”.
-2. “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 722 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 383; 2003, № 10, maddə 546; 2007, № 2, maddə 87; 2015, № 2, maddə 107) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+2. “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 722 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 383; 2003, № 10, maddə 546; 2007, № 2, maddə 87; 2015, № 2, maddə 107) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:[^1]
 2.1. 2.1-ci bəndə “və 33-cü” sözlərindən əvvəl “, 28-ci maddəsinin ikinci hissəsində” sözləri əlavə edilsin;
 2.2. 2.2-ci bənddən “28-ci maddəsinin üçüncü hissəsində,” sözləri çıxarılsın;
 2.3. 2.3-cü bənddə “ikinci hissəsinin səkkizinci abzasında” sözləri “birinci hissəsində” sözləri ilə əvəz edilsin;
 2.4. 2.7-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda 2.8-ci bənd əlavə edilsin:
 “2.8. həmin Qanunun 28-ci maddəsinin ikinci hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur.”.
-3. “Elektroenergetika haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 723 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 384; 2003, № 10, maddə 582; 2007, № 2, maddə 87, № 6, maddə 601, № 8, maddə 769; 2008, № 8, maddə 719; 2010, № 10, maddə 848; 2011, № 4, maddə 290; 2012, № 10, maddə 953; 2013, № 11, maddə 1334; 2014, № 2, maddə 112, № 5, maddə 477, № 10, maddə 1209; 2016, № 8, maddə 1384; 2017, № 7, maddə 1373; 2018, № 3, maddə 409, № 6, maddə 1218) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin: [^1]
+3. “Elektroenergetika haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 723 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 384; 2003, № 10, maddə 582; 2007, № 2, maddə 87, № 6, maddə 601, № 8, maddə 769; 2008, № 8, maddə 719; 2010, № 10, maddə 848; 2011, № 4, maddə 290; 2012, № 10, maddə 953; 2013, № 11, maddə 1334; 2014, № 2, maddə 112, № 5, maddə 477, № 10, maddə 1209; 2016, № 8, maddə 1384; 2017, № 7, maddə 1373; 2018, № 3, maddə 409, № 6, maddə 1218) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin: [^2]
 3.1. ikinci abzasa “cümlələrində” sözündən sonra “, 22-ci maddəsinin beşinci hissəsində” sözləri əlavə edilsin;
 3.2. on dördüncü abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda on beşinci abzas əlavə edilsin:
 “həmin Qanunun 22-ci maddəsinin beşinci hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur.”.
@@ -28,5 +28,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 30 iyul 2020-ci il
 № 1116
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2024-cü il, “Xalq” qəzeti, 21 may 2024-cü il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 515)
+2. 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 avqust 2026-cı il, “Azərbaycan” qəzeti, 28 avqust 2026-cı il, № 155)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
+[^1]: 27 avqust 2026-cı il tarixli 781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
+[^2]: 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
