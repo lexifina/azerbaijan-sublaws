@@ -2,12 +2,12 @@ AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
 Q Ə R A R
 № 111/09
 Bakı şəhəri “ 1 ” oktyabr 2013-cü il
-“Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında[^1]
+“Avtomobil, motosiklet, moped və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında[^1]
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 QƏRARA ALIR:
 1. Xidmət statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
-1.1. “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.1. “Avtomobil, motosiklet, moped və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı forması (əlavə olunur);[^2]
+1.2. “Avtomobil, motosiklet, moped və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).[^3]
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2011-ci il 7 iyul tarixli 24/14 №-li sərəncamı ilə təsdiq edilmiş “Avtomobil, motosikl və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 10-DYP №-li rəsmi statistika hesabatı forması və onun doldurulmasına dair 2005-ci il 25 noyabr tarixli 53/14 №-li qərarı ilə təsdiq edilmiş metodoloji izahlar ləğv edilsin.
 4. Xidmət statistikası şöbəsi (Elçin Hacı):
@@ -15,15 +15,15 @@ QƏRARA ALIR:
 – rəsmi statistika hesabatı formasının müəyyənləşdirilmiş qaydada və vaxtda toplanıb işlənməsinə nəzarəti həyata keçirsin.
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə edilsin.
 Sədr Arif Vəliyev
- | Əlavə 1[^2] Azərbaycan Respublikası Dövlət Statistika Komitəsinin 10.11.2022-ci tarixli 30/18 nömrəli qərarı ilə təsdiq edilmişdir. 3-DYP №-li forma illik
-R Ə S M İ S T A T İ S T İ K A H E S A B A T I Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair
+ | Əlavə 1[^4] Azərbaycan Respublikası Dövlət Statistika Komitəsinin 10.11.2022-ci tarixli 30/18 nömrəli qərarı ilə təsdiq edilmişdir. 3-DYP №-li forma illik
+R Ə S M İ S T A T İ S T İ K A H E S A B A T I Avtomobil, motosiklet, moped və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair[^5]
 “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir
 Hesabat təqdim edən statistik vahidin: adı _______________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı____________________________________ __________________________________________ __________________________________________ |  | Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin regional qeydiyyat-imtahan və texniki baxış şöbələri hesabatı yanvarın 25-dək Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinə və yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edir.
 Hesabat formasının kodu | Statistik vahidin identifikasiya (statistik) kodu | VÖEN |  | Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə bilərsiniz. Elektron poçt ünvanı: hesabat@stat.gov.az
 03109092
 20 __ il üçün
-I bölmə. Avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modelləri üzrə sayı, hesabat ilinin sonu vəziyyətinə
-Sətrin kodu | Avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modelləri | Mülkiyyət növlərinə görə hüquqi şəxslərə məxsus olan nəqliyyat vasitələrinin sayı | Fiziki şəxslərə məxsus olan nəqliyyat vasitələrinin sayı | 10-cu sütundan xarici ölkə vətəndaşlarında olan | Buraxılış illərinə görə nəqliyyat vasitələrinin sayı
+I bölmə. Avtomobillərin, qoşquların, yarımqoşquların, motosikletlərin və mopedlərin tipləri, marka və modelləri üzrə sayı, hesabat ilinin sonu vəziyyətinə[^6]
+Sətrin kodu | Avtomobillərin, qoşquların, yarımqoşquların, motosikletlərin və mopedlərin tipləri, marka və modelləri[^7] | Mülkiyyət növlərinə görə hüquqi şəxslərə məxsus olan nəqliyyat vasitələrinin sayı | Fiziki şəxslərə məxsus olan nəqliyyat vasitələrinin sayı | 10-cu sütundan xarici ölkə vətəndaşlarında olan | Buraxılış illərinə görə nəqliyyat vasitələrinin sayı
 Dövlət mülkiyyəti | Xüsusi mülkiyyət | Bələdiyyə mülkiyyəti | 2 ilədək | 2 ildən 5 ilədək | 5 ildən 10 ilədək | 10 ildən 20 ilədək | 20 il və yuxarı
 Cəmi | texniki baxışdan keçib | texniki cəhətdən sazdır | Cəmi | texniki baxışdan keçib | texniki cəhətdən sazdır | Cəmi | texniki baxışdan keçib | texniki cəhətdən sazdır | Cəmi | texniki baxışdan keçib | texniki cəhətdən sazdır
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18
@@ -269,6 +269,7 @@ IV. Minik avtomobilləri
 230 | Qoşqular
 231 | Yarımqoşqular
 232 | Motosikletlər
+232-1 | Mopedlər[^8]
 II bölmə. İl ərzində silinmiş avtomobillərin növlər üzrə bölgüsü
 Göstəricilər | Sətrin kodu | Sayı, ilin sonuna | İl ərzində silinmiş avtomobillərin sayı
 A | B | 1 | 2
@@ -277,7 +278,7 @@ o cümlədən: yük | 234
 xüsusi təyinatlı | 235
 avtobuslar | 236
 minik avtomobilləri | 237
-III bölmə. Nəqliyyat vasitələrinin mühərrik növünə və yük tutumuna görə bölgüsü[^3]
+III bölmə. Nəqliyyat vasitələrinin mühərrik növünə və yük tutumuna görə bölgüsü[^9]
 Göstəricilər | Sətrin kodu | Nəqliyyat vasitələrinin sayı, ilin sonuna
 Cəmi | o cümlədən ilkin qeydiyyatdan keçənlər
 A | B | 1 | 2
@@ -287,7 +288,7 @@ dizel | 238.2
 qaz | 238.3
 elektrik mühərrikli | 238.4
 hibrid | 238.5
-ondan: plug-in hibrid[^4] | 238.5.1
+ondan: plug-in hibrid[^10] | 238.5.1
 avtobuslar | 239
 benzin | 239.1
 dizel | 239.2
@@ -337,35 +338,40 @@ qoşqu | 253
 > 10000 kq | 253.4
 Hesabatın tərtib olunmasına sərf edilən vaxt* _________________ (adam-saat) * Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurulmaqla müəyyənləşdirilir. __________________________________________________________ _______________________________ İcraçının vəzifəsi, adı, soyadı, imzası tel. nömrəsi Rəhbərin adı, soyadı “____” ________________ 20____ il
  | Əlavə 2 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 10.11.2022-ci tarixli 30/18 nömrəli qərarı ilə təsdiq edilmişdir.
-“Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair
-GÖSTƏRİŞ
+“Avtomobil, motosiklet, moped və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair
+GÖSTƏRİŞ[^11]
 1. Ümumi müddəalar
-1.1. “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı forması (bundan sonra – hesabat forması) avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modellərinə görə sayına və texniki vəziyyətinə dair məlumatların əldə olunması üçün nəzərdə tutulmuşdur.
+1.1. “Avtomobil, motosiklet, moped və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı forması (bundan sonra – hesabat forması) avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin, mopedlərin tipləri, marka və modellərinə görə sayına və texniki vəziyyətinə dair məlumatların əldə olunması üçün nəzərdə tutulmuşdur.[^12]
 1.2. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin regional qeydiyyat-imtahan və texniki baxış şöbələri hesabatı yanvarın 25-dək Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinə və yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edir.
 2. Əsas anlayışlar
 2.0. Bu hesabat formasının məqsədləri üçün aşağıdakı anlayışlardan istifadə edilir:
 2.0.1. avtomobil – yollarda adamların və ya yüklərin daşınması, yaxud adam və ya yük daşıyan nəqliyyat vasitələrinin yedəyə alınması üçün istifadə edilən mexaniki nəqliyyat vasitəsi;
 2.0.2. avtobus – sürücünün oturacaq yeri daxil olmaqla, oturacaq yerlərinin sayı doqquzdan çox olan, sərnişin daşımaları üçün nəzərdə tutulmuş avtonəqliyyat vasitəsi;
 2.0.3. motosiklet — mühərriki olan ikitəkərli, arabalı və ya arabasız mexaniki nəqliyyat vasitəsi;
+2.0.3-1. moped – kiçik elektrik nəqliyyat vasitələri istisna olmaqla elektrik mühərriki olan və ya iş həcmi 50 kub santimetrdən çox olmayan mühərriklə hərəkətə gətirilən və maksimum konstruksiya sürəti saatda 50 kilometrdən yüksək olmayan iki və ya üç təkərli nəqliyyat vasitəsidir (“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununun 27-ci, 29-cu, 33-cü, 34-cü və 37-ci maddələrinin tələbləri istisna olmaqla asma mühərrikli velosipedlər və oxşar xüsusiyyətli digər nəqliyyat vasitələri də mopedlərə bərabər tutulur);[^13]
 2.0.4. qoşqu – mexaniki nəqliyyat vasitəsilə yedəyə alınmaq üçün nəzərdə tutulan hər hansı nəqliyyat vasitəsi;
 2.0.5. yarımqoşqu – avtomobillərə birləşdirilmək üçün nəzərdə tutulan, bir hissəsi avtomobilə söykənərək özünün və yükün kütləsinin xeyli hissəsini onun üstünə salan hər hansı qoşqu.
 3. Hesabat formasının doldurulmasına dair izahlar
-3.1. I bölmə. Avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modelləri üzrə sayı
+3.1. I bölmə. Avtomobillərin, qoşquların, yarımqoşquların, motosikletlərin və mopedlərin tipləri, marka və modelləri üzrə sayı[^14]
 3.1.1. 1-ci sütunda hesabat ilinin sonuna hüquqi şəxslər üzrə dövlət mülkiyyətində olan nəqliyyat vasitələrinin tiplər, markalar və modellər bölgüsündə sayı, o cümlədən 2-ci sütunda texniki baxışdan keçmişlərin sayı, 3-cü sütunda texniki baxışdan keçmişlərdən saz vəziyyətdə olanların sayı göstərilir. Bu bölgüyə uyğun məlumatlar xüsusi mülkiyyətə dair 4-6-cı sütunlar üzrə, bələdiyyə mülkiyyətinə dair 7-9-cu sütunlar üzrə, fiziki şəxslərə dair isə 10-12-ci sütunlar üzrə yazılır. Fiziki şəxslərə məxsus nəqliyyat vasitələrinin ümumi sayından (10-cu sütun) xarici ölkə vətəndaşlarında olan nəqliyyat vasitələrinin sayı 13-cü sütunda göstərilir.
 3.1.2. Avtomobillərin istehsal olunduğu illərə görə bölgüsü 14-18-ci sütunlarda əks olunur.
 3.2. II bölmə. İl ərzində silinmiş avtomobillərin növlər üzrə bölgüsü
 3.2.1. 1-ci sütunda ilin sonuna avtomobillərin sayı, 2-ci sütunda il ərzində silinmiş avtomobillərin növlər üzrə sayı göstərilir.
 3.2.2. Texniki baxışdan keçmiş avtomobillərin ümumi sayı 233-cü sətirdə, o cümlədən yük avtomobillərinin sayı 234-cü sətirdə, xüsusi təyinatlı avtomobillərin sayı 235-ci sətirdə, avtobusların sayı 236-cı sətirdə və minik avtomobillərinin sayı 237-ci sətirdə qeyd olunur.
-3.3. III bölmə. Nəqliyyat vasitələrinin mühərrik növünə və yük tutumuna görə bölgüsü[^5]
+3.3. III bölmə. Nəqliyyat vasitələrinin mühərrik növünə və yük tutumuna görə bölgüsü[^15]
 3.3.1. 1-ci sütunda nəqliyyat vasitələrinin ilin sonuna sayı, o cümlədən 2-ci sütunda ilkin qeydiyyatdan keçmiş avtomobillərin sayı göstərilir.
 3.3.2. Nəqliyyat vasitələrinin mühərrik növünə görə sayı 238-242.5.1-ci sətirlərdə, yük tutumuna görə bölgüsü isə 250-253.4-cü sətirlərdə qeyd olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 10 noyabr 2022-ci il tarixli 30/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211103018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2022-ci il)
 2. 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il)
+3. 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 noyabr 2022-ci il tarixli 30/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211103018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2022-ci il) ilə adında, 1.1-ci və 1.2-ci bəndlərdə “3 №-li (DYP)” sözləri “3-DYP №-li” sözləri ilə əvəz edilmişdir.
-[^2]: 10 noyabr 2022-ci il tarixli 30/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211103018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2022-ci il) ilə qərarla təsdiq edilmiş “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3 №-li (DYP) illik rəsmi statistika hesabatı forması və “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3 №-li (DYP) illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
+    6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə adında “motosiklet” sözündən sonra “, moped” sözü əlavə edilmişdir.
+[^2]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə 1.1-ci bəndinə “motosiklet” sözündən sonra “, moped” sözü əlavə edilmişdir.
+[^3]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə 1.2-ci bəndinə “motosiklet” sözündən sonra “, moped” sözü əlavə edilmişdir.
+[^4]: 10 noyabr 2022-ci il tarixli 30/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211103018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2022-ci il) ilə qərarla təsdiq edilmiş “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3 №-li (DYP) illik rəsmi statistika hesabatı forması və “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3 №-li (DYP) illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     / “Təsdiq edilmişdir” / Azərbaycan Respublikasının / Dövlət Statistika Komitəsi / Qərar № 111/09 / 1 oktyabr 2013-cü il / Sədr / ___________________ / Arif Vəliyev / 3 №-li forma (DYP) İllik
     R Ə S M İ S T A T İ S T İ K A H E S A B A T I AVTOMOBİL, MOTOSİKLET VƏ QOŞQULARIN MARKALARINA, TİPLƏRİNƏ GÖRƏ SAYI VƏ TEXNİKİ VƏZİYYƏTİNƏ DAİR
@@ -640,6 +646,14 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     193-cü sətirdə yarımqoşquların sayı və yük tutumuna görə bölgüsü isə sətir 193.1-193.3-də göstərilir.
     Qoşquların sayı 194-cü sətirdə, o cümlədən yük tutumuna görə bölgüsü 194.1-194.3-də uçota alınır.
     195-ci sətirdə hesabatın tərtib olunmasına sərf edilən vaxt göstərilir.
-[^3]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” cədvəlinin adında “istifadə etdiyi yanacağın” sözləri “mühərrik” sözü ilə, 238-ci sətrində “istifadə etdiyi yanacağın növlərinə” sözləri “mühərrik növünə” sözləri ilə əvəz edilmişdir, 238.4-cü, 239.4-cü, 240.4-cü, 241.4-cü və 242.4-cü sətirlərindən “mühərrikli” sözü çıxarılmışdır.
-[^4]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” cədvəlinə yeni məzmunda 238.5.1-ci, 239.5.1-ci, 240.5.1-ci, 241.5.1-ci və 242.5.1-ci sətirlər əlavə edilmişdir.
-[^5]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3.3. III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” bölməsinin adında “istifadə etdiyi yanacağın” sözləri “mühərrik” sözü ilə, 3.3.2-ci yarımbəndində “növləri üzrə istifadə etdikləri yanacağa” sözləri “mühərrik növünə” sözləri ilə, “238-242.5-ci” sözləri “238-242.5.1-ci” sözləri ilə əvəz edilmişdir.
+[^5]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının adında “motosiklet” sözündən sonra “, moped” sözü əlavə edilmişdir.
+[^6]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “I bölmə. Avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modelləri üzrə sayı, hesabat ilinin sonu vəziyyətinə” cədvəlinin adında “və motosikletlərin” sözləri “, motosikletlərin və mopedlərin” sözləri ilə əvəz edilmişdir.
+[^7]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “I bölmə. Avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modelləri üzrə sayı, hesabat ilinin sonu vəziyyətinə” cədvəlinin B sütununun adında “və motosikletlərin” sözləri “, motosikletlərin və mopedlərin” sözləri ilə əvəz edilmişdir.
+[^8]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “I bölmə. Avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modelləri üzrə sayı, hesabat ilinin sonu vəziyyətinə” cədvəlinə yeni məzmunda 232-1-ci sətir əlavə edilmişdir.
+[^9]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” cədvəlinin adında “istifadə etdiyi yanacağın” sözləri “mühərrik” sözü ilə, 238-ci sətrində “istifadə etdiyi yanacağın növlərinə” sözləri “mühərrik növünə” sözləri ilə əvəz edilmişdir, 238.4-cü, 239.4-cü, 240.4-cü, 241.4-cü və 242.4-cü sətirlərindən “mühərrikli” sözü çıxarılmışdır.
+[^10]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” cədvəlinə yeni məzmunda 238.5.1-ci, 239.5.1-ci, 240.5.1-ci, 241.5.1-ci və 242.5.1-ci sətirlər əlavə edilmişdir.
+[^11]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in adında “motosiklet” sözündən sonra “, moped” sözü əlavə edilmişdir.
+[^12]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 1.1-ci bəndində “motosiklet” sözündən sonra “, moped” sözü, “motosikletlərin” sözündən sonra “, mopedlərin” sözü əlavə edilmişdir.
+[^13]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”ə yeni məzmunda 2.0.3-1-ci yarımbənd əlavə edilmişdir.
+[^14]: 6 avqust 2026-cı il tarixli 3-34/3-2-21/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202608063221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2026-cı il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3.1. I bölmə. Avtomobillərin, qoşquların, yarımqoşquların və motosikletlərin tipləri, marka və modelləri üzrə sayı”nın adında “və motosikletlərin” sözləri “, motosikletlərin və mopedlərin” sözləri ilə əvəz edilmişdir.
+[^15]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3.3. III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” bölməsinin adında “istifadə etdiyi yanacağın” sözləri “mühərrik” sözü ilə, 3.3.2-ci yarımbəndində “növləri üzrə istifadə etdikləri yanacağa” sözləri “mühərrik növünə” sözləri ilə, “238-242.5-ci” sözləri “238-242.5.1-ci” sözləri ilə əvəz edilmişdir.
