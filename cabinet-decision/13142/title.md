@@ -357,7 +357,8 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 4. | Suriya Ərəb Respublikası
 5. | Ukrayna
 6. | Fələstin Dövləti
-7. [^31] | İsrail Dövləti
+7.[^31] | İsrail Dövləti
+8.[^32] | İran İslam Respublikası
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 2. 26 dekabr 2012-ci il tarixli 322 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 12, maddə 1385)
@@ -371,6 +372,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 10. 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, “Azərbaycan” qəzeti, 15 noyabr 2023-cü il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1570)
 11. 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 415)
 12. 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 186)
+13. 27 avqust 2026-cı il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 avqust 2026-cı il, “Azərbaycan” qəzeti, 29 avqust 2026-cı il, № 156) (Bu Qərar 2026-cı il 1 mart tarixindən tətbiq edilir və 2026-cı il 31 dekabr tarixinədək qüvvədədir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 yanvar 2023-cü il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na yeni məzmunda 1.1-1-ci bənd əlavə edilmişdir.
@@ -443,3 +445,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^29]: 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 5 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar” cədvəlinə yeni məzmunda 10-1-ci hissə əlavə edilmişdir.
 [^30]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
 [^31]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
+[^32]: 27 avqust 2026-cı il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 6 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”na yeni məzmunda 8-ci hissə əlavə edilmişdir. (Bu Qərar 2026-cı il 1 mart tarixindən tətbiq edilir və 2026-cı il 31 dekabr tarixinədək qüvvədədir.)
