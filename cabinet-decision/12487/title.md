@@ -13,6 +13,7 @@ QAYDASI
 2. Onkoloji xəstələrin uçotu bu şəxslərin qeydiyyatının aparılmasını təmin etmək, xəstələrin sağlamlığı, ağırlaşmalar, əlillik, sağlamlıq imkanlarının məhdudluğu və ölüm halları, habelə müalicə-profilaktika tədbirlərinin səmərəliliyi barədə məlumat almaq məqsədilə yaradılır.[^1]
 3. Aşkar olunmuş onkoloji xəstələrin sayı haqqında dəqiq məlumat almaq və onkoloji xəstəliklər haqqında hesabatların düzgün aparılmasını tələb etmək, mülkiyyət formasından asılı olmayaraq, onkoloji müəssisələrin hüquqlarından biridir.
 4. Onkoloji xəstələr yaşadıqları ərazi üzrə ambulator-poliklinika müəssisəsinin onkoloji kabinetində və ya onkoloji dispanserlərdə qeydiyyata alınırlar.
+4-1. Özəl tibb müəssisələri tərəfindən yalnız bu Qaydanın 4-cü hissəsində göstərilən tibb müəssisələrində qeydiyyata alınmış onkoloji xəstələrə onkoloji yardım göstərilir.[^2]
 5. Mülkiyyət formasından asılı olmayaraq, bütün tibb müəssisələrində onkoloji xəstələrin uçotu aparılır.
 6. Uçotda xəstənin şəxsiyyəti, xəstəliyi barədə məlumat və tibbi yardım haqqında göstərişlər qeyd olunur, hər bir xəstə üçün xüsusi kart doldurulur və bu kart məlumat bankına daxil edilir.
 7. Onkoloji xəstələrin dispanser kartlarının forması Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən təsdiq edilir.
@@ -25,7 +26,9 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 2, maddə 130)
 2. 7 mart 2019-cu il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2019-cu il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 515)
+3. 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 10 sentyabr 2026-cı il, № 164)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndində «əlillik» sözündən sonra « , sağlamlıq imkanlarının məhdudluğu» sözləri əlavə edilmişdir.
+[^1]: 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndində “əlillik” sözündən sonra “, sağlamlıq imkanlarının məhdudluğu” sözləri əlavə edilmişdir.
     7 mart 2019-cu il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülkiyyət formasından asılı olmayaraq, tibb müəssisələrində onkoloji xəstələrin qeydiyyatı və uçotu Qaydası”nın 2-ci hissəsindən “, sağlamlıq imkanlarının məhdudluğu” sözləri çıxarılmışdır.
+[^2]: 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülkiyyət formasından asılı olmayaraq, tibb müəssisələrində onkoloji xəstələrin qeydiyyatı və uçotu Qaydası”na yeni məzmunda 4-1-ci hissə əlavə edilmişdir.

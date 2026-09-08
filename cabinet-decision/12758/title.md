@@ -1,14 +1,14 @@
-“Onkoloji xəstələrin müalicəsi üçün illik ayrılan dərman vasitələrinin, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatların siyahısı və miqdarı”nın təsdiq edilməsi haqqında
+“Onkoloji yardım göstərən dövlət tibb müəssisələrində onkoloji xəstələrin müalicəsi üçün illik ayrılan dərman vasitələrinin, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatların siyahısı və miqdarı”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Onkoloji yardım haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 2 avqust tarixli 442 nömrəli Fərmanının 1.6-cı bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərar alır:
-1. “Onkoloji xəstələrin müalicəsi üçün illik ayrılan dərman vasitələrinin, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatların siyahısı və miqdarı” təsdiq edilsin (əlavə olunur).
+1. “Onkoloji yardım göstərən dövlət tibb müəssisələrində onkoloji xəstələrin müalicəsi üçün illik ayrılan dərman vasitələrinin, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatların siyahısı və miqdarı” təsdiq edilsin (əlavə olunur).[^2]
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 29 yanvar 2007-ci il
 № 17
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 29 yanvar tarixli 17 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Onkoloji xəstələrin müalicəsi üçün illik ayrılan dərman vasitələrinin, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatların
-SİYAHISI VƏ MİQDARI
+Onkoloji yardım göstərən dövlət tibb müəssisələrində onkoloji xəstələrin müalicəsi üçün illik ayrılan dərman vasitələrinin, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatların
+SİYAHISI VƏ MİQDARI[^3]
 Sıra №-si | Dərman preparatlarının adı | Miqdarı
 1 | 2 | 3
 1 | 5-ftorurasil | 13000 ampula
@@ -136,3 +136,10 @@ Sıra №-si | Dərman preparatlarının adı | Miqdarı
 123 | Zantak | 3000 ampula
 124 | Digər tibbi müalicə vasitələri
 Qeyd. Bir ildə şüa müalicəsi aparılan bir xəstə üçün orta hesabla 80 manat, cərrahi müalicə aparılan bir xəstə üçün 300 manat, kimyəvi terapiya aparılan bir xəstənin kurs müalicəsi üçün 400 manat həcmində maliyyə vəsaiti tələb olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 10 sentyabr 2026-cı il, № 164)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adına “Onkoloji” sözündən sonra “yardım göstərən dövlət tibb müəssisələrində onkoloji” sözləri əlavə edilmişdir.
+[^2]: 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəyə “Onkoloji” sözündən sonra “yardım göstərən dövlət tibb müəssisələrində onkoloji” sözləri əlavə edilmişdir.
+[^3]: 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Onkoloji xəstələrin müalicəsi üçün illik ayrılan dərman vasitələrinin, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatların siyahısı və miqdarı”nın adına “Onkoloji” sözündən sonra “yardım göstərən dövlət tibb müəssisələrində onkoloji” sözləri əlavə edilmişdir.

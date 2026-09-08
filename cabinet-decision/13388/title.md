@@ -48,12 +48,12 @@ Sıra №-si | Müayinələrin növü | Keçirilmə müddəti
 10 | Kompüter tomoqrafiyası | göstəriş olarsa
 11 | Nüvə-maqnit rezonansı | göstəriş olarsa
 12 | Təkrar sitoloji və ya histoloji müayinə | göstəriş olarsa
-Qeyd. Onkoloji xəstələrə tibbi yardım cərrahi və yaxud qeyri-cərrahi (dərman, şüa terapiyası), digər hallarda isə həmin üsulların kombinə və kompleks formalarında ixtisaslaşdırılmış tibb müəssisələrində aparılır.
+Qeyd. Onkoloji xəstələrə tibbi yardım cərrahi və yaxud qeyri-cərrahi (dərman, şüa terapiyası), digər hallarda isə həmin üsulların kombinə və kompleks formalarında ixtisaslaşdırılmış dövlət tibb müəssisələrində və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq lisenziya almış özəl tibb müəssisələrində (lisenziyanın əlavəsinə uyğun olaraq) həyata keçirilir.[^1]
 3. Onkoloji xəstələrə göstərilməli olan tibbi yardımın keyfiyyəti
 3.1. Onkoloji xəstələrə göstərilən tibbi yardımın keyfiyyət standartları beynəlxalq tələblərə uyğun aparılır.
 3.2. Onkoloji xəstələrə göstərilən tibbi yardımın keyfiyyətinin əsas tələbləri aşağıdakılardır:
 3.2.1. keyfiyyətin idarə edilməsi;
-3.2.2. ixtisaslaşdırılmış tibb müəssisələrinin olması;
+3.2.2. ixtisaslaşdırılmış dövlət tibb müəssisələrinin və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq lisenziya almış özəl tibb müəssisələrinin (lisenziyanın əlavəsinə uyğun olaraq) olması;[^2]
 3.2.3. tibb müəssisələrinin müvafiq avadanlıqlarla təchizatı;
 3.2.4. həkim-onkoloqların və orta tibb işçilərinin hazırlanması və ixtisaslarının artırılması;
 3.2.5. ümumi təyinatlı müalicə-profilaktika müəssisələrində 25 yaşından yuxarı qadınların sitoloji müayinəsinin təşkili və aparılması;
@@ -62,3 +62,9 @@ Qeyd. Onkoloji xəstələrə tibbi yardım cərrahi və yaxud qeyri-cərrahi (d�
 3.2.8. yüksək effektli dərman vasitələrinə, o cümlədən narkotik və qeyri-narkotik ağrıkəsici preparatlara olan tələbatın tam ödənilməsi;
 3.2.9. keyfiyyətə nəzarət və peşə səriştəliyinin yoxlanılması;
 3.2.10. onkoloji müalicə-profilaktika tədbirləri nəticəsində baş vermiş səhvlərin və hadisələrin araşdırılması.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 10 sentyabr 2026-cı il, № 164)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Onkoloji xəstələrə göstərilməli olan tibbi yardımın həcmi və keyfiyyət Standartları”nın 2-ci hissəsinin “Qeyd”ində “ixtisaslaşdırılmış tibb müəssisələrində aparılır” sözləri “ixtisaslaşdırılmış dövlət tibb müəssisələrində və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq lisenziya almış özəl tibb müəssisələrində (lisenziyanın əlavəsinə uyğun olaraq) həyata keçirilir” sözləri ilə əvəz edilmişdir.
+[^2]: 8 sentyabr 2026-cı il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Onkoloji xəstələrə göstərilməli olan tibbi yardımın həcmi və keyfiyyət Standartları”nın 3.2.2-ci yarımbəndində “tibb müəssisələrinin” sözləri “dövlət tibb müəssisələrinin və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq lisenziya almış özəl tibb müəssisələrinin (lisenziyanın əlavəsinə uyğun olaraq)” sözləri ilə əvəz edilmişdir.
