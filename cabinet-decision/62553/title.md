@@ -1,0 +1,9 @@
+y lang=AZ-LATIN link=blue vlink=purple style='tab-interval:35.4pt'>
+“Azərbaycan Respublikasında dövlət büdcəsindən maliyyələşən idarə, müəssisə və təşkilatlarda nəqliyyat vasitələrindən istifadə qaydalarının təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 7, maddə 747 (Cild I); 2024, № 1, maddə 101, № 3, maddə 310, № 4, maddə 449, № 5 (II kitab), maddələr 572, 607, № 7, maddələr 895, 915, № 12 (II kitab), maddə 1428; 2025, № 9, maddə 879, № 10, maddələr 972, 996; 2026, № 3, maddələr 270, 272; Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 20 iyul tarixli 219 nömrəli və 31 iyul tarixli 249 nömrəli qərarları) ilə təsdiq edilmiş 2 nömrəli əlavə - “Azərbaycan Respublikasının mərkəzi icra hakimiyyəti və məhkəmə orqanlarının aparatları (hərbi qurumlar, dövlət təhlükəsizliyi, xarici kəşfiyyat xidmətləri, hüquq mühafizə və prokurorluq orqanları, rayon (şəhər) məhkəmələri istisna olmaqla), mərkəzi icra hakimiyyəti orqanlarının yerli bölmələri, onların yanında, tabeliyində olan orqanlar, mərkəzi icra hakimiyyəti orqanlarının yanında yaradılan dövlət agentliklərinin, dövlət xidmətlərinin aparatları və onların yerli bölmələri üçün xidməti minik avtomobillərinin say həddi (limiti)”nin cədvəlinin 6-cı hissəsinin “cəmi” və “aparat üzrə” sütunlarında “7” rəqəmi “8” rəqəmi ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 8 sentyabr 2026-cı il
+№ 269
