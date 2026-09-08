@@ -247,9 +247,10 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 2.20. | Müqəddəs Taxt-Tac
 2.21. | Niderland Krallığı
 2.22. | Polşa Respublikası
+2.22-1. [^28] | Portuqaliya Respublikası
 2.23. | Rumıniya
 2.24. | Serbiya Respublikası
-2.24-1.[^28] | Slovakiya Respublikası
+2.24-1.[^29] | Slovakiya Respublikası
 2.25. | Türkiyə Respublikası
 2.26. | Yunanıstan Respublikası
 3. | Böyük Britaniya funt sterlinqi
@@ -272,7 +273,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 8. | Avstriya Respublikası, Vyana şəhəri | 3,199
 9. | Belarus Respublikası, Minsk şəhəri | 3,280
 10. | Belçika Krallığı, Brüssel şəhəri | 3,079
-10-1.[^29] | Bəhreyn Krallığı, Manama şəhəri | 3,462
+10-1.[^30] | Bəhreyn Krallığı, Manama şəhəri | 3,462
 11. | Birləşmiş Ərəb Əmirlikləri, Abu-Dabi şəhəri | 3,736
 12. | Birləşmiş Ərəb Əmirlikləri, Dubay şəhəri | 3,736
 13. | Bolqarıstan Respublikası, Sofiya şəhəri | 2,775
@@ -329,6 +330,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 64. | Özbəkistan Respublikası, Daşkənd şəhəri | 2,961
 65. | Pakistan İslam Respublikası, İslamabad şəhəri | 3,058
 66. | Polşa Respublikası, Varşava şəhəri | 2,775
+66-1. [^31] | Portuqaliya Respublikası, Lissabon şəhəri | 2,881
 67. | Rusiya Federasiyası, Moskva şəhəri | 3,355
 68. | Rusiya Federasiyası, Sankt-Peterburq şəhəri | 3,355
 69. | Rusiya Federasiyası, Yekaterinburq şəhəri | 3,355
@@ -336,7 +338,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 71. | Rumıniya, Buxarest şəhəri | 2,775
 72. | Serbiya Respublikası, Belqrad şəhəri | 3,015
 73. | Səudiyyə Ərəbistanı Krallığı, Ər-Riad şəhəri | 3,410
-73-1.[^30] | Slovakiya Respublikası, Bratislava şəhəri | 2,829
+73-1.[^32] | Slovakiya Respublikası, Bratislava şəhəri | 2,829
 74. | Suriya Ərəb Respublikası, Dəməşq şəhəri | 2,893
 75. | Tailand Krallığı, Banqkok şəhəri | 3,308
 76. | Tacikistan Respublikası, Düşənbə şəhəri | 2,992
@@ -357,8 +359,8 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 4. | Suriya Ərəb Respublikası
 5. | Ukrayna
 6. | Fələstin Dövləti
-7.[^31] | İsrail Dövləti
-8.[^32] | İran İslam Respublikası
+7.[^33] | İsrail Dövləti
+8.[^34] | İran İslam Respublikası
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 2. 26 dekabr 2012-ci il tarixli 322 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 12, maddə 1385)
@@ -373,6 +375,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 11. 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 415)
 12. 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2026-cı il, “Xalq” qəzeti, 4 mart 2026-cı il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 186)
 13. 27 avqust 2026-cı il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 avqust 2026-cı il, “Azərbaycan” qəzeti, 29 avqust 2026-cı il, № 156) (Bu Qərar 2026-cı il 1 mart tarixindən tətbiq edilir və 2026-cı il 31 dekabr tarixinədək qüvvədədir.)
+14. 8 sentyabr 2026-cı il tarixli 276 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Azərbaycan” qəzeti, 10 sentyabr 2026-cı il, № 164)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 yanvar 2023-cü il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na yeni məzmunda 1.1-1-ci bənd əlavə edilmişdir.
@@ -441,8 +444,10 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2. İşin xüsusiyyəti ilə əlaqədar olaraq, nəqliyyat vasitələri ilə xidməti ezamiyyətə gedilməsi zəruri olan hallarda nəqliyyat vasitələri üçün müəyyən edilmiş aylıq yürüş həddindən artıq yol qət edildiyi təqdirdə, sərf edilən yanacağın dəyəri təsdiqedici sənədlər əsasında ezamiyyə xərcləri üçün nəzərdə tutulmuş vəsaitlər hesabına nəqliyyat xərci kimi ödənilir.
     3. Zərurət yarandığı təqdirdə, diplomatik nümayəndəliklərin rəhbərlərinin xidməti minik avtomobilləri üçün müəyyən edilən norma 40 faizə qədər artırıla bilər.
 [^27]: 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 4 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri” cədvəlinə yeni məzmunda 1.4-1-ci bənd əlavə edilmişdir.
-[^28]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 4 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri”nin cədvəlinə yeni məzmunda 2.24-1-ci bənd əlavə edilmişdir.
-[^29]: 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 5 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar” cədvəlinə yeni məzmunda 10-1-ci hissə əlavə edilmişdir.
-[^30]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
-[^31]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
-[^32]: 27 avqust 2026-cı il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 6 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”na yeni məzmunda 8-ci hissə əlavə edilmişdir. (Bu Qərar 2026-cı il 1 mart tarixindən tətbiq edilir və 2026-cı il 31 dekabr tarixinədək qüvvədədir.)
+[^28]: 8 sentyabr 2026-cı il tarixli 276 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri” cədvəlinə yeni məzmunda 2.22-1-ci bənd əlavə edilmişdir.
+[^29]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 4 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri”nin cədvəlinə yeni məzmunda 2.24-1-ci bənd əlavə edilmişdir.
+[^30]: 23 fevral 2026-cı il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 5 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar” cədvəlinə yeni məzmunda 10-1-ci hissə əlavə edilmişdir.
+[^31]: 8 sentyabr 2026-cı il tarixli 276 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar” cədvəlinə yeni məzmunda 66-1-ci hissə əlavə edilmişdir.
+[^32]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
+[^33]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
+[^34]: 27 avqust 2026-cı il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 6 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”na yeni məzmunda 8-ci hissə əlavə edilmişdir. (Bu Qərar 2026-cı il 1 mart tarixindən tətbiq edilir və 2026-cı il 31 dekabr tarixinədək qüvvədədir.)
