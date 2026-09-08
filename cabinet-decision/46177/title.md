@@ -16,13 +16,18 @@ Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 İdarə Heyətinin üzvü | 1735.00
 Aparatın rəhbəri | 1555.00
 Aparatın rəhbərinin müavini | 1480.00
-Şöbə müdiri | 1435.00
-Şöbə müdirinin müavini, baş mühasib | 1240.00
+Departament müdiri[^1] | 1435.00
+Departament müdirinin müavini, baş mühasib | 1240.00
 İdarə Heyəti sədrinin köməkçisi | 1185.00
-Sektor müdiri | 960.00
+Şöbə müdiri | 960.00
 Baş məsləhətçi | 880.00
 Böyük məsləhətçi | 855.00
 Aparıcı məsləhətçi | 840.00
 Məsləhətçi | 825.00
 Baş mütəxəssis | 360.00
 Sürücü, xadimə, fəhlə və digər xidmətedici heyət | 360.00
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 sentyabr 2026-cı il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 sentyabr 2026-cı il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin Aparatının işçilərinin aylıq vəzifə maaşlarının cədvəli”ndə (hər iki halda) “Şöbə” sözü “Departament” sözü ilə, həmin cədvəldə “Sektor” sözü “Şöbə” sözü ilə əvəz edilmişdir.

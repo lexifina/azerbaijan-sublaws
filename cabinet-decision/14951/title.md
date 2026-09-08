@@ -1,7 +1,7 @@
-Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin bəzi məsələləri haqqında
+Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin bəzi məsələləri haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin Əsasnaməsinin, İdarənin strukturunun təsdiq edilməsi və aparatının işçilərinin say həddinin müəyyən edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 16 may tarixli 574 nömrəli Fərmanının tətbiqi ilə bağlı Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına dəyişikliklər və əlavələr edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2008-ci il 31 yanvar tarixli 704 nömrəli Fərmanının 5.1-ci və 6.3-cü bəndlərinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğunun ərazisində yerləşən abidələr və dövlət mülkiyyətində olan, o cümlədən dövlət yaşayış və qeyri-yaşayış fonduna daxil olan tikililər bu qərarın 1 nömrəli əlavəsinə uyğun olaraq müvafiq təşkilatların balansından Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilsin.[^1]
+1. “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğunun ərazisində yerləşən abidələr və dövlət mülkiyyətində olan, o cümlədən dövlət yaşayış və qeyri-yaşayış fonduna daxil olan tikililər bu qərarın 1 nömrəli əlavəsinə uyğun olaraq müvafiq təşkilatların balansından Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilsin.[^2]
 2. Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansında olan tarix-memarlıq abidələrinin, bina və tikililərin siyahısı bu qərarın 2 nömrəli əlavəsinə uyğun olaraq təsdiq edilsin.
 3. Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi Bakı şəhəri, İçərişəhər, A.Zeynallı küçəsi, 20 ünvanındakı binada yerləşdirilsin.
 4. Bu qərar imzalandığı gündən qüvvəyə minir.
@@ -9,13 +9,13 @@ Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 13 iyun 2008-ci il
 № 136
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 13 iyun tarixli 136 nömrəli qərarına 1 nömrəli əlavə
-Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin[^2]
-S İ Y A H I S I [^3]
+Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin[^3]
+S İ Y A H I S I [^4]
 Sıra №-si | Təşkilatların yerləşdiyi binalar | Ünvan
 1 | 2 | 3
-1.[^4] | “Azərxalça” Elmi İstehsalat Birliyinin yerləşdiyi binanın qeyri-yaşayış hissəsi | Qüllə küçəsi, 20, 22
+1.[^5] | “Azərxalça” Elmi İstehsalat Birliyinin yerləşdiyi binanın qeyri-yaşayış hissəsi | Qüllə küçəsi, 20, 22
 2. | “Azərbaycan Milli Ensiklopediyası” Elmi Mərkəzinin yerləşdiyi qeyri-yaşayış binası | Böyük Qala küçəsi, 41
-3. | “Azərişıq” Səbail Rayon Enerji Təchizatı və Satışı İdarəsinin yerləşdiyi memarlıq abidəsi[^5] | Böyük Qala küçəsi, 53
+3. | “Azərişıq” Səbail Rayon Enerji Təchizatı və Satışı İdarəsinin yerləşdiyi memarlıq abidəsi[^6] | Böyük Qala küçəsi, 53
 4. | 5 saylı qaz xidməti sahəsinin yerləşdiyi binanın qeyri-yaşayış hissəsi | Sabir küçəsi, 25
 5. | AMEA-nın Milli Folklor İnstitutunun yerləşdiyi qeyri-yaşayış binaları | 8-ci Kiçik Qala döngəsi, 31, 33
 6. | Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyinin Muzey əşyalarının bərpa mərkəzinin yerləşdiyi “Bəylər” məscidi | Məmmədyarov küçəsi, 47
@@ -34,19 +34,19 @@ Sıra №-si | Təşkilatların yerləşdiyi binalar | Ünvan
 19. | “Karvansara” restoranının yerləşdiyi “Buxara” karvansarayı | Qüllə küçəsi, 2
 20. | “Karvansara” restoranının yerləşdiyi “Moltanı” karvansarayı | Qüllə küçəsi, 9
 21. | “Şirvanşahlar sarayı” Muzeyinin filialının yerləşdiyi “Qız Qalası” abidəsi | Neftçilər prospekti, 99
-22. | “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin Mənzil-kommunal və təmir xidmətinin yerləşdiyi binanın qeyri-yaşayış hissəsi | 9-cu Maqomayev döngəsi, 6
+22.[^7] | “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin Mənzil-kommunal və təmir xidmətinin yerləşdiyi binanın qeyri-yaşayış hissəsi | 9-cu Maqomayev döngəsi, 6
 23. | “Şirvanşahlar sarayı” kompleksinə aid memarlıq abidələri | Qala döngəsi, 76
 24. | MSK-nın Seçkilər İnformasiya Mərkəzinin yerləşdiyi qeyri-yaşayış binası | Əziz Əliyev küçəsi, 9
 25. | AMEA-nın Arxeologiya və Etnoqrafiya İnstitutunun muzeyinin yerləşdiyi qeyri-yaşayış binası | Qüllə küçəsi, 19
 26. | Bakı şəhər Ekologiya və Təbii Sərvətlər Departamentinin idman klubunun yerləşdiyi binanın qeyri-yaşayış hissəsi | Neftçilər prospekti, 91
-27. | “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin Elmi-istehsalat bərpa emalatxanasının yerləşdiyi “Təkiyə” memarlıq abidəsi | 4-cü Böyük Qala döngəsi, 5
+27. [^8] | “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin Elmi-istehsalat bərpa emalatxanasının yerləşdiyi “Təkiyə” memarlıq abidəsi | 4-cü Böyük Qala döngəsi, 5
 28. | 623 saylı aptekin yerləşdiyi “Qasım bəy” hamamı | Vəli Məmmədov küçəsi, 4
-29.[^6] | Telefon qovşağının yerləşdiyi qeyri-yaşayış binası | Qala qəsəbəsi, Sülh küçəsi, 81
+29.[^9] | Telefon qovşağının yerləşdiyi qeyri-yaşayış binası | Qala qəsəbəsi, Sülh küçəsi, 81
 30. | 185 nömrəli orta məktəbin yerləşdiyi qeyri-yaşayış binası | Qala qəsəbəsi, Sülh küçəsi, 92
  | Aparatın rəhbəri A.HACIYEV
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 13 iyun tarixli 136 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 2 nömrəli əlavə
-Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin[^7]
-S İ Y A H I S I[^8]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 13 iyun tarixli 136 nömrəli qərarına 2 nömrəli əlavə
+Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin[^10]
+S İ Y A H I S I[^11]
 Sıra №-si | Memarlıq abidəsinin adı | İnventar №-si | Təsnifat dərəcəsi | Yerləşdiyi ünvan
 1 | 2 | 3 | 4 | 5
 1. | Qeyri-yaşayış binası | 2173 | yerli | Qüllə küçəsi, 15
@@ -136,7 +136,7 @@ Sıra №-si | Memarlıq abidəsinin adı | İnventar №-si | Təsnifat dərəc
 85. | Yaşayış binasının qeyri-yaşayış sahəsi | 2296 | yerli | M.Maqomayev küçəsi, 30,32
 86. | Yaşayış binasının qeyri-yaşayış sahəsi | ---- | bərpa | M.Maqomayev küçəsi, 101, 103
 87. | “Şirvanşahlar sarayı” kompleksi | 3 | dünya | Qala döngəsi, 76
-88.[^9] | “Qala” Arxeoloji-Etnoqrafik Muzey Kompleksinin inzibati binası | ---- | ---- | Qala qəsəbəsi, Sülh küçəsi, 83
+88.[^12] | “Qala” Arxeoloji-Etnoqrafik Muzey Kompleksinin inzibati binası | ---- | ---- | Qala qəsəbəsi, Sülh küçəsi, 83
 89. | Əntiq əşyalar muzeyi | ---- | ---- | Qala qəsəbəsi, Sülh küçəsi, 74
 90. | Qeyri-yaşayış binası | ---- | ---- | Qala qəsəbəsi, 11-ci Sülh döngəsi, 3
 91. | İcra nümayəndəliyinin binası | ---- | ---- | Qala qəsəbəsi, 11-ci Sülh döngəsi, 5
@@ -166,18 +166,22 @@ Sıra №-si | Memarlıq abidəsinin adı | İnventar №-si | Təsnifat dərəc
 11 mart 2016-cı il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 3 aprel 2016-cı il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 4, maddə 789)
 22 iyul 2016-cı il tarixli 282 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 31 iyul 2016-cı il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, №7, maddə 1361)
 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 dekabr 2017-ci il, № 271, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №12, II kitab, maddə 2477)
+8 sentyabr 2026-cı il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-3-cü hissələrdən “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılmışdır.
-[^2]: 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın adından “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılmışdır.
-[^3]: 18 oktyabr 2008-ci il tarixli 246 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin qərara 1 nömrəli əlavə - "Azərbaycan Respublikasının Nazirlər Kabineti yanında "İçərişəhər" Dövlət-Tarix Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı"nın 16-cı bəndi çıxarılmışdır və 17-29-cu bəndlər müvafiq olaraq 16-28-ci bəndlər hesab edilmişdir.
+[^1]: 8 sentyabr 2026-cı il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adından “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılmışdır.
+[^2]: 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-3-cü hissələrdən “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılmışdır.
+[^3]: 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın adından “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılmışdır.
+[^4]: 18 oktyabr 2008-ci il tarixli 246 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin qərara 1 nömrəli əlavə - "Azərbaycan Respublikasının Nazirlər Kabineti yanında "İçərişəhər" Dövlət-Tarix Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı"nın 16-cı bəndi çıxarılmışdır və 17-29-cu bəndlər müvafiq olaraq 16-28-ci bəndlər hesab edilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     16. | AHİK-in Bakı Səyahətlər və Ekskursiyalar Bürosunun yerləşdiyi qeyri-yaşayış binası | Sabir küçəsi, 7
-[^4]: 22 iyul 2016-cı il tarixli 282 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın 1-ci hissəsi ləğv edilmişdir.
-[^5]: 11 mart 2016-cı il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın 3-cü hissəsinin “Təşkilatların yerləşdiyi binalar” sütununda “Bakıelektrikşəbəkə” Səbail İdarəsinin” sözləri “Azərişıq” Səbail Rayon Enerji Təchizatı və Satışı İdarəsinin” sözləri ilə əvəz edilmişdir.
-[^6]: 7 iyul 2014-cü il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”na 29-cu və 30-cu hissələr əlavə edilmişdir.
-[^7]: 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın adından “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılmışdır.
-[^8]: 18 oktyabr 2008-ci il tarixli 246 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin qərarla təsdiq edilmiş 2 nömrəli əlavə - "Azərbaycan Respublikasının Nazirlər Kabineti yanında "İçərişəhər" Dövlət-Tarix Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı"nın 53-cü bəndi çıxarılmışdır və 54-88-ci bəndlər müvafiq olaraq 53-87-ci bəndlər hesab edilmişdir.
+[^5]: 22 iyul 2016-cı il tarixli 282 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın 1-ci hissəsi ləğv edilmişdir.
+[^6]: 11 mart 2016-cı il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın 3-cü hissəsinin “Təşkilatların yerləşdiyi binalar” sütununda “Bakıelektrikşəbəkə” Səbail İdarəsinin” sözləri “Azərişıq” Səbail Rayon Enerji Təchizatı və Satışı İdarəsinin” sözləri ilə əvəz edilmişdir.
+[^7]: 8 sentyabr 2026-cı il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin Qərara 1 nömrəli əlavə - “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın 22-ci hissəsi ləğv edilmişdir.
+[^8]: 8 sentyabr 2026-cı il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin Qərara 1 nömrəli əlavə - “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın 27-ci hissəsi ləğv edilmişdir.
+[^9]: 7 iyul 2014-cü il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansına verilən abidələrin, dövlət mülkiyyətinə məxsus qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”na 29-cu və 30-cu hissələr əlavə edilmişdir.
+[^10]: 6 dekabr 2017-ci il tarixli 529 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”nın adından “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılmışdır.
+[^11]: 18 oktyabr 2008-ci il tarixli 246 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin qərarla təsdiq edilmiş 2 nömrəli əlavə - "Azərbaycan Respublikasının Nazirlər Kabineti yanında "İçərişəhər" Dövlət-Tarix Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı"nın 53-cü bəndi çıxarılmışdır və 54-88-ci bəndlər müvafiq olaraq 53-87-ci bəndlər hesab edilmişdir.
     əvvəlki redaksiyada deyilirdi:
     53. | Qeyri – yaşayış evi | 2502 | yerli | Sabir küçəsi, 7
-[^9]: 7 iyul 2014-cü il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”na 88-111-ci hissələr əlavə edilmişdir.
+[^12]: 7 iyul 2014-cü il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin balansında olan abidələrin, qeyri-yaşayış binalarının, tikililərin və binaların qeyri-yaşayış sahələrinin Siyahısı”na 88-111-ci hissələr əlavə edilmişdir.
