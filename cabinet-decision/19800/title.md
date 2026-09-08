@@ -1,22 +1,22 @@
 “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-“Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli, 156 nömrəli Fərmanının 1.15-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli 156 nömrəli Fərmanının 1.15-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 1 iyul 2010-cu il
 № 129
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 1 iyul tarixli, 129 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 1 iyul tarixli 129 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Doktoranturaların yaradılması və doktoranturaya qəbul
 QAYDALARI
 1. ÜMUMİ MÜDDƏALAR
-1.1. Bu Qaydalar “Təhsil haqqında” Azərbaycan Respublikası Qanununa əsasən hazırlanmışdır və “Təhsil haqqında” və ”Elm haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq doktoranturaların yaradılmasına qoyulan tələbləri və doktoranturaya vahid qəbul qaydalarını müəyyən edir.[^1]
+1.1. Bu Qaydalar “Təhsil haqqında” Azərbaycan Respublikası Qanununa əsasən hazırlanmışdır və “Təhsil haqqında” və “Elm haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq doktoranturaların yaradılmasına qoyulan tələbləri və doktoranturaya vahid qəbul qaydalarını müəyyən edir.[^1]
 1.2. Azərbaycan Respublikasında yüksəkixtisaslı elmi və elmi-pedaqoji kadrların hazırlanması ali təhsilin ən yüksək səviyyəsi olan doktorantura yolu ilə və ya hərbi təhsil müəssisələrinə münasibətdə adyunkturada həyata keçirilir və müvafiq elmi dərəcələrin (elm sahələri göstərilməklə, fəlsəfə doktoru və elmlər doktoru) verilməsi ilə başa çatır.[^2]
 1.3. Doktoranturada təhsil fəlsəfə doktoru və elmlər doktoru proqramları üzrə həyata keçirilir.
 1.4. Doktoranturada təhsilalma əyani (istehsalatdan ayrılmaqla) və qiyabi (istehsalatdan ayrılmamaqla) formalar üzrə həyata keçirilir.
 1.5. Doktorantura təhsilini həyata keçirən ali təhsil müəssisələri, elmi müəssisə və təşkilatlar elmi kadr hazırlığını dissertantlıq (dissertantura) yolu ilə də reallaşdırır.[^3]
 1.6. Doktoranturada təhsil dövlət hesabına və (və ya) ödənişli əsaslarla həyata keçirilir.
-Sosial müdafiəyə xüsusi ehtiyacı olan şəxslərin ali təhsil müəssisələrində ali təhsilin doktorantura səviyyəsində ödənişli əsaslarla təhsil aldıqları müddətdə onların təhsil haqqının dövlət büdcəsinin vəsaiti hesabına ödənilməsi “Təhsil haqqında” Azərbaycan Respublikası Qanununun 14.8-1-ci və 14.8-2-ci maddələri ilə tənzimlənir.[^4]
+Sosial müdafiəyə xüsusi ehtiyacı olan şəxslərin Azərbaycan Respublikasının ali təhsil müəssisələrində ali təhsilin doktorantura səviyyəsində ödənişli əsaslarla təhsil (əlavə təhsil istisna olmaqla) aldıqları müddətdə onların təhsil haqqının dövlət büdcəsinin vəsaiti hesabına ödənilməsi “Təhsil haqqında” Azərbaycan Respublikası Qanununun 14.8-1-ci və 14.8-2-ci maddələri ilə tənzimlənir.[^4]
 1.7. Fəlsəfə doktoru proqramı üzrə doktoranturada əyani təhsil müddəti 3 il, qiyabi 4 il, dissertantlıq yolu ilə 4 ildir.
 Elmlər doktoru proqramı üzrə doktoranturada əyani təhsil müddəti 4 il, qiyabi 5 il, dissertantlıq yolu ilə 5 ildir.
 Müstəsna hallarda bütün təhsil formaları üzrə təhsil müddəti uzadıla bilər.
@@ -181,6 +181,7 @@ ali təhsil müəssisəsini bitirmək haqqında diplomun müvafiq qaydada təsdi
 16. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 17. 5 sentyabr 2024-cü il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2024-cü il, “Xalq” qəzeti, 12 sentyabr 2024-cü il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1058)
 18. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+19. 8 sentyabr 2026-cı il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 aprel 2017-ci il tarixli 183 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.1-ci bəndinə “hazırlanmışdır və” sözlərindən sonra “Təhsil haqqında” və ”Elm haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq” sözləri əlavə edilmişdir.
@@ -190,8 +191,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 24 oktyabr 2013-cü il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.6-cı bəndinə ikinci abzas əlavə edilmişdir.
     22 fevral 2021-ci il tarixli 40 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.6-cı bəndinin ikinci abzasına yeni məzmunda ikinci cümlə əlavə edilmişdir.
     5 sentyabr 2024-cü il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.6-cı bəndinin ikinci abzası yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlar, habelə onların arasından olan şəxslər dövlət, bələdiyyə və özəl ali təhsil müəssisələrində ödənişli əsaslarla təhsil aldıqları müddətdə təhsil haqqı dövlət büdcəsinin vəsaiti hesabına ödənilir. Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlar övladlığa götürüldükdə də bu hüququ saxlayırlar.
+    8 sentyabr 2026-cı il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.6-cı bəndinin ikinci abzasına “şəxslərin” sözündən sonra “Azərbaycan Respublikasının” sözləri, ikinci halda “təhsil” sözündən sonra “(əlavə təhsil istisna olmaqla)” sözləri əlavə edilmişdir.
 [^5]: 28 aprel 2017-ci il tarixli 183 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.8-ci bəndində “və elmi təşkilatların” sözləri “, elmi müəssisə və təşkilatların” sözləri ilə əvəz edilmişdir.
     13 noyabr 2019-cu il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.8-ci bəndinə “Azərbaycan Milli Elmlər Akademiyasının” sözlərindən sonra “(bundan sonra – AMEA)” sözləri və “Təhsil Nazirliyinin” sözlərindən sonra “(bundan sonra – Nazirlik)” sözləri əlavə edilmişdir.
     5 iyun 2021-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları”nın 1.8-ci bəndinə “rəyləri əsasında” sözlərindən sonra “hər il aprelin 1-dək” sözləri əlavə edilmişdir.
