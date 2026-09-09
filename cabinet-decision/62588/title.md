@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Maliyyə Monitorinqi Xidmətinin “Şübhəli əməliyyatların monitorinqi” informasiya sisteminə inteqrasiya edilən informasiya sistemlərindən (ehtiyatlarından) əldə olunan məlumatların dairəsinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 25 iyul tarixli 360 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 9 dekabr tarixli 307-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 26 dekabr tarixli 559 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Azərbaycan Respublikası Maliyyə Monitorinqi Xidmətinin “Şübhəli əməliyyatların monitorinqi” informasiya sisteminə inteqrasiya edilən informasiya sistemlərindən (ehtiyatlarından) əldə olunan məlumatların dairəsinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 25 iyul tarixli 360 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024, № 7, maddə 921; 2026, № 2, maddə 176) 1.1.8-ci yarımbəndinə “vasitələri” sözündən sonra “, habelə mopedlər” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 9 sentyabr 2026-cı il
+№ 277

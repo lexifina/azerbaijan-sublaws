@@ -10,7 +10,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 1.1.5. şəxslərin yaşayış yeri və olduğu yer üzrə qeydiyyatı barədə məlumatlar;
 1.1.6. axtarışda olan şəxslər barədə məlumatlar;
 1.1.7. cinayət törətməkdə şübhəli bilinən və ya təqsirləndirilən, məhkum olunmuş, inzibati qaydada həbs edilmiş şəxslərin mərkəzləşdirilmiş fərdi uçotlarının əməliyyat - sorğu kartotekalarında mövcud olan məlumatları;
-1.1.8. hüquqi və fiziki şəxslərə məxsus, dövlət qeydiyyatı Azərbaycan Respublikasının Daxili İşlər Nazirliyi tərəfindən aparılan mexaniki nəqliyyat vasitələri barədə məlumatlar (nəqliyyat vasitəsinin növü, markası, modeli, tipi, dövlət qeydiyyat nömrəsi, sahibinin soyadı, adı, atasının adı və şəxsiyyətini təsdiq edən sənədin seriyası, nömrəsi və FİN-i);
+1.1.8. hüquqi və fiziki şəxslərə məxsus, dövlət qeydiyyatı Azərbaycan Respublikasının Daxili İşlər Nazirliyi tərəfindən aparılan mexaniki nəqliyyat vasitələri, habelə mopedlər barədə məlumatlar (nəqliyyat vasitəsinin növü, markası, modeli, tipi, dövlət qeydiyyat nömrəsi, sahibinin soyadı, adı, atasının adı və şəxsiyyətini təsdiq edən sənədin seriyası, nömrəsi və FİN-i);[^2]
 1.2. Azərbaycan Respublikasının Dövlət Sərhəd Xidməti üzrə:
 1.2.1. ölkəyə gələn və ölkədən gedən şəxslərin sərhədkeçmə nəzarəti və qeydiyyatı barədə məlumatları;
 1.3. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti üzrə:
@@ -94,6 +94,8 @@ Bakı şəhəri, 25 iyul 2024-cü il
 № 360
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 fevral 2026-cı il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2026-cı il, “Xalq” qəzeti, 10 fevral 2026-cı il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 176)
+2. 9 sentyabr 2026-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2026-cı il, “Xalq” qəzeti, 15 sentyabr 2026-cı il, № 167)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 fevral 2026-cı il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adına, 1-ci və 3-cü hissələrinə “Maliyyə Monitorinqi Xidmətinin” sözlərindən sonra “Şübhəli əməliyyatların monitorinqi” sözləri əlavə edilmişdir.
+[^2]: 9 sentyabr 2026-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.8-ci yarımbəndə “vasitələri” sözündən sonra “, habelə mopedlər” sözləri əlavə edilmişdir.
