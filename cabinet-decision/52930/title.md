@@ -2,7 +2,7 @@ Enerji auditinin keçirilməsi, həmçinin enerji auditinin nəticəsinə dair h
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Enerji resurslarından səmərəli istifadə və enerji effektivliyi haqqında" Azərbaycan Respublikasının 2021-ci il 9 iyul tarixli 359-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2021-ci il 20 avqust tarixli 1433 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Enerji auditinin keçirilməsi, həmçinin enerji auditinin nəticəsinə dair hesabatın təqdim edilməsi qaydası və forması” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 8 dekabr 2022-ci il
@@ -31,7 +31,7 @@ Enerji auditinin keçirilməsi, həmçinin enerji auditinin nəticəsinə dair h
 2.4. Bu Qaydanın 2.3-cü bəndində qeyd edilən hallar müəyyən edildikdə enerji auditoru digər enerji auditoru ilə əvəz edilir.
 3. Enerji auditinin keçirilməsi qaydası
 3.1. Enerji auditi Qanuna uyğun olaraq könüllü və məcburi keçirilə bilər.
-3.2. Qanunun 6.3-cü maddəsinə uyğun olaraq məcburi enerji auditi 3 (üç) ildən bir, siyahısı Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 17 avqust tarixli 309 nömrəli Qərarı ilə təsdiq edilmiş meyarlar əsasında Azərbaycan Respublikasının Energetika Nazirliyi tərəfindən müəyyən edilən enerji auditi obyektlərində keçirilir.
+3.2. Qanunun 6.3-cü maddəsinə uyğun olaraq məcburi enerji auditi 3 (üç) ildən bir, siyahısı enerji effektivliyi informasiya sisteminə (bundan sonra – EEİS) daxil edilən enerji istehlakçısına və illik enerji istehlakına dair məlumatlar (enerji istehlakçısı hüquqi şəxs olduqda adı, fiziki şəxs olduqda soyadı, adı, atasının adı, istehlakçı kodu, vergi ödəyicisinin eyniləşdirmə nömrəsi, ünvanı, fəaliyyət sahəsi, illik enerji istehlakının miqdarı) və ya tikinti sahəsinə və onun mülkiyyətçisinə dair məlumatlar (qeyri-yaşayış binasının təyinatı, mərtəbələrin sayı, tikinti sahəsinin və ümumi sahəsinin ölçüləri, mülkiyyətçisi hüquqi şəxs olduqda adı, fiziki şəxs olduqda soyadı, adı, atasının adı, vergi ödəyicisinin eyniləşdirmə nömrəsi, ünvanı), habelə Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 17 avqust tarixli 309 nömrəli Qərarı ilə təsdiq edilmiş meyarlar əsasında Azərbaycan Respublikasının Energetika Nazirliyi tərəfindən müəyyən edilən və EEİS-ə daxil edilir enerji auditi obyektlərində keçirilir.[^2]
 3.3. Enerji auditi enerji auditoru ilə sifarişçi arasında bağlanılmış müqaviləyə (bundan sonra – müqavilə) əsasən aparılır.
 3.4. Enerji auditinin keçirilmə müddəti enerji auditi obyektinin növündən, ölçüsündən, enerji resurslarının istehlakı həcmindən asılı olaraq sifarişçi ilə razılaşdırılmaqla müəyyən edilir.
 3.5. Enerji auditoruna ödəniləcək xidmət haqqının məbləği müqavilə tərəfləri arasındakı razılaşmaya əsasən iş həcmindən asılı olaraq müəyyən edilir.
@@ -130,7 +130,7 @@ cihaz növü (marka) | miqdar
 5.2. | kerosin
 5.3. | dizel yanacağı
 3. Transformator yarımstansiyaları haqqında məlumat (mövcud olduğu halda doldurulur)
-Sıra №-si | İstehsalat, sex/ yarımstansiyanın nömrəsi | İstismara verilmə ili | Transformatorlar | Yarımstansiyanın ümumi gücü kVA | Yüklənmə əmsalı, % | Gərginlik, kV yüksək / aşağı | Qeyd
+Sıra №-si | İstehsalat, sex/yarımstansiyanın nömrəsi | İstismara verilmə ili | Transformatorlar | Yarımstansiyanın ümumi gücü kVA | Yüklənmə əmsalı, % | Gərginlik, kV yüksək / aşağı | Qeyd
 növü | miqdarı
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 4. İstifadə sahələri üzrə elektrik enerjisi istehlakçılarının qoyuluş gücü
@@ -157,8 +157,7 @@ Sıra №-si | Sex, sahə, istehsal/ kompressorun növü | İstismara verilmə i
 Sıra №-si | Mənbə aqreqat növü | İstismara verilmə ili | Soyutmanın gücü Qkal/saat | Soyuducu kamerada temperatur оС | Müəyyən edilmiş norma, kVt | Xüsusi elektrik enerjisi istehlakı, fakt./norma kVt·st/Qkal | İş rejimi, yay/qış saat/sutka | Kondensatordan istiliyin xaric edilməsi sistemi | Qeyd
 istilik daşıyıcısının sərfiyyatı (yay/qış) ton/saat | soyutma (yay/qış) ...оС (temperatur aralığı)
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
-7. İstilik elektrik stansiyasının (İES) əsas avadanlıqlarının tərkibi və istismarı haqqında məlumat
-(mövcud olduğu halda doldurulur)
+7. İstilik elektrik stansiyasının (İES) əsas avadanlıqlarının tərkibi və istismarı haqqında məlumat (mövcud olduğu halda doldurulur)
 Yanacaq: əsas ___________ehtiyat___________
 Sıra №-si | İES-in istismara verilmə ili | İES-in elektrik gücü, qoyuluş/mövcud, MVt | İES-in istilik gücü, qoyuluş/ mövcud, Qkal/saat | Turboaqreqatlar | Qoyuluş gücü istifadəsinin effektivlik əmsalı, Gfakt/Gqoyuluş | Elektrik enerjisinin şindən buraxılışına yanacağın xüsusi sərfiyyatı n.e.qr./(kVt·st) | Qeyd
 növü | sayı | faydalı iş əmsalı (FİƏ), % | illik istismar, layihə/fakt., saat
@@ -293,8 +292,7 @@ II | SƏRFİYYAT:
  | Ümumi benzin
  | Ümumi dizel yanacağı
  | Digər ümumi yanacaq növü
-17. Digər enerji resurslarından* və bərpa olunan enerji mənbələrindən (BOEM) istifadə haqqında məlumat
-(mövcud olduğu halda doldurulur)
+17. Digər enerji resurslarından* və bərpa olunan enerji mənbələrindən (BOEM) istifadə haqqında məlumat (mövcud olduğu halda doldurulur)
 Sıra №-si | Adı | Ölçü vahidi | Göstərici | Qeyd
 1 | 2 | 3 | 4 | 5
 1. | Digər enerji resursları
@@ -476,5 +474,13 @@ Qeydlər: 1. Qoruyucu konstruksiya materiallarının qalınlığından və onlar
 𝑠ü𝑡𝑢𝑛 12=(𝜇+1)×[ | 𝑠ü𝑡𝑢𝑛 5 | × ( | 1 | +𝑗˚× ( | 1 | - | 1 | )) + | 𝑠ü𝑡𝑢𝑛 10 | 𝑠ü𝑡𝑢𝑛 9 | ]
 𝑠ü𝑡𝑢𝑛 4 | 𝑠ü𝑡𝑢𝑛 8 | 𝑠ü𝑡𝑢𝑛 11 | 𝑠ü𝑡𝑢𝑛 8 | 𝑠ü𝑡𝑢𝑛 6
 𝜇 - infiltrasiya əmsalı, verilənlər olmadıqda 0,08-ə bərabər götürülür. 𝑗˚- şüşələnmə əmsalı, şüşələnmə sahəsinin bina fasadının xarici qoruyucu konstruksiyalarının ümumi sahəsinə (şüşələnmə sahəsinin də daxil olmaqla) nisbəti. 3 Xüsusi isitmə xarakteristikasının normativ göstəricisi müvafiq normativ hüquqi sənədlərə əsasən müəyyən edilir. 4 Aşağıdakı düstura əsasən müəyyən edilir:
- | 𝑠ü𝑡𝑢𝑛 16=( | 𝑠ü𝑡𝑢𝑛 12 | −1)x100
- | 𝑠ü𝑡𝑢𝑛 13
+𝑠ü𝑡𝑢𝑛 16=( | 𝑠ü𝑡𝑢𝑛 12 | −1)x100
+𝑠ü𝑡𝑢𝑛 13
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2026-cı il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2026-cı il, “Xalq” qəzeti, 23 sentyabr 2026-cı il, № 173)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 sentyabr 2026-cı il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+[^2]: 9 sentyabr 2026-cı il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji auditinin keçirilməsi, həmçinin enerji auditinin nəticəsinə dair hesabatın təqdim edilməsi qaydası və forması”nın 3.2-ci bəndinə “siyahısı” sözündən sonra “enerji effektivliyi informasiya sisteminə (bundan sonra – EEİS) daxil edilən enerji istehlakçısına və illik enerji istehlakına dair məlumatlar (enerji istehlakçısı hüquqi şəxs olduqda adı, fiziki şəxs olduqda soyadı, adı, atasının adı, istehlakçı kodu, vergi ödəyicisinin eyniləşdirmə nömrəsi, ünvanı, fəaliyyət sahəsi, illik enerji istehlakının miqdarı) və ya tikinti sahəsinə və onun mülkiyyətçisinə dair məlumatlar (qeyri-yaşayış binasının təyinatı, mərtəbələrin sayı, tikinti sahəsinin və ümumi sahəsinin ölçüləri, mülkiyyətçisi hüquqi şəxs olduqda adı, fiziki şəxs olduqda soyadı, adı, atasının adı, vergi ödəyicisinin eyniləşdirmə nömrəsi, ünvanı), habelə” sözləri, “edilən” sözündən sonra “və EEİS-ə daxil edilir” sözləri əlavə edilmişdir.
