@@ -1625,7 +1625,7 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 95. | “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti | 1423
 96. | “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti | 1590
 97. | “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti | 1640
-98. | “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti | 1806
+98. [^354] | “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti | 1806
  | İdarələr
 99. | Azərbaycan Respublikasının Milli Arxiv İdarəsi | 1244
 100. | Azərbaycan Respublikası Daxili İşlər Nazirliyinin Daxili Qoşunlarının Baş İdarəsi | 1245
@@ -1650,13 +1650,13 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 117. | Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Borcunun və Maliyyə Öhdəliklərinin İdarə Edilməsi Agentliyi | 1273
 118. | Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi | 1278
 119. | Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi | 1279
-119-1. | Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Müəssisələrinin Monitorinqi Agentliyi[^354] | 1288
+119-1. | Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Müəssisələrinin Monitorinqi Agentliyi[^355] | 1288
 120. | Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi | 1478
 121. | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi | 1487
 122. | Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Elm və Ali Təhsil üzrə Dövlət Agentliyi | 1625
 123. | Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyi | 1626
 124. | Azərbaycan Dövlət Su Ehtiyatları Agentliyi | 1630
-124-1. | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində Geodeziya və Kartoqrafiya Agentliyi[^355] | 1811
+124-1. | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində Geodeziya və Kartoqrafiya Agentliyi[^356] | 1811
 124-2. | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyi | 1815
 124-3. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyi | 1816
 125. | Azərbaycan Avtomobil Yolları Dövlət Agentliyi | 1818
@@ -1674,7 +1674,7 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 136. | Beynəlxalq Muğam Mərkəzi | 1463
 137. | Azərbaycan Respublikası Səhiyyə Nazirliyinin Akademik Zərifə Əliyeva adına Milli Oftalmologiya Mərkəzi | 1468
 138. | Heydər Əliyev Mərkəzi | 1473
-139.[^356] | Bakı Beynəlxalq Multikulturalizm Mərkəzi | 1496
+139.[^357] | Bakı Beynəlxalq Multikulturalizm Mərkəzi | 1496
 140. | Azərbaycanda Atatürk Mərkəzi | 1503
 141. | “Azərbaycan Milli Ensiklopediyası” Elmi Mərkəzi | 1525
 142. | Mediasiya Şurası | 1871
@@ -1691,7 +1691,7 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 151. | M.V.Lomonosov adına Moskva Dövlət Universitetinin Bakı filialı | 1457
 152. | İ.M.Seçenov adına Birinci Moskva Dövlət Tibb Universitetinin Bakı filialı | 1812
 153. | Milli Aviasiya Akademiyası | 1904
-154. | Qarabağ Universiteti[^357] | 1929
+154. | Qarabağ Universiteti[^358] | 1929
  | İctimai təşkilatlar, istehsalat birlikləri və digər təşkilatlar
 155. | Yerli icra hakimiyyəti orqanları | 1251
 156. | Bakı şəhərində Naxçıvan Muxtar Respublikasının daimi nümayəndəliyi | 1263
@@ -1700,13 +1700,13 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 159. | “Araz” Elmi-İstehsalat Birliyi | 1527
 160. | Azərbaycan Respublikası Mədəniyyət Nazirliyinin Mirzə Fətəli Axundzadə adına Azərbaycan Milli Kitabxanası | 1546
 161. | “Azərbaycan Nəşriyyatı” Məhdud Məsuliyyətli Cəmiyyəti | 1550
-161-1. | “Media Mükəmməllik Şəbəkəsi” qeyri-kommersiya təşkilatı[^358] | 1644
+161-1. | “Media Mükəmməllik Şəbəkəsi” qeyri-kommersiya təşkilatı[^359] | 1644
 161-2. | Azərbaycan Dövlət Su ehtiyatları Agentliyinin tabeliyində “Su və Meliorasiya üzrə Layihələndirmə və Elmi Tədqiqat İnstitutu | 1831
 161-3. | Bakı Şəhər İcra Hakimiyyəti başçısının tabeliyində “Mərkəzi Nəbatat və Dendrologiya Bağı” Məhdud Məsuliyyətli Cəmiyyəti | 1836
 162. | “Bakı Konqres Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti | 1843
-162-1. | “Azərbaycan Respublikası Maliyyə Nazirliyinin Rəqəmsal Maliyyə Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti[^359] | 1844
+162-1. | “Azərbaycan Respublikası Maliyyə Nazirliyinin Rəqəmsal Maliyyə Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti[^360] | 1844
 163. | Azərbaycan Respublikasının Vəkillər Kollegiyası | 1860
-163-1. | “Radio-Televiziya Yayımı və Peyk Kommunikasiyası” Məhdud Məsuliyyətli Cəmiyyəti[^360] | 1902
+163-1. | “Radio-Televiziya Yayımı və Peyk Kommunikasiyası” Məhdud Məsuliyyətli Cəmiyyəti[^361] | 1902
 163-2. | Bakı Şəhər İcra Hakimiyyəti başçısının tabeliyində “Sahibsiz Heyvanlara Qayğı Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti | 1930
  | Publik hüquqi şəxslər
 164. | “Azərbaycan Respublikasının Dövlət Ehtiyatları Agentliyi” publik hüquqi şəxs | 1236
@@ -1739,26 +1739,26 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 191. | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Azərbaycan Yerüstü Nəqliyyat Agentliyi” publik hüquqi şəxs | 1622
 192. | Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyində “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs | 1623
 193. | “Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs | 1628
-194. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “Regional Su Meliorasiya Xidməti” publik hüquqi şəxs[^361] | 1632
+194. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “Regional Su Meliorasiya Xidməti” publik hüquqi şəxs[^362] | 1632
 195. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “Su və Meliorasiya Elmi Tədqiqat İnstitutu” publik hüquqi şəxs | 1633
 196. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxs | 1635
 197. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “Tikilməkdə Olan Obyektlərin Müdiriyyəti” publik hüquqi şəxs | 1636
 198. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində “Su və Meliorasiya Kompleksinin Layihələndirilməsi İnstitutu” publik hüquqi şəxs | 1637
 199. | “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs | 1641
 200. | “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs | 1642
-200-1. | Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Tibbi Sığorta və Ekspertiza Agentliyi publik hüquqi şəxs[^362] | 1643
-201. | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində “Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxs[^363] | 1811
+200-1. | Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Tibbi Sığorta və Ekspertiza Agentliyi publik hüquqi şəxs[^363] | 1643
+201. | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində “Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxs[^364] | 1811
 202. | “Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi” publik hüquqi şəxs | 1824
 203. | “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi” publik hüquqi şəxs | 1825
-203-1. | “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxs[^364] | 1833
+203-1. | “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxs[^365] | 1833
 204. | “Naxçıvan Təlim Mərkəzi” publik hüquqi şəxs | 1838
 205. | Azərbaycan Respublikası Səhiyyə Nazirliyinin tabeliyində “Bakı Sağlamlıq Mərkəzi” publik hüquqi şəxs | 1842
 206. | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi” publik hüquqi şəxs | 1845
 207. | Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyində “Azərbaycan İlahiyyat İnstitutu” publik hüquqi şəxs | 1848
 208. | Azərbaycan Respublikası Diasporla İş üzrə Dövlət Komitəsinin tabeliyində “Azərbaycan Diasporuna Dəstək Fondu” publik hüquqi şəxs | 1850
 209. | “Azərbaycan Respublikasının Maliyyə Monitorinqi Xidməti” publik hüquqi şəxs | 1856
-210.[^365] | “Sosial Tədqiqatlar Mərkəzi” publik hüquqi şəxs | 1858
-211. | “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxs[^366] | 1859
+210.[^366] | “Sosial Tədqiqatlar Mərkəzi” publik hüquqi şəxs | 1858
+211. | “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxs[^367] | 1859
 212. | Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyində “Azərbaycan Metrologiya İnstitutu” publik hüquqi şəxs | 1866
 213. | “Naxçıvan Avtomobil Nəqliyyatı Agentliyi” publik hüquqi şəxs | 1867
 214. | Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində “Sosial Xidmətlər Agentliyi” publik hüquqi şəxs | 1887
@@ -1771,11 +1771,11 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 221. | Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində “Təhsildə Keyfiyyət Təminatı Agentliyi” publik hüquqi şəxs | 1896
 222. | “Şuşa şəhəri Dövlət Qoruğu İdarəsi” publik hüquqi şəxs | 1897
 223. | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin tabeliyində “Azərbaycan Qida Təhlükəsizliyi İnstitutu” publik hüquqi şəxs | 1899
-224. | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində “Azərbaycan Biznesinin İnkişafı Fondu” publik hüquqi şəxs[^367] | 1913
-224-1. | Azərbaycan Respublikası Gənclər və İdman Nazirliyinin tabeliyində “Milli İdman Tibb və Reabilitasiya Elmi-Praktiki İnstitutu” publik hüquqi şəxs[^368] | 1920
+224. | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində “Azərbaycan Biznesinin İnkişafı Fondu” publik hüquqi şəxs[^368] | 1913
+224-1. | Azərbaycan Respublikası Gənclər və İdman Nazirliyinin tabeliyində “Milli İdman Tibb və Reabilitasiya Elmi-Praktiki İnstitutu” publik hüquqi şəxs[^369] | 1920
 225. | Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində “Balıqçılıq və Akvakultura Mərkəzi” publik hüquqi şəxs | 1927
-225-1. | Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində “Qarabağ Universiteti” publik hüquqi şəxs[^369] | 1929
-226. | Bakı Şəhər İcra Hakimiyyəti başçısının tabeliyində “Sahibsiz Heyvanlara Qayğı Mərkəzi” publik hüquqi şəxs[^370] | 1930
+225-1. | Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində “Qarabağ Universiteti” publik hüquqi şəxs[^370] | 1929
+226. | Bakı Şəhər İcra Hakimiyyəti başçısının tabeliyində “Sahibsiz Heyvanlara Qayğı Mərkəzi” publik hüquqi şəxs[^371] | 1930
 227. | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxs | 1452
  | Digər tədbirlər
 228. | Səfərbərlik ehtiyatları anbarları | 1425
@@ -1796,13 +1796,13 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 243. | Dövlət mükafatlarının və təltiflərinin maliyyə təminatı | 1548
 244. | Kommunal, kommunikasiya xidmətləri və digər tədbirlər | 1555
 245. | Maddi-texniki təminatın möhkəmləndirilməsi | 1560
-246. | Dövlət ehtiyatlarının yaradılması və idarə edilməsi[^371] | 1562
+246. | Dövlət ehtiyatlarının yaradılması və idarə edilməsi[^372] | 1562
 247. | Xüsusi müdafiə təyinatlı layihələr və tədbirlər | 1567
 248. | Radio və televiziya redaksiyalarının saxlanılması | 1569
 249. | Xarici qrantlar hesabına həyata keçirilən layihələr | 1573
 250. | Dövlətdən sosial yardım alan aztəminatlı ailələrin əmlakının, dövlətə məxsus əmlakın və dövlət büdcəsindən maliyyələşən təşkilatlara məxsus nəqliyyat vasitələrinin icbari sığortası | 1575
 251. | Dövlət sifarişi ilə ali təhsilin maliyyələşdirilməsi və təhsil sahəsində digər tədbirlər | 1576
-251-1. | Beynəlxalq və regional təşkilatlara üzvlük haqqı və maliyyə institutlarının (maliyyə-kredit təşkilatlarının) səhm kapitalında iştirak[^372] | 1579
+251-1. | Beynəlxalq və regional təşkilatlara üzvlük haqqı və maliyyə institutlarının (maliyyə-kredit təşkilatlarının) səhm kapitalında iştirak[^373] | 1579
 251-2. | Beynəlxalq fəaliyyət və bu qəbildən olan digər tədbirlər | 1580
 251-3. | Xarici yardımlar | 1581
 251-4. | Aqrar sığorta haqlarının dövlət büdcəsi hesabına ödənilməsi ilə bağlı xərclər | 1582
@@ -1842,7 +1842,7 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 281. | Aksiz və nəzarət markalarının sifarişi və onların dövriyyəsinə nəzarət sisteminin tətbiqi ilə bağlı tədbirlər | 1909
 282. | Əmək və digər sosial ödənişlərin artımı ilə bağlı xərclər | 1910
 283. | Torpaq münasibətlərinin tənzimlənməsi ilə bağlı hüquqmüəyyənedici sənədlərin verilməsi | 1911
-284. | Xarici yardımlarla bağlı digər tədbirlər[^373] | 1914
+284. | Xarici yardımlarla bağlı digər tədbirlər[^374] | 1914
 285. | Azərbaycan Respublikasının 2022-2026-cı illərdə sosial-iqtisadi inkişaf strategiyasının layihələrinin maliyyələşdirilməsi | 1915
 286. | Vətən müharibəsi nəticəsində zərər çəkmiş yaşayış və qeyri-yaşayış sahələrinin bərpası və yenidən qurulması | 1916
 287. | Xüsusi təhlükəli heyvan xəstəlikləri ilə əlaqədar zərər çəkən hüquqi və fiziki şəxslərə dəymiş maddi ziyanın ödənilməsi | 1917
@@ -1852,8 +1852,8 @@ Sıra №-si | Baş Kredit sərəncamçıları | Kod
 291. | Azərbaycan Respublikasının maraqlarının beynəlxalq hüquq çərçivəsində qorunması, beynəlxalq məhkəmələrdə təmsil edilməsi və həmin məhkəmələrin qərarlarının icrası ilə bağlı xərclər | 1924
 292. | Dövlət təltiflərinin hazırlanması | 1925
 293. | Kommunal, kommunikasiya xidmətləri, bərpa, yenidənqurma və digər fəaliyyət | 1926
-294. | Beynəlxalq münasibətlər və beynəlxalq fəaliyyət üzrə digər xərclər[^374] | 1928
-Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı[^375] Büdcə xərclərinin proqram təsnifatı büdcə sisteminə daxil olan büdcələrin proqramlar üzrə xərclərinin qruplaşmasından ibarətdir. Proqram təsnifatı sektor, proqram, altproqram və tədbir səviyyəsində nəzərdə tutulmaqla, ilk iki rəqəmi sektoru, növbəti iki rəqəmi proqramı, sonrakı iki rəqəmi altproqramı və son üç rəqəmi tədbiri göstərir.
+294. | Beynəlxalq münasibətlər və beynəlxalq fəaliyyət üzrə digər xərclər[^375] | 1928
+Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı[^376] Büdcə xərclərinin proqram təsnifatı büdcə sisteminə daxil olan büdcələrin proqramlar üzrə xərclərinin qruplaşmasından ibarətdir. Proqram təsnifatı sektor, proqram, altproqram və tədbir səviyyəsində nəzərdə tutulmaqla, ilk iki rəqəmi sektoru, növbəti iki rəqəmi proqramı, sonrakı iki rəqəmi altproqramı və son üç rəqəmi tədbiri göstərir.
 Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | Tədbirin kodu
 1 | 2 | 3 | 4 | 5 | 6
  | “Təhsil” sektoru | 04 | 00 | 00 | 000
@@ -1865,7 +1865,7 @@ Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | 
 1.2. | Altproqram. Məktəbəqədər təhsilin əhatəsinin artırılması | 04 | 01 | 02 | 000
 1.2.1. | Məktəbəqədər təhsil sahəsində alternativ təhsil və maliyyələşmə modelləri (icma əsaslı məktəbəqədər təhsil, valideyn-dövlət-özəl əməkdaşlığı və s.) əsasında əhatəliliyin artırılması | 04 | 01 | 02 | 004
 1.3. | Altproqram. Məktəbəhazırlıq qruplarının fəaliyyətinin təşkili | 04 | 01 | 03 | 000
-1.3.1. | Dövlət ümumtəhsil məktəblərində və məktəbdənkənar təhsil müəssisələrində məktəbəhazırlıq qruplarının açılması ilə bağlı xərclərin maliyyələşdirilməsi[^376] | 04 | 01 | 03 | 005
+1.3.1. | Dövlət ümumtəhsil məktəblərində və məktəbdənkənar təhsil müəssisələrində məktəbəhazırlıq qruplarının açılması ilə bağlı xərclərin maliyyələşdirilməsi[^377] | 04 | 01 | 03 | 005
 2. | Proqram. Ümumi təhsil | 04 | 02 | 00 | 000
 2.1. | Altproqram. Ümumi təhsildə təhsilalanların təhsilinin təşkili | 04 | 02 | 01 | 000
 2.1.1. | Dövlət ibtidai təhsil müəssisələrinin fəaliyyəti | 04 | 02 | 01 | 006
@@ -1932,7 +1932,7 @@ Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | 
 5.2.3. | Ali təhsildə tətbiq olunan yeni məzmunlu proqramların (SABAH və s.) əhatə dairəsinin və keyfiyyətinin artırılması | 04 | 05 | 02 | 053
 5.2.4. | Ali təhsil müəssisələri ilə əməkdaşlıqla yüksək ixtisaslı mütəxəssislərin hazırlanmasına hədəflənən peşəkar inkişaf proqramlarının təşkili | 04 | 05 | 02 | 054
 5.2.5. | Xarici vətəndaşların təhsilinin təşkili | 04 | 05 | 02 | 055
-5.2.6. | Azərbaycan Respublikasının bəzi xarici ölkələrdəki səfirliklərində təhsil məsələləri üzrə müşavirlərin fəaliyyəti ilə bağlı xərclərin maliyyələşdirilməsi[^377] | 04 | 05 | 02 | 056
+5.2.6. | Azərbaycan Respublikasının bəzi xarici ölkələrdəki səfirliklərində təhsil məsələləri üzrə müşavirlərin fəaliyyəti ilə bağlı xərclərin maliyyələşdirilməsi[^378] | 04 | 05 | 02 | 056
 5.2.7. | İslam Əməkdaşlıq Təşkilatına və Qoşulmama Hərəkatına üzv dövlətlərin vətəndaşlarına Azərbaycan Respublikasının ali təhsil müəssisələrində təhsil almaları üçün təhsil qrantlarının verilməsi ilə bağlı xərclərin maliyyələşdirilməsi | 04 | 05 | 02 | 057
 5.2.8. | “Heydər Əliyev adına Beynəlxalq Təhsil Qrantı” proqramı üzrə xərclərin maliyyələşdirilməsi | 04 | 05 | 02 | 058
 5.2.9. | Təhsildə könüllülük fəaliyyətinin təşkili üzrə tədbirlərin həyata keçirilməsi | 04 | 05 | 02 | 059
@@ -1957,7 +1957,7 @@ Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | 
 6.1.7. | Azərbaycan Tibb Universitetinin Elmi Tədqiqat Mərkəzinin fəaliyyəti | 04 | 06 | 01 | 074
 6.1.8. | Azərbaycan Respublikası Baş Prokurorluğunun Elm-Tədris Mərkəzinin fəaliyyəti | 04 | 06 | 01 | 075
 6.1.9. | Rəhbər kadrların inkişafı üçün Rəqəmsal Akademiyanın yaradılması | 04 | 06 | 01 | 076
-6.1.10 | Diplomatik sancalıxidmət əməkdaşlarının əlavə təhsilinin təşkili[^378] | 04 | 06 | 01 | 077
+6.1.10 | Diplomatik sancalıxidmət əməkdaşlarının əlavə təhsilinin təşkili[^379] | 04 | 06 | 01 | 077
 6.2. | Altproqram. Dövlət qulluğunda effektivliyin artırılması | 04 | 06 | 02 | 000
 6.2.1. | Dövlət sektorunda insan kapitalının inkişaf etdirilməsi (Yüksəliş proqramından istifadə daxil olmaqla) istiqamətində təşəbbüs göstərmək | 04 | 06 | 02 | 078
 6.2.2. | Dövlət qulluğunda sertifikasiya sisteminin təkmilləşdirilməsi | 04 | 06 | 02 | 079
@@ -2002,7 +2002,7 @@ Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | 
 12.1. | Altproqram. Bitkiçilik məhsulları istehsalının dəstəklənməsi | 09 | 01 | 01 | 000
 12.1.1. | Əkin subsidiyasının verilməsi | 09 | 01 | 01 | 001
 12.1.2. | Məhsul subsidiyasının verilməsi | 09 | 01 | 01 | 002
-12.1.3. | Dincə qoyulmuş torpaq subsidiyasının verilməsi[^379] | 09 | 01 | 01 | 031
+12.1.3. | Dincə qoyulmuş torpaq subsidiyasının verilməsi[^380] | 09 | 01 | 01 | 031
 12.2. | Altproqram. Toxum və ting istehsalının dəstəklənməsi | 09 | 01 | 02 | 000
 12.2.1. | Toxum subsidiyasının verilməsi | 09 | 01 | 02 | 003
 12.2.2. | Ozonlaşdırma texnologiyasını tətbiq etməklə yerli sortların məhsuldarlığının artırılması | 09 | 01 | 02 | 004
@@ -4480,28 +4480,29 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^351]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 65-1-ci və 65-2-ci hissələr əlavə edilmişdir.
 [^352]: 14 may 2026-cı il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 71-1-ci hissə əlavə edilmişdir.
 [^353]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 77-1-ci, 77-2-ci və 77-3-cü hissələr əlavə edilmişdir.
-[^354]: 14 may 2026-cı il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 119-1-ci hissə əlavə edilmişdir.
-[^355]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 124-1-ci, 124-2-ci və 124-3-cü hissələr əlavə edilmişdir.
-[^356]: 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 139-cu hissəsi ləğv edilmişdir.
-[^357]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 154-cü hissəsi ləğv edilmişdir.
-[^358]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 161-1-ci, 161-2-ci və 161-3-cü hissələr əlavə edilmişdir.
-[^359]: 14 may 2026-cı il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 162-1-ci hissə əlavə edilmişdir.
-[^360]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 163-1-ci və 163-2-ci hissələr əlavə edilmişdir.
-[^361]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 194-cü və 196-cı hissələri ləğv edilmişdir.
-[^362]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 200-1-ci hissə əlavə edilmişdir.
-[^363]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 201-ci hissəsi ləğv edilmişdir.
-[^364]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 203-1-ci hissə əlavə edilmişdir.
-[^365]: 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 210-cu hissəsi ləğv edilmişdir.
-[^366]: 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 211-ci hissəsində “Beynəlxalq Münasibətlərin Təhlili Mərkəzi” sözləri “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” sözləri ilə əvəz edilmişdir.
-[^367]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 224-cü hissəsi ləğv edilmişdir.
-[^368]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 224-1-ci hissə əlavə edilmişdir.
-[^369]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 225-1-ci hissə əlavə edilmişdir.
-[^370]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 226-cı hissəsi ləğv edilmişdir.
-[^371]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 246-cı hissəsinə “yaradılması” sözündən sonra “və idarə edilməsi” sözləri əlavə edilmişdir.
-[^372]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 251-1 - 251-8-ci hissələr əlavə edilmişdir.
-[^373]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 284-cü hissəsində “yardımlar və bununla” sözləri “yardımlarla” sözü ilə əvəz edilmişdir.
-[^374]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 294-cü hissəsi ləğv edilmişdir.
-[^375]: 15 aprel 2023-cü il tarixli 117 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”ndan sonra “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” əlavə edilmişdir.
+[^354]: 9 sentyabr 2026-cı il tarixli 287 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında mühafizə olunmalı həyat təminatlı, mühüm əhəmiyyətli obyektlərin Siyahısı”nın 143-cü hissəsindən “, “Bakubus” Məhdud Məsuliyyətli Cəmiyyəti Depo 2” sözləri çıxarılmışdır.
+[^355]: 14 may 2026-cı il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 119-1-ci hissə əlavə edilmişdir.
+[^356]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 124-1-ci, 124-2-ci və 124-3-cü hissələr əlavə edilmişdir.
+[^357]: 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 139-cu hissəsi ləğv edilmişdir.
+[^358]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 154-cü hissəsi ləğv edilmişdir.
+[^359]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 161-1-ci, 161-2-ci və 161-3-cü hissələr əlavə edilmişdir.
+[^360]: 14 may 2026-cı il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 162-1-ci hissə əlavə edilmişdir.
+[^361]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 163-1-ci və 163-2-ci hissələr əlavə edilmişdir.
+[^362]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 194-cü və 196-cı hissələri ləğv edilmişdir.
+[^363]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 200-1-ci hissə əlavə edilmişdir.
+[^364]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 201-ci hissəsi ləğv edilmişdir.
+[^365]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 203-1-ci hissə əlavə edilmişdir.
+[^366]: 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 210-cu hissəsi ləğv edilmişdir.
+[^367]: 15 may 2026-cı il tarixli 149 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 211-ci hissəsində “Beynəlxalq Münasibətlərin Təhlili Mərkəzi” sözləri “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^368]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 224-cü hissəsi ləğv edilmişdir.
+[^369]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 224-1-ci hissə əlavə edilmişdir.
+[^370]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 225-1-ci hissə əlavə edilmişdir.
+[^371]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 226-cı hissəsi ləğv edilmişdir.
+[^372]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 246-cı hissəsinə “yaradılması” sözündən sonra “və idarə edilməsi” sözləri əlavə edilmişdir.
+[^373]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”na yeni məzmunda 251-1 - 251-8-ci hissələr əlavə edilmişdir.
+[^374]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 284-cü hissəsində “yardımlar və bununla” sözləri “yardımlarla” sözü ilə əvəz edilmişdir.
+[^375]: 3 iyun 2026-cı il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 294-cü hissəsi ləğv edilmişdir.
+[^376]: 15 aprel 2023-cü il tarixli 117 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”ndan sonra “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” əlavə edilmişdir.
     27 iyun 2024-cü il tarixli 320 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı
@@ -4747,7 +4748,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     164. | Qaçqın və məcburi köçkünlərin yaşayış məntəqələrində sanitar təmizlik | 025 | 3 | 164
      | Proqram. “Ətraf mühitin mühafizəsi” bölməsində nəzərdə tutulmuş ehtiyat vəsait | 026 | 0 | 000
     Qeyd. “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” Ortamüddətli Xərclər Çərçivəsinin və nəticəəsaslı büdcə mexanizminin pilot əsasda tətbiq edildiyi büdcə xərclərinin funksional təsnifatının “Təhsil”, “Kənd Təsərrüfatı” və “Ətraf mühitin mühafizəsi” bölmələrini əhatə edir.
-[^376]: 3 mart 2026-cı il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 1.3.1-ci yarımbəndinə “məktəblərində” sözündən sonra “və məktəbdənkənar təhsil müəssisələrində” sözləri əlavə edilmişdir.
-[^377]: 1 dekabr 2025-ci il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 5.2.6-cı yarımbəndindən “xarici ölkələrdəki” sözləri çıxarılmışdır.
-[^378]: 10 dekabr 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 6.1.10-cu sırasında “Yerli diplomatların” sözləri “Diplomatik sancalıxidmət əməkdaşlarının” sözləri ilə əvəz edilmişdir.
-[^379]: 15 iyul 2025-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”na yeni məzmunda 12.1.3-cü yarımbənd əlavə edilmişdir.
+[^377]: 3 mart 2026-cı il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 1.3.1-ci yarımbəndinə “məktəblərində” sözündən sonra “və məktəbdənkənar təhsil müəssisələrində” sözləri əlavə edilmişdir.
+[^378]: 1 dekabr 2025-ci il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 5.2.6-cı yarımbəndindən “xarici ölkələrdəki” sözləri çıxarılmışdır.
+[^379]: 10 dekabr 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”nın 6.1.10-cu sırasında “Yerli diplomatların” sözləri “Diplomatik sancalıxidmət əməkdaşlarının” sözləri ilə əvəz edilmişdir.
+[^380]: 15 iyul 2025-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”na yeni məzmunda 12.1.3-cü yarımbənd əlavə edilmişdir.
