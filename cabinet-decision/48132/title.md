@@ -22,18 +22,22 @@ Azərbaycan Tibb Universitetinin Tədris-Cərrahiyyə Klinikası | qaraciyər, b
 “Gəncə Müalicə Diaqnostika Mərkəzi” MMC | böyrəklər, qaraciyər, ürək, ürək-ağciyər kompleksi, mədəaltı vəzi və seqmentləri, nazik bağırsağın bir hissəsi, gözün buynuz qişası, sümük iliyi
 “Dünya Göz Azərbaycan” MMC | gözün buynuz qişası
 Bakı Sağlamlıq Mərkəzi | qaraciyər, ağciyər, böyrəklər
-Baku Medical Plaza | ağciyər
-Bona Dea Beynəlxalq Xəstəxanası | ürək, böyrəklər, qaraciyər, mədəaltı vəzi, nazik bağırsağın bir hissəsi, gözün buynuz qişası, sümük iliyi[^3]
-“Yeni Klinika” publik hüquqi şəxs | qaraciyər, böyrəklər[^4]
+Baku Medical Plaza | ağciyər, kök hüceyrələri[^3]
+Bona Dea Beynəlxalq Xəstəxanası | ürək, böyrəklər, qaraciyər, mədəaltı vəzi, nazik bağırsağın bir hissəsi, gözün buynuz qişası, sümük iliyi[^4]
+“Yeni Klinika” publik hüquqi şəxs | qaraciyər, böyrəklər[^5]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 yanvar 2022-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 yanvar 2022-ci il, № 4, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 56)
 2. 13 iyul 2024-cü il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2024-cü il, “Xalq” qəzeti, 18 iyul 2024-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 899)
 3. 1 dekabr 2025-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 dekabr 2025-ci il, “Xalq” qəzeti, 4 dekabr 2025-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1204)
-4. 20 iyul 2026-cı il tarixli 225 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 iyul 2026-cı il, “Xalq” qəzeti, 24 iyul 2026-cı il, № 130)
+4. 20 iyul 2026-cı il tarixli 225 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 iyul 2026-cı il, “Xalq” qəzeti, 24 iyul 2026-cı il, № 130, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 741)
+5. 9 sentyabr 2026-cı il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2026-cı il, “Xalq” qəzeti, 23 sentyabr 2026-cı il, № 173)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 iyul 2026-cı il tarixli 225 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”nın ikinci sətrinə “qaraciyər” sözündən əvvəl “ürək,” sözü əlavə edilmişdir.
 [^2]: 20 iyul 2026-cı il tarixli 225 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”nın yeddinci sətrindən “Müalicəvi” sözü çıxarılmışdır və həmin sətrə “sümük iliyi” sözlərindən sonra “, kök hüceyrələri” sözləri əlavə edilmişdir.
 [^3]: 7 yanvar 2022-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”na yeni məzmunda on dördüncü sətir əlavə edilmişdir.
     1 dekabr 2025-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”nın on dördüncü sətrinə “gözün buynuz qişası” sözlərindən sonra “, sümük iliyi” sözləri əlavə edilmişdir.
-[^4]: 13 iyul 2024-cü il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”na yeni məzmunda on beşinci sətir əlavə edilmişdir.
+    9 sentyabr 2026-cı il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”nın on üçüncü sətrinə “ağciyər” sözündən sonra “, kök hüceyrələri” sözləri əlavə edilmişdir.
+[^4]: 7 yanvar 2022-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”na yeni məzmunda on dördüncü sətir əlavə edilmişdir.
+    1 dekabr 2025-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”nın on dördüncü sətrinə “gözün buynuz qişası” sözlərindən sonra “, sümük iliyi” sözləri əlavə edilmişdir.
+[^5]: 13 iyul 2024-cü il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması, idxalı və ixracını həyata keçirən tibb müəssisələrinin Siyahısı”na yeni məzmunda on beşinci sətir əlavə edilmişdir.
