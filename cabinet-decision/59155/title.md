@@ -1,4 +1,4 @@
-y lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
+y lang=AZ-LATIN link=blue vlink=purple style='tab-interval:35.4pt'>
 “Ordubad” Dövlət Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Ordubad” Dövlət Tarix-Mədəniyyət Qoruğunun yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 21 fevral tarixli 15 nömrəli Sərəncamının 2.4-cü bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -77,6 +77,10 @@ Qoruq tarix və mədəniyyət üçün xüsusi əhəmiyyət kəsb edən, Ordubad�
 5.7. Qoruğun strukturu və işçilərinin say həddi qanunvericiliklə müəyyən olunmuş qaydada Nazirlik tərəfindən təsdiq edilir.
 6. Qoruğun fəaliyyətinin dayandırılması, ləğvi və yenidən təşkili
 Qoruğun fəaliyyəti Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq dayandırıla, ləğv edilə və ya yenidən təşkil edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2026-cı il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2026-cı il, “Xalq” qəzeti, 15 sentyabr 2026-cı il, № 167)
+2. 10 sentyabr 2026-cı il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 sentyabr 2026-cı il, “Xalq” qəzeti, 24 sentyabr 2026-cı il, № 174)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 9 sentyabr 2026-cı il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ordubad” Dövlət Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nin 1.3-cü bəndindən “və Naxçıvan Muxtar Respublikası Ali Məclisi sədrinin” sözləri çıxarılmışdır.
 [^2]: 10 sentyabr 2026-cı il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ordubad” Dövlət Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nə yeni məzmunda 2.1.6-1-ci yarımbənd əlavə edilmişdir.
