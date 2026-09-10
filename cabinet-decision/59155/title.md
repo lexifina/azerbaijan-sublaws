@@ -27,6 +27,7 @@ Qoruq tarix və mədəniyyət üçün xüsusi əhəmiyyət kəsb edən, Ordubad�
 2.1.4. Qoruğun ərazisində Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən edilmiş tələblərə əməl etmək şərtilə tarix və mədəniyyət abidələrinin qorunması və istifadəsi, elmi tədqiqat, təlim-tərbiyə, turizm və rekreasiya, habelə ənənəvi sənətkarlıq və digər məşğuliyyət növlərinin nümayişi və inkişaf etdirilməsi məqsədləri üçün tədbirlər görmək;
 2.1.5. tarix və mədəniyyət abidələrində aparılan konservasiya, inşaat-möhkəmləndirmə, abadlıq, bərpa, rekonstruksiya, regenerasiya işlərinin səviyyəsinin artırılması və onların istifadəyə uyğunlaşdırılması üzrə layihə təkliflərini Nazirliyə təqdim edir. Layihələr Nazirlik tərəfindən təsdiq edildikdən sonra Nazirliyin, Qoruğun və layihə müəllifinin (müəlliflərinin) nəzarəti altında həyata keçirilir;
 2.1.6. Qoruğun öz sərhədləri və mühafizə zonası daxilində abidələrin, tikililərin bərpası, təmirinin planlaşdırılması və təşkili üçün Nazirliyə müraciət edir, Nazirlik həmin işlərin həyata keçirilməsinə nəzarət edir, abidələr üçün hər hansı təhlükə yarada bilən təmir işlərinin aparılması ilə əlaqədar təhlükəsizlik tədbirlərini müəyyənləşdirərək müvafiq qaydada işlər görür;
+2.1.6-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, Qoruğun ərazisində minatəmizləmə fəaliyyəti həyata keçirilərkən daşınmaz tarix və mədəniyyət abidələri aşkar edildiyi halda, bu barədə Nazirliyə məlumat verir, həmin ərazidə minatəmizləmə fəaliyyətinin Nazirliyin icazəsi ilə davam etdirilməsinə nəzarət edir;[^2]
 2.1.7. Qoruğun ərazisində yerləşən abidələrin və tikililərin inventarlaşmasını aparır, səlahiyyətləri daxilində Qoruğun pasportunu hazırlayır, qanunvericilikdə nəzərdə tutulmuş qaydada abidələr aşkar edilərsə, onların siyahıya və dövlət qeydiyyatına alınması üçün Nazirliyə müraciət edir;
 2.1.8. Qoruğun elmi fondu müddətsiz saxlanılır;
 2.1.9. Qoruğun ərazisində turizmin inkişaf etdirilməsini, turist marşrutlarının müəyyən edilməsini və bununla bağlı infrastrukturun yaradılmasını Nazirliklə razılaşdırmaqla təşkil edir;
@@ -47,7 +48,7 @@ Qoruq tarix və mədəniyyət üçün xüsusi əhəmiyyət kəsb edən, Ordubad�
 4. Qoruğun hüquq və məqsədləri
 4.1. Qoruğun əsas hüquq və məqsədləri aşağıdakılardır:
 4.1.1. Qoruğun ərazisində yerləşən tarix və mədəniyyət abidələrini, təbii landşaftı qoruyub saxlamaq;
-4.1.2. Qoruğun ərazisində Nazirliyin razılığı olmadan görülən hər hansı abadlıq, bərpa, rekonstruksiya, regenerasiya və təmir-tikinti işlərinin aparılmasına qadağa qoyur;
+4.1.2. Qoruğun ərazisində Nazirliyin razılığı olmadan görülən hər hansı abadlıq, bərpa, rekonstruksiya, regenerasiya və təmir-tikinti işlərinin aparılmasına, habelə minatəmizləmə fəaliyyətinin həyata keçirilməsinə qadağa qoyur; [^3]
 4.1.3. Qoruğun ərazisində və ya mühafizə zonasında yerləşən dövlət (bələdiyyə) mülkiyyətində olan tarix və mədəniyyət abidələrinin istifadəsinin, o cümlədən icarəyə verilməsinin mövcud qanunvericiliyə uyğunlaşdırılmasını təmin edir;
 4.1.4. Qoruğun ərazisində və ya mühafizə zonasında yerləşən abidələr üçün hər hansı təhlükə yaratmayan təmir-tikinti və inşaat işlərinin görülməsi Nazirliyin razılığı ilə həyata keçirilir;
 4.1.5. Qoruğun ərazisində abidələrin mühafizəsi və istifadəsi zamanı baş vermiş qanunazidd halların aradan qaldırılması üçün müvafiq tədbirlər görür;
@@ -78,3 +79,5 @@ Qoruq tarix və mədəniyyət üçün xüsusi əhəmiyyət kəsb edən, Ordubad�
 Qoruğun fəaliyyəti Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq dayandırıla, ləğv edilə və ya yenidən təşkil edilə bilər.
 
 [^1]: 9 sentyabr 2026-cı il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ordubad” Dövlət Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nin 1.3-cü bəndindən “və Naxçıvan Muxtar Respublikası Ali Məclisi sədrinin” sözləri çıxarılmışdır.
+[^2]: 10 sentyabr 2026-cı il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ordubad” Dövlət Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nə yeni məzmunda 2.1.6-1-ci yarımbənd əlavə edilmişdir.
+[^3]: 10 sentyabr 2026-cı il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ordubad” Dövlət Tarix-Mədəniyyət Qoruğunun Əsasnaməsi”nin 4.1.2-ci yarımbəndinə “aparılmasına” sözündən sonra “, habelə minatəmizləmə fəaliyyətinin həyata keçirilməsinə” sözləri əlavə edilmişdir
