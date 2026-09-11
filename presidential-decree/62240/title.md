@@ -11,7 +11,7 @@ Bakı şəhəri, 22 iyul 2026-cı il
 “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi (bundan sonra – Mərkəz) dünyada və regionda baş verən proseslərin təhlili, beynəlxalq münasibətlər və təhlükəsizlik məsələləri ilə bağlı fundamental araşdırmalar aparılması, bu məsələlərə dair ölkəmizin mövqeyinin beynəlxalq ictimai, siyasi və akademik dairələrə çatdırılması, Azərbaycan Respublikası dövlət orqanlarının (qurumlarının) elmi-təhlili materiallarla təmin edilməsi sahəsində fəaliyyət göstərən, habelə azərbaycançılıq məfkurəsinə uyğun olaraq tolerantlığın və mədəni, dini, linqvistik müxtəlifliyin qorunmasını təmin edən, Azərbaycanı dünyada multikulturalizm mərkəzi kimi tanıdan və mövcud multikultural modelləri tədqiq və təşviq edən publik hüquqi şəxsdir.
+1.1. Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi (bundan sonra – Mərkəz) dünyada və regionda baş verən proseslərin təhlili, beynəlxalq münasibətlər və təhlükəsizlik məsələləri ilə bağlı fundamental araşdırmalar aparılması, bu məsələlərə dair ölkəmizin mövqeyinin beynəlxalq ictimai, siyasi və akademik dairələrə çatdırılması, Azərbaycan Respublikası dövlət orqanlarının (qurumlarının) elmi-təhlili materiallarla təmin edilməsi sahəsində fəaliyyət göstərən, habelə azərbaycançılıq məfkurəsinə uyğun olaraq tolerantlığın etnik, dini, mədəni, o cümlədən linqvistik müxtəlifliyin qorunmasını təmin edən, Azərbaycanı dünyada multikulturalizm mərkəzi kimi tanıdan və mövcud multikultural modelləri tədqiq və təşviq edən publik hüquqi şəxsdir.[^1]
 1.2. Mərkəz öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını və digər normativ hüquqi aktları rəhbər tutur.
 1.3. Mərkəz öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Mərkəz ümumdövlət və ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. Mərkəz bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
@@ -32,19 +32,20 @@ NİZAMNAMƏSİ
 3.1.1. fəaliyyət istiqamətinə aid məsələlərlə bağlı normativ hüquqi aktların, inkişaf konsepsiyalarının və məqsədli proqramların hazırlanmasında və həyata keçirilməsində iştirak etmək;
 3.1.2. Azərbaycan Respublikasının strateji maraqlarının, xarici siyasətinin prioritet istiqamətlərinin müəyyənləşdirilməsi və dəqiqləşdirilməsi sahəsində tədqiqatlar aparmaq;
 3.1.3. beynəlxalq münasibətlərə, beynəlxalq siyasət və təhlükəsizlik məsələlərinə dair tətbiqi və praktiki təyinatlı elmi-analitik tədqiqatlar və təhlillər aparmaq, qlobal siyasi tendensiyaların, təhdidlərin və çağırışların dərindən və hərtərəfli təhlilini həyata keçirmək;
+3.1.3-1. ölkədə, regionda və dünyada baş verən etnosiyasi və dini proseslərlə bağlı analitik-informasiya materialları və fəaliyyət proqramları hazırlamaq;[^2]
 3.1.4. Azərbaycan Respublikasının strateji maraqlarına uyğun olaraq xarici dövlətlərlə münasibətlərinin inkişafı sahəsində yeni yanaşmalar axtarmaq;
 3.1.5. dövlət və qeyri-dövlət qurumlarının sifarişi əsasında elmi-tətbiqi araşdırmalar aparmaq;
-3.1.6. dövlət orqanlarının və qurumlarının, yerli özünüidarəetmə orqanlarının, hüquqi və fiziki şəxslərin multikulturalizm, tolerantlıq, mədəni, dini və linqvistik müxtəlifliyin qorunması və təşviqi sahəsində fəaliyyətini əlaqələndirmək;
+3.1.6. dövlət orqanlarının və qurumlarının, yerli özünüidarəetmə orqanlarının, hüquqi və fiziki şəxslərin multikulturalizm, tolerantlıq, etnik, dini, mədəni, o cümlədən linqvistik müxtəlifliyin qorunması və təşviqi sahəsində fəaliyyətini əlaqələndirmək;[^3]
 3.1.7. multikulturalizmin və tolerantlığın həyat tərzinə çevrildiyi Azərbaycan reallığının mədəni, sosial, siyasi mahiyyətini öyrənmək və təbliği mexanizmini hazırlamaq;
 3.1.8. beynəlxalq hadisələrə, proseslərə və münasibətlərə dair müstəqil hesabatlar, ekspert rəyləri və proqnozlar hazırlamaq;
 3.1.9. Azərbaycan Respublikasında mədəni-etnoqrafik müxtəlifliyin azərbaycançılığın inkişafına xidmət göstərməsi yollarını müəyyənləşdirib həyata keçirmək;
-3.1.10. Azərbaycan Respublikasında mədəni, dini müxtəlifliyin tolerant əsaslarının elmi təhlilini aparmaq və qorunub saxlanması yollarını müəyyənləşdirmək;
+3.1.10. Azərbaycan Respublikasında etnik, dini, mədəni, o cümlədən linqvistik müxtəlifliyin və tolerantlığın əsaslarının elmi təhlilini aparmaq və qorunub saxlanması yollarını müəyyənləşdirmək;[^4]
 3.1.11. müxtəlif bölgələrə aid mədəni irsi öyrənmək, onların müasir dövrdə ahəngdar inkişafının təmin edilməsinə, vətəndaş cəmiyyətinin potensialından istifadə edərək tarix, mədəniyyət abidələrinin və dini abidələrin qorunub saxlanması prosesinə dəstək vermək;
-3.1.12. multikultural həyatda müxtəlif bölgələrə aid mədəniyyətlərin bir-birinə təmas dərəcəsini öyrənmək və təşviq etmək;
+3.1.12. multikultural həyatda müxtəlif bölgələrə aid mədəniyyətlərin bir-birinə təmas dərəcəsini öyrənmək və təşviq etmək;[^5]
 3.1.13. Azərbaycan Respublikasının multikultural nailiyyətlərinin beynəlxalq mütəxəssislər tərəfindən öyrənilərək xarici ölkələrdə təbliğini təmin etmək;
-3.1.14. multikulturalizm üzrə dünya mütəxəssislərinin, habelə keçmiş və müasir siyasi, ictimai, elm, mədəniyyət, incəsənət xadimlərinin şəxsi təcrübələrini təhlil etmək və yaymaq;
+3.1.14. multikulturalizm üzrə dünya mütəxəssislərinin, habelə keçmiş və müasir siyasi, ictimai, elm, mədəniyyət, incəsənət xadimlərinin şəxsi təcrübələrini təhlil etmək və yaymaq;[^6]
 3.1.15. Azərbaycan Respublikasının xarici siyasət məsələlərinə dair informasiya təminatını həyata keçirmək;
-3.1.16. Azərbaycan Respublikası Prezidenti Administrasiyasının müvafiq struktur bölməsinə davamlı olaraq təhlil, tədqiqat və sorğuların nəticələrini, habelə Mərkəzin inkişaf istiqamətləri, strateji məqsədləri və fəaliyyət planları ilə bağlı təkliflərini təqdim etmək;
+3.1.16. Azərbaycan Respublikası Prezidenti Administrasiyasının müvafiq struktur bölmələrinə davamlı olaraq təhlil, tədqiqat və sorğuların nəticələrini, habelə Mərkəzin inkişaf istiqamətləri, strateji məqsədləri və fəaliyyət planları ilə bağlı təkliflərini təqdim etmək;[^7]
 3.1.17. Azərbaycan Respublikasının beynəlxalq müqavilələri ilə tənzimlənən və Mərkəzin səlahiyyətinə aid olan məsələlər üzrə Azərbaycan Respublikasının götürdüyü öhdəliklərin yerinə yetirilməsini təmin etmək;
 3.1.18. Mərkəzin fəaliyyəti ilə bağlı daxil olan müraciətlərə “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” və “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq baxmaq və qanunla müəyyən edilmiş qaydada tədbirlər görmək;
 3.1.19. kargüzarlığı və vətəndaşların qəbulunu müvafiq normativ hüquqi aktların tələblərinə uyğun təşkil etmək;
@@ -77,7 +78,7 @@ NİZAMNAMƏSİ
 4. Mərkəzin idarə olunması
 4.1. Mərkəz öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. İdarə Heyəti Mərkəzin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirir.
-4.3. İdarə Heyətinin tərkibi 3 (üç) üzvdən ─ Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyəti sədrindən və onun 2 (iki) müavinindən ibarətdir.
+4.3. İdarə Heyətinin tərkibi 4 (dörd) üzvdən ─ Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyəti sədrindən və onun 3 (üç) müavinindən ibarətdir.[^8]
 4.4. İdarə Heyətinin vəzifələri aşağıdakılardır:
 4.4.1. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və sənədlər təqdim etmək;
 4.4.2. Mərkəzin inkişaf istiqamətlərini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etmək, strateji məqsəd və planlarını müəyyən etmək;
@@ -144,3 +145,15 @@ NİZAMNAMƏSİ
 7.4. Mərkəz öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Mərkəzin ləğvi və yenidən təşkili
 Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 1.1-ci bəndində “və mədəni, dini,” sözləri “etnik, dini, mədəni, o cümlədən” sözləri ilə əvəz edilmişdir.
+[^2]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nə yeni məzmunda 3.1.3-1-ci yarımbənd əlavə edilmişdir.
+[^3]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.6-cı yarımbəndində “mədəni, dini və” sözləri “etnik, dini, mədəni, o cümlədən” sözləri ilə əvəz edilmişdir.
+[^4]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.10-cu yarımbəndində “mədəni, dini müxtəlifliyin tolerant” sözləri “etnik, dini, mədəni, o cümlədən linqvistik müxtəlifliyin və tolerantlığın” sözləri ilə əvəz edilmişdir.
+[^5]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.11-ci və 3.1.12-ci yarımbəndləri ləğv edilmişdir.
+[^6]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.14-cü yarımbəndi ləğv edilmişdir.
+[^7]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.16-cı yarımbəndində “bölməsinə” sözü “bölmələrinə” sözü ilə əvəz edilmişdir.
+[^8]: 11 sentyabr 2026-cı il tarixli 791 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Beynəlxalq Münasibətlərin Təhlili və Multikulturalizm Mərkəzi” publik hüquqi şəxsin Nizamnaməsi”nin 4.3-cü bəndində “3 (üç)” sözləri “4 (dörd)” sözləri ilə, “2 (iki)” sözləri “3 (üç)” sözləri ilə əvəz edilmişdir.
