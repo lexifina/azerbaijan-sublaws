@@ -108,13 +108,23 @@ Xüsusi İcra Məmurlarının Müsabiqə Komissiyasının
 6.19.8. Komissiyanın fəaliyyətinin təşkili ilə bağlı digər işləri həyata keçirir.
  | Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının 2025-ci il 28 noyabr tarixli 3-16/1-KQ/9/2025 nömrəli qərarı ilə təsdiq edilmişdir.
 Xüsusi İcra Məmurlarının Müsabiqə Komissiyasının
-Tərkibi
+Tərkibi[^1]
 1. Mübariz Əhmədov | Azərbaycan Respublikası ədliyyə nazirinin müavini
-2. Elçin Xələfov | Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının prorektoru
-3. Yaqub Qurbanov | Azərbaycan Respublikası Ədliyyə Nazirliyinin İcra xidmətinin Analitik iş idarəsinin rəisi – xidmət rəisinin müavini
-4. Mahir Yolçuyev | Azərbaycan Respublikası Ədliyyə Nazirliyinin Qanunvericilik baş idarəsinin İnzibati və hərbi normativ aktlar idarəsinin rəisi
-5. Elnur İbrahimov | Azərbaycan Respublikası Ədliyyə Nazirliyinin İnsan resursları idarəsinin Qiymətləndirmə şöbəsinin rəisi
+2. Yaqub Qurbanov | Azərbaycan Respublikası Ədliyyə Nazirliyinin İcra xidmətinin Analitik iş idarəsinin rəisi – xidmət rəisinin müavini
+3. Şəhla İmanova | Azərbaycan Respublikası Ədliyyə Nazirliyinin Qanunvericilik baş idarəsinin İnzibati və hərbi normativ aktlar idarəsinin rəisi vəzifəsini icra edən, idarənin baş məsləhətçisi
+4. Elnur İbrahimov | Azərbaycan Respublikası Ədliyyə Nazirliyinin İnsan resursları idarəsinin Qiymətləndirmə şöbəsinin rəisi
+5. İlyas Cəfərov | Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının Konstitutsiya və inzibati hüquq kafedrasının baş müəllimi, Ədliyyə işçilərinin tədrisi fakultəsinin dekanı vəzifəsini icra edən
 6. Mirnağı Seyidov | Azərbaycan Respublikası Ədliyyə Nazirliyinin İcra xidmətinin Analitik iş idarəsinin qrup rəhbəri (analitik iş və statistika üzrə)
 7. Aytəkin Qasımova | 1 saylı Bakı “ASAN xidmət” mərkəzində notariat ofisinin xüsusi notariusu, Azərbaycan Notariat Palatası İdarə heyətinin üzvü
 8. Lalə Nağıyeva | Vəkillər Kollegiyası Rəyasət Heyətinin üzvü
 9. Fuad Hüseynov | Bakı şəhəri Yasamal Rayon Məhkəməsinin hakimi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 sentyabr 2026-cı il tarixli 3-16/1-KQ/17/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609140017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 sentyabr 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 sentyabr 2026-cı il tarixli 3-16/1-KQ/17/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609140017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 sentyabr 2026-cı il) ilə “Xüsusi İcra Məmurlarının Müsabiqə Komissiyasının Tərkibi”nin 2–5-ci hissələri yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2. Elçin Xələfov | Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının prorektoru
+    3. Yaqub Qurbanov | Azərbaycan Respublikası Ədliyyə Nazirliyinin İcra xidmətinin Analitik iş idarəsinin rəisi – xidmət rəisinin müavini
+    4. Mahir Yolçuyev | Azərbaycan Respublikası Ədliyyə Nazirliyinin Qanunvericilik baş idarəsinin İnzibati və hərbi normativ aktlar idarəsinin rəisi
+    5. Elnur İbrahimov | Azərbaycan Respublikası Ədliyyə Nazirliyinin İnsan resursları idarəsinin Qiymətləndirmə şöbəsinin rəisi
