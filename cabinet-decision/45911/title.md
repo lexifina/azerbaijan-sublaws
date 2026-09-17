@@ -2,7 +2,7 @@ Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 25-ci maddəsinə və Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 28 fevral tarixli 73-1 nömrəli Qərarı ilə təsdiq edilmiş “Yoluxucu, parazitar və kütləvi qeyri-yoluxucu xəstəliklərin əmələ gəlməsi, yaxud yayılması təhlükəsi yarandıqda karantin-təşkilat, profilaktika və digər zəruri tədbirlərin görülməsi Qaydaları”na əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Müəyyən edilsin ki:
-1.1. 2026-cı il 1 oktyabr saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
+1.1. 2027-ci il 2 yanvar saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
 1.1.1. yük daşımaları və dəmiryol nəqliyyatı vasitəsilə Azərbaycan Respublikası ilə Gürcüstan arasında sərnişin daşımaları istisna olmaqla, ölkə ərazisinə yerüstü nəqliyyatla giriş-çıxışın dayandırılması;[^2]
 1.1.2. ölkənin şəhər və rayonlarından yerustü və hava nəqliyyatı ilə sərnişin daşımalarının dayandırılması;[^3]
 1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Mingəçevir, Şəki, Lənkəran şəhərlərinin, Ağstafa, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba və Xaçmaz rayonlarının inzibati ərazisinə giriş-çıxışın dayandırılması;[^4]
@@ -127,7 +127,8 @@ Fəaliyyətinə icazə verilən sahələr
 50. 19 dekabr 2025-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1252)
 51. 16 mart 2026-cı il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 mart 2026-cı il, “Azərbaycan” qəzeti, 17 mart 2026-cı il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 3, maddə 282)
 52. 20 may 2026-cı il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2026-cı il, “Xalq” qəzeti, 23 may 2026-cı il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, II kitab, maddə 478)
-53. 24 iyun 2026-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 02 iyul 2026-cı il, № 114)
+53. 24 iyun 2026-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 02 iyul 2026-cı il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 587)
+54. 17 sentyabr 2026-cı il tarixli 303 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2026-cı il, “Xalq” qəzeti, 30 sentyabr 2026-cı il, № 178)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin mətnində “30 sentyabr saat 00:00-dək” sözləri “2 noyabr saat 06:00-dək” sözləri ilə əvəz edilmişdir.
@@ -164,6 +165,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     19 dekabr 2025-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “yanvar” sözü “aprel” sözü ilə əvəz edilmişdir.
     16 mart 2026-cı il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “aprel” sözü “iyul” sözü ilə əvəz edilmişdir.
     24 iyun 2026-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndində “iyul” sözü “oktyabr” sözü ilə əvəz edilmişdir.
+    17 sentyabr 2026-cı il tarixli 303 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndində “2026-cı il 1 oktyabr” sözləri “2027-ci il 2 yanvar” sözləri ilə əvəz edilmişdir.
 [^2]: 27 mart 2023-cü il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.1-ci yarımbəndində “və hava nəqliyyatı ilə” sözləri “nəqliyyatla” sözü ilə əvəz edilmişdir.
     20 may 2026-cı il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.1-ci yarımbəndə “daşımaları” sözündən sonra “və dəmiryol nəqliyyatı vasitəsilə Azərbaycan Respublikası ilə Gürcüstan arasında sərnişin daşımaları” sözləri əlavə edilmişdir.
 [^3]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-ci, 1.1.2-1-ci, 1.1.6-cı, 1.1.13-cü, 1.2.1-ci, 1.2.4-cü, 1.2.6-cı yarımbəndlər və 1.3-cü bənd ləğv edilmişdir.
