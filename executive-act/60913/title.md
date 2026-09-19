@@ -105,12 +105,12 @@ Hərbi xidmətə münasibətiniz, hərbi rütbəniz və verildiyi tarix (gün, a
 Cinayət məsuliyyətinə cəlb edilmisinizsə, nə vaxt və hansı əmələ görə
 Əlavə etmək istədiyiniz məlumat
 Şəxsiyyət vəsiqənizin seriyası, nömrəsi________________________________________________
-Fərdi identifikasiya nömrəniz (FİN)_____________________________________________________ Sosial sığorta nömrəniz (SSN)__________________________ Vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN)__________________________ Bank hesab nömrələri________________________________________________________ Ofisinizin ünvanı_____________________________________________________________
+Fərdi identifikasiya nömrəniz (FİN)___________________________________________________ Sosial sığorta nömrəniz (SSN)__________________________[^1] Vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN)__________________________ Bank hesab nömrələri________________________________________________________ Ofisinizin ünvanı_____________________________________________________________
 Qeydiyyatda olduğunuz ünvan və ev telefonu _________________________________________
 Faktiki yaşadığınız ünvan və ev telefonu _______________________________________________
 İş tel.: _______________________________ Mob.tel.: _____________________________
-Elektron poçt ünvanınız _______________________________________________________________
-Ailə vəziyyətiniz _____________________________________________________________________
+Elektron poçt ünvanınız ___________________________________________________________
+Ailə vəziyyətiniz ___________________________________________________________________
 Yaxın qohumlarınız (atanız, ananız, qardaşlarınız, bacılarınız, arvadınız* (əriniz), uşaqlarınız, qayınatanız, qayınananız, qayınlarınız, baldızlarınız) haqqında məlumat
 Qohumluq dərəcəsi | Soyadı, adı, atasının adı | Doğulduğu tarix (gün, ay, il) və yer | İş yeri və vəzifəsi | Qeydiyyatda olduğu ünvan
 * Arvad ərinin soyadını daşıyırsa, onun əvvəlki soyadı da göstərilməlidir. Qeyd. Yaxın qohumlar haqqında qeyd yazılarkən işləməyən və vəfat etmiş şəxslərin sonuncu iş yerləri və vəzifələri göstərilməlidir. Yaxın qohumların vəfat etməsi barədə müvafiq qeyd ünvan bölməsində aparılmalıdır. Yaxın qohumların tələbə, şagird, azyaşlı olduğu və ya heç vaxt işləmədiyi hallarda, bu barədə müvafiq qeyd iş yeri və vəzifə bölməsində aparılmalıdır.
@@ -138,9 +138,9 @@ Sıra №-si | Fəaliyyət dövrü | Fəaliyyət növü
  | Üz tərəf
 XÜSUSİ İCRA MƏMURUNUN ŞƏXSİ VƏRƏQƏSİ ÜMUMİ MƏLUMAT
 1. Soyadı ________________ Adı ___________________ Atasının adı _________________
-2. Doğulduğu tarix ______________________________________________________ (gün, ay, il) 3. Doğulduğu yer __________________________________
-4. Xarici dil bilməsi _______________________________________________________________
-5. Təhsil _________________________________________________________________________ (ali, orta ixtisas, peşə, tam orta)
+2. Doğulduğu tarix ___________________________________________________________ (gün, ay, il) 3. Doğulduğu yer _____________________________________________________________
+4. Xarici dil bilməsi _____________________________________________________________
+5. Təhsil _______________________________________________________________________ (ali, orta ixtisas, peşə, tam orta)
 / Təhsil müəssisəsinin adı Təhsil haqqında sənəd üzrə peşəsi, ixtisası Təhsil haqqında sənəd, seriyası, nömrəsi Bitirmə tarixi / / /
 6. Elmi dərəcəsi, elmi adı _____________________________________________________ (fəlsəfə doktoru, elmlər doktoru, dosent, professor)
 7. Ümumi iş stajı __________________ il ____________________ay _______________gün
@@ -174,3 +174,8 @@ NƏZARƏT VƏRƏQƏSİ
 Verildiyi tarix | Kimə | İmza | Telefon nömrəsi | Qaytarıldığı tarix
  |  |  |  | Arxa tərəf
 Verildiyi tarix | Kimə | İmza | Telefon nömrəsi | Qaytarıldığı tarix
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 sentyabr 2026-cı il tarixli 3-16/1-KQ/18/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609180018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 sentyabr 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 sentyabr 2026-cı il tarixli 3-16/1-KQ/18/2026 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609180018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 sentyabr 2026-cı il) ilə “Xüsusi icra məmurunun şəxsi işinin aparılması qaydası”na 2 nömrəli əlavə - “Kadrlar uçotunun şəxsi vərəqəsi”nin “Sosial sığorta nömrəniz (SSN)______” sətri ləğv edilmişdir.
