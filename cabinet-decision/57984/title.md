@@ -2,7 +2,7 @@ Naxçıvan Müəllimlər İnstitutunun yenidən təşkili və Nizamnaməsinin t�
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli 156 nömrəli Fərmanının 2.12.1-ci yarımbəndinə uyğun olaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Naxçıvan Müəllimlər İnstitutu Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində publik hüquqi şəxs statusuna malik olan Naxçıvan Müəllimlər İnstitutuna çevrilmə yolu ilə yenidən təşkil edilsin.
-2. “Naxçıvan Müəllimlər İnstitutunun Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+2. “Naxçıvan Müəllimlər İnstitutunun Nizamnaməsi” təsdiq edilsin (əlavə olunur).[^1]
 3. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi bu Qərarın qüvvəyə mindiyi tarixdən 3 (üç) gün müddətində Naxçıvan Müəllimlər İnstitutunun “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq dövlət qeydiyyatına alınması üçün zəruri tədbirlərin görülməsini təmin etsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
@@ -151,3 +151,8 @@ NİZAMNAMƏSİ
 7.2. İnstitut “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
 8. İnstitutun yenidən təşkili və ləğv edilməsi
 İnstitutun yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 sentyabr 2026-cı il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 sentyabr 2026-cı il, “Azərbaycan” qəzeti, 22 sentyabr 2026-cı il, № 172)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 sentyabr 2026-cı il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

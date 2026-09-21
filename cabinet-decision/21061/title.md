@@ -32,7 +32,7 @@ Azərbaycan Respublikasının Prezidenti Administrasiyası üzrə
 16. | Azərbaycan Texnologiya Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 17. | Gəncə Dövlət Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 18. | Lənkəran Dövlət Universiteti | fəlsəfə doktoru üzrə | -
-19. | Naxçıvan Müəllimlər İnstitutu | fəlsəfə doktoru üzrə | -
+19.[^3] | Naxçıvan Müəllimlər İnstitutu | fəlsəfə doktoru üzrə | -
 20. | Qarabağ Universiteti | fəlsəfə doktoru üzrə | -
 21. | Azərbaycan Dövlət Neft və Sənaye Universitetinin nəzdində “Neftin, qazın geotexnoloji problemləri və kimya” Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 22. | Fizika İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
@@ -96,7 +96,7 @@ Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə
 4. | Baytarlıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 5. | Bitki Mühafizə və Texniki Bitkilər Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
 6. | Əkinçilik Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-7. | Heyvandarlıq və Balıqçılıq Elmi-Tədqiqat İnstitutu[^3] | fəlsəfə doktoru üzrə | -
+7. | Heyvandarlıq və Balıqçılıq Elmi-Tədqiqat İnstitutu[^4] | fəlsəfə doktoru üzrə | -
 8. | Meyvəçilik və Çayçılıq Elmi - Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
 9. | Üzümçülük və Şərabçılıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə
@@ -117,7 +117,7 @@ Azərbaycan Respublikasının Mədəniyyət Nazirliyi üzrə
 1. | Bakı Xoreoqrafiya Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | Nizami Gəncəvi adına Milli Azərbaycan Ədəbiyyatı Muzeyi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | Milli Azərbaycan Tarixi Muzeyi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-Azərbaycan Respublikasının Xarici İşlər Nazirliyi üzrə[^4]
+Azərbaycan Respublikasının Xarici İşlər Nazirliyi üzrə[^5]
 1. | ADA Universiteti | fəlsəfə doktoru üzrə | -
 Azərbaycan Respublikasının Gənclər və İdman Nazirliyi üzrə
 1. | Azərbaycan İdman Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
@@ -191,6 +191,7 @@ Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə
 38. 30 may 2024-cü il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 may 2024-cü il, “Xalq” qəzeti, 9 iyun 2024-cü il, № 121, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 628)
 39. 30 iyul 2024-cü il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Azərbaycan” qəzeti, 2 avqust 2024-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 927)
 40. 16 sentyabr 2025-ci il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 866)
+41. 21 sentyabr 2026-cı il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 sentyabr 2026-cı il, “Azərbaycan” qəzeti, 22 sentyabr 2026-cı il, № 172)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 aprel 2017-ci il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “və elmi təşkilatların” sözləri “, elmi müəssisə və təşkilatların” sözləri ilə əvəz edilmişdir.
@@ -539,5 +540,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7. | Elmi-Tədqiqat Travmatologiya və Ortopediya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
     8. | V.Y.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
     9. | Elmi-Tədqiqat Ağciyər Xəstəlikləri İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-[^3]: 16 sentyabr 2025-ci il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinin 7-ci hissəsinə “Heyvandarlıq” sözündən sonra “və Balıqçılıq” sözləri əlavə edilmişdir.
-[^4]: 30 iyul 2024-cü il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”na “Azərbaycan Respublikasının Mədəniyyət Nazirliyi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Xarici İşlər Nazirliyi üzrə” bölməsi əlavə edilmişdir.
+[^3]: 21 sentyabr 2026-cı il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi üzrə” bölməsinin 19-cu hissəsi ləğv edilmişdir.
+[^4]: 16 sentyabr 2025-ci il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinin 7-ci hissəsinə “Heyvandarlıq” sözündən sonra “və Balıqçılıq” sözləri əlavə edilmişdir.
+[^5]: 30 iyul 2024-cü il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”na “Azərbaycan Respublikasının Mədəniyyət Nazirliyi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Xarici İşlər Nazirliyi üzrə” bölməsi əlavə edilmişdir.
