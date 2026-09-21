@@ -20,7 +20,7 @@ SİYAHISI
 6-1. “Azərbaycan Biznesinin İnkişafı Fondu” Açıq Səhmdar Cəmiyyəti.[^6]
 7. “İnformasiya Texnologiyaları və Məlumat İdarəetmə Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.
 8. “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Tikinti-Təchizat Birliyi” Məhdud Məsuliyyətli Cəmiyyəti.
-9. “Bakı Biznes Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.
+9. “Bakı Biznes Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.[^7]
 10. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin strukturuna daxil olmayan tabeliyindəki qurumlar:
 10.1. Dövlət Vergi Xidmətinin Tədris Mərkəzi.
 11. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin strukturuna daxil olmayan tabeliyindəki qurumlar:
@@ -29,8 +29,8 @@ SİYAHISI
 11.3. “Daşınmaz Əmlakın Dövlət Kadastrı və Reyestri” publik hüquqi şəxs;
 11.3.1. “Daşınmaz Əmlakın Dövlət Kadastrı və Reyestri” publik hüquqi şəxsin tabeliyindəki ərazi idarələri (ixtisaslaşdırılmış hüquqi şəxslər);
 11.3.2. “Kadastr və Yerquruluşu Layihə-Tədqiqat Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.
-11.4. “Bakı Kristal Zalı” Məhdud Məsuliyyətli Cəmiyyəti.[^7]
-12. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin strukturuna daxil olmayan tabeliyindəki qurumlar:[^8]
+11.4. “Bakı Kristal Zalı” Məhdud Məsuliyyətli Cəmiyyəti.[^8]
+12. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin strukturuna daxil olmayan tabeliyindəki qurumlar:[^9]
 12.1. “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs;
 12.2. “Azərbaycan Metrologiya İnstitutu” publik hüquqi şəxs;
 12.3. “Azərbaycan Akkreditasiya Mərkəzi” publik hüquqi şəxs;
@@ -52,7 +52,8 @@ SİYAHISI
 14. 18 sentyabr 2023-cü il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1354)
 15. 7 noyabr 2023-cü il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1571)
 16. 22 may 2025-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 25 may 2025-ci il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 515)
-17. 10 iyun 2026-cı il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102)
+17. 10 iyun 2026-cı il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 iyun 2026-cı il, “Xalq” qəzeti, 12 iyun 2026-cı il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 569)
+18. 21 sentyabr 2026-cı il tarixli 305 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 sentyabr 2026-cı il, “Xalq” qəzeti, 30 sentyabr 2026-cı il, № 178)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyun 2014-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və 1-ci hissəsində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
@@ -90,6 +91,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 10 iyun 2026-cı il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 1-ci hissəsi ləğv edilmişdir.
 [^5]: 12 may 2023-cü il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 2-ci hissəsinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
 [^6]: 10 iyun 2026-cı il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”na yeni məzmunda 6-1-ci hissə əlavə edilmişdir.
-[^7]: 18 sentyabr 2023-cü il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 11.3.2-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 11.4-cü bənd əlavə edilmişdir.
+[^7]: 21 sentyabr 2026-cı il tarixli 305 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 9-cu hissəsi ləğv edilmişdir.
+[^8]: 18 sentyabr 2023-cü il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 11.3.2-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 11.4-cü bənd əlavə edilmişdir.
     7 noyabr 2023-cü il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 11.3.2-ci yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur və 11.4-cü bəndi ləğv edilmişdir.
-[^8]: 22 may 2025-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 12-ci hissəsi ləğv edilmişdir.
+[^9]: 22 may 2025-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 12-ci hissəsi ləğv edilmişdir.
