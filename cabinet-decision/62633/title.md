@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 8 fevral tarixli 38 nömrəli Qərarı ilə təsdiq edilmiş “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Minatəmizləmə fəaliyyəti haqqında” Azərbaycan Respublikasının 2024-cü il 13 dekabr tarixli 90-VIIQ nömrəli Qanununun icrası ilə əlaqədar Azərbaycan Respublikasının bəzi qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 30 dekabr tarixli 327-VIIQD nömrəli Qanununun icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 8 fevral tarixli 38 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 2, maddə 189 (Cild I); 2026, № 1, maddə 100) ilə təsdiq edilmiş “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”na 1 nömrəli əlavə - “Vergi və gömrük sahəsində güzəşt və azadolmaların meyarlar üzrə təsnifləşdirilməsi”nin 2.25-ci bəndinin “Qısa məzmunu” sütununa “ərazilərin” sözündən əvvəl “təhlükəli” sözü əlavə edilsin və həmin sütunda “partlamamış hərbi sursatdan, tərkibində partlayıcı olan qurğulardan və digər partlayıcı qalıqlardan” sözləri “digər partlayıcı sursatlardan” sözləri ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 21 sentyabr 2026-cı il
+№ 306
