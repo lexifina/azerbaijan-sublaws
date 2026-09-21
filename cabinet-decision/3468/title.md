@@ -178,7 +178,7 @@ Sosial sığorta ödəmələrinin təyin edilməsi, hesablanması və ödənilm�
 Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində
 Dövlət Sosial Müdafiə Fonduna
 Məcburi dövlət sosial sığortası üzrə ödəmələrin verilməsi üçün sığortaolunan barədə təqdim olunacaq məlumatlar
-Sıra№-si | Soyadı, adı və atasının adı | Müavinətin növü | Sosial sığorta nömrəsi | FİN | Vəzifə maaşı | Bank rekvizitləri
+Sıra№-si | Soyadı, adı və atasının adı | Müavinətin növü | Sosial sığorta nömrəsi[^7] | FİN | Vəzifə maaşı | Bank rekvizitləri
 1.
 2.
 3.
@@ -246,6 +246,7 @@ Qeyd. Cədvəldə göstərilən məlumatların dəqiqliyinə görə sığortaed�
 59. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
 60. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 61. 30 yanvar 2026-cı il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 fevral 2026-cı il, “Xalq” qəzeti, 6 fevral 2026-cı il, № 23, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 101)
+62. 21 sentyabr 2026-cı il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 sentyabr 2026-cı il, “Xalq” qəzeti, 30 sentyabr 2026-cı il, № 178)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: Azərbaycan Respublikası Nazirlər Kabinetinin 4 iyul 2005-ci il tarixli 127 nömrəli qərarı ilə qərarın adında “ödəmələrinin” sözündən sonra “və əmək qabiliyyətini müvəqqəti itirmiş işçilərə işəgötürənin vəsaiti hesabına ödənilən müavinətin” sözləri əlavə edilmişdir.
@@ -1178,3 +1179,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Dövr | Müavinət alan sığortaolunanın (sığortaolunanların)
     il | ay | soyadı, adı və atasının adı | sosial sığorta nömrəsi (SSN) | fərdi identifikasiya nömrəsi (FİN-i) | məcburi dövlət sosial sığorta haqqı hesablanan qazancı (manatla)
     Qeyd. Bu arayışla təqdim olunan məlumatların dəqiqliyinə görə bu arayışı təqdim edən sığortaedən (işəgötürən müəssisə və ya təşkilat) qanunda nəzərdə tutulmuş qaydada məsuliyyət daşıyır. Sığortaedənin adı, sığortaedənin uçot nömrəsi (SUN) və VÖEN-i _____________________ ____________ ____________ M.Y. Sığortaedənin rəhbəri _____________________ ___________________ (soyadı, adı, atasının adı) (imzası) Baş (böyük) mühasib _____________________ ___________________ (soyadı, adı, atasının adı) (imzası)
+[^7]: 21 sentyabr 2026-cı il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məcburi dövlət sosial sığortası üzrə ödəmələrin və əmək qabiliyyətini müvəqqəti itirmiş sığortaolunanlara sığortaedənin vəsaiti hesabına ödənilən müavinətin təyin edilməsi, hesablanması və ödənilməsi Qaydası”na 1 nömrəli əlavədən “Sosial sığorta nömrəsi” sütun çıxarılmışdır.

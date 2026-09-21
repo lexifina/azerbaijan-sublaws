@@ -11,7 +11,7 @@ Sığortaolunanların və sığortaedənlərin işsizlikdən sığorta üzrə s�
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “İşsizlikdən sığorta haqqında” Azərbaycan Respublikası Qanununun 8-ci maddəsinə əsasən hazırlanmışdır və həmin Qanunun əhatə dairəsinə düşən sığortaedənlərin və sığortaolunanların Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi sistemində qeydiyyatı qaydalarını tənzimləyir.
-1.2. Bu Qaydada fərdi şəxsi hesab dedikdə “Dövlət sosial sığorta sistemində fərdi uçot haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, hər bir sığortaolunana Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu (bundan sonra – Fond) tərəfindən sosial sığorta nömrəsi ilə açılan fərdi uçot məlumatlarının əks olunduğu hesab nəzərdə tutulur.[^1]
+1.2. Bu Qaydada fərdi şəxsi hesab dedikdə “Dövlət sosial sığorta sistemində fərdi uçot haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, hər bir sığortaolunana Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu (bundan sonra – Fond) tərəfindən fərdi identifikasiya nömrəsi (FİN) ilə açılan fərdi uçot məlumatlarının əks olunduğu hesab nəzərdə tutulur.[^1]
 1.3. Bu Qaydada istifadə olunan digər anlayışlar “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyənləşdirilmiş mənaları ifadə edir.
 2. Sığortaedənlərin işsizlikdən sığorta üzrə sığortaçıda qeydiyyatı
 2.1. Sığortaedənlərin işsizlikdən sığorta üzrə sığortaçıda qeydiyyatı Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətindən daxil olan məlumat əsasında aparılır.[^2]
@@ -31,12 +31,14 @@ QAYDASI
 2. 5 mart 2021-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 mart 2021-ci il, № 56, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 279)
 3. 1 avqust 2023-cü il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1240)
 4. 5 avqust 2023-cü il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 12 avqust 2023-cü il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1266)
+5. 21 sentyabr 2026-cı il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 sentyabr 2026-cı il, “Xalq” qəzeti, 30 sentyabr 2026-cı il, № 178)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2021-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sığortaolunanların və sığortaedənlərin işsizlikdən sığorta üzrə sığortaçıda qeydiyyatı Qaydası”nın 1.2-ci bəndində “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.
     1 avqust 2023-cü il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sığortaolunanların və sığortaedənlərin işsizlikdən sığorta üzrə sığortaçıda qeydiyyatı Qaydası”nın 1.2-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     1.2. Bu Qaydada istifadə olunan “Fərdi şəxsi hesab” anlayışı – dövlət sosial sığorta sistemi üzrə məlumatların toplusunu özündə əks etdirən və Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu (bundan sonra – Fond) tərəfindən hər bir sığortaolunana uçot dövründə daimi (dəyişməz) sosial sığorta nömrəsi ilə açılmış şəxsi hesab mənasını ifadə edir.
+    21 sentyabr 2026-cı il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sığortaolunanların və sığortaedənlərin işsizlikdən sığorta üzrə sığortaçıda qeydiyyatı Qaydası”nın 1.2-ci bəndinin “sosial sığorta nömrəsi” sözləri “fərdi identifikasiya nömrəsi (FİN)” sözləri ilə əvəz edilmişdir.
 [^2]: 10 iyul 2019-cu il tarixli 298 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sığortaolunanların və sığortaedənlərin işsizlikdən sığorta üzrə sığortaçıda qeydiyyatı Qaydası”nın 2.1-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.1. Sığortaedənlər işsizlikdən sığorta üzrə sığortaçıda qeydiyyata alınmağa borcludurlar.
