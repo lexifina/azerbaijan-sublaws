@@ -54,11 +54,14 @@ Bakı şəhəri, 7 noyabr 2024-cü il
 8.4. “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti
 8.5. “Bakı Taksi Xidməti” Məhdud Məsuliyyətli Cəmiyyəti
 8.6. “Radio-Televiziya Yayımı və Peyk Kommunikasiyasi” İstehsalat Birliyi
+8.7. “Hərbiləşdirilmiş Mühafizə İdarəsi” Məhdud Məsuliyyətli Cəmiyyəti. [^3]
 9. Bu Siyahının 1–8-ci hissələrində nəzərdə tutulan hüquqi şəxslərin təsisçisi və iştirakçısı (iştirak payına uyğun) olduğu hüquqi şəxslər və müəssisələr.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 4 avqust 2025-ci il tarixli 464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Azərbaycan” qəzeti, 6 avqust 2025-ci il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 749)
 7 may 2026-cı il tarixli 662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 may 2026-cı il, “Xalq” qəzeti, 8 may 2026-cı il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 5, I kitab, maddə 408)
+23 sentyabr 2026-cı il tarixli 792 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2026-cı il, “Xalq” qəzeti, 24 sentyabr 2026-cı il, № 174)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2025-ci il tarixli 464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxsin idarəetməsinə veriləcək dövlət müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin və publik hüquqi şəxslərin siyahısı”nın 5-ci hissəsi ləğv edilmişdir.
 [^2]: 7 may 2026-cı il tarixli 662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxsin idarəetməsinə veriləcək dövlət müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin və publik hüquqi şəxslərin siyahısı”nın 6-cı hissəsi və 8.5-ci bəndi ləğv edilmişdir.
+[^3]: 23 sentyabr 2026-cı il tarixli 792 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxsin idarəetməsinə veriləcək dövlət müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin və publik hüquqi şəxslərin siyahısı”na yeni məzmunda 8.7-ci bənd əlavə edilmişdir.
