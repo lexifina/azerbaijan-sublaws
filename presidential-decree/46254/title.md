@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan İnvestisiya Holdinqinin fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2020-ci il 7 avqust tarixli 1120 nömrəli Fərmanının icrasını təmin etmək məqsədilə qərara alıram:
@@ -47,20 +48,22 @@ Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirk
 16.4. “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti
 16.5. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti
 16-1. Bakı Nəqliyyat Agentliyinin tabeliyindəki “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti[^4]
-17. Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti
+17. Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti[^5]
 18. “Azərbaycan alüminiumu” Açıq Səhmdar Cəmiyyəti
 19. “Azəralüminium” Məhdud Məsuliyyətli Cəmiyyəti
-20. “Azərpambıq Aqrar Sənaye Kompleksi” Məhdud Məsuliyyətli Cəmiyyəti.[^5]
+20. “Azərpambıq Aqrar Sənaye Kompleksi” Məhdud Məsuliyyətli Cəmiyyəti.[^6]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 26 yanvar 2021-ci il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 1, maddə 29)
 2. 27 aprel 2021-ci il tarixli 1324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 28 aprel 2021-ci il, № 88, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 329)
 3. 07 noyabr 2024-cü il tarixli 226 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2024-cü il, “Xalq” qəzeti, 8 noyabr 2024-cü il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1196)
 4. 17 aprel 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 aprel 2025-ci il, “Xalq” qəzeti, 18 aprel 2025-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 334)
 5. 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Xalq” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 541)
+6. 28 sentyabr 2026-cı il tarixli 794 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 sentyabr 2026-cı il, “Xalq” qəzeti, 29 sentyabr 2026-cı il, № 177)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 07 noyabr 2024-cü il tarixli 226 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 2–5-ci, 16-cı və 16-1-ci hissələri ləğv edilmişdir.
 [^2]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 8-ci və 10-cu hissələri ləğv edilmişdir.
 [^3]: 27 aprel 2021-ci il tarixli 1324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 11-ci hissəsi və 16.2 – 16.5-ci bəndləri ləğv edilmişdir.
 [^4]: 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”na yeni məzmunda 16-1-ci hissə əlavə edilmişdir.
-[^5]: 17 aprel 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 17-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və həmin siyahıya yeni məzmunda 18–20-ci hissələr əlavə edilmişdir.
+[^5]: 28 sentyabr 2026-cı il tarixli 794 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 17-ci və 18-ci hissələri ləğv edilmişdir.
+[^6]: 17 aprel 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 17-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və həmin siyahıya yeni məzmunda 18–20-ci hissələr əlavə edilmişdir.
