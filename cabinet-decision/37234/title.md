@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 “1-5-ci kateqoriya dövlət orqanlarında inzibati vəzifələrin birinci-yeddinci təsnifatlarına uyğun olan vakant vəzifələrin tutulmasının Ümumi Şərtləri”nin təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət qulluğu vəzifəsinin tutulması məqsədi ilə müsahibə keçirilməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 21 iyun tarixli 1480 nömrəli Fərmanının 2.4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -283,7 +284,7 @@ Bilməlidir: Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respu
 Təhsilə dair tələblər: müvafiq ali təhsil;
 İş stajına dair tələblər: tələb müəyyən edilmir;
 Bilməlidir: Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının “Dövlət qulluğu haqqında”, “Korrupsiyaya qarşı mübarizə haqqında”, “Dövlət qulluqçularının etik davranış qaydaları haqqında”, “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” qanunlarını, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin aidiyyəti maddələrini, dövlət qulluğu, dövlət orqanı və vəzifənin fəaliyyət istiqaməti üzrə münasibətləri tənzimləyən digər normativ hüquqi aktları, qulluq funksiyalarının icrası ilə əlaqədar zəruri peşə-ixtisas biliklərini, Azərbaycan haqqında ümumi məlumatları;
-8.7.4. yerli icra hakimiyyəti başçılarının yanında olan orqanların rəhbərləri, yerli icra hakimiyyəti orqanlarının inzibati ərazi dairələri üzrə nümayəndələri və sahə inzibati ərazi dairələri nümayəndələrinin və onların müavinləri [^44]
+8.7.4. yerli icra hakimiyyəti başçılarının yanında olan orqanların rəhbərləri, yerli icra hakimiyyəti başçılarının inzibati ərazi dairələri üzrə nümayəndələri və sahə inzibati ərazi dairələri üzrə nümayəndələri və onların müavinləri [^44]
 Təhsilə dair tələblər: müvafiq ali təhsil;
 İş stajına dair tələblər: vəzifənin qulluq funksiyalarını nəzərə alaraq 2 il iş stajı;
 Bilməlidir: Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının “Dövlət qulluğu haqqında”, “Korrupsiyaya qarşı mübarizə haqqında”, “Dövlət qulluqçularının etik davranış qaydaları haqqında”, “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” qanunlarını, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin aidiyyəti maddələrini, dövlət qulluğu, dövlət orqanı və vəzifənin fəaliyyət istiqaməti üzrə münasibətləri tənzimləyən digər normativ hüquqi aktları, qulluq funksiyalarının icrası ilə əlaqədar zəruri peşə-ixtisas biliklərini, Azərbaycan haqqında ümumi məlumatları, idarəetmə, o cümlədən insan resurslarının idarə edilməsi ilə bağlı nəzəri və praktiki bilikləri;
@@ -303,6 +304,7 @@ Qeyd. Bu Ümumi Şərtlərin məqsədləri üçün “rəhbər vəzifə” dedik
 8. 1 aprel 2024-cü il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 4 aprel 2024-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 437)
 9. 20 fevral 2025-ci il tarixli 40 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2025-ci il, “Xalq” qəzeti, 25 fevral 2025-ci il, № 42, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 201)
 10. 3 dekabr 2025-ci il tarixli 370 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2025-ci il, “Xalq” qəzeti, 4 dekabr 2025-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 12, II kitab, maddə 1218)
+11. 30 sentyabr 2026-cı il tarixli 317 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 sentyabr 2026-cı il, “Xalq” qəzeti, 3 oktyabr 2026-cı il, № 181)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 mart 2022-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və ikinci abzasında “Birinci-beşinci” sözləri “1-5-ci” sözləri ilə əvəz edilmişdir.
@@ -399,4 +401,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3 dekabr 2025-ci il tarixli 370 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “1-5-ci kateqoriya dövlət orqanlarında inzibati vəzifələrin birinci-yeddinci təsnifatlarına uyğun olan vakant vəzifələrin tutulmasının Ümumi Şərtləri”nın 8.7.4-cü yarımbəndin birinci abzası yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8.7.4. yerli icra hakimiyyəti başçısının inzibati ərazi dairəsi üzrə və sahə inzibati ərazi dairəsi üzrə nümayəndəsi, onun müavini
+    30 sentyabr 2026-cı il tarixli 317 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “1-5-ci kateqoriya dövlət orqanlarında inzibati vəzifələrin birinci-yeddinci təsnifatlarına uyğun olan vakant vəzifələrin tutulmasının Ümumi Şərtləri”nin 8.7.4-cü yarımbəndinin birinci abzasında “orqanlarının” sözü “başçılarının” sözü ilə, “nümayəndələrinin” sözü “üzrə nümayəndələri” sözləri ilə əvəz edilmişdir.
 [^45]: 25 iyul 2018-ci il tarixli 328 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Birinci-beşinci kateqoriya dövlət orqanlarında inzibati vəzifələrin birinci-yeddinci təsnifatlarına uyğun olan vakant vəzifələrin tutulmasının Ümumi Şərtləri”n sonunda verilmiş “Qeyd” ləğv edilmişdir.
