@@ -1,15 +1,14 @@
-body lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 “Mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestri haqqında Əsasnamə”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Mikro, kiçik və orta sahibkarlığın inkişafı haqqında” Azərbaycan Respublikasının 2022-ci il 2 dekabr tarixli 661-VIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyinin fəaliyyətinin təmin edilməsi haqqında” 2018-ci il 26 iyun tarixli 148 nömrəli Fərmanında dəyişiklik edilməsi, “Kiçik sahibkarlığa dövlət köməyi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1999-cu il 4 avqust tarixli 171 nömrəli Fərmanının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 26 yanvar tarixli 2001 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
 1. “Mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestri haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
-2. Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi “Mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestrinin (bundan sonra – Reyestr) fəaliyyətinin təşkili, saxlanılması və ondan səmərəli istifadənin təmin edilməsi üçün zəruri tədbirlər görsün.
+2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyi “Mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestrinin (bundan sonra – Reyestr) fəaliyyətinin təşkili, saxlanılması və ondan səmərəli istifadənin təmin edilməsi üçün zəruri tədbirlər görsün.[^1]
 3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi:
 3.1. Azərbaycan Respublikası Prezidentinin 2019-cu il 3 iyun tarixli 718 nömrəli Fərmanı ilə təsdiq edilmiş “Hökumət buludu” (G-cloud) Konsepsiyası”na uyğun olaraq, Reyestrin “Hökumət buludu”nda yerləşdirilməsini təmin etsin;
 3.2. “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq, Reyestrin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin.
 4. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti:
 4.1. Reyestri mühafizə olunan telekommunikasiya kanalları ilə təmin etsin və təhlükəsizlik meyarları üzrə onun monitorinqini həyata keçirsin;
-4.2. Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi ilə birlikdə Reyestrin təhlükəsizliyinin təmin edilməsi məqsədilə digər tədbirlər görsün.
+4.2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyi ilə birlikdə Reyestrin təhlükəsizliyinin təmin edilməsi məqsədilə digər tədbirlər görsün.[^2]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 may 2024-cü il
@@ -24,7 +23,7 @@ Mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestri haqqında
 1.4. Reyestrin formalaşdırılması, aparılması, arxivləşdirilməsi və digər dövlət informasiya ehtiyatları və sistemləri ilə inteqrasiyası, “Dövlət informasiya ehtiyatlarının, sistemlərinin və elektron xidmətlərin vahid reyestri”nə daxil edilməsi, habelə məlumat mübadiləsinin təşkili ilə bağlı bu Əsasnamə ilə tənzimlənməyən məsələlər Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na (bundan sonra – Qaydalar) uyğun olaraq həyata keçirilir.
 1.5. Reyestr ilə digər dövlət informasiya sistemləri və ehtiyatları arasında informasiya mübadiləsinin aparılması Elektron Hökumət İnformasiya Sistemi (bundan sonra – EHİS) vasitəsilə həyata keçirilir.
 1.6. Reyestrdə toplanılmış fərdi məlumatların işlənilməsinin məqsədi KOB subyektləri tərəfindən özləri barədə, onlara göstərilən dəstək tədbirləri və dövlət orqanları (qurumları) tərəfindən göstərilən xidmətlər barədə elektron məlumatların vahid informasiya resursu vasitəsilə bir mənbədən əldə edilməsidir. Fərdi məlumatların Reyestrdə toplanılması, işlənilməsi və mühafizəsi “Fərdi məlumatlar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.
-1.7. Reyestrin sahibi və operatoru Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyidir (bundan sonra – sahib).
+1.7. Reyestrin sahibi və operatoru Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyidir (bundan sonra – sahib).[^3]
 1.8. Bu Əsasnamədə nəzərdə tutulmuş elektron məlumatların əldə edilməsinə görə ödəniş tələb olunmur.
 1.9. Reyestrin fəaliyyətinin təşkili, idarə olunması və təkmilləşdirilməsi ilə bağlı xərclər sahibin vəsaiti və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşdirilir.
 2. Əsas anlayışlar
@@ -141,3 +140,10 @@ Mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestri haqqında
 10.2.1. Reyestrə qeyri-qanuni daxil olmamaq, onun fəaliyyətinə müdaxilə etməmək;
 10.2.2. Reyestrin fəaliyyətini ləngidən, ona zərər vuran və ya onun fəaliyyətinin dayanmasına səbəb ola bilən hərəkətlərə yol verməmək;
 10.2.3. sahibin bu Əsasnamə ilə müəyyən edilmiş məlumatların (sənədlərin) təqdim edilməsi barədə sorğularını cavablandırmaq və həmin məlumatları ona təqdim etmək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 avqust 2026-cı il, “Xalq” qəzeti, 21 avqust 2026-cı il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 807)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Kiçik və Orta Biznesin İnkişafı” sözləri “İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi” sözləri ilə əvəz edilmişdir.
+[^2]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.2-ci bənddə “Kiçik və Orta Biznesin İnkişafı” sözləri “İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi” sözləri ilə əvəz edilmişdir.
+[^3]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestri haqqında Əsasnamə”nin 1.7-ci bəndində “Kiçik və Orta Biznesin İnkişafı” sözləri “İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi” sözləri ilə əvəz edilmişdir.

@@ -1,8 +1,7 @@
-body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Respublikası Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyinin fəaliyyətinin təkmilləşdirilməsi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında və sərəncamlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyinin fəaliyyətinin təkmilləşdirilməsi məqsədilə qərara alıram:
-1. Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşdirilən və fəaliyyət istiqamətlərinə uyğun olaraq Azərbaycan Respublikasının hüquqi və fiziki şəxslərinə, habelə bələdiyyələrə qrant verə bilən qurumlar, həmçinin Azərbaycan Respublikasının Gənclər Fondu, Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyi qeyri-hökumət təşkilatlarının müsabiqə yolu ilə və müsabiqədənkənar yolla, dövlət sifarişləri və subsidiya daxil olmaqla bütün növ maliyyələşdirilməsini “bir pəncərə” prinsipi əsasında Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi ilə birlikdə həyata keçirsinlər.
+1. Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşdirilən və fəaliyyət istiqamətlərinə uyğun olaraq Azərbaycan Respublikasının hüquqi və fiziki şəxslərinə, habelə bələdiyyələrə qrant verə bilən qurumlar, həmçinin Azərbaycan Respublikasının Gənclər Fondu, Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyi qeyri-hökumət təşkilatlarının müsabiqə yolu ilə və müsabiqədənkənar yolla, dövlət sifarişləri və subsidiya daxil olmaqla bütün növ maliyyələşdirilməsini “bir pəncərə” prinsipi əsasında Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi ilə birlikdə həyata keçirsinlər.[^1]
 2. “Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi” informasiya sistemi (bundan sonra – Sistem) yaradılsın.
 3. Müəyyən edilsin ki:
 3.1. Sistem, bu Fərmanın 1-ci hissəsinə uyğun olaraq, qeyri-hökumət təşkilatlarının maliyyələşdirilməsi sahəsində “bir pəncərə” prinsipi əsasında əlaqələndirməni təmin edir;
@@ -114,3 +113,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 dekabr 2025-ci il
 № 560
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 avqust 2026-cı il, “Xalq” qəzeti, 21 avqust 2026-cı il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 807)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədən “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi,” sözləri çıxarılmışdır.

@@ -2,6 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının 2026-cı il dövlət büdcəsi haqqında” Azərbaycan Respublikasının 2025-ci il 9 dekabr tarixli 292-VIIQ nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
 1. “Azərbaycan Respublikasının 2026-cı il dövlət büdcəsi haqqında” Azərbaycan Respublikasının 2025-ci il 9 dekabr tarixli 292-VIIQ nömrəli Qanununun 7-ci maddəsi ilə funksional təsnifatın bölmə və köməkçi bölmələri səviyyəsində ayrılan vəsaitin məbləği inzibati təsnifata uyğun olaraq dövlət büdcəsindən maliyyələşdirilən, maliyyə yardımı alan təşkilatlar və tədbirlər üzrə aşağıdakı qaydada təsdiq edilsin:
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 1-ci hissəsinin cədvəlinə edilmiş dəyişikliklər “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
  |  |  |  | manatla
 Sıra №-si | Xərclərin istiqaməti | Xərclərin məbləği | o cümlədən:
 Mərkəzləşdirilmiş xərclər | Yerli xərclər
@@ -450,7 +451,7 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 1.11.6.9 | Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyində “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs | 360,969.0 | 360,969.0
 1.11.6.10 | “Azərbaycan Respublikasının Dövlət Ehtiyatları Agentliyi” publik hüquqi şəxs | 8,600,000.0 | 8,600,000.0
 1.11.6.11 | “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi” publik hüquqi şəxs | 2,737,354.0 | 2,737,354.0
-1.11.6.12 | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində “Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentliyi – AZPROMO” publik hüquqi şəxs | 9,600,000.0 | 9,600,000.0
+1.11.6.12 | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyi[^1] | 9,600,000.0 | 9,600,000.0
 1.11.6.13 | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin tabeliyində “Azərbaycan Qida Təhlükəsizliyi İnstitutu” publik hüquqi şəxs | 2,500,000.0 | 2,500,000.0
 1.11.6.14 | Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyində “Azərbaycan Metrologiya İnstitutu” publik hüquqi şəxs | 850,000.0 | 850,000.0
 1.11.6.15 | “Azərbaycan Respublikasının Maliyyə Monitorinqi Xidməti” publik hüquqi şəxs | 6,400,000.0 | 6,400,000.0
@@ -569,3 +570,9 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 dekabr 2025-ci il
 № 564
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 avqust 2026-cı il, “Xalq” qəzeti, 21 avqust 2026-cı il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 807)
+16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191) (Bu Fərman “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədəki cədvəlin 1.11.6.12-ci abzasında “Respublikası İqtisadiyyat Nazirliyinin tabeliyində “Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentliyi – AZPROMO” publik hüquqi şəxs” sözləri “Respublikasının İqtisadiyyat Nazirliyi yanında Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyi” sözləri ilə əvəz edilmişdir.

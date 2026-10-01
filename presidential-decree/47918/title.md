@@ -1,7 +1,7 @@
 Azərbaycan Respublikası İxracın və İnvestisiyaların Təşviqi Agentliyinin – AZPROMO-nun fəaliyyətinin təmin edilməsi və “İxracın və investisiyaların təşviqi sahəsində idarəetmənin daha da təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 28 dekabr tarixli 451 nömrəli Fərmanında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
-1. “Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentliyinin – AZPROMO-nun Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+1. “Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentliyinin – AZPROMO-nun Nizamnaməsi” təsdiq edilsin (əlavə olunur).[^1]
 2. “Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentliyinin – AZPROMO-nun Strukturu” təsdiq edilsin (əlavə olunur).
 3. Müəyyən edilsin ki, Azərbaycan Respublikası İxracın və İnvestisiyaların Təşviqi Agentliyinin – AZPROMO-nun (bundan sonra – Agentlik) nizamnamə fondu 1 milyon manatdır və “Azərbaycan Respublikasının 2021-ci il dövlət büdcəsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə bağlı bir sıra məsələlər barədə” Azərbaycan Respublikası Prezidentinin 2020-cu il 30 dekabr tarixli 1241 nömrəli Fərmanının 1.11.7.4-cü yarımbəndində nəzərdə tutulan vəsaitin qalığı hesabına formalaşır.
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -193,3 +193,8 @@ Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentli
 STRUKTURU
 1. Azərbaycan Respublikası İxracın və İnvestisiyaların Təşviqi Agentliyinin aparatı.
 2. Nümayəndəlik və filiallar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 avqust 2026-cı il, “Xalq” qəzeti, 21 avqust 2026-cı il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 807)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1–3-cü hissələr ləğv edilmişdir.

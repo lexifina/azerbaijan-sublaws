@@ -5,11 +5,11 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.1. “Mikro, kiçik və orta sahibkarlığın inkişafı haqqında” Azərbaycan Respublikası Qanununun 1.1.2-ci (hər iki halda) maddəsində, 4-cü maddəsinin birinci və ikinci cümlələrində, 5.3-cü, 6.2-ci və 7.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 1.2. həmin Qanunun 1.1.2-ci (birinci halda) və 5.3-cü maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
 1.3. həmin Qanunun 4-cü maddəsinin birinci və ikinci cümlələrində, 6.2-ci və 7.2-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
-1.4. həmin Qanunun 1.1.2-ci maddəsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi nəzərdə tutulur.
+1.4. həmin Qanunun 1.1.2-ci maddəsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyi qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur.[^1]
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. “Mikro, kiçik və orta sahibkarlığın inkişafı haqqında” Azərbaycan Respublikası Qanununun 5.3-cü maddəsinə uyğun olaraq, mikro, kiçik və orta sahibkarlıq subyektlərinin vahid reyestri haqqında əsasnamə layihəsini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.2. altı ay müddətində:
-2.2.1. həmin Qanunun 4-cü maddəsinin ikinci cümləsinə uyğun olaraq, koordinasiya qrupunun tərkibi, səlahiyyətləri və fəaliyyəti ilə bağlı məsələlər haqqında əsasnaməni Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
+2.2.1. həmin Qanunun 4-cü maddəsinin ikinci cümləsinə uyğun olaraq, koordinasiya qrupunun tərkibi, səlahiyyətləri və fəaliyyəti ilə bağlı məsələlər haqqında əsasnaməni Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^2]
 2.2.2. həmin Qanunun 6.2-ci maddəsinə uyğun olaraq, mikro, kiçik və orta sahibkarlıq subyektlərinə əlavə dəstək göstərilməsi nəzərdə tutulan iqtisadiyyatın prioritet sahələrinin siyahısını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.2.3. həmin Qanunun 7.2-ci maddəsinə uyğun olaraq, dövlət orqanları (qurumları) tərəfindən mikro, kiçik və orta sahibkarlıq subyektlərinə və onlara dəstək infrastrukturunu təşkil edən qurumlara, həmçinin həmin qurumlar tərəfindən mikro, kiçik və orta sahibkarlıq subyektlərinə dəstək göstərilməsinin qiymətləndirilməsi qaydalarını təsdiq etsin, qiymətləndirməni həyata keçirən qurumu müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -23,6 +23,8 @@ Bakı şəhəri, 26 yanvar 2023-cü il
 № 2001
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 dekabr 2023-cü il tarixli 2409 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1670)
+2. 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 avqust 2026-cı il, “Xalq” qəzeti, 21 avqust 2026-cı il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 807)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 16 dekabr 2023-cü il tarixli 2409 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2.1-ci yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
+[^1]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.4-cü bənddə “Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi” sözləri “Respublikasında Kiçik və Orta Biznesin İnkişafı, İnvestisiyaların və İxracın Təşviqi Agentliyi qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 16 dekabr 2023-cü il tarixli 2409 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2.1-ci yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

@@ -2,15 +2,15 @@ Kiçik və orta sahibkarlıq sahəsində idarəetmənin daha da təkmilləşdiri
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Milli iqtisadiyyat və iqtisadiyyatın əsas sektorları üzrə strateji yol xəritələrinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 6 dekabr tarixli 1138 nömrəli Fərmanının tətbiqi ilə əlaqədar ölkədə investisiya və biznes mühitinin daha da yaxşılaşdırılması, sahibkarlıq fəaliyyətinin tənzimlənməsi sisteminin təkmilləşdirilməsi və səmərəli əlaqələndirmənin tətbiqi, kiçik və orta sahibkarlığın ölkə iqtisadiyyatında rolunun və rəqabət qabiliyyətinin artırılması, bu sahədə idarəçilik sisteminin müasir tələblərə uyğunlaşdırılması, maliyyə resurslarına KOS subyektlərinin çıxış imkanlarının genişləndirilməsi və institusional dəstək mexanizmlərinin formalaşdırılması, sahibkarlığın hüquqi təminatının gücləndirilməsi və regionlarda sahibkarlığın inkişafına əlverişli şərait yaradılması əsasında dayanıqlı inkişafın təmin edilməsi məqsədilə qərara alıram:
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində publik hüquqi şəxs statuslu “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi” yaradılsın.[^1]
-2. Müəyyən edilsin ki:
-2.1. Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi (bundan sonra – Agentlik) ölkədə mikro, kiçik və orta sahibkarlığın inkişafını dəstəkləyən, mikro, kiçik və orta sahibkarlığın tənzimlənməsində, bu sahibkarlıq subyektlərinin maraqlarının qorunmasında və problemlərinin həllində iştirak edən, onlara bir sıra xidmətlər göstərən, dövlət qurumlarının və özəl qurumların bu sahədə xidmətlərini əlaqələndirən və səlahiyyətli qurum kimi çıxış edən publik hüquqi şəxsdir;[^2]
-2.2. Agentliyin tərkibində ölkənin iri rayon və şəhərlərində mikro, kiçik və orta sahibkarlara bir sıra xidmətlər (təlim, məsləhət, informasiya, biznes inkubator, innovasiya, maliyyə xidmətləri və s.) təklif edən kiçik və orta biznes evləri, eləcə də kiçik və orta biznesin inkişafı mərkəzləri, Dövlət-Sahibkar Tərəfdaşlığının İnkişafı Mərkəzi, kiçik və orta biznesin inkişafı fondları yaradılsın;[^3]
+2. Müəyyən edilsin ki:[^2]
+2.1. Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi (bundan sonra – Agentlik) ölkədə mikro, kiçik və orta sahibkarlığın inkişafını dəstəkləyən, mikro, kiçik və orta sahibkarlığın tənzimlənməsində, bu sahibkarlıq subyektlərinin maraqlarının qorunmasında və problemlərinin həllində iştirak edən, onlara bir sıra xidmətlər göstərən, dövlət qurumlarının və özəl qurumların bu sahədə xidmətlərini əlaqələndirən və səlahiyyətli qurum kimi çıxış edən publik hüquqi şəxsdir;[^3]
+2.2. Agentliyin tərkibində ölkənin iri rayon və şəhərlərində mikro, kiçik və orta sahibkarlara bir sıra xidmətlər (təlim, məsləhət, informasiya, biznes inkubator, innovasiya, maliyyə xidmətləri və s.) təklif edən kiçik və orta biznes evləri, eləcə də kiçik və orta biznesin inkişafı mərkəzləri, Dövlət-Sahibkar Tərəfdaşlığının İnkişafı Mərkəzi, kiçik və orta biznesin inkişafı fondları yaradılsın;[^4]
 2.3. Agentlikdə Agentliyin fəaliyyətinə rəhbərliyi həyata keçirən və ictimai əsaslarla fəaliyyət göstərən 7 nəfərdən ibarət Müşahidə Şurası yaradılır;
 2.4. Agentliyin Müşahidə Şurası Azərbaycan Respublikasının iqtisadiyyat nazirindən, Azərbaycan Respublikasının maliyyə, vergilər, əmək və əhalinin sosial müdafiəsi və kənd təsərrüfatı nazirlərinin müavinlərindən, Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi sədrinin müavinindən və Azərbaycan Respublikası Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyasının prezidentindən ibarət tərkibdə formalaşdırılır;
 2.5. Agentliyin Müşahidə Şurasının sədri Azərbaycan Respublikasının iqtisadiyyat naziridir;
-2.6. Agentliyin fəaliyyətinə cari rəhbərliyi beş üzvdən ibarət olan İdarə Heyəti həyata keçirir. İdarə Heyəti sədrinin vəzifəyə təyin və vəzifədən azad edilməsini, habelə səlahiyyətlərinə vaxtından əvvəl xitam verilməsini, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının iqtisadiyyat naziri həyata keçirir; [^4]
+2.6. Agentliyin fəaliyyətinə cari rəhbərliyi beş üzvdən ibarət olan İdarə Heyəti həyata keçirir. İdarə Heyəti sədrinin vəzifəyə təyin və vəzifədən azad edilməsini, habelə səlahiyyətlərinə vaxtından əvvəl xitam verilməsini, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının iqtisadiyyat naziri həyata keçirir;[^5]
 2.7. Agentliyin saxlanılması və fəaliyyətinin təmin edilməsi dövlət büdcəsindən ayırmalar, habelə fəaliyyət istiqamətlərinə uyğun olaraq görülən işlərdən, göstərilən xidmətlərdən əldə edilən daxilolmalar, ianələr, qrantlar və nizamnaməsində müəyyən edilmiş digər mənbələrdən daxil olan vəsaitlər hesabına həyata keçirilir.
-3. Agentlikdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
+3. Agentlikdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:[^6]
 3.1. Azərbaycan Respublikasının Prezidentinə:
 3.1.1. Agentliyin nizamnaməsinin və strukturunun təsdiq olunması, nizamnamə fondunun miqdarının müəyyən edilməsi;
 3.1.2. Agentliyin yenidən təşkil və ləğv edilməsi;
@@ -36,14 +36,17 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 28 dekabr 2017-ci il
 № 1771
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 28 iyun 2018-ci il, № 140, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 6, maddə 1238)
+1. 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 28 iyun 2018-ci il, № 140, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 6, maddə 1238)
+2. 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 avqust 2026-cı il, “Xalq” qəzeti, 21 avqust 2026-cı il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 8, maddə 807)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “Sahibkarlığın” sözü “Biznesin” sözü ilə əvəz edilmişdir.
-[^2]: 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+[^2]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
+[^3]: 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
     2.1. “Azərbaycan Respublikasının Kiçik və Orta Sahibkarlığın İnkişafı Agentliyi” (bundan sonra – Agentlik) ölkədə kiçik və orta sahibkarlığın inkişafını dəstəkləyən, KOS subyektlərinə bir sıra xidmətlər göstərən, dövlət orqanlarının bu sahədə xidmətlərinin əlaqələndirilməsini və tənzimlənməsini həyata keçirən publik hüquqi şəxsdir;
-[^3]: 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+[^4]: 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
     2.2. Agentliyin tərkibində ölkənin iri rayon və şəhərlərində kiçik və orta sahibkarlara bir sıra xidmətləri (təlim, məsləhət, informasiya, biznes inkubator, innovasiya mərkəzi, maliyyə xidmətləri və s.) bir məkanda təklif edən “Kiçik və orta sahibkarlıq evi” yaradılsın və onların fəaliyyəti “ASAN xidmət” mərkəzləri, “ASAN xidmət” mərkəzləri olmayan regionlarda isə Azərbaycan Respublikası İqtisadiyyat Nazirliyinin regional bölmələri vasitəsilə həyata keçirilsin;
-[^4]: 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bəndin birinci cümləsində “İcraçı direktor” sözləri “beş üzvdən ibarət olan İdarə Heyəti” sözləri ilə, ikinci cümləsində “İcraçı direktorun” sözləri “İdarə Heyəti sədrinin” sözləri ilə əvəz edilmişdir.
+[^5]: 26 iyun 2018-ci il tarixli 148 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bəndin birinci cümləsində “İcraçı direktor” sözləri “beş üzvdən ibarət olan İdarə Heyəti” sözləri ilə, ikinci cümləsində “İcraçı direktorun” sözləri “İdarə Heyəti sədrinin” sözləri ilə əvəz edilmişdir.
+[^6]: 20 avqust 2026-cı il tarixli 773 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə ləğv edilmişdir.
