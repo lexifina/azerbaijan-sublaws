@@ -7,7 +7,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 26 aprel 1999-cu il
 № 70
- | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 26 aprel tarixli 70 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 26 aprel tarixli 70 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi
 QAYDASI
 1. Meşələrin daşıdığı torpaqqoruyucu, susaxlayıcı, iqlimtənzimləyici, kurort və sair funksiyalar nəzərə alınmaqla meşə fondunun qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi bu Qayda ilə tənzimlənir.
@@ -20,12 +20,12 @@ yabanı meyvə meşələri;
 dövlət qoruyucu meşə zolaqları;
 sair meşələr.
 Qoruq meşələri — meşə fondunun tərkib hissəsi olmaqla xüsusi qorunma və təsərrüfat aparılma rejiminə malik, nadir bitki və heyvanat aləminin və digər təbii komplekslərin saxlanılmasını, artırılmasını və qorunmasını təmin edən, eyni zamanda bu amillərin elmi əsaslarla dinamikasının öyrənilməsi məqsədilə yaradılan meşə sahələridir.
-Kurort meşələri — sağlamlıq ocaqlarının və istirahət yerlərinin ətrafındakı təbii amillərin qorunmasını və yaxşılaşdırılmasını təmin edən, ətraf mühitin çirklənməsinin və vaxtından əvvəl sıradan çıxmasının qarşısını alan, əhalinin müalicəsi üçün əlverişli mikroiqlim şəraiti yaradan meşə sahələridir.
+Kurort meşələri — sağlamlıq obyektlərinin və istirahət yerlərinin ətrafındakı təbii amillərin qorunmasını və yaxşılaşdırılmasını təmin edən, ətraf mühitin çirklənməsinin və vaxtından əvvəl sıradan çıxmasının qarşısını alan, əhalinin müalicəsi üçün əlverişli mikroiqlim şəraiti yaradan meşə sahələridir.[^1]
 Xüsusi qiymətli meşə massivləri — tərkibində relikt və endemik ağac və kol cinsləri olan nadir meşələr, yüksək məhsuldarlığı və genetik keyfiyyəti ilə fərqlənən, habelə estetik cəhətdən nadir mənzərəli və xüsusi torpaqqoruyucu, susaxlayıcı, sutənzimləyici və digər qoruyucu əhəmiyyətli meşə sahələridir.
-Yabanı meyvə meşələri — buraya meşə fondu ərazisində təbii bitən, yaxud süni yolla yaradılmış, tərkibində qiymətli meyvə, giləmeyvə və qərzəkli ağac və kol cinsləri olan meşələr, meşə-bağlar, bağlar və həmin cinslərdən salınmış plantasiyalar daxildir. Bu meşə sahələrindən meşə toxumçuluğunda və qida sənayesində də istifadə olunur.[^1]
+Yabanı meyvə meşələri — buraya meşə fondu ərazisində təbii bitən, yaxud süni yolla yaradılmış, tərkibində qiymətli meyvə, giləmeyvə və qərzəkli ağac və kol cinsləri olan meşələr, meşə-bağlar, bağlar və həmin cinslərdən salınmış plantasiyalar daxildir. Bu meşə sahələrindən meşə toxumçuluğunda və qida sənayesində də istifadə olunur.[^2]
 Dövlət qoruyucu meşə zolaqları — xətti qaydada süni salınmış iqlimtənzimləyici, torpaqqoruyucu və susaxlayıcı funksiyaları yerinə yetirən meşələr bu kateqoriyaya aiddir. Qoruyucu meşə sahələri kənd təsərrüfatı bitkilərini külək və su eroziyasından qoruyur, məhsuldarlığın artırılmasına imkan yaradır.
 Sair meşələr — bu meşələrə yuxarıda göstərilən kateqoriyalara aid olmayan meşə sahələri daxildir. Bu meşə sahələrində meşəbərpa tədbirləri, plantasiya salınması, xidməti və sanitariya qırmaları aparılması və sair meşə təsərrüfatı tədbirləri aparılır.
-3. Meşə fondunun qoruyucu kateqoriyalara aid edilməsi, onların hüdudları meşə təsərrüfatı müəssisələrinin ərazilərində aparılan meşəquruluşu işləri, meşə monitorinqi müşahidələri və elmi-tədqiqat işləri əsasında və meşə ekosistemində gedən dəyişiklikləri nəzərə almaqla Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən müəyyənləşdirilir və müvafiq qaydada Azərbaycan Respublikasının Elmlər Akademiyası ilə, habelə digər aidiyyəti təşkilatlarla razılaşdırılır və təsdiq üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir. [^2]
+3. Meşə fondunun qoruyucu kateqoriyalara aid edilməsi, onların hüdudları meşə təsərrüfatı müəssisələrinin ərazilərində aparılan meşəquruluşu işləri, meşə monitorinqi müşahidələri və elmi-tədqiqat işləri əsasında və meşə ekosistemində gedən dəyişiklikləri nəzərə almaqla Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən müəyyənləşdirilir və müvafiq qaydada Azərbaycan Respublikasının Elmlər Akademiyası ilə, habelə digər aidiyyəti təşkilatlarla razılaşdırılır və təsdiq üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.[^3]
 4. Zəruri hallarda müvafiq qaydada qoruyucu kateqoriyalara aid edilmiş meşələrdə xüsusi qoruyucu meşə sahələri (eroziyadan mühafizə meşələri, çayların, göllərin və digər su obyektlərinin sahillərində olan meşə sahələri, dəmir yollarının və avtomobil yollarının kənarlarındakı meşələr və s.) və xüsusi qorunan meşə sahələri (elmi və mədəni-tarixi əhəmiyyət kəsb edən meşələr, meşə-parklar, seyrək arid meşələri, ziyarət edilən yerlərin meşələri və s.) müəyyən edilə bilər.
 Xüsusi qoruyucu meşə sahələrinin göstəriciləri meşə quruluşu işləri və ya xüsusi müşahidə materiallarına əsasən Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir.
 5. Meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi elmi-tədqiqat, meşə-quruluşu təşkilatları və meşə təsərrüfatı müəssisələrinin mütəxəssisləri tərəfindən əsaslandırılmış təkliflər əsasında aparılır. Təklifləri hazırlamaq və əsaslandırmaq məqsədilə müxtəlif qoruyucu kateqoriyalara aid edilmiş meşə sahələrinin tipik yerlərində nümunə sahələri salınır. Nümunə sahələrində ayrı-ayrı fəsillərdə uzunmüddətli (2—3 il ərzində) meşə monitorinqi müşahidələri və hesablamaları aparılır. Müşahidələr və hesablamalar aparılarkən aşağıdakı əsas müddəalar nəzərə alınmalıdır:
@@ -37,9 +37,9 @@ meşəquruluşu işlərinin aparılması;
 meşə altında yeniyetmələrin inkişaf dərəcəsi;
 meşələrin məhsuldarlığının aşağı düşməsi səbəbləri;
 digər amillər.
-Göstərilənlər və meşə ekosistemində gedən dəyişikliklər nəzərə alınmaqla Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi barədə təkliflər hazırlayır, onları müvafiq qaydada Azərbaycan Respublikasının Elmlər Akademiyası ilə digər aidiyyəti təşkilatlarla və yerli icra hakimiyyəti orqanları ilə razılaşdırır və təsdiq üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir. [^3]
-6. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi bu qaydadan irəli gələn işlərin yerinə yetirilməsi məqsədilə müvafiq müşahidə və hesablama sənədlərini tərtib edir, onların istifadəsi üzrə təlimatlar hazırlayıb təsdiq edir. [^4]
- | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 26 aprel tarixli 70 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
+Göstərilənlər və meşə ekosistemində gedən dəyişikliklər nəzərə alınmaqla Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi barədə təkliflər hazırlayır, onları müvafiq qaydada Azərbaycan Respublikasının Elmlər Akademiyası ilə digər aidiyyəti təşkilatlarla və yerli icra hakimiyyəti orqanları ilə razılaşdırır və təsdiq üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir.[^4]
+6. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi bu qaydadan irəli gələn işlərin yerinə yetirilməsi məqsədilə müvafiq müşahidə və hesablama sənədlərini tərtib edir, onların istifadəsi üzrə təlimatlar hazırlayıb təsdiq edir.[^5]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 26 aprel tarixli 70 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Meşəqırma qaydaları
 I. Ümumİ müddəalar
 1.1. Bu Qaydalar qiymətli cinslərdən ibarət meşələrin formalaşmasını, oduncaq ehtiyatından səmərəli istifadə olunmasını, meşələrin bərpasını, davamlıqlı və yüksək məhsuldarlıqlı ağaclıqların yetişdirilməsini, onların qoruyucu funksiyalarının artırılmasını tənzimləyir.
@@ -99,7 +99,7 @@ IV. Qırmaların təşkİlİ və texnologİyası
 4.6. Qırma sahələrinin texnoloji xəritələri meşəbəyilik tərəfindən tərtib olunur və meşə təsərrüfatı müəssisəsi tərəfindən təsdiq olunur. Texnoloji xəritəsiz qırmaların aparılması qadağandır.
 4.7. Hər meşəbəyilikdə qırmaların hesabat kitabı aparılır. Kitabda qırmaya ayrılan yerlərin sahəsi və qırıntının nəticəsi qeyd olunur. Hər bir qırma sahələrinə plan, xəritədən başqa hesablama cədvəli də əlavə edilir.
 Ayrılmış qırma sahəsinin künclərində diametri 12—16 santimetr olan göstərici dirəklər basdırılır. Göstərici dirəklərdə düzəldilmiş “aynacıqlarda” qırıntının ili, sahəsi, növü, başlanma müddəti göstərilir.
-4.8. Böyük ərazilərdə (5 ha-dan çox olan) meşələrin irimiqyaslı qırılması fəaliyyəti üzrə layihələrə dair layihələrin “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada ətraf mühitə təsirinin qiymətləndirilməsi (ƏMTQ) sənədi hazırlanmalı və həmin sənədin dövlət ekoloji ekspertizası keçirilməlidir.[^5]
+4.8. Böyük ərazilərdə (5 ha-dan çox olan) meşələrin irimiqyaslı qırılması fəaliyyəti üzrə layihələrə dair layihələrin “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada ətraf mühitə təsirinin qiymətləndirilməsi (ƏMTQ) sənədi hazırlanmalı və həmin sənədin dövlət ekoloji ekspertizası keçirilməlidir.[^6]
 V. Meşə qırma yaşı
 5.1. Meşə qırma yaşı meşələrin əhəmiyyətindən, məhsuldarlığından, yerinə yetirdiyi funksiyalardan, habelə orada bitən ağac cinslərinin bioloji xüsusiyyətlərindən asılı olaraq müəyyən edilir.
 5.2. Meşə qırma yaşı meşə quruluşu işləri aparılarkən və ya elmi tədqiqat işlərinin nəticəsi ilə əsaslandırılır.
@@ -110,7 +110,7 @@ yetişməkdə olan meşələr 121—160 yaşa qədər (VII—VIII yaş sinifi);
 yetişmiş meşələr 161—200 yaşa qədər (IX—X yaş sinifi);
 yaşı ötmüş meşələr 201 yaşdan yuxarı (XI və yuxarı).
 5.4. Meşəbərpa qırmaları sənaye əhəmiyyətli qırmalar olduğu üçün ancaq yetişmiş və yaşı ötmüş ağaclıqda aparılır.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 26 aprel tarixli 70 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 26 aprel tarixli 70 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Meşə fondunun dövlət uçotu göstəricilərinin
 SİYAHISI
 Meşə fondunun torpaq kateqoriyalarına və qoruyucu kateqoriyalara bölünməsi;
@@ -125,16 +125,25 @@ meşələrin doluluğa və bonitet siniflərinə bölünməsi;
 meşə fondunun hidromeliorasiya səciyyəsi;
 nəqliyyat yollarının səciyyəsi;
 meşə fondunun vəziyyətinin öyrənilməsi.
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 26 aprel tarixli 70 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+ | 3 nömrəli forma Bölmə 10
+Meşə fondunun vəziyyətinin öyrənilməsi Meşə təsərrüfatı müəssisəsi (MMS, meşə tingliyi, dövlət qoruğu və s.) ________________
+ |  |  | sahə hektarla
+Göstəricilər | Sətrin kodu | Cəmi | o cümlədən “Azərbmeşə’’ İstehsalat Birliyinin tabeliyində olan meşə fondu
+A | B | 1 | 2
+Direktor ______________ |  | Baş meşəbəyi ______________
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 1, maddə 49)
+1. 7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 1, maddə 49)
 2. 25 dekabr 2019-cu il tarixli 501 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 dekabr 2019-cu il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cı il, № 12, maddə 2082)
-12 yanvar 2024-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 78)
+3. 12 yanvar 2024-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 78)
+4. 1 oktyabr 2026-cı il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 12 yanvar 2024-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi Qaydası”nın 2-ci hissəsinin on ikinci abzasının ikinci cümləsində “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
-[^2]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya kecirilməsi Qaydası"nın 3-cü bəndində "Azərbmeşə" İstehsalat Birliyi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
-    Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi Qaydası"nın 3-cü bəndindən "Azərbaycan Respublikasının Dövlət Ekologiya və Təbiətdən İstifadəyə Nəzarət Komitəsi" sözləri çıxarılmışdır.
-[^3]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya kecirilməsi Qaydası"nın 5-ci bəndində "Azərbmeşə" İstehsalat Birliyi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
-    Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi Qaydası"nın 5-ci bəndindən "Azərbaycan Respublikasının Dövlət Ekologiya və Təbiətdən İstifadəyə Nəzarət Komitəsi" sözləri çıxarılmışdır.
-[^4]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya kecirilməsi Qaydası"nın 6-cı bəndində "Azərbmeşə" İstehsalat Birliyi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
-[^5]: 25 dekabr 2019-cu il tarixli 501 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Meşəqırma qaydaları”na yeni məzmunda 4.8-ci bənd əlavə edilmişdir.
+[^1]: 1 oktyabr 2026-cı il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi Qaydası”nın 2-ci hissəsinin onuncu abzasında “ocaqlarının” sözü “obyektlərinin” sözü ilə əvəz edilmişdir.
+[^2]: 12 yanvar 2024-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi Qaydası”nın 2-ci hissəsinin on ikinci abzasının ikinci cümləsində “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^3]: 7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya kecirilməsi Qaydası"nın 3-cü bəndində "Azərbmeşə" İstehsalat Birliyi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
+    7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi Qaydası"nın 3-cü bəndindən "Azərbaycan Respublikasının Dövlət Ekologiya və Təbiətdən İstifadəyə Nəzarət Komitəsi" sözləri çıxarılmışdır.
+[^4]: 7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya kecirilməsi Qaydası"nın 5-ci bəndində "Azərbmeşə" İstehsalat Birliyi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
+    7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya keçirilməsi Qaydası"nın 5-ci bəndindən "Azərbaycan Respublikasının Dövlət Ekologiya və Təbiətdən İstifadəyə Nəzarət Komitəsi" sözləri çıxarılmışdır.
+[^5]: 7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Meşələrin qoruyucu kateqoriyalara aid edilməsi, meşələrin bir qoruyucu kateqoriyadan başqa qoruyucu kateqoriyaya kecirilməsi Qaydası"nın 6-cı bəndində "Azərbmeşə" İstehsalat Birliyi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
+[^6]: 25 dekabr 2019-cu il tarixli 501 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Meşəqırma qaydaları”na yeni məzmunda 4.8-ci bənd əlavə edilmişdir.

@@ -1,7 +1,6 @@
-y lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
 Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələblər”in təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Uşaq hüquqları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 29 noyabr tarixli 78-VIIQD nömrəli Qanununun tətbiqi və “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 24 avqust tarixli 761 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 24 dekabr tarixli 262 nömrəli Fərmanının 2.1.1-ci yarımbəndinin və Azərbaycan Respublikası Prezidentinin 2020-ci il 27 noyabr tarixli 2306 nömrəli Sərəncamı ilə təsdiq edilmiş “Uşaqlara dair Strategiyanın həyata keçirilməsi üzrə 2020–2025-ci illər üçün Fəaliyyət Planı”nın 5.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Uşaq hüquqları haqqında” Azərbaycan Respublikasının 2026-cı il 3 mart tarixli 371-VIIQ nömrəli Qanununun və Azərbaycan Respublikası Prezidentinin 2020-ci il 27 noyabr tarixli 2306 nömrəli Sərəncamı ilə təsdiq edilmiş “Uşaqlara dair Strategiyanın həyata keçirilməsi üzrə 2020–2025-ci illər üçün Fəaliyyət Planı”nın 5.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:[^1]
 “Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələblər” təsdiq edilsin (əlavə olunur).
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
@@ -11,8 +10,8 @@ Bakı şəhəri, 10 mart 2025-ci il
 Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair
 TƏLƏBLƏR
 1. Ümumi müddəalar
-1.1. “Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələblər” (bundan sonra - Tələblər) “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun 29-1-ci maddəsinə uyğun olaraq hazırlanmışdır və dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələbləri müəyyən edir.
-1.2. Bu Tələblərdə dövlət və qeyri-dövlət uşaq müəssisələri (bundan sonra -müəssisə) dedikdə aşağıdakılar nəzərdə tutulur:
+1.1. “Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələblər” (bundan sonra – Tələblər) “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun 34-cü maddəsinə uyğun olaraq hazırlanmışdır və dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair tələbləri müəyyən edir.[^2]
+1.2. Bu Tələblərdə dövlət və qeyri-dövlət uşaq müəssisələri (bundan sonra –müəssisə) dedikdə aşağıdakılar nəzərdə tutulur:
 1.2.1. təhsil müəssisələri;
 1.2.2. sosial xidmət müəssisələri;
 1.2.3. açıq və qapalı tipli xüsusi təlim-tərbiyə müəssisələri;
@@ -124,3 +123,9 @@ TƏLƏBLƏR
 6.1.7. müəssisədə uşaqların yaşlarına uyğun dərs vəsaitləri, didaktik vəsaitlər, məktəb ləvazimatları, bədii ədəbiyyat və oyuncaqlarla təmin edilməsi;
 6.1.8. uşaqların asudə vaxtlarının səmərəli təşkili məqsədilə onların mədəni-maarifləndirici və əyləncəli tədbirlərə cəlb olunması;
 6.1.9. uşaqların qabiliyyət və istəklərinə uyğun ictimai, mədəni və idman fəaliyyətinə yönəldilməsi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 oktyabr 2026-cı il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 oktyabr 2026-cı il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə preambulada “Uşaq hüquqları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 29 noyabr tarixli 78-VIIQD nömrəli Qanununun tətbiqi və “Uşaq hüquqları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 24 avqust tarixli 761 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 24 dekabr tarixli 262 nömrəli Fərmanının 2.1.1-ci yarımbəndinin” sözləri “Uşaq hüquqları haqqında” Azərbaycan Respublikasının 2026-cı il 3 mart tarixli 371-VIIQ nömrəli Qanununun” sözləri ilə əvəz edilmişdir.
+[^2]: 1 oktyabr 2026-cı il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair Tələblər”in 1.1-ci bəndində “29-1-ci” sözləri “34-cü” sözləri ilə əvəz edilmişdir.

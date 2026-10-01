@@ -1,8 +1,8 @@
 “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanmasını tənzimləmək məqsədi ilə Kənd Təsərrüfatı Nazirliyinin aidiyyəti orqanlarla razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları" təsdiq edilsin (əlavə olunur).
-2. "Azərbaycan SSR yaşayış məntəqələrində əhalinin qeyri-məhsuldar ev heyvanları saxlamasını qaydaya salmaq haqqında" Azərbaycan SSR Nazirlər Sovetinin 1982-ci il 10 oktyabr tarixli 458 nömrəli qərarı qüvvədən düşmüş hesab edilsin.
+1. “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları” təsdiq edilsin (əlavə olunur).
+2. “Azərbaycan SSR yaşayış məntəqələrində əhalinin qeyri-məhsuldar ev heyvanları saxlamasını qaydaya salmaq haqqında” Azərbaycan SSR Nazirlər Sovetinin 1982-ci il 10 oktyabr tarixli 458 nömrəli qərarı qüvvədən düşmüş hesab edilsin.
 3. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 9 mart 2011-ci il
@@ -11,7 +11,7 @@ Bakı şəhəri, 9 mart 2011-ci il
 Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması
 QAYDALARI
 1. Ümumi müddəalar
-1.1. Bu Qaydalar yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının (bundan sonra - ev heyvanları) saxlanma şərtlərini, onların saxlanılmasına nəzarəti, heyvan sahibinin hüquq və vəzifələrini və digər qaydaları müəyyən edir.
+1.1. Bu Qaydalar yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının (bundan sonra – ev heyvanları) saxlanma şərtlərini, onların saxlanılmasına nəzarəti, heyvan sahibinin hüquq və vəzifələrini və digər qaydaları müəyyən edir.
 1.2. Ev heyvanları saxlayan şəxslər (bundan sonra - şəxslər) ərazinin epizootoloji sabitliyini və insanların sağlamlığını qorumağa borcludurlar.
 1.3. Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi (bundan sonra – Agentlik), dövlət sanitariya nəzarəti, daxili işlər və yerli icra hakimiyyəti orqanları şəxslərin bu Qaydalara əməl etmələrinə nəzarəti həyata keçirirlər.[^1]
 1.4. Şəxslərə məxsus ev heyvanlarının yoluxucu xəstəliklərə qarşı peyvəndlənmələrini, diaqnostik müayinələrini, digər baytarlıq-sanitariya tədbirlərini təşkil etmək məqsədi ilə onların Agentliyin regional bölməsində uçota alınmaları (identifikasiya olunması) insanların sağlamlığı və ərazinin epizootoloji sabitliyinin qorunması baxımından yerinə yetirilməsi vacib olan mühüm dövlət baytarlıq tədbiridir.[^2]
@@ -19,10 +19,10 @@ QAYDALARI
 1.6. Ev heyvanlarının müayinəsi, müalicəsi yalnız baytar həkimləri tərəfindən həyata keçirilir.
 2. Heyvanların saxlanması şərtləri
 2.1. Baytarlıq, sanitaiya-gigiyena, səs-küy və digər normaları pozmamaqla, şəhərdə və şəhərtipli qəsəbələrdə çoxmərtəbəli binaların ayrıca mənzillərində yaşayan hər bir ailəyə qonşulara narahatlıq yaratmamaq şərtilə bir it və iki pişik saxlamağa icazə verilir.
-2.2. Baytarlıq və dövlət sanitariya nəzarəti orqanların rəsmi razılığı əsasında "canlı təbiət" guşələrində, uşaqlar üçün sosial xidmət müəssisələrində, yay və qış idman-sağlamlıq ocaqlarında, sanatoriya-kurort müəssisələrində (istirahət evlərində, pansionatlarda və s.) ev heyvanlarını saxlamaq olar.[^3]
+2.2. Baytarlıq və dövlət sanitariya nəzarəti orqanların rəsmi razılığı əsasında “canlı təbiət” guşələrində, uşaqlar üçün sosial xidmət müəssisələrində, yay və qış idman-sağlamlıq obyektlərində, sanatoriya-kurort müəssisələrində (istirahət evlərində, pansionatlarda və s.) ev heyvanlarını saxlamaq olar.[^3]
 2.3. Şəhərdə və şəhərtipli qəsəbələrdə lazımi qaydada çəpərlənmiş və təcrid olunmuş ərazilərdə itlərin sərbəst gəzintisi təşkil edilə bilər.
 2.4. Təşkilatlarda, idarələrdə, müəssisələrdə gözətçi itlər yalnız xüsusi yerlərdə saxlanmalıdır.
-2.5. İri cins itlərin (senbernar, ovçarka, doq, boksyor, endelteryer, doberman-pinçer və s.) və digər heyvanların sahibləri mənzillərin, təşkilatların qapılarına it, yaxud vəhşi heyvan şəkilləri və "Təhlükəlidir" sözü yazılmış lövhələr vurmağa borcludurlar.
+2.5. İri cins itlərin (senbernar, ovçarka, doq, boksyor, endelteryer, doberman-pinçer və s.) və digər heyvanların sahibləri mənzillərin, təşkilatların qapılarına it, yaxud vəhşi heyvan şəkilləri və “Təhlükəlidir” sözü yazılmış lövhələr vurmağa borcludurlar.
 3. Ev heyvanı saxlayan şəxslərin hüquqları
 3.1. Heyvan sahibi ev heyvanlarının saxlanması ilə bağlı aşağıdakı hüquqlara malikdir:
 3.1.1. insanların sağlamlığının qorunması məqsədi ilə itləri ancaq kiçik cilovda, iri cins itləri isə cilovda və buruntaqda olmaqla ümumi məhəllələrdə və yaxud küçələrdə gəzdirmək;
@@ -61,7 +61,7 @@ QAYDALARI
 5.3. Ev heyvanları tərəfindən adamların dişlənməsi zamanı onlara dəyən ziyan və müalicə xərcləri heyvan sahibi tərəfindən ödənilməlidir.
 6. Heyvanlarla rəhmsiz rəftara görə məsuliyyət[^14]
 6.1. Heyvanlarla rəhmsiz rəftar edən, yəni onlara ağrı, əzab, işgəncə verilməsi, onların döyülməsi və döyüşdürülməsi nəticəsində onları şikəst və ya tələf edən, rəhmsiz rəftarı nümayişkaranə şəkildə, o cümlədən mediada nümayiş etdirilməklə törədən, belə rəftarı təbliğ edən və ya belə rəftara açıq çağırışlar edən və bu cür rəftarı özündə əks etdirən materialları kommersiya məqsədləri üçün istifadə edən şəxslər Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq məsuliyyətə cəlb olunurlar.[^15]
-6.2. Küçələrdə, bazarlarda, bağçalarda, bulvarda, çimərliklərdə, nəqliyyat vasitələrində və digər ictimai yerlərdə sahibsiz itlər, pişiklər, hətta cins itlər (xaltalı, jetonlu, buruntaqlı) sahibsiz heyvanlar saxlayan müəssisələr tərəfindən götürülməlidir. "Ev heyvanlarının mühafizəsi haqqında" Avropa Konvensiyasının tələblərinə uyğun olaraq, ixtisaslı mütəxəssislərin nəzarəti altında xüsusi vasitələrlə sahibsiz ev heyvanlarının ovlanması təşkil olunur.
+6.2. Küçələrdə, bazarlarda, bağçalarda, bulvarda, çimərliklərdə, nəqliyyat vasitələrində və digər ictimai yerlərdə sahibsiz itlər, pişiklər, hətta cins itlər (xaltalı, jetonlu, buruntaqlı) sahibsiz heyvanlar saxlayan müəssisələr tərəfindən götürülməlidir. “Ev heyvanlarının mühafizəsi haqqında” Avropa Konvensiyasının tələblərinə uyğun olaraq, ixtisaslı mütəxəssislərin nəzarəti altında xüsusi vasitələrlə sahibsiz ev heyvanlarının ovlanması təşkil olunur.
 6.3. Sahibsiz heyvanları qəbul edən təşkilat 5 gün müddətində cins heyvanın kimə məxsus olması təsdiq edildikdə (qeydiyyat vəsiqəsi, baytarlıq şəhadətnaməsi və s.), heyvanın sağlamlığına dair baytar həkiminin verdiyi müsbət rəydən sonra onu sahibinə qaytarmalıdır. [^16]
 6.4. Yoluxucu xəstəliklərə tutulmuş ev heyvanları (o cümlədən, sahibsiz heyvanlar) insan həyatı, yaxud ərazinin epizootoloji sabitliyi üçün təhlükə törətdikdə, baytar həkiminin rəyinə əsasən müəyyən edilmiş üsullarla öldürülərək məhv edilə bilər.
 7. Heyvanların saxlanması qaydalarının pozulmasına görə məsuliyyət
@@ -102,6 +102,7 @@ Dəfələrlə xəbərdarlıq edilməsinə baxmayaraq, müvafiq qaydaları mütə
 8. 30 oktyabr 2021-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 noyabr 2021-ci il, № 237, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1194)
 9. 12 yanvar 2024-cü il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 81)
 10. 04 iyul 2025-ci il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 07 iyul 2025-ci il, “Xalq” qəzeti, 26 iyul 2025-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 701)
+11. 1 oktyabr 2026-cı il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 sentyabr 2020-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 1.3-cü bənddə “Ərazi baytarlıq idarələri” sözləri “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi (bundan sonra – Agentlik)” sözləri ilə əvəz edilmişdir.
@@ -110,6 +111,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     21 sentyabr 2020-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 1.4-cü, 1.5-ci bəndlərdə və 5.1.6-cı yarımbənddə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin” sözləri “Agentliyin” sözü ilə əvəz edilmişdir.
 [^3]: 9 aprel 2020-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 2.2-ci bənddə “uşaq və yeniyetmə müəssisələrində” sözləri “uşaqlar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
     30 oktyabr 2021-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 2.2-ci, 4.6-cı bəndlərində və 8.1.4-cü yarımbəndində ismin müvafiq hallarında “sanitar-epidemioloji orqanlar” sözləri ismin müvafiq hallarında “dövlət sanitariya nəzarəti orqanları” sözləri ilə əvəz edilmişdir.
+    1 oktyabr 2026-cı il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 2.2-ci bəndində “ocaqlarında” sözü “obyektlərində” sözü ilə əvəz edilmişdir.
 [^4]: 04 iyul 2025-ci il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 4.1-ci bənddə “qəddar davranmamalı, onlara ağrı, yaxud zərər verməməli” sözləri “rəhmsiz rəftar etməməli, yəni onlara ağrı, əzab, işgəncə verilməsi, onların döyülməsi və döyüşdürülməsi nəticəsində onları şikəst və ya tələf etməməli, rəhmsiz rəftarı nümayişkaranə şəkildə, o cümlədən mediada nümayiş etdirilməklə törətməməli, belə rəftarı təbliğ etməməli və ya belə rəftara açıq çağırışlar etməməli və bu cür rəftarı özündə əks etdirən materialları kommersiya məqsədləri üçün istifadə etməməli” sözləri ilə əvəz edilmişdir.
 [^5]: 9 aprel 2020-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 4.4.3-cü yarımbənddə “uşaq müəssisələrində” sözləri “uşaqlar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
     12 yanvar 2024-cü il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının yaşayış məntəqələrində it, pişik və ya digər ev heyvanlarının saxlanması Qaydaları”nın 4.4.3-cü yarımbəndində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
