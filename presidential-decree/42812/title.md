@@ -61,6 +61,7 @@ Hökumət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 29.8. Azərbaycan Respublikası Mərkəzi Bankının İdarə Heyətinin sədri və onun birinci müavini;
 29.9. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin İdarə Heyətinin sədri;
 29.10. Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) İdarə Heyətinin sədri;
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu siyahının 29.10-cu bəndinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 29.10-1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin yanında Dövlət Dəniz və Liman Agentliyinin İdarə Heyətinin sədri;[^11]
 29.10-2. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyinin İdarə Heyətinin sədri;[^12]
 29.11. “Azərbaycan Beynəlxalq Bankı” Açıq Səhmdar Cəmiyyətinin İdarə Heyətinin sədri;
@@ -78,8 +79,10 @@ Hökumət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 29.23. “Azərsu” Açıq Səhmdar Cəmiyyətinin sədri;
 29.24. Azərbaycan Respublikasının Medianın İnkişafı Agentliyinin icraçı direktoru;[^15]
 29.25. Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondunun icraçı direktoru;
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu siyahının 29.25-ci bəndinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 29.26. Azərbaycan Respublikası Gənclər Fondunun icraçı direktoru;
 29.27. Azərbaycan Respublikası Ərazilərinin Bərpası və Yenidən Qurulması üzrə Agentliyin direktoru;[^16]
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu siyahının 29.28-ci bəndinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 29.28. Azərbaycan Respublikasının Minatəmizləmə Agentliyinin İdarə Heyətinin sədri;[^17]
 29.29. “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin İdarə Heyətinin sədri;
 29.30. “Bakı Metropoliteni” Qapalı Səhmdar Cəmiyyətinin sədri;
@@ -89,6 +92,7 @@ Hökumət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 30. Azərbaycan Respublikası Dövlət Mühafizə Xidmətinin baş idarə rəisləri.[^21]
 30-1. Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin baş idarə rəisləri. [^22]
 30-2. Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin baş idarə rəisləri.[^23]
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu siyahıya əlavə edilmiş 30-3–30-5-ci hissələr “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 31. Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin baş idarə rəisləri.
 32. Bakı Şəhər İcra Hakimiyyətinin başçısı, Bakı şəhər prokuroru, Bakı şəhər Baş Polis İdarəsinin rəisi.
 33. Yerli icra hakimiyyəti orqanlarının başçıları.
@@ -448,6 +452,7 @@ Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siya
 32. 28 iyul 2026-cı il tarixli 744 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2026-cı il, “Azərbaycan” qəzeti, 30 iyul 2026-cı il, № 134, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 666)
 33. 30 iyul 2026-cı il tarixli 746 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyul 2026-cı il, “Xalq” qəzeti, 31 iyul 2026-cı il, № 135, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, I kitab, maddə 668)
 34. 2 oktyabr 2026-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 oktyabr 2026-cı il, “Xalq” qəzeti, 3 oktyabr 2026-cı il, № 181)
+35. 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191) (Bu Fərman “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: [*] Bu siyahı yalnız Fərmanın əslinə əlavə olunur
