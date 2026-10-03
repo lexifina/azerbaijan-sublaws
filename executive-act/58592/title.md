@@ -26,7 +26,7 @@ Hesabat formasının kodu | Statistik vahidin identifikasiya (statistik) kodu | 
 20__/20__ tədris ilinin əvvəlinə
 I bölmə. Sağlamlıq imkanları məhdud şəxslər üçün xüsusi təhsil müəssisələri, xüsusi siniflər və inklüziv təhsil sinifləri
  | Sətrin №-si | Xüsusi təhsil müəssisələrinin sayı | Siniflər və sinif komplektlərinin sayı | Müəllimlərin sayı, nəfər | Təhsilalanların sayı, nəfər | onlardan:
-qızların sayı, nəfər | valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqların sayı, nəfər
+qızların sayı, nəfər | valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqların sayı, nəfər[^1]
 A | B | 1 | 2 | 3 | 4 | 5 | 6
 Nitq pozulmaları (ağır nitq pozuntuları, nitqin fonetik-fonematik ləngliyi, qeyri-iradi nitq pozuntusu və ayrı-ayrı səslərin tələffüz pozulmaları) olanlar üçün xüsusi təhsil müəssisələri üzrə | 01
 Eşitmə pozulmaları olanlar (eşitmə qabiliyyəti tam və qismən məhdud olanlar və eşitmə qabiliyyətini sonradan tam itirmiş şəxslər) üçün xüsusi təhsil müəssisələri üzrə | 02
@@ -117,7 +117,7 @@ GÖSTƏRİŞ
 “Sağlamlıq imkanları məhdud şəxslərin ümumi təhsili haqqında” 1-xüsusi ümumtəhsil №-li illik rəsmi stаtistikа hеsаbаtı Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin yerli bölmələri tərəfindən (əhatə etdikləri inzibati ərazi vahidlərinin hər biri üzrə ayrı-ayrılıqda) və Naxçıvan Muxtar Respublikasının şəhər (rayon) təhsil şöbələri, həmçinin xüsusi və inteqrasiya təlimli təhsil müəssisələri tərəfindən təqdim edilir.
 2. Hesabat formasının doldurulmasına dair izahat
 2.1. I bölmə. Sağlamlıq imkanları məhdud şəxslər üçün xüsusi təhsil müəssisələri, xüsusi siniflər və inklüziv təhsil sinifləri
-2.1.1. Bu bölmənin 1-ci sütunu üzrə sətirlərdə xüsusi təhsil müəssisələrinin, 2-ci sütunu üzrə sətirlərdə sinif və sinif komplektlərinin, 3-cü sütunu üzrə sətirlərdə müəllimlərin və 4-cü sütunu üzrə sətirlərdə təhsilalanların sayı haqqında məlumatlar qeyd olunur. 5-ci və 6-cı sütunlar üzrə sətirlərdə təhsilalanların sayından (4-cü sütundan) müvafiq olaraq qızların və valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqların sayı haqqında məlumatlar qeyd olunur.
+2.1.1. Bu bölmənin 1-ci sütunu üzrə sətirlərdə xüsusi təhsil müəssisələrinin, 2-ci sütunu üzrə sətirlərdə sinif və sinif komplektlərinin, 3-cü sütunu üzrə sətirlərdə müəllimlərin və 4-cü sütunu üzrə sətirlərdə təhsilalanların sayı haqqında məlumatlar qeyd olunur. 5-ci və 6-cı sütunlar üzrə sətirlərdə təhsilalanların sayından (4-cü sütundan) müvafiq olaraq qızların və valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqların sayı haqqında məlumatlar qeyd olunur. [^2]
 2.1.2. Hər bir sütun üzrə 10-cu sətrin məlumatları 01-ci, 02-ci və 04-09-cu sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 2.1.3. Hər bir sütun üzrə 11-ci sətirdə ümumi saydan (10-cu sətirdən) internat tipli müəssisələrə dair, 12-ci sətirdə isə onlardan kənd yerlərində yerləşənlərə dair məlumatlar qeyd olunur.
 2.1.4. 1-ci sütun istisna olmaqla hər bir sütun üzrə 13-cü sətirdə ümumi təyinatlı internat tipli ümumtəhsil məktəbi, inteqrasiya təlimli internat tipli ümumtəhsil məktəbi və inteqrasiya təlimli ümumtəhsil məktəbində sağlamlıq imkanları məhdud şəxslər üçün təşkil olunmuş xüsusi siniflərə dair, 14-cü sətirdə isə onlardan kənd yerlərində yerləşənlərə dair məlumatlar qeyd olunur.
@@ -128,3 +128,9 @@ GÖSTƏRİŞ
 2.2.3. Hər bir sütun üzrə 16-cı sətrin məlumatları 01-15-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 2.3. III bölmə. Maddi-texniki baza
 Bu bölmədə xüsusi təhsil müəssisələrinin maddi-texniki bazası haqqında məlumatlar öz əksini tapır. Əgər 08-12-ci və 15-ci sətirlərdəki göstəricilər mövcuddursa “1”, əks halda “0” zəqəmi qeyd olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə Əlavə 1 – “Sağlamlıq imkanları məhdud şəxslərin ümumi təhsili haqqında” 1-xüsusi ümumtəhsil №-li illik rəsmi statistika hesabatı formasının “I bölmə. Sağlamlıq imkanları məhdud şəxslər üçün xüsusi təhsil müəssisələri, xüsusi siniflər və inklüziv təhsil sinifləri” cədvəlinin 6-cı sütununun adından “valideynlərini itirmiş və” sözləri çıxarılmışdır.
+[^2]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə Əlavə 2 – “Sağlamlıq imkanları məhdud şəxslərin ümumi təhsili haqqında” 1-xüsusi ümumtəhsil №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2.1.1-ci yarımbəndindən “valideynlərini itirmiş və” sözləri çıxarılmışdır.

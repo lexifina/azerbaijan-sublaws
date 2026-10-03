@@ -53,7 +53,7 @@ peşə təhsili müəssisələrinə qəbul olunanlar (yataqxana ilə təmin olun
 ümumi təhsil müəssisələrinə qəbul olunanlar (yataqxana ilə təmin olunduqda) | 12
 IV bölmə. Sosial xidmət göstərilən uşaqların yaş tərkibinə görə bölgüsü (hesabat ilinin sonuna tamam olmuş yaşlar üzrə)
 nəfər
-Göstəricinin adı | Sətrin kodu | Sosial xidmət göstərilən uşaqların sayı | o cümlədən: | Sosial xidmət göstərilən uşaqların sayından valideynlərini itirmiş uşaqların sayı (1-ci və 2-ci sütunlardan)
+Göstəricinin adı | Sətrin kodu | Sosial xidmət göstərilən uşaqların sayı | o cümlədən: | Sosial xidmət göstərilən uşaqların sayından hər iki valideyni vəfat etmiş uşaqların sayı (1-ci və 2-ci sütunlardan)[^1]
 təhsil alanlar | təhsil almayanlar
 cəmi | onlardan qızlar | cəmi | onlardan qızlar | cəmi | onlardan qızlar | cəmi | onlardan qızlar
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
@@ -97,7 +97,7 @@ GÖSTƏRİŞ
 2.3.3. 01-ci və 02-ci sətirlərin məlumatlarının cəmi ilə 03-cü sətrin məlumatlarının fərqi 2-ci bölmənin 03-cü sətrinin məlumatlarına bərabər olmalıdır.
 2.3.4. 03-cü sətrin məlumatı 04-12-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 2.4. IV bölmə. Sosial xidmət göstərilən uşaqların yaş tərkibinə görə bölgüsü (hesabat ilinin sonuna tamam olmuş yaşlar üzrə)
-2.4.1. Bu bölmənin 1-ci və 2-ci sütunları üzrə sətirlərdə müvafiq olaraq sosial xidmət göstərilən uşaqların cəmi və onlardan qızların sayı, 3-cü və 4-cü sütunları üzrə sətirlərdə müvafiq olaraq təhsil alan uşaqların cəmi və onlardan qızların sayı, 5-ci və 6-cı sütunları üzrə sətirlərdə müvafiq olaraq təhsil almayan uşaqların cəmi və onlardan qızların sayı, 7-ci və 8-ci sütunları üzrə sətirlərdə isə sosial xidmət göstərilən uşaqların ümumi sayından müvafiq olaraq valideynlərini itirmiş uşaqların cəmi və onlardan qızların sayı qeyd olunur.
+2.4.1. Bu bölmənin 1-ci və 2-ci sütunları üzrə sətirlərdə müvafiq olaraq sosial xidmət göstərilən uşaqların cəmi və onlardan qızların sayı, 3-cü və 4-cü sütunları üzrə sətirlərdə müvafiq olaraq təhsil alan uşaqların cəmi və onlardan qızların sayı, 5-ci və 6-cı sütunları üzrə sətirlərdə müvafiq olaraq təhsil almayan uşaqların cəmi və onlardan qızların sayı, 7-ci və 8-ci sütunları üzrə sətirlərdə isə sosial xidmət göstərilən uşaqların ümumi sayından müvafiq olaraq hər iki valideyni vəfat etmiş uşaqların cəmi və onlardan qızların sayı qeyd olunur. [^2]
 2.4.2. Bütün sütunlar üzrə 02-18-ci sətirlərin məlumatlarının cəmi 01-ci sətrin məlumatlarına bərabər olmalıdır.
 2.4.3. 1-ci sütunun hər bir sətri üzrə məlumatlar 3-cü və 5-ci sütunlar üzrə müvafiq sətirlərin məlumatlarının, 2-ci sütunun hər bir sətri üzrə məlumatlar isə 4-cü və 6-cı sütunlar üzrə müvafiq sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 2.4.4. 1-ci və 2-ci sütunlar üzrə 01-ci sətrin məlumatları 2-ci bölmənin müvafiq olaraq 03-cü və 04-cü sətrinin məlumatlarına bərabər olmalıdır.
@@ -107,3 +107,9 @@ GÖSTƏRİŞ
 2.5.3. Bütün sütunlar üzrə 02-11-ci sətirlərin məlumatlarının cəmi 01-ci sətrin məlumatlarına bərabər olmalıdır.
 2.6. VI Bölmə. Maddi-texniki baza və İKT avadanlığından istifadə
 Bu bölmədə uşaq evləri və ailə tipli kiçik qrup evləri sosial xidmət müəssisələrinin maddi-texniki bazası və uşaqların İKT avadanlığından istifadəsi haqqında məlumatlar öz əksini tapır. Əgər 10-15-ci sətirlərdəki göstəricilər mövcuddursa “1”, əks halda “0” rəqəmi qeyd olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə Əlavə 1 – “Uşaq evləri və ailə tipli kiçik qrup evləri sosial xidmət müəssisələrinin fəaliyyəti haqqında” 1-uşaq evi №-li illik rəsmi statistika hesabatı formasının “IV bölmə. Sosial xidmət göstərilən uşaqların yaş tərkibinə görə bölgüsü (hesabat ilinin sonuna tamam olmuş yaşlar üzrə)” cədvəlinin 7-ci və 8-ci altsütunlardan ibarət “Sosial xidmət göstərilən uşaqların sayından valideynlərini itirmiş uşaqların sayı (1-ci və 2-ci sütunlardan)” sütununun adında “valideynlərini itirmiş” sözləri “hər iki valideyni vəfat etmiş” sözləri ilə əvəz edilmişdir.
+[^2]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə Əlavə 2 – “Uşaq evləri və ailə tipli kiçik qrup evləri sosial xidmət müəssisələrinin fəaliyyəti haqqında” 1-uşaq evi №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2.4.1-ci yarımbəndində “valideynlərini itirmiş” sözləri “hər iki valideyni vəfat etmiş” sözləri ilə əvəz edilmişdir.

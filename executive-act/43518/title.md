@@ -39,7 +39,7 @@ Yekun (01-ci və 02-ci sətirlərin cəmi) | 03
 ödənişli əsaslarla təhsil alanlar | 04
 onlardan təhsil haqqından azad olunanlar | 05
 əlilliyi olan şəxslər | 06
-valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşaqlar | 07
+valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşaqlar[^1] | 07
 əcnəbilər və vətəndaşlığı olmayan şəxslər | 08
 ... davamı
  | Sətrin №-si, ixtisasın kodu | İlin sonuna tələbələrin sayı | o cümlədən:
@@ -274,7 +274,7 @@ XI bölmə. Yataqxana ilə təminat, nəfər
 А | B | 1 | 2
 Yataqxanaya ehtiyacı olan tələbələrin sayı | 01
 onlardan yataqxanalarda yaşayanlar | 02
-XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər[^1]
+XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər[^2]
 İqtisadi rayonlar və inzibati ərazi vahidləri | Sətrin №-si | Qəbul olunub | o cümlədən: | İlin sonuna tələbələrin sayı
 ümumi orta təhsili olanlar | tam orta təhsili olanlar | peşə təhsili olanlar | orta ixtisas təhsili olanlar | ali təhsili olanlar
 cəmi | qadın | cəmi | qadın | cari ildə təhsilini bitirmiş | cəmi | qadın | cari ildə təhsilini bitirmiş | cəmi | qadın | cəmi | qadın | cəmi | qadın | cəmi | qadın
@@ -314,7 +314,7 @@ Qobustan rayonu | 19
 Şamaxı rayonu | 20
 Gəncə-Daşkəsən iqtisadi rayonu | 21
 Gəncə şəhəri | 22
-Kəpəz rayonu[^2] | 22.1
+Kəpəz rayonu[^3] | 22.1
 Nizami rayonu | 22.2
 Naftalan şəhəri | 23
 Daşkəsən rayonu | 24
@@ -325,7 +325,7 @@ Qarabağ iqtisadi rayonu | 28
 Xankəndi şəhəri | 29
 Ağcabədi rayonu | 30
 Ağdam rayonu | 31
-Ağdərə rayonu[^3] | 31-1
+Ağdərə rayonu[^4] | 31-1
 Bərdə rayonu | 32
 Füzuli rayonu | 33
 Xocalı rayonu | 34
@@ -424,16 +424,18 @@ Bu bölmədə peşə təhsili müəssisələrinin maddi-texniki bazası və təl
 Əgər 10-cu, 11-ci, 14-cü, 15-ci, 17-ci, 18-ci və 19-cu sətirlərdəki göstəricilər mövcuddursa “1”, əks halda “0” rəqəmi qeyd olunur.
 XI bölmə. Yataqxana ilə təminat
 1-ci və 2-ci sütunlar üzrə sətirlərdə müvafiq olaraq yаtаqхаnаyа еhtiyаcı оlаn tələbələrin sаyı və onlardan yataqxanalarda yaşayanlar haqqında məlumat göstərilir. 1-ci sütunun hər bir sətri üzrə tələbələrin cəmi sayı, 2-ci sütunun hər bir sətri üzrə isə onlardan ailəli olanların sayı qeyd olunur.
-XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü[^4]
+XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü[^5]
 1-16-cı sütunlar üzrə sətirlərdə hesabat ilində peşə təhsili müəssisələrinə qəbul olunan tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü haqqında məlumatlar göstərilir. 1-ci sütunun hər bir sətri üzrə məlumatlar 3-cü, 7-ci, 11-ci, 13-cü və 15-ci sütunlar üzrə müvafiq sətirlərin məlumatlarının, 2-ci sütunun hər bir sətri üzrə məlumatlar isə 4-cü, 8-ci, 12-ci, 14-cü və 16-cı sütunlar üzrə müvafiq sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 17-ci və 18-ci sütunlar üzrə sətirlərdə hesabat ilinin sonuna peşə təhsili müəssisələrində təhsil alan tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü haqqında məlumatlar göstərilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
 2. 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il)
 3. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
+4. 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının XII bölməsi yeni redaksiyada verilmişdir.
+[^1]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə Əlavə 1 – “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının “I bölmə. Peşə təhsili müəssisələrinə qəbul olunanlar, bitirənlər və təhsil alan tələbələr, nəfər” cədvəlinin 07-ci sətirlərindən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.
+[^2]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının XII bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü, nəfər
      | Sətrin №-si | Qəbul olunub | o cümlədən: | İlin sonuna tələbələrin sayı
@@ -550,6 +552,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Kəngərli rayonu | 95
     Şahbuz rayonu | 96
     Sədərək rayonu | 97
-[^2]: 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının “XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər” cədvəlindən 22.1-ci və 22.2-ci sətirlər çıxarılmışdır.
-[^3]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə “XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər” bölməsi üzrə cədvələ 31-ci sətirdən sonra “Ağdərə rayonu” məzmununda 31-1-ci sətir əlavə edilmişdir.
-[^4]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü” bölməsinin adında, birinci hissəsinin birinci cümləsində və ikinci hissəsində “rayon və şəhərlər” sözləri “iqtisadi rayonlar və inzibati ərazi vahidləri” sözləri ilə əvəz edilmişdir.
+[^3]: 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının “XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər” cədvəlindən 22.1-ci və 22.2-ci sətirlər çıxarılmışdır.
+[^4]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə “XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər” bölməsi üzrə cədvələ 31-ci sətirdən sonra “Ağdərə rayonu” məzmununda 31-1-ci sətir əlavə edilmişdir.
+[^5]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü” bölməsinin adında, birinci hissəsinin birinci cümləsində və ikinci hissəsində “rayon və şəhərlər” sözləri “iqtisadi rayonlar və inzibati ərazi vahidləri” sözləri ilə əvəz edilmişdir.

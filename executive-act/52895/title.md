@@ -29,7 +29,7 @@ o cümlədən ixtisaslar üzrə:
 01-ci sətirdən: ödənişli əsaslarla təhsil alanlar | 03
 onlardan təhsil haqqı ödənişindən azad olunanlar | 04 | X
 əlilliyi olan şəxslər | 05 | X
-valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşaqlar (onların arasından olan şəxslər) | 06
+valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşaqlar (onların arasından olan şəxslər) [^1] | 06
 şəhid ailəsinin üzvləri | 07
 1) Kurslara bərpa olunanlar istisna olmaqla
 ... davamı
@@ -221,7 +221,7 @@ Qarabağ iqtisadi rayonu - cəmi | 40
 o cümlədən: Xankəndi şəhəri | 41
 Ağcabədi rayonu | 42
 Ağdam rayonu | 43
-Ağdərə rayonu[^1] | 43-1
+Ağdərə rayonu[^2] | 43-1
 Bərdə rayonu | 44
 Füzuli rayonu | 45
 Xocalı rayonu | 46
@@ -317,6 +317,8 @@ Bu bölmədə tələbələrin yаtаqхаnа ilə təminatına dair məlumatlar 
 2.11.3. 3-cü sütun üzrə sətirlərdə ali təhsil müəssisələrinə qəbul olunanlardan tam оrtа təhsili, 7-ci sütun üzrə sətirlərdə peşə təhsili, 9-cu sütun üzrə sətirlərdə orta ixtisas təhsili, 11-ci sütun üzrə sətirlərdə isə аli təhsili оlаnlаrın sаyı haqqında məlumatlar göstərilir. 5-ci və 6-cı sütunlar üzrə sətirlərdə cari ildə ümumi təhsil müəssisəsini bitirərək ali təhsil müəssisələrinə qəbul olmuş tələbələrin sаyı haqqında məlumat ümumi təhsil müəssisələrinin yerləşdikləri şəhər və rayonlar üzrə tərtib olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
+2. 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi haqqında” 1-ali təhsil (bakalavriat) №-li illik rəsmi statistika hesabatı formasının “XI bölmə. Cari ilin 1 oktyabr vəziyyətinə tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü” bölməsi üzrə cədvələ 43-cü sətirdən sonra “Ağdərə rayonu” məzmununda 43-1-ci sətir əlavə edilmişdir.
+[^1]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə Əlavə 1 – “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi haqqında” 1-ali təhsil (bakalavriat) №-li illik rəsmi statistika hesabatı formasının “I bölmə. Cari ilin 1 oktyabr vəziyyətinə tələbələrin kurslar və ixtisaslar üzrə bölgüsü” cədvəlinin 06-cı sətirlərindən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.
+[^2]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi haqqında” 1-ali təhsil (bakalavriat) №-li illik rəsmi statistika hesabatı formasının “XI bölmə. Cari ilin 1 oktyabr vəziyyətinə tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü” bölməsi üzrə cədvələ 43-cü sətirdən sonra “Ağdərə rayonu” məzmununda 43-1-ci sətir əlavə edilmişdir.

@@ -25,7 +25,7 @@ o cümlədən ixtisaslar üzrə:
 Əcnəbi və vətəndaşlığı olmayan şəxslər, cəmi | 02
 o cümlədən ixtisaslar üzrə:
 01-ci sətirdən: əlilliyi olan şəxslər | 03
-valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşaqlar (onların arasından olan şəxslər) | 04
+valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşaqlar (onların arasından olan şəxslər) [^1] | 04
 şəhid ailəsinin üzvləri | 05
 II bölmə. Fəlsəfə doktoru proqramı üzrə doktorantların yaş tərkibinə görə bölgüsü (hesabat ilinin sonuna tamam olmuş yaşlar üzrə)
 nəfər
@@ -142,3 +142,8 @@ Hesabat formasının VIII bölməsində fəlsəfə doktoru və elmlər doktoru e
 2.9. IX bölmə. Fəlsəfə doktoru və elmlər doktoru proqramı üzrə əcnəbi və vətəndaşlığı olmayan şəxslərin ölkələr üzrə bölgüsü
 2.9.1. Hesabat formasının IX bölməsində fəlsəfə doktoru və elmlər doktoru proqramı üzrə əcnəbi və vətəndaşlığı olmayan şəxslər haqqında məlumatlar qeyd olunur. 1-ci və 2-ci sütunlar üzrə 01-ci sətrin məlumatları 1-ci bölmənin müvafiq olaraq 1-ci və 3-cü sütunları üzrə 02-ci sətrin, 3-cü və 4-cü sütunlar üzrə 01-ci sətrin məlumatları 1-ci bölmənin müvafiq olaraq 4-cü və 6-cı sütunları üzrə 02-ci sətrin, 5-ci, 6-cı və 7-ci sütunlar üzrə 01-ci sətrin məlumatları isə 1-ci bölmənin müvafiq olaraq 7-ci, 8-ci və 9-cu sütunları üzrə 02-ci sətrin məlumatlarına bərabər olmalıdır.
 2.9.2. Hesabat formasının həmin bölməsində 1-ci və 2-ci sütunlar üzrə 02-ci sətrin məlumatları 5-ci bölmənin müvafiq olaraq 1-ci və 3-cü sütunları üzrə 02-ci sətrin, 3-cü və 4-cü sütunlar üzrə 02-ci sətrin məlumatları 5-ci bölmənin müvafiq olaraq 4-cü və 6-cı sütunları üzrə 02-ci sətrin, 5-ci, 6-cı və 7-ci sütunlar üzrə 02-ci sətrin məlumatları isə 5-ci bölmənin müvafiq olaraq 7-ci, 8-ci və 9-cu sütunları üzrə 02-ci sətrin məlumatlarına bərabər olmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə Əlavə 1 – “Ali təhsilin doktorantura (adyunktura) səviyyəsi haqqında” 1-doktorantura №-li illik rəsmi statistika hesabatı formasının “I bölmə. Fəlsəfə doktoru proqramı üzrə qəbul olunanların, təhsil alanların və buraxılanların ixtisaslar üzrə bölgüsü” cədvəlinin 04-cü sətrindən “valideynlərini itirmiş və ya” sözləri çıxarılmışdır.

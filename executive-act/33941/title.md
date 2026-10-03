@@ -7,12 +7,12 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Xidmət statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1. “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair gцstəriş (əlavə olunur).
-2. Qərar qəbul edildiyi gündən üз gün keзənədək Dцvlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dцvlət Reyestrinə daxil edilməsi üзün Azərbaycan Respublikasının Ədliyyə Nazirliyinə gцndərilsin.
-3. Gцstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Dцvlət Statistika Komitəsinin 2009-cu il 14 avqust tarixli 29/5 №-li sərəncamı ilə təsdiq edilmiş “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair metodoloji izahlar ləğv edilsin.
+1.2. “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+2. Qərar qəbul edildiyi gündən üç gün keçənədək Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Dövlət Statistika Komitəsinin 2009-cu il 14 avqust tarixli 29/5 №-li sərəncamı ilə təsdiq edilmiş “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair metodoloji izahlar ləğv edilsin.
 4. Xidmət statistikası şöbəsinə (E.Hacıya) tapşırılsın:
-- təsdiq olunmuş rəsmi statistika hesabatı formasının və onun doldurulmasına dair gцstərişin yerli statistika orqanlarına зatdırılmasını təmin etsin;
-- rəsmi statistika hesabatının müəyyənləşdirilmiş qaydada və vaxtda toplanıb işlənməsinə nəzarəti həyata keзirsin.
+- təsdiq olunmuş rəsmi statistika hesabatı formasının və onun doldurulmasına dair göstərişin yerli statistika orqanlarına çatdırılmasını təmin etsin;
+- rəsmi statistika hesabatının müəyyənləşdirilmiş qaydada və vaxtda toplanıb işlənməsinə nəzarəti həyata keçirsin.
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə olunsun.
 Sədr Arif Vəliyev
 / “Təsdiq edilmişdir” / Azərbaycan Respublikası / Dövlət Statistika Komitəsi / Qərar № 85/9 / 20 noyabr 2012-ci il / Sədr / ________________ / A.Vəliyev / 1-səhiyyə №-li forma illik
@@ -61,7 +61,7 @@ Körpələr evi | 6
 Körpələr evinin sayı | 6.1
 onlarda çarpayıların sayı | 6.2
 onlarda uşaqların sayı ,nəfər | 6.3
-o cümlədən, valideynlərini itirmiş uşaqların sayı[^2] | 6.3.1
+o cümlədən, hər iki valideyni vəfat etmiş uşaqların sayı[^2] | 6.3.1
 Stomatoloji xidmət | 7
 Müstəqil stomatoloji poliklinikaların sayı | 7.1
 Stomatoloji şöbəsi (kabineti) olan müalicə müəssisələrinin sayı | 7.2
@@ -138,8 +138,7 @@ Hesabatın tərtib olunmasına sərf edilən vaxt ________ (adam-saat) _________
  | Sədr
  | ________________
  | A.Vəliyev
-1– Səhiyyə №-li
-“Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” illik rəsmi statistika hesabatı formasının doldurulmasına dair
+“Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-Səhiyyə №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair
 GÖSTƏRİŞ
 Hesabat forması üzrə məlumatlar tibb müəssisələri olan nazirliklər, dövlət komitələri və xidmətləri, publik hüquqi şəxslər, səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətləri tərəfindən mart ayının 5-dək Azərbaycan Respublikasının Səhiyyə Nazirliyinə, Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən isə hesabat forması üzrə ümumiləşdirilmiş məlumatlar mart ayının 31-dək Azərbaycan Respublikasının Dövlət Statistika Komitəsinə və ya elektron formada Komitənin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir.[^6]
 1-Səhiyyə №-li illik rəsmi statistika hesabatı formasının I bölməsinin 1.1-1.4 sətirlərdə əhaliyə göstərilən stasionar yardım haqqında məlumatlar qeyd olunur.
@@ -153,7 +152,7 @@ Bu bölmənin 2.7 sətrində müstəqil və eyni zamanda xəstəxana ilə birlə
 3.1-3.2 sətirlərində kənd tibb məntəqələrinin və onlarda olan çarpayıların sayı qeyd olunur.
 4 sətirdə müstəqil sanitar-epidemioloji stansiyaların sayı və xəstəxanalarda olan sanitar epidemioloji şöbələrin sayı qeyd edilir.
 5.1-5.4 sətirlərində müstəqil, eyni zamanda tibbi müəssisələrin tərkibində olan təcili tibbi yardım stansiyalarının (şöbələrin) sayı, həmçinin çağırışların və tibbi yardım göstərilən şəxslərin sayı qeyd olunur.
-6.1-6.3 sətirlərində körpələr evlərinin sayı, eləcə də onlarda olan yerlərin, uşaqların, o cümlədən valideynlərini itirmiş uşaqların sayı qeyd edilir.[^7]
+6.1-6.3 sətirlərində körpələr evlərinin sayı, eləcə də onlarda olan yerlərin, uşaqların, o cümlədən hər iki valideyni vəfat etmiş uşaqların sayı qeyd edilir.[^7]
 7.1-7.5 sətirlərində müstəqil, eyni zamanda tibbi-profilaktik müəssisələrin tərkibinə daxil olan stomatoloji poliklinikaların sayı, həmçinin diş-protez şöbələrinin (kabinetlərin) və protez almış şəxslərin sayı qeyd edilir.
 8.1-8.2. sətirləri üzrə tibbi kadrlar barədə məlumatlar göstərilir.
 I bölmənin 8.1 sətrində və II bölmənin 1 sətrində həkimlərin (fiziki şəxslərin) ilin axırına ümumi sayı qeyd edilir.
@@ -181,12 +180,14 @@ V bölmə üzrə məlumatlar tibb müəssisələrinin yerləşdikləri müvafiq 
 2. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
 3. 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il)
 4. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
+5. 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri, “hesabat@azstat.org” sözləri “hesabat@stat.gov.az” sözləri ilə əvəz edilmişdir, birinci halda “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilsin, “rayon (şəhər) və kodu” və “kənd (küçə) və kodu” sözləri çıxarılmışdır, təqdimetmə qaydalarını əks etdirən hissəsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Müalicə-profilaktika müəssisələri olan nazirlik, təşkilat və idarələr mart ayının 5-dən gec olmayaraq Dövlət Statistika Komitəsinin BHM-nə və ya elektron hesabatı(məlumatı) www.azstat.org internet səhifəsində real-vaxt rejimində təqdim etməlidirlər;
 [^2]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “I bölmə. Tibb müəssisələrinin şəbəkəsi” cədvəlinin 6.3.1-ci sətrində “yetimlərin” sözü “valideynlərini itirmiş uşaqların” sözləri ilə əvəz edilmişdir.
+    10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının “I bölmə. Tibb müəssisələrinin şəbəkəsi” cədvəlinin 6.3.1-ci sətrində “valideynlərini itirmiş” sözləri “hər iki valideyni vəfat etmiş” sözləri ilə əvəz edilmişdir.
 [^3]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Bölmə V. Ölkənin iqtisadi və inzibati rayon və şəhərləri üzrə səhiyyənin əsas göstəriciləri” cədvəlinin 13-cü sətrindən sonra “Pirallahı rayonu” məzmununda 13-1-ci sətir əlavə edilmişdir, 17-ci, 19-cu və 77-ci sətirlərində “şəhər ə/d” sözləri “şəhəri” sözü ilə, 29-cu sətrində “şəhər ə/v” sözləri “şəhəri” sözü ilə, 34-cü, 39-cu və 58-ci sətirlərində “rayonu” sözü “şəhəri” sözü ilə əvəz edilmişdir, 89-cu sətrində “ə/d” sözü çıxarılmışdır.
     8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının V bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
@@ -313,6 +314,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     1-Səhiyyə №-li “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” illik rəsmi statistika hesabatı formasını mart ayının 5-dən gec olmayaraq müalicə-profilaktika müəssisələrinə malik olan nazirliklər, təşkilat və idarələr təqdim edirlər.
 [^7]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in on üçüncü hissəsində “və yetimlərin” sözləri “, o cümlədən valideynlərini itirmiş uşaqların” sözləri ilə əvəz edilmişdir.
+    10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in on üçüncü hissəsində “valideynlərini itirmiş” sözləri “hər iki valideyni vəfat etmiş” sözləri ilə əvəz edilmişdir.
 [^8]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in otuz beşinci hissə yeni redaksiyada deyilirdi.
     əvvəlki redaksiyada deyilirdi:
     V bölmə nazirliklər, baş idarələr və s. tərəfindən tabeliyindəki müəssisələrin yerləşdiyi rayon göstərilməklə doldurulur.

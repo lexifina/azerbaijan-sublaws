@@ -26,8 +26,7 @@ kəndin (küçənin) adı və kodu
 Hesabat formasının kodu | Statistik vahidin identifikasiya (statistik) kodu[^2] | VÖEN |  | Təqdim edirlər: Azərbaycan Respublikasının Səhiyyə Nazirliyi mart ayının 31-dək Azərbaycan Respublikasının Dövlət Statistika Komitəsinə və ya elektron formada Komitənin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edir.[^3]
 03112221
 20___ il üçün
-İnsanın immunçatışmazlığı virusuna (İİV) yoluxmuş
-və qazanılmış immunçatışmazlıq sindromu (QİÇS) xəstələri haqqında
+İnsanın immunçatışmazlığı virusuna (İİV) yoluxmuş və qazanılmış immunçatışmazlıq sindromu (QİÇS) xəstələri haqqında
 1000 | Hesabat dövründə ilk dəfə təyin olunmuş diaqnozla xəstələrin sayı
 Sıra sayı | Xəstəliyin adı | Xəstəliklərin Beynəlxalq Təsnifatı XBT) -10 üzrə kodlar | Xəstələr | Ölənlər
 Cəmi | onlardan | Cəmi | onlardan ölkə vətəndaşları | o cümlədən 15-49 yaşda
@@ -61,7 +60,7 @@ A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
 9 | Antiretrovirus (ARV) terapiyaya cəlb olunanlar
 10 | onlardan: müalicəni davam etdirənlər
 1002 İİV-na görə testindən keçənlərin sayı 1 __________ , onlardan hamilə qadınlar 2 __________,
-o cümlədən 15-24 yaşda (2-ci sütundan) 3 __________; İİV-infeksiyasından valideynlərini itirmiş uşaqların sayı 4 __________.
+o cümlədən 15-24 yaşda (2-ci sütundan) 3 __________; İİV-infeksiyasından hər iki valideyni vəfat etmiş uşaqların sayı 4 __________.[^4]
 2000 | Hesabat dövrünün sonuna kumulyativ say
 Sıra sayı | Xəstəliyin adı | Xəstəliklərin Beynəlxalq Təsnifatı (XBT) -10 üzrə kodlar | Xəstələr | Ölənlər
 Cəmi | onlardan | Cəmi | onlardan ölkə vətəndaşları | o cümlədən 15-49 yaşda
@@ -80,7 +79,7 @@ A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13
 10 | onlardan: müalicəni davam etdirənlər
 2001 | Hesabat dövrünün sonuna kumulyativ saydan qadınlar
 Sıra sayı | Xəstəliyin adı | Xəstəliklərin Beynəlxalq Təsnifatı (XBT) -10 üzrə kodlar | Xəstələr | Ölənlər
-Cəmi | onlardan ölkə vətəndaşları | onlardan hamilə qadınlar | Cəmi | onlardan ölkə vətən-daşları | o cümlədən 15-49 yaşda | o cümlədən 15-24 yaşda olan hamilə qadınlar
+Cəmi | onlardan ölkə vətəndaşları | onlardan hamilə qadınlar | Cəmi | onlardan ölkə vətəndaşları | o cümlədən 15-49 yaşda | o cümlədən 15-24 yaşda olan hamilə qadınlar
 cəmi | o cümlədən | cəmi | o cümlədən 15-24 yaşda
 14 yaşda | 15-29 yaşda | 30-49 yaşda
 A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
@@ -96,7 +95,7 @@ A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
 10 | onlardan: müalicəni davam etdirənlər
 2002 İİV testindən keçmiş insanların sayı 1__________ , onlardan hamilə qadınlar 2 __________,
 o cümlədən 15-24 yaşda (2-ci sütundan) 3 __________;
-İİV-infeksiyasından valideynlərini itirmiş uşaqların sayı 4 __________.
+İİV-infeksiyasından hər iki valideyni vəfat etmiş uşaqların sayı 4 __________.
 _______________________________________ ___________________________
 İcraçının vəzifəsi, soyadı, tel. nömrəsi Rəhbərin soyadı, imzası
 “___” ____________ 20_____ il
@@ -472,6 +471,7 @@ _____________________________________ _________________________
 “___” ____________ 20_____ il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il)
+10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə 1.1-ci bəndində “yeni” sözü çıxarılmışdır.
@@ -480,3 +480,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     1. Respublika Qazanılmış İmmunçatışmazlıği Sindromu ilə Mübarizə Mərkəzi Azərbaycan Respublikası Səhiyyə Nazirliyinin İnformatika və Statistika İdarəsinə, müəyyən olunmuş vaxtda.
     2. Azərbaycan Respublikasının Səhiyyə Nazirliyi mart ayının 31-dək Azərbaycan Respublikasının Dövlət Statistika Komitəsinə.
+[^4]: 10 sentyabr 2026-cı il tarixli 3-34/3-2-22/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202609103222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 oktyabr 2026-cı il) ilə “İnsanın immunçatışmazlığı virusuna (İİV) yoluxmuş və qazanılmış immunçatışmazlıq sindromu (QİÇS) xəstələri haqqında” illik rəsmi statistika hesabatı formasının “1002” və “2002” hissələrinin 4-cü sətirlərində “valideynlərini itirmiş” sözləri “hər iki valideyni vəfat etmiş” sözləri ilə əvəz edilmişdir.
