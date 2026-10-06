@@ -1,0 +1,11 @@
+“Şuşa şəhərinin ərazisində yerləşən abidələrə təhlükə yaradan işlərin məhdudlaşdırılması və ya dayandırılması ilə bağlı yazılı göstərişlərin məzmunu, habelə təhlükənin aradan qaldırılması tədbirləri, onların həyata keçirilməsi Qaydası və müddəti”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 11 avqust tarixli 296 nömrəli Qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Minatəmizləmə fəaliyyəti haqqında” Azərbaycan Respublikasının 2024-cü il 13 dekabr tarixli 90-VIIQ nömrəli Qanununun icrası ilə əlaqədar Azərbaycan Respublikasının bəzi qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 30 dekabr tarixli 327-VIIQD nömrəli Qanununun icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Şuşa şəhərinin ərazisində yerləşən abidələrə təhlükə yaradan işlərin məhdudlaşdırılması və ya dayandırılması ilə bağlı yazılı göstərişlərin məzmunu, habelə təhlükənin aradan qaldırılması tədbirləri, onların həyata keçirilməsi Qaydası və müddəti”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 11 avqust tarixli 296 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022, № 8, maddə 984 (Cild I) aşağıdakı dəyişikliklər edilsin:
+1. 2-ci hissə aşağıdakı redaksiyada verilsin:
+“2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.”.
+2. Həmin Qərarla təsdiq edilmiş “Şuşa şəhərinin ərazisində yerləşən abidələrə təhlükə yaradan işlərin məhdudlaşdırılması və ya dayandırılması ilə bağlı yazılı göstərişlərin məzmunu, habelə təhlükənin aradan qaldırılması tədbirləri, onların həyata keçirilməsi Qaydası və müddəti”nin 4.1.3-cü yarımbəndinə “aparıldıqda,” sözündən sonra “minatəmizləmə fəaliyyəti həyata keçirildikdə,” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 5 oktyabr 2026-cı il
+№ 321
