@@ -1,8 +1,9 @@
-“Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin təsdiq edilməsi haqqında
+* (Bu Qərar Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 5 oktyabr tarixli 324 nömrəli Qərarı ilə ləğv edilir.)
+“Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin fəaliyyətinin təmin edilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 27 aprel tarixli 1670 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^2]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 29 noyabr 2022-ci il
@@ -137,7 +138,7 @@ NİZAMNAMƏSİ
 5.1. Agentliyin nizamnamə fondu 872851,94 (səkkiz yüz yetmiş iki min səkkiz yüz əlli bir manat, doxsan dörd qəpik) manatdır.
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
-5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin sərəncamında qalan vəsaitdən Nazirliyin əməkdaş-larının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^2]
+5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin sərəncamında qalan vəsaitdən Nazirliyin əməkdaş-larının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^3]
 5.5. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Nazirliyin qərarı ilə dövlət büdcəsinə köçürülür.
 5.6. Agentliyin məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənməyən qiymətlərə (tariflərə) aiddir.
 6. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
@@ -153,7 +154,9 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 7 mart 2024-cü il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 294)
 2. 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 aprel 2024-cü il, “Xalq” qəzeti, 7 aprel 2024-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 455)
+3. 5 oktyabr 2026-cı il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 oktyabr 2026-cı il, “Azərbaycan” qəzeti, 7 oktyabr 2026-cı il, № 183) (Bu Qərar “Bir sıra dövlət qurumlarının fəaliyyətinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 20 fevral tarixli 599 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq büdcə təşkilatlarının əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
-[^2]: 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin 5.4-cü bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^1]: 5 oktyabr 2026-cı il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv edilir.
+[^2]: 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^3]: 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin 5.4-cü bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
