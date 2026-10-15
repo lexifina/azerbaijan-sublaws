@@ -6,8 +6,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3. Kommunal xidmət göstərən müəssisələr 2 (iki) ay müddətində büdcə təşkilatları ilə birlikdə bu Qərarın 2-ci hissəsində nəzərdə tutulan siyahıya uyğun olaraq, sayğac quraşdırılmayan obyektlərin siyahısını tərtib edərək, kağız və (və ya) elektron daşıyıcılarda Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim etsinlər.
 4. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Qərarın 3-cü hissəsinə uyğun olaraq, kommunal xidmət göstərən müəssisələr tərəfindən sayğac quraşdırılmayan obyektlərə dair siyahı təqdim edildikdən sonra 2 (iki) ay müddətində dövlət büdcəsinin imkanları və strateji yol xəritələri üzrə nəzərdə tutulan prioritetlər nəzərə alınmaqla, büdcə təşkilatları üzrə sayğaclaşmanın başa çatdırılması ilə bağlı təkliflərini Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsin.
 5. Kommunal xidmət göstərən müəssisələrə tapşırılsın ki, istehlakçılara qüvvədə olan standartlara uyğun kommunal xidmətlərin göstərilməsi məqsədi ilə zəruri tədbirlər görsünlər və kommunal xidmətlərə dair istehlakçılarla müqavilələrin bağlanılması zamanı müəyyən olunmuş limitlərin nəzərə alınması, habelə kommunal xidmətlərin həmin limitlər çərçivəsində təqdim olunması istiqamətində tabeli təşkilatlar üzərində nəzarəti təmin etsinlər.
-6. Bu Qərarla təsdiq edilmiş Qaydaya uyğun olaraq büdcə təşkilatları və kommunal xidmət göstərən müəssisələr tərəfindən tərtib edilmiş ümumiləşdirilmiş hesabatlardakı məlumatlar arasında fərq olduqda, həmin məlumatların “İri dövlət şirkətlərinin gəlirlər və xərclər smetaları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli Qərarı ilə yaradılmış Komissiyanın Katibliyində həmin şəxslərin nümayəndələrinin iştirakı ilə araşdırılması təmin edilsin.
-7. Azərbaycan Respublikasının Dövlət Statistika Komitəsinə tapşırılsın ki, büdcə təşkilatları ilə birlikdə kommunal xidmətlərdən istifadə barədə (miqdar və pul ifadəsində) rüblük və illik hesabat aparılmasını təmin etsin.[^1]
+6. Bu Qərarla təsdiq edilmiş Qaydaya uyğun olaraq büdcə təşkilatları və kommunal xidmət göstərən müəssisələr tərəfindən tərtib edilmiş ümumiləşdirilmiş hesabatlardakı məlumatlar arasında fərq olduqda, həmin məlumatların “İri dövlət şirkətlərinin gəlirlər və xərclər smetaları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli Qərarı ilə yaradılmış Komissiyanın Katibliyində həmin şəxslərin nümayəndələrinin iştirakı ilə araşdırılması təmin edilsin.[^1]
+7. Azərbaycan Respublikasının Dövlət Statistika Komitəsinə tapşırılsın ki, büdcə təşkilatları ilə birlikdə kommunal xidmətlərdən istifadə barədə (miqdar və pul ifadəsində) rüblük və illik hesabat aparılmasını təmin etsin.[^2]
 8. “Dövlət büdcəsindən maliyyələşdirilən istehlakçıların istifadə etdikləri elektrik, istilik enerjisinin, təbii qazın, suyun və rabitə xidmətlərinin limitləri haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 13 aprel tarixli 74 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 4, maddə 282; 2004, № 9, maddə 750; 2009, № 9, maddə 757; 2014, № 6, maddə 747; 2017, № 3, maddə 499; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 21 yanvar tarixli 9 nömrəli Qərarı) ləğv edilsin.
 9. “Elektrik və istilik enerjisinin, təbii qazın və suyun satıcıları ilə Azərbaycan Respublikasının Maliyyə Nazirliyi və dövlət büdcəsi vəsaitinin baş sərəncamçıları arasında qarşılıqlı münasibətlərin tənzimlənməsi barədə Qaydaların təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 18 mart tarixli 44 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 3, maddə 147) ləğv edilsin.
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
@@ -22,14 +22,14 @@ QAYDASI
 1.1.2. istehlakçı tərəfindən kommunal xidmətlərin limit daxilində istehlakına nəzarəti və limitdən artıq istifadəyə yol verilməməsini;
 1.1.3. istehlakçı tərəfindən kommunal xidmətlərin istehlakı barədə hesabatın təqdim edilməsini.
 1.2. Bu Qaydanın məqsədləri üçün istifadə olunan əsas anlayışlar aşağıdakılardır:
-1.2.1. kommunal resurslar - su, elektrik və istilik enerjisi, təbii qaz;
-1.2.2. kommunal xidmətlər - soyuq və isti su təminatı, kanalizasiya (tullantı sularının axıdılması), elektrik təminatı, qaz təminatı və istilik təchizatı;
-1.2.3. kommunal xidmətlərin istehlakına görə limit - il ərzində istehlakçının normal iş fəaliyyətinin təmin edilməsini nəzərdə tutan kommunal xidmətlərin miqdar ifadəsində yuxarı həddi;
-1.2.4. büdcə təşkilatı - maliyyələşdirilməsi bilavasitə Azərbaycan Respublikasının dövlət büdcəsi və Naxçıvan Muxtar Respublikasının büdcəsi hesabına həyata keçirilən idarə və təşkilatlar;
-1.2.5. baş sərəncamçı - istehlakçının bilavasitə tabe olduğu mərkəzi və yerli icra hakimiyyəti orqanları, habelə digər büdcə təşkilatları;
-1.2.6. istehlakçı - kommunal xidməti satın alan və onlardan istifadə edən şəxs;
-1.2.7. təsərrüfathesablı müəssisə - baş sərəncamçının tabeliyində olan və öz xərclərini qanunvericiliklə qadağan olunmayan mənbələr hesabına maliyyələşdirən şəxs;
-1.2.8. təchizatçı - mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq, müəyyən ərazi (zona) hüdudlarında kommunal xidmət göstərən şəxs.
+1.2.1. kommunal resurslar – su, elektrik və istilik enerjisi, təbii qaz;
+1.2.2. kommunal xidmətlər – soyuq və isti su təminatı, kanalizasiya (tullantı sularının axıdılması), elektrik təminatı, qaz təminatı və istilik təchizatı;
+1.2.3. kommunal xidmətlərin istehlakına görə limit – il ərzində istehlakçının normal iş fəaliyyətinin təmin edilməsini nəzərdə tutan kommunal xidmətlərin miqdar ifadəsində yuxarı həddi;
+1.2.4. büdcə təşkilatı – maliyyələşdirilməsi bilavasitə Azərbaycan Respublikasının dövlət büdcəsi və Naxçıvan Muxtar Respublikasının büdcəsi hesabına həyata keçirilən idarə və təşkilatlar;
+1.2.5. baş sərəncamçı – istehlakçının bilavasitə tabe olduğu mərkəzi və yerli icra hakimiyyəti orqanları, habelə digər büdcə təşkilatları;
+1.2.6. istehlakçı – kommunal xidməti satın alan və onlardan istifadə edən şəxs;
+1.2.7. təsərrüfathesablı müəssisə – baş sərəncamçının tabeliyində olan və öz xərclərini qanunvericiliklə qadağan olunmayan mənbələr hesabına maliyyələşdirən şəxs;
+1.2.8. təchizatçı – mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq, müəyyən ərazi (zona) hüdudlarında kommunal xidmət göstərən şəxs.
 2. Kommunal xidmətlərin istehlakına görə limitlərin müəyyən edilməsi
 2.1. Növbəti il üçün büdcə təşkilatlarında kommunal xidmətlərə görə limit müəyyən edildikdə, aşağıdakı göstəricilərdən istifadə olunur:
 2.1.1. ötən il ərzində istehlakçının tabeliyində (istifadəsində) olan obyektlərin (və ya onun sahəsinin) hər biri tərəfindən istehlak olunmuş kommunal xidmətlərin miqdar ifadəsində faktiki həcmi;
@@ -73,15 +73,17 @@ Lsubabonent/ist - icarə münasibətləri istisna olmaqla, digər hallarda isteh
  | “Büdcə təşkilatlarında kommunal xidmətlərin (elektrik və istilik enerjisi, təbii qaz və su) istehlakına görə limitlərin müəyyən edilməsi və tənzimlənməsi Qaydası”na 1 nömrəli əlavə
 Kommunal xidmətin istehlakına görə limitdə dəyişikliyin edilməsi zərurətinə dair birgə arayış
 Kommunal xidmətin növü | Ölçü vahidi (m3, qkal, kVt/s) | Təsdiq edilmiş limit | Əlavə tələb olunan limit | Tələb olunan limit nəzərə alınmaqla yeni limit | Dəyişən limitin istifadə müddəti (gün) | Limitin dəyişməsinə təsir edən amillər
-məb-ləğlə (ma-natla) | miq-dar ifadə-sində | məb-ləğlə (ma-natla) | miq-dar ifadə-sində | məb-ləğlə (ma-natla) | miq-dar ifadə-sində
+məbləğlə (manatla) | miqdar ifadəsində | məbləğlə (manatla) | miqdar ifadəsində | məbləğlə (manatla) | miqdar ifadəsində
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
 İstehlakçının rəhbəri |  |  | Təchizatçının rəhbəri
  | “Büdcə təşkilatlarında kommunal xidmətlərin (elektrik və istilik enerjisi, təbii qaz və su) istehlakına görə limitlərin müəyyən edilməsi və tənzimlənməsi Qaydası”na 2 nömrəli əlavə
 Faktiki istehlak olunan kommunal xidmətin həcmi barədə üzləşmə aktı
-/ Kommunal xidmətin növü Ölçü vahidi (m3, qkal, kVt/s) 01.__ 20_ ilə borc 20_ ilin _____ ayı üzrə göstəricilər 01.__ 20_ ilə borc Qeyd / il üçün təsdiq edilmiş limit hesabat dövrü ərzində faktiki istehlak 01.____ 20_ ilə artan yekunla faktiki istehlak 01.____ 20_ ilə istifadə edilməmiş limit / məb-ləğlə (ma-natla) miq-dar ifadə-sində məb-ləğlə (ma-natla) miq-dar ifadə-sində məb-ləğlə (ma-natla) miq-dar ifadə-sində məb-ləğlə (ma-natla) miq-dar ifadə-sində / 1 2 3 4 5 6 7 8 9 10 11 12 13 /
+/ Kommunal xidmətin növü Ölçü vahidi (m3, qkal, kVt/s) 01.__ 20_ ilə borc 20_ ilin _____ ayı üzrə göstəricilər 01.__ 20_ ilə borc Qeyd / il üçün təsdiq edilmiş limit hesabat dövrü ərzində faktiki istehlak 01.____ 20_ ilə artan yekunla faktiki istehlak 01.____ 20_ ilə istifadə edilməmiş limit / məbləğlə (manatla) miqdar ifadəsində məbləğlə (manatla) miqdar ifadəsində məbləğlə (manatla) miqdar ifadəsində məbləğlə (manatla) miqdar ifadəsində / 1 2 3 4 5 6 7 8 9 10 11 12 13 /
 İstehlakçının rəhbəri |  |  | Təchizatçının rəhbəri
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 iyul 2020-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 iyul 2020-ci il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 988)
+2. 15 oktyabr 2026-cı il tarixli 341 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 oktyabr 2026-cı il, “Xalq” qəzeti, 20 oktyabr 2026-cı il, № 192)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 iyul 2020-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci hissə ləğv edilmişdir.
+[^1]: 15 oktyabr 2026-cı il tarixli 341 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-cı hissə ləğv edilmişdir.
+[^2]: 18 iyul 2020-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci hissə ləğv edilmişdir.
