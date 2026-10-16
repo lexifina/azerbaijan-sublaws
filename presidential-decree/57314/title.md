@@ -1,8 +1,10 @@
+body lang=AZ-LATIN link=blue vlink=blue style='tab-interval:36.0pt'>
 “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxsin yaradılması və fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs yaradılsın.
-2. “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 2–4-cü və 6-cı hissələrinin ləğv edilməsi Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 3-cü hissəsinə əsasən yaradılan məhdud məsuliyyətli cəmiyyətin “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı gündən tətbiq edilir.)
+2. “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi” təsdiq edilsin (əlavə olunur). [^1]
 3. Müəyyən edilsin ki:
 3.1. Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti (bundan sonra – Xidmət) adıçəkilən rayona əhalinin qayıdışı ilə əlaqədar çoxmənzilli binaların və fərdi yaşayış evlərinin tikintisinin təşkili, bu qaydada tikilmiş çoxmənzilli binaların idarə edilməsi, habelə müvafiq ərazidə abadlaşdırma, yaşıllaşdırma və mənzil-kommunal təsərrüfatı sahələrində fəaliyyət göstərən publik hüquqi şəxsdir;
 3.2. Xidmətin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün sədr də daxil olmaqla 5 (beş) üzvdən ibarət Müşahidə Şurası yaradılır;
@@ -57,11 +59,11 @@ NİZAMNAMƏSİ
 3.1.2. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binaların qorunmasını və saxlanılmasını təmin etmək, həmin binalardakı mənzillər sakinlərə tam təhvil verilənədək bu binaları müvəqqəti idarə etmək;
 3.1.3. idarə etdiyi çoxmənzilli binaları isti su və istiliklə təchiz etmək, həmin binaların istilik enerjisinə olan tələbatının ödənilməsini təmin etmək;
 3.1.4. idarə etdiyi çoxmənzilli binalarda quraşdırılmış liftlərin işlək vəziyyətdə saxlanılmasını, cari və əsaslı təmirini həyata keçirmək, onların istismarına nəzarət etmək;
-3.1.5. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq;[^1]
+3.1.5. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq;[^2]
 3.1.6. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binalara və fərdi yaşayış evlərinə sakinlərin köçməsindən irəli gələn təşkilati və digər tədbirlər görmək;
 3.1.7. müvafiq ərazidə mənzil-kommunal təsərrüfatı sahəsində dövlət siyasətinin həyata keçirilməsində iştirak etmək, kommunal təsərrüfatın və mənzil-istismar sahələrinin yaradılmasını və idarə olunmasını təşkil etmək, mühəndis-kommunikasiya təminatı sistemlərinin saxlanılmasına, cari və əsaslı təmirinə, eləcə də istismarına nəzarət etmək, mənzil-kommunal infrastrukturunun inkişafını təmin etmək;
 3.1.8. müvafiq ərazidə əhaliyə göstərilən kommunal xidmətlərin keyfiyyətinə və həcminə nəzarəti həyata keçirmək;
-3.1.8-1. müvafiq ərazidə bərk məişət tullantılarının, habelə digər təhlükəsiz bərk tullantıların yığılması və daşınması işlərini həyata keçirmək;[^2]
+3.1.8-1. müvafiq ərazidə bərk məişət tullantılarının, habelə digər təhlükəsiz bərk tullantıların yığılması və daşınması işlərini həyata keçirmək;[^3]
 3.1.9. müvafiq ərazidə içməli su, kanalizasiya, elektrik və qaz şəbəkələri və qurğularının fasiləsiz işinin təmin olunmasına nəzarət etmək, bu sahədə təsərrüfat xidmətlərinin fəaliyyətini əlaqələndirmək;
 3.1.10. idarə etdiyi çoxmənzilli binaların və tikintisini təşkil etdiyi digər obyektlərin, habelə müvafiq ərazidə sosial-mədəni obyektlərin qış mövsümünə istismara hazırlıq işlərinin həyata keçirilməsi üçün müvafiq tədbirlər görmək;
 3.1.11. müvafiq ərazidə müqavilə əsasında isti su və istilik təchizatı xidmətlərini göstərmək və bu xidmətlərə (o cümlədən bu Nizamnamənin 3.1.3-cü yarımbəndində göstərilən hallarda) görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq;
@@ -111,7 +113,7 @@ NİZAMNAMƏSİ
 4.7.5. Xidmətin təsərrüfat cəmiyyətlərinin yaradılması və onlarda iştirak barədə, həmçinin Xidmətin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. Xidmətin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.7.7. Xidmətin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə Xidmətin idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
-4.7.7-1. bu Nizamnamənin 3.1.5-ci və 3.1.11-ci yarımbəndlərində göstərilən müqavilələr üzrə haqların məbləğlərini təsdiq etmək;[^3]
+4.7.7-1. bu Nizamnamənin 3.1.5-ci və 3.1.11-ci yarımbəndlərində göstərilən müqavilələr üzrə haqların məbləğlərini təsdiq etmək;[^4]
 4.7.8. İcraçı direktorun fəaliyyətinə nəzarət etmək və onun fəaliyyətini yoxlamaq;
 4.7.9. Şura üzvlərinin və İcraçı direktorun müraciətlərinə baxmaq və qərar qəbul etmək;
 4.7.10. Xidmətin fəaliyyətinə dair illik hesabatı dinləmək;
@@ -192,8 +194,10 @@ Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 28)
 2. 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 avqust 2025-ci il, “Xalq” qəzeti, 30 avqust 2025-ci il, № 183, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 777)
+3. 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 3.1.5-ci və 3.1.11-ci yarımbəndlərinə “haqq” sözündən əvvəl “müqavilə ilə müəyyən edilmiş məbləğdə” sözləri əlavə edilmişdir.
-[^2]: 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 3.1.8-1-ci yarımbənd əlavə edilmişdir.
-[^3]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.
+[^1]: 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə fərmanın 2–4-cü və 6-cı hissələri ləğv edilmişdir.
+[^2]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 3.1.5-ci və 3.1.11-ci yarımbəndlərinə “haqq” sözündən əvvəl “müqavilə ilə müəyyən edilmiş məbləğdə” sözləri əlavə edilmişdir.
+[^3]: 29 avqust 2025-ci il tarixli 492 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 3.1.8-1-ci yarımbənd əlavə edilmişdir.
+[^4]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.
