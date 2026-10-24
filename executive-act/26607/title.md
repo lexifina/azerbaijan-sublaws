@@ -5,7 +5,7 @@ Bakı şəhəri | 9 sentyabr 2013-cü il
 “Nasos stansiyaları və su quyuları avadanlıqlarının mövcudluğu və istismarı haqqında” 5-su təsərrüfatı №-li ildə iki dəfə təqdim olunan rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
+1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:[^1]
 1.1. “Nasos stansiyaları və su quyuları avadanlıqlarının mövcudluğu və istismarı haqqında” 5-su təsərrüfatı №-li ildə iki dəfə təqdim olunan rəsmi statistika hesabatı forması (əlavə olunur);
 1.2. “Nasos stansiyaları və su quyuları avadanlıqlarının mövcudluğu və istismarı haqqında” 5-su təsərrüfatı №-li ildə iki dəfə təqdim olunan rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
@@ -25,3 +25,8 @@ Hesabat formasına dövlət stasionar, üzücü və hərəkətli nasos stansiyal
 8-12-ci sütunlarda stansiyalarda və quyularda işlək halda olan aqreqatlar haqqında məlumat göstərilir. Planla əsaslı təmirə göndərilən aqreqatlar da bu göstəriciyə aid olunur. Hesabatda nasosların məhsuldarlığı - m³/san, mühərriklərin gücü - kilovatla göstərilir, o cümlədən dizel mühərriklərinin gücü kilovata çevirmək şərti ilə hesablanır (1 kVt =1,36 a.g.).
 13-cü sütunda faktiki verilmiş və çəkilmiş suyun ümumi həcmi göstərilir. 13, 14, 15-ci sütunlarda göstəricilər nasos stansiyalarının texniki pasport-larına əsasən doldurulur.
 Avadanlığın mövcudluğu, mühərriklərin gücünün cəmi, nasosların məhsuldarlığı (1-12 sütunlar) haqqında məlumatlar hesabat dövründəki vəziyyətinə görə verilir. Çəkilmiş suyun həcmi, elektrik enerjisinin və dizel yanacağının işlədilməsi (13, 14, 15 sütunlar) artan yekunla göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 oktyabr 2026-cı il tarixli 3-34/3-2-24/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202610083224, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2026-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 oktyabr 2026-cı il tarixli 3-34/3-2-24/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202610083224, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2026-cı il) ilə Qərarın 1-ci hissəsi ləğv edilmişdir.
