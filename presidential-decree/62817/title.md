@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyi haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin və publik hüquqi şəxslərin illik və ortamüddətli dövr üzrə büdcə layihələrinin və proqnozlarının, habelə gəlir və xərc smetalarının icra vəziyyətinin monitorinqi və icra göstəricilərinin təhlili Qaydaları”nın və “Dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin və publik hüquqi şəxslərin xalis mənfəətinin bölüşdürülməsinə və dividend siyasətinin ümumi parametrlərinə dair Qaydalar”ın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 29 dekabr tarixli 570 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 2, maddə 61 (Cild I); 2024, № 3, maddə 257, № 5 (I kitab), maddə 529; 2025, № 2, maddə 119, № 8, maddələr 751, 774, № 12 (I kitab), maddə 1163) ilə təsdiq edilmiş Əlavə II – “Azərbaycan Respublikasının Maliyyə Nazirliyi haqqında Əsasnamə”nin 8.23-3-cü bəndi ləğv edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 28 oktyabr 2026-cı il
