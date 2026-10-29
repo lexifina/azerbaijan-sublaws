@@ -1,0 +1,60 @@
+{
+  "corpus": "az/national/sublaws",
+  "name": "Normative sub-laws of the Republic of Azerbaijan (decrees of the President, decisions of the Cabinet of Ministers, normative legal acts of central executive bodies)",
+  "label": "Azerbaijan (sub-laws)",
+  "language": "az",
+  "acts": {
+    "presidential_decrees": 9255,
+    "cabinet_decisions": 9292,
+    "executive_acts": 4046
+  },
+  "history": "in-force",
+  "history_from": "1980-10-20",
+  "record_to": "2026-10-28",
+  "record_note": "e-qanun.az texts retrieved 2026-10-29: 9255 decrees of the President, 9292 Cabinet of Ministers decisions and 4046 normative acts of central executive bodies, in force or repealed. Dated editions are kept by e-qanun mostly from 2021; before an act's first kept edition, text that carries amendment notes appears only from the in-force date of the latest act it cites (Kind: baseline).",
+  "checked_on": "2026-10-29",
+  "built": "2026-10-29",
+  "in_force_trailer": "In-force",
+  "baseline_trailer": "Kind: baseline",
+  "has_future_branch": "future",
+  "future_branch": "future",
+  "dates": {
+    "commit": "in-force (e-qanun requisite \"effectDate\" of the act that made the change; first official publication where e-qanun gives none)",
+    "other_trailers": [
+      "Adopted",
+      "Published",
+      "In-force-act"
+    ],
+    "time": "12:00 Asia/Baku (+0400)",
+    "before_1970": "clamped to 1970-01-01 (none in this corpus)",
+    "future": "branch future, never merged"
+  },
+  "author": {
+    "amendment": "the act named by e-qanun's note on the changed text (a sub-law, or a law of the azerbaijan-law list)",
+    "original": "the act itself",
+    "publisher_kinds": [
+      "baseline",
+      "several",
+      "unexplained"
+    ],
+    "evidence_trailer": "Evidence"
+  },
+  "scope": {
+    "trailer": "Applies",
+    "groups": "any one line",
+    "conditions": "all of a line",
+    "when_absent": "no scope note extracted; not a statement that the change reaches every case",
+    "default_reach": {
+      "rule": "no retroactive effect unless the act says so; never to establish or aggravate liability",
+      "meaning": "a normative legal act applies to relations arising after it takes effect; laws that establish or aggravate legal liability have no retroactive force, and laws that remove or mitigate it do",
+      "authority": "Constitution of the Republic of Azerbaijan, article 149(VII); Constitutional Law on Normative Legal Acts (No. 21-IVKQ, 21 December 2010), article 87, which covers every normative legal act, sub-laws included",
+      "decided_here": false
+    }
+  },
+  "citation": {
+    "file": "((?:presidential-decree|cabinet-decision|executive-act)/[0-9]+)/madde-0*([0-9]+(?:-[0-9]+)?)\\.md",
+    "cites": "(^|[^0-9.\\-]){n}(\\.[0-9.]+)?-?(c[ıiuü]|[ıiuü]nc[ıiuü]) madd"
+  },
+  "tool": "tools/in_force_on.py",
+  "companion": "lexifina/azerbaijan-law (az/national/acts): the Constitution, referendum acts, constitutional laws, codes and laws"
+}
